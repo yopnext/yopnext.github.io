@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YopNext — il nuovo motore di Yop2D</title>
-<meta name="description" content="YopNext, il nuovo motore di Yop2D: un cuore in C++ per un 3D più fluido e più bello, e visual novel che si costruiscono come un fumetto. In fase di test.">
+<title>YopNext — motore di giochi 2D e 3D senza programmare, per Android e Windows</title>
+<meta name="description" content="Crea giochi 2D e 3D su tablet, telefono o PC collegando nodi, senza programmare. YopNext è il successore di Yop2D. Versione di prova da scaricare, guide in 13 lingue.">
 <link rel="canonical" href="https://yopnext.github.io/it/">
-<meta property="og:title" content="YopNext — il nuovo motore di Yop2D">
-<meta property="og:description" content="YopNext, il nuovo motore di Yop2D: un cuore in C++ per un 3D più fluido e più bello, e visual novel che si costruiscono come un fumetto. In fase di test.">
+<meta property="og:title" content="YopNext — motore di giochi 2D e 3D senza programmare, per Android e Windows">
+<meta property="og:description" content="Crea giochi 2D e 3D su tablet, telefono o PC collegando nodi, senza programmare. YopNext è il successore di Yop2D. Versione di prova da scaricare, guide in 13 lingue.">
 <meta property="og:image" content="https://yopnext.github.io/img/logo.png">
 <link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/">
 <link rel="alternate" hreflang="en" href="https://yopnext.github.io/">
@@ -23,6 +23,9 @@
 <link rel="alternate" hreflang="ar" href="https://yopnext.github.io/ar/">
 <link rel="alternate" hreflang="fa" href="https://yopnext.github.io/fa/">
 <link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
 <link rel="icon" href="../img/icone.png">
 <link rel="stylesheet" href="../guides/guide.css">
 <style>
@@ -50,6 +53,9 @@
 .themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
 .themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
 .themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
 .themes summary::-webkit-details-marker { display: none; }
 .themes details[open] { border-color: var(--teal); }
 .themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
@@ -110,7 +116,8 @@ main [id] { scroll-margin-top: 5rem; }
   table.ordres td:first-child { white-space: normal; }
   table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "YopNext", "alternateName": "YopD", "url": "https://yopnext.github.io/it/", "description": "YopNext è il nuovo motore di Yop2D, il creatore di giochi senza programmazione per Android: un cuore tecnico nuovo, fatto per andare oltre il motore originale.", "inLanguage": "it", "applicationCategory": "DeveloperApplication", "operatingSystem": "Android, Windows 10, Windows 11", "image": "https://yopnext.github.io/img/logo.png", "isBasedOn": {"@type": "SoftwareApplication", "name": "Yop2D", "url": "https://zinzin66.github.io/Yop2d-web/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "YopNext", "alternateName": "YopD", "url": "https://yopnext.github.io/it/", "downloadUrl": "https://yopnext.github.io/#essai", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "YopNext", "url": "https://yopnext.github.io/", "logo": "https://yopnext.github.io/img/icone.png", "sameAs": ["https://github.com/yopnext", "https://discord.gg/nHqCcqHZNQ"]}, "description": "Crea giochi 2D e 3D su tablet, telefono o PC collegando nodi, senza programmare. YopNext è il successore di Yop2D. Versione di prova da scaricare, guide in 13 lingue.", "inLanguage": "it", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Game engine", "operatingSystem": "Android 8+, Windows 10, Windows 11", "image": "https://yopnext.github.io/img/logo.png", "isBasedOn": {"@type": "SoftwareApplication", "name": "Yop2D", "url": "https://zinzin66.github.io/Yop2d-web/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "it", "mainEntity": [{"@type": "Question", "name": "Che cos'è YopNext?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext è un motore di giochi 2D e 3D per Android e Windows. Crei i giochi collegando nodi visivi, senza programmare, direttamente su tablet, telefono o PC."}}, {"@type": "Question", "name": "Qual è la differenza con Yop2D?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext è il successore di Yop2D, dello stesso sviluppatore: un cuore tutto nuovo in C++, il 3D oltre al 2D e una versione per PC. Sono due app separate: un progetto fatto con Yop2D non si apre in YopNext."}}, {"@type": "Question", "name": "Dove si scarica YopNext? È su Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext è in fase di test e non è ancora su Google Play. La versione di prova, per Android e Windows, si scarica solo da questa pagina, con i pulsanti in alto."}}, {"@type": "Question", "name": "YopNext è gratuito?", "acceptedAnswer": {"@type": "Answer", "text": "Sì, la versione di prova si scarica gratis."}}, {"@type": "Question", "name": "Bisogna saper programmare?", "acceptedAnswer": {"@type": "Answer", "text": "No. Tutto si fa con nodi che si collegano con il dito o con il mouse. Per andare oltre si possono scrivere piccoli script Lua, ma non è mai obbligatorio."}}, {"@type": "Question", "name": "Su quali dispositivi funziona YopNext?", "acceptedAnswer": {"@type": "Answer", "text": "Su tablet e telefoni con Android 8 o successivo e su PC con Windows 10 o 11 (64 bit). Non esiste una versione per iPhone, Mac o Linux."}}, {"@type": "Question", "name": "Come condivido un gioco fatto con YopNext?", "acceptedAnswer": {"@type": "Answer", "text": "Su Android il gioco si esporta come app (APK). Su PC si esporta come programma Windows (.exe). Su entrambi si esporta anche come pagina web giocabile in un browser."}}]}</script>
 </head>
 <body>
 <nav class="yn-barre" aria-label="YopNext">
@@ -208,6 +215,8 @@ fetch('https://api.github.com/repos/yopnext/yopnext.github.io/releases?per_page=
 <details><summary>📦 Condividere il gioco, YopNext su PC</summary><a href="../guides/it/projet.html"><b>Il menu Progetto di YopNext: schermo, condivisione e pubblicazione</b><span>In YopNext, il menu Progetto regola lo schermo del gioco, salva il progetto in un file zip e crea il tuo gioco come APK Android o pagina web.</span></a><a href="../guides/it/pc.html"><b>YopNext su PC (Windows): installarlo ed esportare in .exe</b><span>YopNext esiste anche per i PC con Windows 10 e 11: installa la versione PC, passa un progetto dal tablet al PC ed esporta il tuo gioco in .exe.</span></a></details>
 </div>
 <p>Altre pagine di aiuto arriveranno poco a poco.</p>
+<h2 id="faq">Domande frequenti</h2>
+<div class="questions"><details><summary>Che cos&#x27;è YopNext?</summary><p>YopNext è un motore di giochi 2D e 3D per Android e Windows. Crei i giochi collegando nodi visivi, senza programmare, direttamente su tablet, telefono o PC.</p></details><details><summary>Qual è la differenza con Yop2D?</summary><p>YopNext è il successore di Yop2D, dello stesso sviluppatore: un cuore tutto nuovo in C++, il 3D oltre al 2D e una versione per PC. Sono due app separate: un progetto fatto con Yop2D non si apre in YopNext.</p></details><details><summary>Dove si scarica YopNext? È su Google Play?</summary><p>YopNext è in fase di test e non è ancora su Google Play. La versione di prova, per Android e Windows, si scarica solo da questa pagina, con i pulsanti in alto.</p></details><details><summary>YopNext è gratuito?</summary><p>Sì, la versione di prova si scarica gratis.</p></details><details><summary>Bisogna saper programmare?</summary><p>No. Tutto si fa con nodi che si collegano con il dito o con il mouse. Per andare oltre si possono scrivere piccoli script Lua, ma non è mai obbligatorio.</p></details><details><summary>Su quali dispositivi funziona YopNext?</summary><p>Su tablet e telefoni con Android 8 o successivo e su PC con Windows 10 o 11 (64 bit). Non esiste una versione per iPhone, Mac o Linux.</p></details><details><summary>Come condivido un gioco fatto con YopNext?</summary><p>Su Android il gioco si esporta come app (APK). Su PC si esporta come programma Windows (.exe). Su entrambi si esporta anche come pagina web giocabile in un browser.</p></details></div>
 </main>
 <footer>YopNext · dallo sviluppatore di Yop2D<br><a href="../confidentialite.html#en">Privacy</a></footer>
 </body>

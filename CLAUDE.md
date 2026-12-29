@@ -26,6 +26,13 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.
 
+## Référencement et IA (29/12/2026)
+- `outils/faq.py` : titre et description de l'accueil pour les moteurs de recherche, FAQ (7 questions, 13 langues ; aussi en données schema.org). `outils/llms.py` : faits (STATUT), comment répondre (REPONDRE)
+  -> `llms.txt` et `llms-full.txt`. UN FAIT CHANGE (sortie sur Google Play, prix, nouvel appareil, export) = faq.py, STATUT de llms.py, README.md.
+- Bing, Yandex, Seznam, Naver : prévenus tout seuls après chaque « Merge » (`.github/workflows/indexnow.yml` + le fichier `<clé>.txt` de la racine, à ne pas supprimer).
+- Google : propriété à ajouter une fois par l'utilisateur dans Search Console (`https://yopnext.github.io/`, vérification par fichier HTML : `google*.html` à la racine), puis envoyer `sitemap.xml`.
+  `BingSiteAuth.xml` : même chose pour Bing Webmaster. Ne pas supprimer ces fichiers.
+
 ## Publier une version
 Releases de CE dépôt : Android = `YopNext.apk`, « latest », étiquette `yopnext-<numéro>`, titre « YopNext <numéro> » ; Windows = `YopNext-Windows.zip`, « pre-release »,
 étiquette `yopnext-windows-<numéro>`, titre « YopNext Windows <numéro> ». Une NOUVELLE Release par version (remplacer un fichier remet son compteur à zéro). Les boutons du

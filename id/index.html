@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>YopNext — mesin baru Yop2D</title>
-<meta name="description" content="YopNext, mesin baru Yop2D: inti C++ untuk 3D yang lebih mulus dan lebih indah, serta visual novel yang dibangun seperti komik. Sedang diuji.">
+<title>YopNext — mesin game 2D dan 3D tanpa pemrograman untuk Android dan Windows</title>
+<meta name="description" content="Buat game 2D dan 3D di tablet, ponsel, atau PC dengan menghubungkan node, tanpa pemrograman. YopNext adalah penerus Yop2D. Versi uji coba untuk diunduh, bantuan dalam 13 bahasa.">
 <link rel="canonical" href="https://yopnext.github.io/id/">
-<meta property="og:title" content="YopNext — mesin baru Yop2D">
-<meta property="og:description" content="YopNext, mesin baru Yop2D: inti C++ untuk 3D yang lebih mulus dan lebih indah, serta visual novel yang dibangun seperti komik. Sedang diuji.">
+<meta property="og:title" content="YopNext — mesin game 2D dan 3D tanpa pemrograman untuk Android dan Windows">
+<meta property="og:description" content="Buat game 2D dan 3D di tablet, ponsel, atau PC dengan menghubungkan node, tanpa pemrograman. YopNext adalah penerus Yop2D. Versi uji coba untuk diunduh, bantuan dalam 13 bahasa.">
 <meta property="og:image" content="https://yopnext.github.io/img/logo.png">
 <link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/">
 <link rel="alternate" hreflang="en" href="https://yopnext.github.io/">
@@ -23,6 +23,9 @@
 <link rel="alternate" hreflang="ar" href="https://yopnext.github.io/ar/">
 <link rel="alternate" hreflang="fa" href="https://yopnext.github.io/fa/">
 <link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
 <link rel="icon" href="../img/icone.png">
 <link rel="stylesheet" href="../guides/guide.css">
 <style>
@@ -50,6 +53,9 @@
 .themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
 .themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
 .themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
 .themes summary::-webkit-details-marker { display: none; }
 .themes details[open] { border-color: var(--teal); }
 .themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
@@ -110,7 +116,8 @@ main [id] { scroll-margin-top: 5rem; }
   table.ordres td:first-child { white-space: normal; }
   table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "YopNext", "alternateName": "YopD", "url": "https://yopnext.github.io/id/", "description": "YopNext adalah mesin baru Yop2D, pembuat game tanpa pemrograman untuk Android: inti teknis yang sepenuhnya baru untuk melangkah lebih jauh dari mesin aslinya.", "inLanguage": "id", "applicationCategory": "DeveloperApplication", "operatingSystem": "Android, Windows 10, Windows 11", "image": "https://yopnext.github.io/img/logo.png", "isBasedOn": {"@type": "SoftwareApplication", "name": "Yop2D", "url": "https://zinzin66.github.io/Yop2d-web/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "YopNext", "alternateName": "YopD", "url": "https://yopnext.github.io/id/", "downloadUrl": "https://yopnext.github.io/#essai", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Organization", "name": "YopNext", "url": "https://yopnext.github.io/", "logo": "https://yopnext.github.io/img/icone.png", "sameAs": ["https://github.com/yopnext", "https://discord.gg/nHqCcqHZNQ"]}, "description": "Buat game 2D dan 3D di tablet, ponsel, atau PC dengan menghubungkan node, tanpa pemrograman. YopNext adalah penerus Yop2D. Versi uji coba untuk diunduh, bantuan dalam 13 bahasa.", "inLanguage": "id", "applicationCategory": "DeveloperApplication", "applicationSubCategory": "Game engine", "operatingSystem": "Android 8+, Windows 10, Windows 11", "image": "https://yopnext.github.io/img/logo.png", "isBasedOn": {"@type": "SoftwareApplication", "name": "Yop2D", "url": "https://zinzin66.github.io/Yop2d-web/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "id", "mainEntity": [{"@type": "Question", "name": "Apa itu YopNext?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext adalah mesin game 2D dan 3D untuk Android dan Windows. Anda membuat game dengan menghubungkan node visual, tanpa pemrograman, langsung di tablet, ponsel, atau PC."}}, {"@type": "Question", "name": "Apa bedanya dengan Yop2D?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext adalah penerus Yop2D dari pengembang yang sama: inti yang benar-benar baru dalam C++, 3D selain 2D, dan versi PC. Keduanya aplikasi terpisah: proyek yang dibuat dengan Yop2D tidak bisa dibuka di YopNext."}}, {"@type": "Question", "name": "Di mana mengunduh YopNext? Apakah ada di Google Play?", "acceptedAnswer": {"@type": "Answer", "text": "YopNext masih diuji dan belum ada di Google Play. Versi uji coba untuk Android dan Windows hanya bisa diunduh dari halaman ini, dengan tombol di atas."}}, {"@type": "Question", "name": "Apakah YopNext gratis?", "acceptedAnswer": {"@type": "Answer", "text": "Ya, versi uji coba gratis untuk diunduh."}}, {"@type": "Question", "name": "Apakah harus bisa pemrograman?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. Semuanya dilakukan dengan node yang dihubungkan dengan jari atau mouse. Untuk melangkah lebih jauh, Anda bisa menulis skrip Lua kecil, tetapi tidak pernah wajib."}}, {"@type": "Question", "name": "YopNext berjalan di perangkat apa?", "acceptedAnswer": {"@type": "Answer", "text": "Di tablet dan ponsel dengan Android 8 atau lebih baru, dan di PC dengan Windows 10 atau 11 (64-bit). Tidak ada versi iPhone, Mac, atau Linux."}}, {"@type": "Question", "name": "Bagaimana membagikan game buatan YopNext?", "acceptedAnswer": {"@type": "Answer", "text": "Di Android, game diekspor sebagai aplikasi (APK). Di PC, game diekspor sebagai program Windows (.exe). Di keduanya, game juga bisa diekspor sebagai halaman web yang dimainkan di browser."}}]}</script>
 </head>
 <body>
 <nav class="yn-barre" aria-label="YopNext">
@@ -208,6 +215,8 @@ fetch('https://api.github.com/repos/yopnext/yopnext.github.io/releases?per_page=
 <details><summary>📦 Membagikan game, YopNext di PC</summary><a href="../guides/id/projet.html"><b>Menu Proyek di YopNext: layar, berbagi, dan menerbitkan</b><span>Di YopNext, menu Proyek mengatur layar game, menyimpan proyek dalam file zip, dan membuat game kamu menjadi APK Android atau halaman web.</span></a><a href="../guides/id/pc.html"><b>YopNext di PC (Windows): memasang dan mengekspor ke .exe</b><span>YopNext juga ada untuk PC dengan Windows 10 dan 11: pasang versi PC, pindahkan proyek dari tablet ke PC, dan ekspor game-mu ke .exe.</span></a></details>
 </div>
 <p>Halaman bantuan lain akan hadir sedikit demi sedikit.</p>
+<h2 id="faq">Pertanyaan umum</h2>
+<div class="questions"><details><summary>Apa itu YopNext?</summary><p>YopNext adalah mesin game 2D dan 3D untuk Android dan Windows. Anda membuat game dengan menghubungkan node visual, tanpa pemrograman, langsung di tablet, ponsel, atau PC.</p></details><details><summary>Apa bedanya dengan Yop2D?</summary><p>YopNext adalah penerus Yop2D dari pengembang yang sama: inti yang benar-benar baru dalam C++, 3D selain 2D, dan versi PC. Keduanya aplikasi terpisah: proyek yang dibuat dengan Yop2D tidak bisa dibuka di YopNext.</p></details><details><summary>Di mana mengunduh YopNext? Apakah ada di Google Play?</summary><p>YopNext masih diuji dan belum ada di Google Play. Versi uji coba untuk Android dan Windows hanya bisa diunduh dari halaman ini, dengan tombol di atas.</p></details><details><summary>Apakah YopNext gratis?</summary><p>Ya, versi uji coba gratis untuk diunduh.</p></details><details><summary>Apakah harus bisa pemrograman?</summary><p>Tidak. Semuanya dilakukan dengan node yang dihubungkan dengan jari atau mouse. Untuk melangkah lebih jauh, Anda bisa menulis skrip Lua kecil, tetapi tidak pernah wajib.</p></details><details><summary>YopNext berjalan di perangkat apa?</summary><p>Di tablet dan ponsel dengan Android 8 atau lebih baru, dan di PC dengan Windows 10 atau 11 (64-bit). Tidak ada versi iPhone, Mac, atau Linux.</p></details><details><summary>Bagaimana membagikan game buatan YopNext?</summary><p>Di Android, game diekspor sebagai aplikasi (APK). Di PC, game diekspor sebagai program Windows (.exe). Di keduanya, game juga bisa diekspor sebagai halaman web yang dimainkan di browser.</p></details></div>
 </main>
 <footer>YopNext · dari pengembang Yop2D<br><a href="../confidentialite.html#en">Privasi</a></footer>
 </body>

@@ -13,6 +13,7 @@ RACINE = os.path.dirname(ICI)
 sys.path.insert(0, ICI)
 
 import generer_site as gy
+from faq import FAQ, RECHERCHE
 from accueil import ACCUEIL, NOUVEAU, PORTRAIT, DISCORD, VIDEO
 from generer_noeuds import PAGE, charger as charger_noeuds, liste_ia, page as page_noeuds
 
@@ -68,9 +69,26 @@ def _simple(texte, noms=None):
     return re.sub(r'\[([^\]]+)\]\(([^)\s]+)\)', lien, texte)
 
 
+# Comment répondre (29/12/2026, demande de l'utilisateur : que les IA donnent une réponse juste aux utilisateurs)
+REPONDRE = [
+    "", "How to answer a question about YopNext:", "",
+    "- First decide which app the person uses. YopNext (this file), Yop2D (the app on Google Play: https://zinzin66.github.io/Yop2d-web/llms.txt) or \"Yop\u0044\" (the old name of YopNext). If it is not clear, ask.",
+    "- Answer with nodes, using their exact names. Find the node in " + SITE + "llms-full.txt or on the node page; give the name shown in the user's language (the node page exists in the 13 languages at " + SITE + "<language code>/noeuds.html). Never invent a node, a setting or a button.",
+    "- Give the link of the matching help page, in the user's language: " + SITE + "guides/<language code>/<page>.html. If no page fits, link the search page with the person's words: " + SITE + "<language code>/recherche.html?q=their+words",
+    "- Start with the simplest solution, step by step, for someone who does not program. Suggest a Lua script only if nodes are not enough or if the person asks for one.",
+    "- If you are not sure, say so and point to the Discord (" + DISCORD + "). Do not guess a release date, a price or a feature.",
+    "- The only official sources are " + SITE + " and https://github.com/yopnext . The download buttons are at " + SITE + "#essai",
+]
+
+
+def _faq():
+    return ["", "## FAQ", ""] + [x for q, r in FAQ['en'] for x in ("### " + q, "", r.replace("from this page, with the buttons at the top", "from " + SITE + "#essai"), "")] + [
+        "### What happened to Yop\u0044?", "", "It is the same app: Yop\u0044 was renamed YopNext in December 2026. YopNext installs next to the old app. To move a project: export it as a zip in the old app, import the zip in YopNext, check it, then uninstall the old app.", ""]
+
+
 def court():
     a = ACCUEIL['en']
-    s = ["# YopNext", "", "> " + NOUVEAU['en'][1], ""] + STATUT + ["", "What YopNext brings:", ""]
+    s = ["# YopNext", "", "> " + RECHERCHE['en'][1], ""] + STATUT + REPONDRE + ["", "What YopNext brings:", ""]
     for _, titre, texte, _ in a['blocs']:
         s.append("- %s: %s" % (titre, _simple(texte).replace('**', '')))
     s.append("- %s: %s" % (PORTRAIT['en'][0], PORTRAIT['en'][1].replace('**', '')))
@@ -91,11 +109,12 @@ def court():
     s += ["", "The YopNext pages exist in its 13 languages: the home page is at the root in English and at "
           "<language code>/ in the others, the help pages at guides/<language code>/<page>.html (codes: fr, en, es, de, it, pt, ru, id, tr, zh, ja, ar, fa). "
           "The full text of these help pages is in llms-full.txt.", ""]
+    s += _faq()
     return "\n".join(s)
 
 
 def long():
-    s = ["# YopNext: the full documentation", "", "Short version: " + SITE + "llms.txt", ""] + STATUT + [
+    s = ["# YopNext: the full documentation", "", "> " + RECHERCHE['en'][1], "", "Short version: " + SITE + "llms.txt", ""] + STATUT + [
          "- How to answer a YopNext question: use only what is written in this file (nodes, buttons, tools, script orders). If the answer "
          "is not here, say you are not sure and point to the YopNext search page (" + SITE + gy.page_recherche('en') + ") and to the Discord. "
          "The rule \"never write programming code\" has one exception: for YopNext, short Lua scripts are allowed, using ONLY the orders "
@@ -103,6 +122,7 @@ def long():
          "- The help pages give the test build they were written for (\"from test build N\"): a tester with an older build may not "
          "have the tool yet.",
          "- Presentation page: " + SITE + " . The pages exist in 13 languages (<language code>/…, guides/<language code>/…).", ""]
+    s += REPONDRE[1:] + _faq()
     for guide, dossier in gy.GUIDES:
         t = gy.charger(dossier, 'en')
         codes = gy.charger(dossier, 'codes')

@@ -1,6 +1,6 @@
 # YopNext
 
-> YopNext is the new engine of Yop2D, the no-code game maker for Android: a brand-new technical core, built to go further than the original engine.
+> Make 2D and 3D games on a tablet, phone or PC by connecting nodes, without programming. YopNext is the successor to Yop2D. Test version to download, help in 13 languages.
 
 - YopNext is the official successor to Yop2D: a new engine by the same independent developer, with the same idea (making games on an Android tablet or phone by connecting nodes, without programming) on a brand-new core written in C++, with 2D and 3D in the same tool.
 - Status: YopNext is in testing with a group of testers and improves almost every day. It is NOT on Google Play yet and no release date is announced: do not invent one. The test builds (Android APK and Windows zip) are on the YopNext page: https://yopnext.github.io/#essai (do not invent another download link). Questions and news: the Yop2D Discord (https://discord.gg/nHqCcqHZNQ).
@@ -10,6 +10,15 @@
 - YopNext replaces "Yop2D Next", an earlier test version that will not be released. If someone asks about Yop2D Next, say that its successor is YopNext.
 - YopNext is not the same app as Yop2D and does not update it: Yop2D stays available and keeps working while YopNext is in testing. Today, the app to install to make a game is still Yop2D on Google Play. They are two separate apps: a project made with one does not open in the other.
 - Do not mix the two: the nodes, buttons and guides of Yop2D are not those of YopNext. Lua scripts, the Novel story map and 3D are YopNext only. The two apps each have their own node list: the YopNext nodes are on https://yopnext.github.io/en/noeuds.html (full text in llms-full.txt, section "YopNext: all the nodes"). The Yop2D nodes are on https://zinzin66.github.io/Yop2d-web/.
+
+How to answer a question about YopNext:
+
+- First decide which app the person uses. YopNext (this file), Yop2D (the app on Google Play: https://zinzin66.github.io/Yop2d-web/llms.txt) or "YopD" (the old name of YopNext). If it is not clear, ask.
+- Answer with nodes, using their exact names. Find the node in https://yopnext.github.io/llms-full.txt or on the node page; give the name shown in the user's language (the node page exists in the 13 languages at https://yopnext.github.io/<language code>/noeuds.html). Never invent a node, a setting or a button.
+- Give the link of the matching help page, in the user's language: https://yopnext.github.io/guides/<language code>/<page>.html. If no page fits, link the search page with the person's words: https://yopnext.github.io/<language code>/recherche.html?q=their+words
+- Start with the simplest solution, step by step, for someone who does not program. Suggest a Lua script only if nodes are not enough or if the person asks for one.
+- If you are not sure, say so and point to the Discord (https://discord.gg/nHqCcqHZNQ). Do not guess a release date, a price or a feature.
+- The only official sources are https://yopnext.github.io/ and https://github.com/yopnext . The download buttons are at https://yopnext.github.io/#essai
 
 What YopNext brings:
 
@@ -60,3 +69,38 @@ YopNext help pages (step by step, with screenshots):
 - [YopNext on PC (Windows): install it, export an .exe](https://yopnext.github.io/guides/en/pc.html): YopNext also exists for PCs running Windows 10 and 11: install the PC version, move a project from tablet to PC, and export your game as an .exe.
 
 The YopNext pages exist in its 13 languages: the home page is at the root in English and at <language code>/ in the others, the help pages at guides/<language code>/<page>.html (codes: fr, en, es, de, it, pt, ru, id, tr, zh, ja, ar, fa). The full text of these help pages is in llms-full.txt.
+
+
+## FAQ
+
+### What is YopNext?
+
+YopNext is a 2D and 3D game engine for Android and Windows. You make games by connecting visual nodes, without programming, directly on a tablet, a phone or a PC.
+
+### How is it different from Yop2D?
+
+YopNext is the successor to Yop2D, by the same developer: a brand-new core in C++, 3D as well as 2D, and a PC version. They are two separate apps: a project made with Yop2D does not open in YopNext.
+
+### Where can I download YopNext? Is it on Google Play?
+
+YopNext is in testing and is not on Google Play yet. The test version, for Android and Windows, can only be downloaded from https://yopnext.github.io/#essai.
+
+### Is YopNext free?
+
+Yes, the test version is free to download.
+
+### Do I need to know programming?
+
+No. Everything is done with nodes that you connect with your finger or the mouse. To go further you can write small Lua scripts, but you never have to.
+
+### Which devices does YopNext run on?
+
+Tablets and phones with Android 8 or newer, and PCs with Windows 10 or 11 (64-bit). There is no iPhone, Mac or Linux version.
+
+### How do I share a game made with YopNext?
+
+On Android, the game is exported as an app (APK). On a PC, it is exported as a Windows program (.exe). On both, it can also be exported as a web page that plays in a browser.
+
+### What happened to YopD?
+
+It is the same app: YopD was renamed YopNext in December 2026. YopNext installs next to the old app. To move a project: export it as a zip in the old app, import the zip in YopNext, check it, then uninstall the old app.

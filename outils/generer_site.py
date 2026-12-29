@@ -70,7 +70,7 @@ GUIDES = [
     ('pc', 'guide_pc'),
 ]
 
-from accueil import ACCUEIL, VIDEO, NOUVEAU, PORTRAIT, TELECHARGER, PC, CONTINUER, EVOLUE, REMPLACE, RENOMME   # textes de la page d'accueil de YopNext
+from accueil import DISCORD, ACCUEIL, VIDEO, NOUVEAU, PORTRAIT, TELECHARGER, PC, CONTINUER, EVOLUE, REMPLACE, RENOMME   # textes de la page d'accueil de YopNext
 from themes import AIDES, FICHES, THEMES, verifier   # menus déroulants par thème
 
 # Boutons « Télécharger l'essai » (24/12/2026 ; Windows et compteurs le 25/12). Les fichiers sont dans les « Releases » de CE dépôt. Android : FICHIER_APK dans la version « latest » ; Windows : FICHIER_PC dans une
@@ -149,6 +149,9 @@ STYLE = '''.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7re
 .themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
 .themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
 .themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
 .themes summary::-webkit-details-marker { display: none; }
 .themes details[open] { border-color: var(--teal); }
 .themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
@@ -304,6 +307,8 @@ def debut(langue, ici, titre, description, adresses, haut, actuel):
          '<meta property="og:image" content="%simg/logo.png">' % SITE]
     s += ['<link rel="alternate" hreflang="%s" href="%s">' % (l, adresse(adresses[l])) for l in adresses]
     s += ['<link rel="alternate" hreflang="x-default" href="%s">' % adresse(adresses['en'])]
+    s += ['<link rel="alternate" type="text/plain" title="For AI assistants" href="%sllms.txt">' % SITE, '<meta name="twitter:card" content="summary">',
+          '<meta property="og:site_name" content="YopNext">']
     s += ['<link rel="icon" href="%s">' % relatif(ici, 'img/icone.png'),
           '<link rel="stylesheet" href="%sguides/guide.css">' % haut, '<style>', STYLE, '</style>', '</head>', '<body>']
     liens = {'noeuds': ''.join(lien_noeuds(langue, ici, actuel))}
@@ -384,16 +389,21 @@ def faire_accueil(langue, nb_projets):
     f = lambda texte: forme(texte, langue, ici)
     # Référencement (22/12/2026) : YopNext est un nom neuf ; le titre, la 1re phrase et les données pour les moteurs de recherche disent
     # clairement « YopNext = le nouveau moteur de Yop2D ». La description garde la suite de l'ancienne (après « : »).
-    h1, phrase, debut_desc = (isoler(x, langue) for x in NOUVEAU[langue])
-    reste = re.split(r'[:：]', a['description'], maxsplit=1)[1]
-    description = debut_desc + ('：' if langue in ('zh', 'ja') else ' :' if langue == 'fr' else ':') + reste
-    s = debut(langue, ici, h1, description, adresses, haut, None)
+    h1, phrase = (isoler(x, langue) for x in NOUVEAU[langue][:2])
+    from faq import FAQ, RECHERCHE, TITRE as TITRE_FAQ
+    assert len(FAQ[langue]) == len(FAQ['fr'])
+    s = debut(langue, ici, *RECHERCHE[langue], adresses, haut, None)   # titre et description : les mots que les gens cherchent (faq.py)
+    auteur = {'@type': 'Organization', 'name': 'YopNext', 'url': SITE, 'logo': SITE + 'img/icone.png', 'sameAs': ['https://github.com/yopnext', DISCORD]}
+    questions = {'@context': 'https://schema.org', '@type': 'FAQPage', 'inLanguage': langue, 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in FAQ[langue]]}
+    site = {'@context': 'https://schema.org', '@type': 'WebSite', 'name': 'YopNext', 'url': SITE, 'inLanguage': LANGUES, 'publisher': auteur}
     donnees = {'@context': 'https://schema.org', '@type': 'SoftwareApplication', 'name': 'YopNext', 'alternateName': 'Yop\u0044', 'url': adresse(ici),
-               'description': NOUVEAU[langue][1], 'inLanguage': langue, 'applicationCategory': 'DeveloperApplication',
-               'operatingSystem': 'Android, Windows 10, Windows 11', 'image': SITE + 'img/logo.png',
+               'downloadUrl': SITE + '#essai', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'EUR'}, 'author': auteur,
+               'description': RECHERCHE[langue][1], 'inLanguage': langue, 'applicationCategory': 'DeveloperApplication',
+               'applicationSubCategory': 'Game engine', 'operatingSystem': 'Android 8+, Windows 10, Windows 11', 'image': SITE + 'img/logo.png',
                'isBasedOn': {'@type': 'SoftwareApplication', 'name': 'Yop2D', 'url': SITE_YOP2D}}
-    s.insert(s.index('</head>'), '<script type="application/ld+json">%s</script>'
-             % json.dumps(donnees, ensure_ascii=False).replace('</', '<\\/'))
+    for d in (donnees, questions) + ((site,) if langue == 'en' else ()):
+        s.insert(s.index('</head>'), '<script type="application/ld+json">%s</script>' % json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
     if langue == 'en':
         s.insert(s.index('</head>'), VERS_SA_LANGUE)
     s += ['<header>', '<img class="logo-yn" src="%s" alt="YopNext" width="840" height="451">' % relatif(ici, 'img/logo.png'),
@@ -438,7 +448,8 @@ def faire_accueil(langue, nb_projets):
     liens = {'noeuds': ''.join(carte_noeuds(langue, ici))}
     for guide, t in textes_guides(langue):
         liens[guide] = ('<a href="%s"><b>%s</b><span>%s</span></a>' % (relatif(ici, page_guide(guide, langue_guides(langue))), html.escape(t.TITRE), html.escape(t.DESCRIPTION)))
-    s += ['<div class="themes">', *menus(langue, AIDES, liens, lambda noms: 'accueil' in noms), '</div>', '<p>%s</p>' % html.escape(a['aides_plus']), '</main>', pied(langue, ici, a['pied']), '</body>', '</html>', '']
+    s += ['<div class="themes">', *menus(langue, AIDES, liens, lambda noms: 'accueil' in noms), '</div>', '<p>%s</p>' % html.escape(a['aides_plus']), '<h2 id="faq">%s</h2>' % html.escape(TITRE_FAQ[langue]),
+          '<div class="questions">' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(isoler(r, langue))) for q, r in FAQ[langue]) + '</div>', '</main>', pied(langue, ici, a['pied']), '</body>', '</html>', '']
     return '\n'.join(s)
 
 

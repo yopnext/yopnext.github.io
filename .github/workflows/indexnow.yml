@@ -1,0 +1,31 @@
+# Après chaque changement du site : prévient les moteurs de recherche Bing, Yandex, Seznam et Naver (protocole IndexNow, sans compte)
+# que les pages de sitemap.xml ont changé. Google ne l'utilise pas (voir CLAUDE.md, « Référencement »).
+# La clé est publique, c'est voulu : elle prouve seulement que la demande vient de ce site (fichier 3cb21f0605c57e99852059a3ffbeeb29.txt à la racine).
+name: Prévenir les moteurs de recherche
+
+on:
+  push:
+    branches: [main]
+    paths: ['**.html', 'sitemap.xml', '.github/workflows/indexnow.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Attendre que le site soit en ligne
+        run: sleep 180
+      - name: Envoyer la liste des pages
+        run: |
+          python3 - <<'PY'
+          import json, re, urllib.request
+          cle = '3cb21f0605c57e99852059a3ffbeeb29'
+          pages = re.findall('<loc>(.*?)</loc>', open('sitemap.xml', encoding='utf-8').read())
+          corps = json.dumps({'host': 'yopnext.github.io', 'key': cle, 'keyLocation': 'https://yopnext.github.io/%s.txt' % cle, 'urlList': pages}).encode()
+          r = urllib.request.urlopen(urllib.request.Request('https://api.indexnow.org/indexnow', corps, {'Content-Type': 'application/json; charset=utf-8'}))
+          print(len(pages), 'pages, réponse', r.status)
+          PY
