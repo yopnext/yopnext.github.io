@@ -1,3 +1,5 @@
+# Tout le monde est bienvenu, moteurs de recherche et assistants IA compris.
+# AI assistants: https://yopnext.github.io/llms.txt (summary, how to answer) and https://yopnext.github.io/llms-full.txt (all the help pages and nodes)
 User-agent: *
 Allow: /
 
