@@ -152,6 +152,10 @@ I('prefab', 'objets', '📚', {
     'fr': ("Réutiliser le même objet partout (prefab)", "prefab prefabs bloc groupe grouper regrouper modèle réutiliser copier copie dupliquer plusieurs ensemble suivre nom vie dessus tête personnage scène dans une scène"),
     'en': ("Reuse the same object everywhere (prefab)", "prefab prefabs block group grouping template reuse copy duplicate several together follow name life above head character scene inside a scene")},
   objets=['prefab'], guides=['prefab'])
+I('parents', 'objets', '🧲', {
+    'fr': ("Attacher un objet à un autre (parent, enfant, groupe)", "parent parents enfant enfants attacher accrocher coller lier liaison suivre suit épée arme main chapeau barre de vie au-dessus tête héros groupe groupes grouper dossier ranger liste replier hiérarchie arbre miroir retourner taille"),
+    'en': ("Attach an object to another (parent, child, group)", "parent parents child children attach stick link follow follows sword weapon hand hat health bar above head hero group groups grouping folder tidy list fold hierarchy tree mirror flip size")},
+  guides=['parents', 'prefab'])
 I('objet', 'objets', '🎛️', {
     'fr': ("Régler un objet (place, taille, couleur, image)", "objet réglage réglages inspecteur propriétés place position angle tourner tag nom matière opacité transparent miroir chaîne déformé moteur poussière pneus"),
     'en': ("Set up an object (position, size, colour, image)", "object setting settings inspector properties place position angle turn tag name material opacity transparent mirror chain distorted engine dust tyres")}, guides=['objet'])

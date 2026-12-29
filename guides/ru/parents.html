@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Родители, дети и группы | YopNext</title>
+<meta name="description" content="В YopNext у объекта может быть родитель: меч следует за героем, полоска жизни — за врагом. Группы наводят порядок в списке объектов, их можно скрыть или заблокировать одним касанием.">
+<link rel="canonical" href="https://yopnext.github.io/guides/ru/parents.html">
+<meta property="og:title" content="Родители, дети и группы | YopNext">
+<meta property="og:description" content="В YopNext у объекта может быть родитель: меч следует за героем, полоска жизни — за врагом. Группы наводят порядок в списке объектов, их можно скрыть или заблокировать одним касанием.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/parents.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/parents.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/parents.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/parents.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/parents.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/parents.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/parents.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/parents.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/parents.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/parents.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/parents.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/parents.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/parents.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/parents.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../ru/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Помощь ▾</summary><div class="liste">
+<details><summary>🚀 Первые шаги</summary><a href="accueil.html">Начальный экран</a><a href="bases.html">Основы работы с узлами</a><a href="essentiel.html">Главное о YopNext</a><a href="langue.html">Выбор языка</a></details>
+<details><summary>🧩 Узлы, переменные и скрипты</summary><a href="../../ru/noeuds.html">🧩 Все узлы</a><a href="variables.html">Переменные</a><a href="scripts.html">Скрипты в YopNext</a><a href="noeud-script.html">Создать узел из скрипта</a></details>
+<details open><summary>🎮 Объекты и сцены</summary><a href="objet.html">Настройки объекта</a><a href="parents.html" class="ici" aria-current="page">Родители и группы</a><a href="comportement.html">Поведение</a><a href="zone.html">Зона касания</a><a href="voiture.html">Сделать машину (3D)</a><a href="prendre.html">Взять и бросить предмет</a><a href="prefab.html">Префаб</a><a href="interface.html">Кнопки и интерфейс</a><a href="scene.html">Настройки сцены</a><a href="lumieres.html">Настройка света</a><a href="camera-3d.html">Камера 3D-сцены</a><a href="bandeau.html">Двигать, поворачивать, наклонять (3D)</a><a href="grille.html">Строительство по сетке (3D)</a></details>
+<details><summary>🎨 Картинки, тексты и музыка</summary><a href="texte.html">Текст</a><a href="titres.html">Заголовки</a><a href="retouche.html">Ретушь</a><a href="animation.html">Анимация</a><a href="animation-3d.html">3D-анимация</a><a href="particules.html">Эффекты из частиц</a><a href="bruitages.html">Звуковые эффекты</a><a href="musique.html">Музыка</a></details>
+<details><summary>📖 Истории и портреты</summary><a href="novel.html">Режим Novel</a><a href="portrait.html">Живой портрет</a></details>
+<details><summary>📦 Поделиться игрой, YopNext на ПК</summary><a href="projet.html">Меню «Проект»</a><a href="pc.html">YopNext на ПК</a></details>
+</div></details>
+<a class="chercher" href="../../ru/recherche.html">🔍 Поиск</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/ru/">← Yop2D</a>
+</nav>
+<header>
+<h1>Родители, дети и группы</h1>
+<p>Руководство · со снимками экрана</p>
+<p class="langues" dir="ltr"><a href="../fr/parents.html" hreflang="fr">Français</a> · <a href="../en/parents.html" hreflang="en">English</a> · <a href="../es/parents.html" hreflang="es">Español</a> · <a href="../de/parents.html" hreflang="de">Deutsch</a> · <a href="../it/parents.html" hreflang="it">Italiano</a> · <a href="../pt/parents.html" hreflang="pt">Português</a> · <strong>Русский</strong> · <a href="../id/parents.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parents.html" hreflang="tr">Türkçe</a> · <a href="../zh/parents.html" hreflang="zh">中文</a> · <a href="../ja/parents.html" hreflang="ja">日本語</a> · <a href="../ar/parents.html" hreflang="ar">العربية</a> · <a href="../fa/parents.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ Для YopNext, начиная с версии 294.</p>
+<h2 id="but">Зачем это нужно</h2>
+<p><strong>Ребёнок</strong> следует за своим <strong>родителем</strong>: когда родитель двигается, поворачивается, растёт или разворачивается, ребёнок делает то же самое. Это отлично подходит для меча в руке героя, шляпы, полоски жизни над врагом или пламени космического корабля.</p>
+<p><strong>Группа</strong> ничего не двигает: она наводит порядок в списке объектов, как папка.</p>
+<h2 id="parent">1. Дать объекту родителя</h2>
+<p>Есть два способа, выбери тот, что тебе больше нравится.</p>
+<div class="method"><ul><li><strong>Через меню</strong>: нажми на объект, открой <strong>Настройки</strong>, затем раздел <strong>Положение</strong>. В самом низу меню <strong>Родитель</strong> показывает объекты сцены: нажми на тот, который должен стать родителем.</li><li><strong>Перетаскиванием</strong>: в <strong>Объекты сцены</strong> подержи палец на строке, затем перетащи её на объект, который должен стать её родителем. Маленькая подпись подскажет, что произойдёт.</li></ul></div>
+<figure class="capture"><img src="../img/parents_1.jpg" alt="&quot;Sol 2&quot; перетаскивают на &quot;Plateforme&quot;: подпись об этом говорит. Справа — меню Родитель" loading="lazy"><figcaption>"Sol 2" перетаскивают на "Plateforme": подпись об этом говорит. Справа — меню Родитель</figcaption></figure>
+<p class="tip">💡 Ошибся? Нажми <strong>↶</strong>: всё вернётся как было.</p>
+<h2 id="liste">2. Как читать список объектов</h2>
+<div class="method"><ul><li>Ребёнок написан под своим родителем, со сдвигом вправо и с маленьким уголком <strong>└</strong>.</li><li>Стрелка <strong>▼</strong> перед родителем сворачивает его детей, чтобы сэкономить место. Нажми на неё ещё раз, чтобы снова их увидеть.</li><li>У ребёнка могут быть свои дети.</li></ul></div>
+<h2 id="enlever">3. Убрать родителя</h2>
+<p>В меню <strong>Родитель</strong> выбери <strong>(нет)</strong>. Или перетащи строку ребёнка на пустое место списка: подпись скажет <strong>свободен</strong>.</p>
+<figure class="capture"><img src="../img/parents_2.jpg" alt="Открытое меню Родитель: (нет) убирает родителя" loading="lazy"><figcaption>Открытое меню Родитель: (нет) убирает родителя</figcaption></figure>
+<h2 id="suit">4. Что повторяет ребёнок</h2>
+<div class="method"><ul><li><strong>Место</strong>: он перемещается вместе с родителем.</li><li><strong>Поворот</strong>: он поворачивается вокруг родителя.</li><li><strong>Размер</strong>: он растёт и уменьшается вместе с ним.</li><li><strong>Зеркало</strong> (в 2D): когда герой разворачивается, чтобы пойти налево, его меч переходит на другую сторону.</li></ul></div>
+<p>Это работает и в редакторе, и во время игры. Ребёнок остаётся свободным: твои узлы по-прежнему могут его двигать, просто его ещё и несёт с собой родитель.</p>
+<p class="tip">💡 <strong>Дубль</strong> для родителя копирует и его детей. Если удалить родителя, его дети не удаляются: они поднимаются на один уровень выше.</p>
+<h2 id="groupes">5. Навести порядок с помощью групп</h2>
+<div class="method"><ul><li>Нажми на объект, затем на <strong>Новая группа</strong>: он попадёт в новую группу.</li><li>Чтобы добавить ещё один объект, перетащи его строку на название группы или выбери группу в меню <strong>Группа</strong> окна <strong>Настройки</strong>.</li><li>Нажми на название группы, чтобы изменить его, или на <strong>Разобрать</strong>, чтобы убрать группу (объекты останутся).</li><li>Глаз и замок в названии скрывают или блокируют сразу все объекты группы.</li><li>Стрелка <strong>▼</strong> сворачивает группу.</li></ul></div>
+<h2 id="savoir">Полезно знать</h2>
+<div class="method"><ul><li>Объект не может быть родителем своего собственного родителя: YopNext этого не предлагает.</li><li>У ребёнка нет меню <strong>Группа</strong>: он хранится вместе со своим родителем.</li><li>Зеркало вслед за родителем работает в 2D, с одной картинкой или с серией картинок.</li><li>Если ребёнок ещё и двигается по законам физики (падает, катится), его тянут сразу оба: для ребёнка лучше выбрать <strong>Декор (проходимый)</strong>.</li></ul></div>
+<h2 id="plus">Что дальше</h2>
+<p>Все настройки окна описаны в <a href="objet.html">Настройки объекта</a>. Про объект из нескольких частей, который используют много раз, читай в <a href="prefab.html">Как создать префаб</a>.</p>
+<p class="tip">🚀 <strong>YopNext регулярно становится лучше!</strong> Он может немного опережать эту справку: возможно, кнопка переехала или новинка ещё не описана. Хотите попробовать, есть вопрос или идея? Заходите к нам в <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, мы с радостью ответим.</p>
+</main>
+<footer>YopNext · Родители и группы<br><a href="../../confidentialite.html#en">Конфиденциальность</a></footer>
+</body>
+</html>

@@ -57,6 +57,7 @@ GUIDES = [
     ('objet', 'guide_objet'),
     ('comportement', 'guide_comportement'),
     ('zone', 'guide_zone'),
+    ('parents', 'guide_parents'),
     ('variables', 'guide_variables'),
     ('scene', 'guide_scene'),
     ('camera-3d', 'guide_camera3d'),
