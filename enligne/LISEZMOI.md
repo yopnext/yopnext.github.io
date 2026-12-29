@@ -14,10 +14,10 @@ de la page d'accueil de YopNext (`https://yopnext.github.io/enligne/projets.json
   Projet modifié = nouveau numéro de version dans le nom du fichier (le site garde les anciens fichiers en mémoire ~10 min).
 
   Depuis le 22/12/2026, le zip contient aussi `textes.json` : les textes du jeu en 12 langues (YopNext, à partir de l'essai 229, ouvre l'exemple dans
-  la langue de l'utilisateur ; avant, il montre le français). Fabriqué par `outils_essai/exemples/traduire_exemples.py` du dépôt yopd.
+  la langue de l'utilisateur ; avant, il montre le français). Fabriqué par `outils_essai/exemples/traduire_exemples.py` du dépôt du moteur.
 
-Ajouter un projet : déposer le zip ici, ajouter son entrée dans `projets.json`, puis lancer `python3 outils/generer_recherche.py`
-(la page « Je veux faire… » `enligne/recherche.html` lit les nœuds de chaque zip pour savoir ce que l'exemple montre).
+Ajouter un projet : déposer le zip ici, ajouter son entrée dans `projets.json`, puis lancer `python3 outils/generer_site.py`
+(la page « Je veux faire… » `<langue>/recherche.html` lit les nœuds de chaque zip pour savoir ce que l'exemple montre).
 
 ## Vignettes
 
@@ -28,4 +28,4 @@ Dans le dépôt de YopNext : `YOPD_MOTS="photos photo1=3 gestes=0 fenetre=1920x1
 ## Modules
 
 `modules.json` et `module_<id>.png` : la liste de l'onglet « Modules » de YopNext (à partir de l'essai 240). Ne pas les modifier à la main :
-`python3 outils/generer_modules_yopd.py` les fabrique à partir des packs du site (`packs/`).
+`python3 outils/generer_modules.py` les fabrique à partir des zips de `enligne/modules/`.
