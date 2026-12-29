@@ -143,7 +143,7 @@ main [id] { scroll-margin-top: 5rem; }
 <details><summary>👾 Düşmanlar ve ateş etme</summary><a href="#poursuivre">Oyuncuyu kovalayan düşman</a><a href="#apparaitre">Düşman çıkarmak</a><a href="#tirer">Mermi atmak</a><a href="#toucher-ennemi">Mermiyle düşmanı yok etmek</a><a href="#plusieurs-coups">3 vuruşa dayanan düşman</a><a href="#tir-delai">Çok hızlı ateş etmemek</a></details>
 <details><summary>⭐ Skor ve canlar</summary><a href="#afficher-score">Skoru göstermek</a><a href="#ramasser">Altın toplamak</a><a href="#score-10">Skor 10 olunca bir şey yapmak</a><a href="#record">En iyi skoru saklamak</a><a href="#garder-partie">Oyun kapanınca skoru saklamak</a><a href="#perdre-vie">Can kaybetmek</a><a href="#clignoter">Vurulunca yanıp sönmek</a><a href="#barre-vie">Can çubuğu</a><a href="#recommencer">Can kalmayınca yeniden başlamak</a></details>
 <details><summary>📦 Nesneleri değiştirme</summary><a href="#cacher-montrer">Bir nesneyi gizlemek ve göstermek</a><a href="#toucher-detruire">Dokununca kaybolan nesne</a><a href="#cle-porte">Kapı açan anahtar</a><a href="#zone">Bir bölgeye girildiğini anlamak</a><a href="#poser">Bir nesneyi doğru yere koymak</a><a href="#changer-image">Bir nesnenin resmini değiştirmek</a><a href="#grandir">Bir nesneyi büyütmek</a><a href="#changer-texte">Bir yazıyı değiştirmek</a></details>
-<details><summary>🎬 Sahneler ve oyunun akışı</summary><a href="#changer-scene">Sahne değiştirmek</a><a href="#fondu">Sahneyi yumuşakça değiştirmek</a><a href="#camera-suit">Kamera oyuncuyu takip eder</a><a href="#dialogue">Bir karakteri konuşturmak</a><a href="#pause">Oyunu duraklatmak</a><a href="#attendre">Bekleyip sonra bir şey yapmak</a><a href="#temps">Geri sayım</a><a href="#temps-fini">Süre bitince yeniden başlamak</a><a href="#hasard">Rastgele sayı</a><a href="#quitter">Çıkış düğmesi</a></details>
+<details><summary>🎬 Sahneler ve oyunun akışı</summary><a href="#changer-scene">Sahne değiştirmek</a><a href="#fondu">Sahneyi yumuşakça değiştirmek</a><a href="#camera-suit">Kamera oyuncuyu takip eder</a><a href="#dialogue">Bir karakteri konuşturmak</a><a href="#pause">Oyunu duraklatmak</a><a href="#attendre">Bekleyip sonra bir şey yapmak</a><a href="#temps">Geri sayım</a><a href="#temps-fini">Süre bitince yeniden başlamak</a><a href="#hasard">Rastgele sayı</a><a href="#quitter">Çıkış düğmesi</a><a href="#ouvrir-lien">Bağlantı açan bir düğme</a></details>
 <details><summary>🔊 Sesler ve efektler</summary><a href="#jouer-son">Ses çalmak</a><a href="#couper-son">Sesi kapatıp açmak</a><a href="#musique">Müzik koymak</a><a href="#trembler">Ekranı titretmek</a><a href="#etoiles">Toplayınca çıkan yıldızlar</a></details>
 </div>
 <a class="remonter" href="#themes" aria-label="Düğümlerle temel bilgiler">↑</a>
@@ -376,6 +376,12 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture"><img src="../img/bases/tr/quitter.png" alt="Nesneye dokununca → Oyundan çık" loading="lazy"><figcaption>Nesneye dokununca → Oyundan çık</figcaption></figure>
 <div class="method"><ul><li><strong>Nesneye dokununca</strong>: seç: <strong>btn1</strong>.</li></ul></div>
 <p class="tip">💡 YopNext içinde oyun durur ve projene dönersin.</p>
+<h2 id="ouvrir-lien">Bağlantı açan bir düğme</h2>
+<p><strong>btn1</strong> düğmesine dokununca web sayfan açılır: siten, sosyal medyan.</p>
+<figure class="capture"><img src="../img/bases/tr/ouvrir_lien.png" alt="Nesneye dokununca → Bağlantı aç" loading="lazy"><figcaption>Nesneye dokununca → Bağlantı aç</figcaption></figure>
+<div class="method"><ul><li><strong>Nesneye dokununca</strong>: seç: <strong>btn1</strong>.</li><li><strong>Adres</strong>: sayfanın adresi, örneğin <code>https://yopnext.github.io</code>.</li></ul></div>
+<p class="tip">💡 Sayfa tarayıcıda açılır; yalnızca oyuncu dokunduktan hemen sonra ve yalnızca güvenli bir adresle (https). (Sürüm 293'ten itibaren; Windows 41.)</p>
+<p class="tip">💡 Oyunun çocuklar için mi? Google Play'de yayımlamadan önce bağlantılarla ilgili kuralları oku.</p>
 <p class="theme-titre">🔊 Sesler ve efektler</p>
 <h2 id="jouer-son">Ses çalmak</h2>
 <p><strong>btn1</strong> düğmesine her dokunuşta bir ses duyulur.</p>

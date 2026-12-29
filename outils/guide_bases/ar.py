@@ -491,4 +491,14 @@ BLOCS = [
   "**{N:Au clic sur un objet}**: اختر **btn1**.",
  ]),
  ('tip', "في YopNext تتوقف اللعبة وتعود إلى مشروعك."),
+
+ ('h2', "زر يفتح رابطًا", 'ouvrir-lien'),
+ ('p', "لمسة على **btn1** تفتح صفحتك: موقعك أو شبكاتك الاجتماعية."),
+ ('img', 'bases/{langue}/ouvrir_lien.png', "{N:Au clic sur un objet} ← {N:Ouvrir un lien}"),
+ ('ul', [
+  "**{N:Au clic sur un objet}**: اختر **btn1**.",
+  "**{N:Adresse}**: عنوان صفحتك، مثلًا `https://yopnext.github.io`.",
+ ]),
+ ('tip', "تفتح الصفحة في المتصفح، فقط مباشرة بعد لمسة من اللاعب، وبعنوان آمن (https) فقط. (من الإصدار 293؛ Windows 41.)"),
+ ('tip', "هل لعبتك للأطفال؟ قبل نشرها على Google Play اقرأ قواعدهم حول الروابط."),
 ]

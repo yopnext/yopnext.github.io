@@ -54,6 +54,7 @@ BLOCS = [
   "**{N:Langues}** : l'histoire dans plusieurs langues.",
  ]),
  ('tip', "Pour **coller** un texte déjà écrit : garde le doigt une demi-seconde sur la case (ou clic droit sur PC), puis touche **{N:Coller}**. Un long texte arrive en entier. **{N:Tout sélectionner}** fait apparaître **{N:Copier}** et **{N:Couper}**. (À partir de la version 290 ; Windows 38.)"),
+ ('tip', "Dans **{N:Style}**, le fond de la bande, le texte et le nom ont chacun leur couleur : touche-la pour ouvrir la fenêtre {N:Couleur}, avec la pipette. Le fond a aussi son opacité. (À partir de la version 293 ; Windows 41.)"),
 
  ('h2', "5. La fenêtre Suite : quand passer à la scène suivante", 'suite'),
  ('p', "Chaque flèche de la carte se retrouve ici, avec le nom de la scène où elle mène. Pour chacune, **{N:quand :}** dit ce qui la déclenche :"),

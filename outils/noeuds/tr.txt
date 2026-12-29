@@ -87,6 +87,7 @@ N_FUIR: Birinci nesne durmadan ikinciden kaçar, {N:Arrêter} gelene kadar.
 N_ORIENTER: Birinci nesne bir kez ikinciye doğru döner.
 N_ANGLE: Nesneye bu açıyı verir. 0 = düz.
 N_PENCHER_OBJET: Nesneyi bu sürede bu açıya kadar eğer (0 = bir anda): asma köprü, kapak, tahterevalli. {N:Tout droit} onu dikleştirir. {N:Ce qui ne bouge pas} = menteşe.
+N_LIEN: Oyuncunun tarayıcısında bir web sayfası açar. Yalnızca https adresi ve yalnızca bir dokunuştan hemen sonra. Sürüm 293.
 N_POUSSER: Nesneyi bir yöne iter: 0° = sağa, 90° = yukarı. Güç, m/s olarak bir hızdır. 3D'de katı bir nesne için: {N:Pousser (3D)}.
 N_VITESSE: Nesneye sağa (X) ve yukarı (Y) doğru bir hız verir, m/s olarak. 3D'de katı bir nesne için: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: Nesne artık ekrandan çıkamaz.
@@ -105,7 +106,7 @@ N_FONDU: Nesne bu sürede yavaş yavaş belirir ya da kaybolur.
 N_CLIGNOTER: Nesne bu süre boyunca yanıp söner. Örnek: kahraman az önce darbe aldı.
 N_MIROIR: Nesnenin resmini aynadaki gibi ters çevirir. {N:À l'endroit} bütün çevirmeleri kaldırır.
 N_ORDRE: Nesneyi diğerlerinin önüne ya da arkasına alır.
-N_COULEUR: Nesnenin rengini #ff0000 (kırmızı) gibi bir kodla değiştirir.
+N_COULEUR: Nesnenin rengini #ff0000 (kırmızı) gibi bir kodla değiştirir. Rengi seçmek için küçük renk karesine dokun, istersen damlalıkla.
 N_IMAGE_DE: Birinci nesne ikincinin resmini alır. 3D'de modelini alır.
 N_TOAST: Ekranın altında 2.5 saniye boyunca küçük bir mesaj gösterir.
 N_TEXTE_AJOUTER: Nesnede yazan metnin sonuna bir parça ekler.
@@ -114,8 +115,8 @@ N_CAMERA_FIXE: Kamera takibi bırakır ve olduğu yerde kalır.
 N_CAMERA_PLACER: Kamerayı bu yere koyar. Artık bir nesneyi takip etmez.
 N_ZOOM: Görüntüyü yumuşakça yaklaştırır ya da uzaklaştırır. 1 = normal, 2 = iki kat yakın.
 N_TREMBLER: Bütün ekran bu süre boyunca sarsılır. Örnek: bir patlama.
-N_FLASH: Beyaz bir ışık bir an bütün ekranı kaplar.
-N_FONDU_ECRAN: Ekran yavaş yavaş kararır ya da görüntü siyahtan geri gelir.
+N_FLASH: Beyaz bir ışık bir an bütün ekranı kaplar. {N:Couleur} başka bir renk seçer.
+N_FONDU_ECRAN: Ekran yavaş yavaş kararır ya da görüntü siyahtan geri gelir. {N:Couleur} başka bir renk seçer.
 N_SCENE_SUIVANTE: Sahne listesindeki bir sonraki sahneye gider. Son sahnedeyse hiçbir şey olmaz.
 N_SCENE_PRECEDENTE: Sahne listesindeki bir önceki sahneye gider. İlk sahnedeyse hiçbir şey olmaz.
 N_RECOMMENCER_SCENE: Sahne baştan başlar. Oyun değişkenleri değerlerini korur: gerekirse onları kendin sıfırla.
@@ -135,7 +136,7 @@ N_PARALLAXE: Dekor, kameranın hareketini kısmen izler: uzaktaki arka plan daha
 N_CAMERA_LIMITES: Kamera bu nesnenin dışını asla göstermez. Bölümün arka plan resmini seç.
 N_CAMERA_DOUCEUR: Kamera küçük, daha yumuşak bir gecikmeyle takip eder. 0 = nesneye yapışık.
 N_CAMERA_DOIGT: Oyuncu parmağını kaydırarak görüntüyü oynatabilir. 3D'de “Kahraman çevresi (3D)” kamerayı karakterin çevresinde döndürür ve onu izlemeye devam eder.
-N_TEINTE_ECRAN: Bütün ekranın üstüne renkli bir perde koyar. Örnek: gece için mavi.
+N_TEINTE_ECRAN: Bütün ekranın üstüne renkli bir perde koyar. Örnek: gece için mavi. Rengi seçmek için küçük renk karesine dokun, istersen damlalıkla.
 N_VITESSE_ANIM: Nesnenin animasyonunu hızlandırır ya da yavaşlatır. 0 = durur.
 N_EFFACER_PARTIE: {N:Garder la partie} ile kaydedilen oyunu siler.
 N_PENCHE_ZERO: Cihazın şu anki tutuluşu “düz” konum olur.
@@ -153,7 +154,7 @@ N_OBSCURITE: Sahneye geceyi getirir. {N:Lumière} eklenmiş nesneler çevrelerin
 N_LUMIERE: {N:Obscurité} varken nesne, bu mesafeye kadar çevresini aydınlatır. 0 = kapalı.
 N_VIGNETTE: Ekranın kenarlarını karartır.
 N_AMBIANCE: Bütün ekrana yağmur, kar, gece, sis ya da gün batımı ekler.
-N_HALO: Nesnenin çevresine bu renkte bir ışıltı koyar. 3D'de, bir spot ışığında, bu bir ışık demetidir.
+N_HALO: Nesnenin çevresine bu renkte bir ışıltı koyar. 3D'de, bir spot ışığında, bu bir ışık demetidir. {N:Autre...}: istediğin renk.
 N_OMBRE: Nesnenin altına küçük, yuvarlak bir gölge koyar.
 N_BARRE: Nesnenin üstünde can çubuğu gibi bir çubuk gösterir. Değer değişince bu düğümü yeniden çalıştır. En fazla 0 = çubuğu kaldırır.
 N_REBOND: Nesnenin ne kadar sekeceğini ve ne kadar kayacağını ayarlar. Sürtünme 0 = buz üstündeki gibi.
@@ -195,7 +196,7 @@ N_JOURNAL: Oyun sırasında “Değişkenler” penceresine senin için bir sat�
 N_PERSONNAGE: Hikâyedeki bir karakter kayarak bu yere gelir ya da gider.
 N_DECOR: Bu nesnenin resmi, her şeyin arkasında ekranı doldurur. Eski arka plan yavaşça kaybolur.
 N_ATTAQUER: Birinci nesne ikincinin üstüne atılır; ikincinin canı azalır ve yanıp söner. Can 0 olunca {N:Quand n'a plus de vie} çalışır.
-N_SCENE_FONDU: Ekran kararır, sahne değişir, sonra görüntü geri gelir.
+N_SCENE_FONDU: Ekran kararır, sahne değişir, sonra görüntü geri gelir. {N:Couleur} başka bir renk seçer.
 N_FLOTTER: Nesne olduğu yerde yumuşakça yükselip alçalır. Yükseklik 0 = durur.
 N_SAUT_VERS: Birinci nesne yay çizerek ikinciye zıplar. Varınca {N:Quand arrive au bout du chemin} çalışır.
 N_TROUVER_PROCHE: Bu etiketi taşıyan en yakın nesneyi arar. “evet” çıkışı: ilgili nesne, bulunan nesnedir. 0 metre = sınır yok.
@@ -206,7 +207,7 @@ N_SOIGNER: En fazla değerini aşmadan can puanı geri verir. En fazla 0 = sın�
 N_TAG_PLUS: Nesneye bir etiket daha verir; diğer etiketleri kalır.
 N_TAG_MOINS: Nesneden bu etiketi kaldırır; diğer etiketleri kalır.
 N_DEGATS_ZONE: En fazla bu uzaklıkta olan ve canı bulunan bütün nesnelerin canını azaltır. Nesnenin kendisi can kaybetmez.
-N_TRANSITION: Siyah bir daire ya da perde ekranı kapatır veya açar. {N:Rond qui se ferme} seçilince ekran, {N:Rond qui s'ouvre} gelene kadar siyah kalır, başka bir sahnede bile.
+N_TRANSITION: Siyah bir daire ya da perde ekranı kapatır veya açar. {N:Rond qui se ferme} seçilince ekran, {N:Rond qui s'ouvre} gelene kadar siyah kalır, başka bir sahnede bile. {N:Couleur} başka bir renk seçer.
 N_FILTRE: Oyunun bütün görüntüsünü değiştirir: siyah beyaz, ışıltı, bulanıklık. Oyunun göstergeleri ve düğmeleri değişmez.
 N_VERS_POINT: Nesne bir kez bu noktaya doğru döner. 3D'de kutular X ve Z olur (zemin üzerinde).
 N_SOLEIL: Güneşin yerini derece olarak ayarlar. Yükseklik 90 = öğle, 10 = çok alçak güneş.
@@ -280,7 +281,7 @@ N_VIDEO_PAUSE: Video olduğu yerde durur; {N:Jouer la vidéo} onu sürdürür.
 N_VIDEO_ARRETER: Videoyu durdurur ve başına döner.
 N_VIDEO_FINIE: Video bitince çalışır (video döngüdeyse hiç çalışmaz).
 N_FLOU: Nesnenin resmini bulanıklaştırır. 0 = net. Resimle çalışır, şekille ya da metinle çalışmaz.
-N_EQUIPE: Resimdeki bir rengi takımın rengiyle değiştirir. Değişecek bölümü parlak pembe #FF00FF ile çiz.
+N_EQUIPE: Resimdeki bir rengi takımın rengiyle değiştirir. Değişecek bölümü parlak pembe #FF00FF ile çiz. Rengi seçmek için küçük renk karesine dokun, istersen damlalıkla.
 N_ENNEMI_ATTAQUE: Davranışı {N:Patrouille} olan ve kahramanı kovalayan bir düşman ona ulaşınca çalışır, sonra yanında kaldıkça her saniye yeniden çalışır. {N:L'objet concerné} düşmandır.
 N_GR_FORME: Karelerin biçimini seçer: kare, altıgen ya da baklava. 0 = {N:Taille des cases} düğümündeki gibi. Bunu yüksekliklerden ve arazilerden önce yap.
 N_GR_HAUTEUR: Nesnenin altındaki bütün karelere bu yüksekliği verir: sahneye bir dikdörtgen koy. Yukarıdan saldırmak daha çok hasar verir.

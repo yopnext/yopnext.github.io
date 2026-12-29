@@ -143,7 +143,7 @@ main [id] { scroll-margin-top: 5rem; }
 <details><summary>👾 敌人和射击</summary><a href="#poursuivre">追赶玩家的敌人</a><a href="#apparaitre">让敌人不断出现</a><a href="#tirer">发射子弹</a><a href="#toucher-ennemi">用子弹消灭敌人</a><a href="#plusieurs-coups">能承受 3 次攻击的敌人</a><a href="#tir-delai">不要射击太快</a></details>
 <details><summary>⭐ 分数和生命</summary><a href="#afficher-score">显示分数</a><a href="#ramasser">捡金币</a><a href="#score-10">分数到 10 时做某件事</a><a href="#record">保留最高分</a><a href="#garder-partie">关闭游戏后保留分数</a><a href="#perdre-vie">失去一条命</a><a href="#clignoter">被碰到时闪烁</a><a href="#barre-vie">生命条</a><a href="#recommencer">没有生命时重新开始</a></details>
 <details><summary>📦 改变物体</summary><a href="#cacher-montrer">隐藏和显示对象</a><a href="#toucher-detruire">点击物体让它消失</a><a href="#cle-porte">用钥匙开门</a><a href="#zone">知道什么时候进入一个区域</a><a href="#poser">把物体放到正确的位置</a><a href="#changer-image">更换物体的图片</a><a href="#grandir">放大物体</a><a href="#changer-texte">更改文字</a></details>
-<details><summary>🎬 场景和游戏流程</summary><a href="#changer-scene">切换场景</a><a href="#fondu">平滑地切换场景</a><a href="#camera-suit">摄像机跟随玩家</a><a href="#dialogue">让角色说话</a><a href="#pause">暂停游戏</a><a href="#attendre">等待，然后行动</a><a href="#temps">倒计时</a><a href="#temps-fini">时间到了就重新开始</a><a href="#hasard">随机数字</a><a href="#quitter">退出按钮</a></details>
+<details><summary>🎬 场景和游戏流程</summary><a href="#changer-scene">切换场景</a><a href="#fondu">平滑地切换场景</a><a href="#camera-suit">摄像机跟随玩家</a><a href="#dialogue">让角色说话</a><a href="#pause">暂停游戏</a><a href="#attendre">等待，然后行动</a><a href="#temps">倒计时</a><a href="#temps-fini">时间到了就重新开始</a><a href="#hasard">随机数字</a><a href="#quitter">退出按钮</a><a href="#ouvrir-lien">打开链接的按钮</a></details>
 <details><summary>🔊 声音和特效</summary><a href="#jouer-son">播放声音</a><a href="#couper-son">关闭和打开声音</a><a href="#musique">播放背景音乐</a><a href="#trembler">让屏幕震动</a><a href="#etoiles">捡东西时冒出星星</a></details>
 </div>
 <a class="remonter" href="#themes" aria-label="用节点做基础功能">↑</a>
@@ -376,6 +376,12 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture"><img src="../img/bases/zh/quitter.png" alt="点按对象时 → 退出游戏" loading="lazy"><figcaption>点按对象时 → 退出游戏</figcaption></figure>
 <div class="method"><ul><li><strong>点按对象时</strong>：选择 <strong>btn1</strong>。</li></ul></div>
 <p class="tip">💡 在 YopNext 中，游戏会停止，并回到你的项目。</p>
+<h2 id="ouvrir-lien">打开链接的按钮</h2>
+<p>点一下 <strong>btn1</strong> 就会打开你的网页：你的网站或社交媒体。</p>
+<figure class="capture"><img src="../img/bases/zh/ouvrir_lien.png" alt="点按对象时 → 打开链接" loading="lazy"><figcaption>点按对象时 → 打开链接</figcaption></figure>
+<div class="method"><ul><li><strong>点按对象时</strong>：选择 <strong>btn1</strong>。</li><li><strong>网址</strong>：你的网页地址，例如 <code>https://yopnext.github.io</code>。</li></ul></div>
+<p class="tip">💡 网页会在浏览器中打开，只能在玩家触摸之后马上打开，而且只接受安全网址（https）。（从版本 293 开始；Windows 41。）</p>
+<p class="tip">💡 你的游戏是给儿童的吗？在 Google Play 发布之前，请先阅读关于链接的规定。</p>
 <p class="theme-titre">🔊 声音和特效</p>
 <h2 id="jouer-son">播放声音</h2>
 <p>每次点按 <strong>btn1</strong> 都会听到一个声音。</p>

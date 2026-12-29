@@ -491,4 +491,14 @@ BLOCS = [
   "**{N:Au clic sur un objet}**: escolha **btn1**.",
  ]),
  ('tip', "No YopNext, o jogo para e você volta ao seu projeto."),
+
+ ('h2', "Um botão que abre um link", 'ouvrir-lien'),
+ ('p', "Um toque em **btn1** abre a sua página: o seu site, as suas redes sociais."),
+ ('img', 'bases/{langue}/ouvrir_lien.png', "{N:Au clic sur un objet} → {N:Ouvrir un lien}"),
+ ('ul', [
+  "**{N:Au clic sur un objet}**: escolha **btn1**.",
+  "**{N:Adresse}**: o endereço da sua página, por exemplo `https://yopnext.github.io`.",
+ ]),
+ ('tip', "A página abre no navegador, só logo depois de um toque do jogador, e só com um endereço seguro (https). (A partir da versão 293; Windows 41.)"),
+ ('tip', "O seu jogo é para crianças? Antes de publicar no Google Play, leia as regras sobre links."),
 ]

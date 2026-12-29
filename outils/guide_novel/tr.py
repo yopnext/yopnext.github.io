@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Langues}**: hikâyenin birkaç dildeki metinleri.",
  ]),
  ('tip', "Önceden yazılmış bir metni **yapıştırmak** için: parmağını yarım saniye kutunun üzerinde tut (PC'de sağ tıkla), sonra **{N:Coller}** düğmesine dokun. Uzun bir metin eksiksiz gelir. **{N:Tout sélectionner}** düğmesi **{N:Copier}** ve **{N:Couper}** düğmelerini gösterir. (290 sürümünden itibaren; Windows 38.)"),
+ ('tip', "**{N:Style}** içinde şeridin arka planının, metnin ve adın ayrı rengi vardır: dokununca damlalıklı {N:Couleur} penceresi açılır. Arka planın opaklığı da ayarlanır. (Sürüm 293'ten itibaren; Windows 41.)"),
 
  ('h2', "5. Devamı penceresi: sonraki sahneye ne zaman geçilir?", 'suite'),
  ('p', "Haritadaki her ok, götürdüğü sahnenin adıyla burada görünür. Her birinde **{N:quand :}** bölümü, geçişi neyin başlattığını söyler:"),

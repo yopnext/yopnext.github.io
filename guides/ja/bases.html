@@ -143,7 +143,7 @@ main [id] { scroll-margin-top: 5rem; }
 <details><summary>👾 敵と射撃</summary><a href="#poursuivre">プレイヤーを追いかける敵</a><a href="#apparaitre">敵を出現させる</a><a href="#tirer">弾を撃つ</a><a href="#toucher-ennemi">弾で敵を倒す</a><a href="#plusieurs-coups">3回当てると倒せる敵</a><a href="#tir-delai">速く撃ちすぎないようにする</a></details>
 <details><summary>⭐ スコアとライフ</summary><a href="#afficher-score">スコアを表示する</a><a href="#ramasser">コインを拾う</a><a href="#score-10">スコアが10になったら何かする</a><a href="#record">ハイスコアを残す</a><a href="#garder-partie">ゲームを閉じてもスコアを残す</a><a href="#perdre-vie">ライフを失う</a><a href="#clignoter">当たったら点滅する</a><a href="#barre-vie">ライフバー</a><a href="#recommencer">ライフがなくなったら最初から始める</a></details>
 <details><summary>📦 オブジェクトを変える</summary><a href="#cacher-montrer">オブジェクトを隠す、表示する</a><a href="#toucher-detruire">タップしたものを消す</a><a href="#cle-porte">ドアを開けるカギ</a><a href="#zone">ゾーンに入ったことを知る</a><a href="#poser">正しい場所にオブジェクトを置く</a><a href="#changer-image">オブジェクトの画像を変える</a><a href="#grandir">オブジェクトを大きくする</a><a href="#changer-texte">文字を変える</a></details>
-<details><summary>🎬 シーンとゲームの流れ</summary><a href="#changer-scene">シーンを切り替える</a><a href="#fondu">なめらかにシーンを変える</a><a href="#camera-suit">カメラがプレイヤーを追う</a><a href="#dialogue">キャラクターに話させる</a><a href="#pause">ゲームを一時停止する</a><a href="#attendre">待ってから動かす</a><a href="#temps">カウントダウン</a><a href="#temps-fini">時間切れでやり直す</a><a href="#hasard">ランダムな数</a><a href="#quitter">終了ボタン</a></details>
+<details><summary>🎬 シーンとゲームの流れ</summary><a href="#changer-scene">シーンを切り替える</a><a href="#fondu">なめらかにシーンを変える</a><a href="#camera-suit">カメラがプレイヤーを追う</a><a href="#dialogue">キャラクターに話させる</a><a href="#pause">ゲームを一時停止する</a><a href="#attendre">待ってから動かす</a><a href="#temps">カウントダウン</a><a href="#temps-fini">時間切れでやり直す</a><a href="#hasard">ランダムな数</a><a href="#quitter">終了ボタン</a><a href="#ouvrir-lien">リンクを開くボタン</a></details>
 <details><summary>🔊 音とエフェクト</summary><a href="#jouer-son">音を鳴らす</a><a href="#couper-son">音を消す・戻す</a><a href="#musique">音楽を流す</a><a href="#trembler">画面を揺らす</a><a href="#etoiles">取ったときに星を出す</a></details>
 </div>
 <a class="remonter" href="#themes" aria-label="ノードの基本">↑</a>
@@ -376,6 +376,12 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture"><img src="../img/bases/ja/quitter.png" alt="オブジェクトをタッチしたとき → ゲームを終了" loading="lazy"><figcaption>オブジェクトをタッチしたとき → ゲームを終了</figcaption></figure>
 <div class="method"><ul><li><strong>オブジェクトをタッチしたとき</strong>：選ぶもの：<strong>btn1</strong>。</li></ul></div>
 <p class="tip">💡 YopNextの中では、ゲームが止まってプロジェクトに戻ります。</p>
+<h2 id="ouvrir-lien">リンクを開くボタン</h2>
+<p><strong>btn1</strong> にタッチすると、自分のサイトや SNS のページが開きます。</p>
+<figure class="capture"><img src="../img/bases/ja/ouvrir_lien.png" alt="オブジェクトをタッチしたとき → リンクを開く" loading="lazy"><figcaption>オブジェクトをタッチしたとき → リンクを開く</figcaption></figure>
+<div class="method"><ul><li><strong>オブジェクトをタッチしたとき</strong>：選ぶもの：<strong>btn1</strong>。</li><li><strong>アドレス</strong>：ページのアドレス。例：<code>https://yopnext.github.io</code>。</li></ul></div>
+<p class="tip">💡 ページはブラウザーで開きます。プレイヤーのタッチの直後だけ、安全なアドレス（https）だけです。（バージョン 293 から。Windows は 41。）</p>
+<p class="tip">💡 子ども向けのゲームですか？Google Play で公開する前に、リンクについてのルールを読みましょう。</p>
 <p class="theme-titre">🔊 音とエフェクト</p>
 <h2 id="jouer-son">音を鳴らす</h2>
 <p><strong>btn1</strong> をタップするたびに音が鳴ります。</p>

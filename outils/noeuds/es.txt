@@ -87,6 +87,7 @@ N_FUIR: El primer objeto huye sin parar del segundo, hasta {N:Arrêter}.
 N_ORIENTER: El primer objeto se gira una vez hacia el segundo.
 N_ANGLE: Da este ángulo al objeto. 0 = recto.
 N_PENCHER_OBJET: Inclina el objeto hasta este ángulo, en este tiempo (0 = de golpe): puente levadizo, trampilla, balancín. {N:Tout droit} lo endereza. {N:Ce qui ne bouge pas} = la bisagra.
+N_LIEN: Abre una página web en el navegador del jugador. Solo una dirección https, y solo justo después de un toque. Versión 293.
 N_POUSSER: Da un empujón al objeto en una dirección: 0° = hacia la derecha, 90° = hacia arriba. La fuerza es una velocidad en m/s. Para un objeto sólido en 3D: {N:Pousser (3D)}.
 N_VITESSE: Da al objeto una velocidad hacia la derecha (X) y hacia arriba (Y), en m/s. Para un objeto sólido en 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: El objeto ya no puede salir de la pantalla.
@@ -105,7 +106,7 @@ N_FONDU: El objeto aparece o desaparece poco a poco, en este tiempo.
 N_CLIGNOTER: El objeto parpadea durante este tiempo. Ejemplo: el héroe acaba de recibir un golpe.
 N_MIROIR: Da la vuelta a la imagen del objeto, como en un espejo. {N:À l'endroit} la deja como al principio.
 N_ORDRE: Pasa el objeto por delante o por detrás de los demás.
-N_COULEUR: Cambia el color del objeto, con un código como #ff0000 (rojo).
+N_COULEUR: Cambia el color del objeto, con un código como #ff0000 (rojo). Toca el cuadradito de color para elegirlo, con el cuentagotas si quieres.
 N_IMAGE_DE: El primer objeto toma la imagen del segundo. En 3D, toma su modelo.
 N_TOAST: Muestra un mensaje pequeño abajo en la pantalla durante 2.5 segundos.
 N_TEXTE_AJOUTER: Añade un trozo al final del texto que ya está escrito en el objeto.
@@ -114,8 +115,8 @@ N_CAMERA_FIXE: La cámara deja de seguir y se queda donde está.
 N_CAMERA_PLACER: Pone la cámara en este lugar. Ya no sigue a ningún objeto.
 N_ZOOM: Acerca o aleja la vista suavemente. 1 = normal, 2 = el doble de cerca.
 N_TREMBLER: Toda la pantalla tiembla durante este tiempo. Ejemplo: una explosión.
-N_FLASH: Un destello blanco cubre toda la pantalla.
-N_FONDU_ECRAN: La pantalla se pone negra poco a poco, o la imagen vuelve desde el negro.
+N_FLASH: Un destello blanco cubre toda la pantalla. {N:Couleur} elige otro color.
+N_FONDU_ECRAN: La pantalla se pone negra poco a poco, o la imagen vuelve desde el negro. {N:Couleur} elige otro color.
 N_SCENE_SUIVANTE: Pasa a la escena siguiente de la lista de escenas. En la última no pasa nada.
 N_SCENE_PRECEDENTE: Vuelve a la escena anterior de la lista de escenas. En la primera no pasa nada.
 N_RECOMMENCER_SCENE: La escena vuelve a empezar. Las variables del juego conservan su valor: si hace falta, ponlas tú a cero.
@@ -135,7 +136,7 @@ N_PARALLAXE: El decorado sigue una parte del movimiento de la cámara: un fondo 
 N_CAMERA_LIMITES: La cámara nunca muestra lo que hay más allá de este objeto. Elige la imagen de fondo del nivel.
 N_CAMERA_DOUCEUR: La cámara sigue con un pequeño retraso, más suave. 0 = pegada al objeto.
 N_CAMERA_DOIGT: El jugador puede mover la vista deslizando el dedo. En 3D, «En torno al héroe (3D)» gira la cámara alrededor del personaje y sigue acompañándolo.
-N_TEINTE_ECRAN: Pone un velo de color sobre toda la pantalla. Ejemplo: azul para la noche.
+N_TEINTE_ECRAN: Pone un velo de color sobre toda la pantalla. Ejemplo: azul para la noche. Toca el cuadradito de color para elegirlo, con el cuentagotas si quieres.
 N_VITESSE_ANIM: Acelera o ralentiza la animación del objeto. 0 = parada.
 N_EFFACER_PARTIE: Borra la partida guardada con {N:Garder la partie}.
 N_PENCHE_ZERO: La forma en que se sujeta el aparato en este momento pasa a ser la posición «recta».
@@ -153,7 +154,7 @@ N_OBSCURITE: Hace caer la noche en la escena. Los objetos que tienen una {N:Lumi
 N_LUMIERE: El objeto ilumina lo que tiene alrededor, hasta esta distancia, cuando hay {N:Obscurité}. 0 = apagada.
 N_VIGNETTE: Oscurece los bordes de la pantalla.
 N_AMBIANCE: Pone lluvia, nieve, noche, niebla o un atardecer en toda la pantalla.
-N_HALO: Pone un resplandor de este color alrededor del objeto. En 3D, en un foco, es un haz de luz.
+N_HALO: Pone un resplandor de este color alrededor del objeto. En 3D, en un foco, es un haz de luz. {N:Autre...}: cualquier color.
 N_OMBRE: Pone una pequeña sombra redonda bajo el objeto.
 N_BARRE: Muestra una barra encima del objeto, como una barra de vida. Vuelve a lanzar este nodo cuando el valor cambie. Máximo 0 = quitarla.
 N_REBOND: Ajusta cuánto rebota y cuánto resbala el objeto. Rozamiento 0 = como sobre hielo.
@@ -195,7 +196,7 @@ N_JOURNAL: Escribe una línea para ti, en la ventana «Variables» durante el ju
 N_PERSONNAGE: El personaje de una historia llega deslizándose a este lugar, o se va.
 N_DECOR: La imagen de este objeto llena la pantalla, detrás de todo. El fondo anterior se borra poco a poco.
 N_ATTAQUER: El primer objeto salta sobre el segundo, que pierde vida y parpadea. Al llegar a 0, se activa {N:Quand n'a plus de vie}.
-N_SCENE_FONDU: La pantalla se pone negra, la escena cambia y luego vuelve la imagen.
+N_SCENE_FONDU: La pantalla se pone negra, la escena cambia y luego vuelve la imagen. {N:Couleur} elige otro color.
 N_FLOTTER: El objeto sube y baja suavemente sin moverse del sitio. Altura 0 = se para.
 N_SAUT_VERS: El primer objeto salta en arco hasta el segundo. {N:Quand arrive au bout du chemin} se activa cuando llega.
 N_TROUVER_PROCHE: Busca el objeto más cercano que tenga la etiqueta. Salida «sí»: el objeto implicado es el que ha encontrado. 0 metros = sin límite.
@@ -206,7 +207,7 @@ N_SOIGNER: Devuelve puntos de vida, sin pasar del máximo. Máximo 0 = sin lími
 N_TAG_PLUS: Da una etiqueta más al objeto; conserva las otras.
 N_TAG_MOINS: Quita esta etiqueta al objeto; conserva las otras.
 N_DEGATS_ZONE: Quita vida a todos los objetos que tienen vida y están a esta distancia o más cerca. El propio objeto no pierde nada.
-N_TRANSITION: Un círculo o un telón negro cierra o abre la pantalla. Después de {N:Rond qui se ferme}, la pantalla sigue negra hasta {N:Rond qui s'ouvre}, incluso en otra escena.
+N_TRANSITION: Un círculo o un telón negro cierra o abre la pantalla. Después de {N:Rond qui se ferme}, la pantalla sigue negra hasta {N:Rond qui s'ouvre}, incluso en otra escena. {N:Couleur} elige otro color.
 N_FILTRE: Cambia toda la imagen del juego: blanco y negro, resplandor, desenfoque. Los contadores y botones del juego no cambian.
 N_VERS_POINT: El objeto se gira una vez hacia este punto. En 3D, las casillas son X y Z (en el suelo).
 N_SOLEIL: Coloca el sol, en grados. Altura 90 = mediodía, 10 = sol muy bajo.
@@ -280,7 +281,7 @@ N_VIDEO_PAUSE: El vídeo se para donde está; {N:Jouer la vidéo} lo reanuda.
 N_VIDEO_ARRETER: Detiene el vídeo y vuelve a su principio.
 N_VIDEO_FINIE: Se activa al final del vídeo (nunca si está en bucle).
 N_FLOU: Desenfoca la imagen del objeto. 0 = nítida. Funciona con una imagen, no con una forma ni un texto.
-N_EQUIPE: Sustituye un color de la imagen por el color del equipo. Dibuja en rosa vivo #FF00FF la parte que debe cambiar.
+N_EQUIPE: Sustituye un color de la imagen por el color del equipo. Dibuja en rosa vivo #FF00FF la parte que debe cambiar. Toca el cuadradito de color para elegirlo, con el cuentagotas si quieres.
 N_ENNEMI_ATTAQUE: Se activa cuando un enemigo con el comportamiento {N:Patrouille} que persigue al héroe llega hasta él, y luego cada segundo mientras siga ahí. {N:L'objet concerné} es el enemigo.
 N_GR_FORME: Elige casillas cuadradas, hexágonos o rombos. 0 = según {N:Taille des cases}. Hay que ponerlo antes de las alturas y los terrenos.
 N_GR_HAUTEUR: Da esta altura a todas las casillas que están bajo el objeto: coloca un rectángulo en la escena. Atacar desde arriba hace más daño.

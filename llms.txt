@@ -30,7 +30,7 @@ What YopNext brings:
 YopNext pages:
 
 - [YopNext presentation](https://yopnext.github.io/): what YopNext is and what it changes
-- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 332 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
+- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 333 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
 - ["I want to make…" search](https://yopnext.github.io/en/recherche.html): type what you want to do, get the matching help pages, example projects and nodes (direct link: add ?q=your+words)
 - [Video](https://www.youtube.com/watch?v=6Cgr1sDDxPI): On video: a 3D car race, made entirely with YopNext.
 
