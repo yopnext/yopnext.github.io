@@ -2223,6 +2223,63 @@ Tap **Try**, then drag the orange ball against your drawing: YopNext tells you w
 
 Choose how your object moves with behaviour (https://yopnext.github.io/guides/en/comportement.html), or remove the background of your image with Retouch (https://yopnext.github.io/guides/en/retouche.html).
 
+### YopNext help: Parents, children and groups
+(https://yopnext.github.io/guides/en/parents.html)
+
+In YopNext, an object can have a parent: the sword follows the hero, the health bar follows the enemy. Groups tidy the object list and can be hidden or locked in one tap.
+ℹ️ For YopNext, from version 294.
+
+
+#### What it is for
+
+A **child** follows its **parent**: when the parent moves, turns, grows or flips, the child does the same. It is perfect for a sword in a hero's hand, a hat, a health bar above an enemy or the flames of a spaceship.
+A **group** does not move anything: it tidies the object list, like a folder.
+
+#### 1. Give an object a parent
+
+There are two ways, pick the one you like.
+- **With the menu**: tap the object, open **Settings**, then the **Position** part. At the very bottom, the **Parent** menu shows the objects of the scene: tap the one that must be the parent.
+- **By dragging**: in **Scene objects**, keep your finger on a line for a moment, then drag it onto the object that must be its parent. A small label tells you what is going to happen.
+Tip: A mistake? Tap **↶**: everything comes back as before.
+
+#### 2. Read the object list
+
+- A child is written under its parent, shifted to the right, with a small corner **└**.
+- The arrow **▼** in front of a parent folds its children away, to save room. Tap it again to see them.
+- A child can have children of its own.
+
+#### 3. Remove a parent
+
+In the **Parent** menu, choose **(none)**. Or drag the child's line onto an empty spot of the list: the label says **free**.
+
+#### 4. What the child follows
+
+- **Position**: it moves with its parent.
+- **Rotation**: it turns around its parent.
+- **Size**: it grows and shrinks with it.
+- **Mirror** (in 2D): when the hero turns round to go left, his sword goes to the other side.
+This works in the editor and during the game. The child stays free: your nodes can still move it, it is simply carried along by its parent as well.
+Tip: **Duplicate** on a parent also copies its children. If you delete a parent, its children are not deleted: they move up one level.
+
+#### 5. Tidy up with groups
+
+- Tap an object, then **New group**: it goes into a new group.
+- To add another object, drag its line onto the group title, or choose the group in the **Group** menu of **Settings**.
+- Tap the group title to change its name, or **Ungroup** to remove it (the objects stay).
+- The eye and the padlock of the title hide or lock all the objects of the group at once.
+- The arrow **▼** folds the group.
+
+#### Good to know
+
+- An object cannot be the parent of its own parent: YopNext does not offer it.
+- A child has no **Group** menu: it is stored with its parent.
+- The followed mirror works in 2D, with an image or a series of images.
+- If the child also moves with physics (it falls, it rolls), it is pulled by both: prefer **Scenery (pass through)** for a child.
+
+#### Going further
+
+All the settings of the window are in The settings of an object (https://yopnext.github.io/guides/en/objet.html). For an object made of several pieces that you reuse, see Create a prefab (https://yopnext.github.io/guides/en/prefab.html).
+
 ### YopNext help: Variables in YopNext
 (https://yopnext.github.io/guides/en/variables.html)
 
