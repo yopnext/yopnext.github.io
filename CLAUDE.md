@@ -26,6 +26,10 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.
 
+- Scripts dans les aides (`guide_scripts`, `guide_noeud_script`) : le français garde ses noms, les 12 autres langues montrent des noms anglais (CODES_EN et ORDRES_EN de codes.py). Nouveau morceau de script = sa version dans CODES_EN.
+- « Night Tower » (`night_tower`, essai_min 281) : fabriqué par `outils_essai/tour_defense/` du dépôt du moteur (branche `zinzin/serene-ritchie-7863jl`), ses 13 langues viennent de son propre `textes.py` : NE PAS le passer dans
+  `traduire_exemples.py`. « Essai mini-jeu » (`essai_mini_jeu`, essai_min 280) : `outils/guide_novel/exemple.py`. Avant de mettre un jeu en ligne, comparer ses nœuds avec la version PUBLIÉE, pas avec la dernière fabriquée.
+
 ## Référencement et IA (29/12/2026)
 - `outils/faq.py` : titre et description de l'accueil pour les moteurs de recherche, FAQ (7 questions, 13 langues ; aussi en données schema.org). `outils/llms.py` : faits (STATUT), comment répondre (REPONDRE)
   -> `llms.txt` et `llms-full.txt`. UN FAIT CHANGE (sortie sur Google Play, prix, nouvel appareil, export) = faq.py, STATUT de llms.py, README.md.
@@ -37,3 +41,5 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 Releases de CE dépôt : Android = `YopNext.apk`, « latest », étiquette `yopnext-<numéro>`, titre « YopNext <numéro> » ; Windows = `YopNext-Windows.zip`, « pre-release »,
 étiquette `yopnext-windows-<numéro>`, titre « YopNext Windows <numéro> ». Une NOUVELLE Release par version (remplacer un fichier remet son compteur à zéro). Les boutons du
 site lisent le numéro dans le titre ou l'étiquette ; bouton caché si le fichier n'existe pas.
+PLUS SIMPLE, ce que préfère l'utilisateur (29/12/2026) : garder les deux mêmes Releases, changer seulement le titre (« YopNext 291 ») et remplacer le fichier (même nom). Ça marche : le site prend le plus grand numéro entre
+le titre et l'étiquette, l'étiquette reste donc `yopnext-290`. Seul défaut : le compteur de téléchargements repart à zéro. Ne pas lui redemander de créer une nouvelle étiquette à chaque version.

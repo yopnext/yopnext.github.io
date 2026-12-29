@@ -2,6 +2,58 @@
  "version": 1,
  "projets": [
   {
+   "id": "night_tower",
+   "fichier": "night_tower-1.zip",
+   "essai_min": 281,
+   "categorie": "jeux",
+   "vignette": "night_tower-1-hd.png",
+   "nom": {
+    "fr": "Night Tower",
+    "en": "Night Tower",
+    "es": "Night Tower",
+    "de": "Night Tower",
+    "it": "Night Tower",
+    "pt": "Night Tower",
+    "ru": "Night Tower",
+    "id": "Night Tower",
+    "tr": "Night Tower",
+    "ar": "Night Tower",
+    "fa": "Night Tower",
+    "zh": "Night Tower",
+    "ja": "Night Tower"
+   },
+   "theme": {
+    "fr": "3D : tour de défense",
+    "en": "3D: tower defense",
+    "pt": "3D: defesa de torres",
+    "ru": "3D: защита башнями",
+    "es": "3D: defensa de torres",
+    "de": "3D: Tower Defense",
+    "it": "3D: difesa con le torri",
+    "id": "3D: pertahanan menara",
+    "tr": "3D: kule savunması",
+    "ar": "ثلاثي الأبعاد: دفاع الأبراج",
+    "fa": "سه‌بعدی: دفاع با برج",
+    "zh": "3D：塔防",
+    "ja": "3D：タワーディフェンス"
+   },
+   "description": {
+    "fr": "Des squelettes marchent vers la lanterne du village : construis des tours pour les arrêter ! Archers, catapulte ou glace, 3 niveaux par tour, 8 vagues du jour à la nuit, un chef à la fin et jusqu'à 3 étoiles. Un jeu complet, fait seulement avec des nœuds, sans script ni formule.",
+    "en": "Skeletons are marching towards the village lantern: build towers to stop them! Archers, catapult or ice, 3 levels per tower, 8 waves from day to night, a boss at the end and up to 3 stars. A complete game, made only with nodes, with no script or formula.",
+    "pt": "Esqueletos marcham rumo à lanterna da vila: construa torres para detê-los! Arqueiros, catapulta ou gelo, 3 níveis por torre, 8 ondas do dia até a noite, um chefe no final e até 3 estrelas. Um jogo completo, feito só com nós, sem script nem fórmula.",
+    "ru": "Скелеты идут к фонарю деревни: строй башни, чтобы их остановить! Лучники, катапульта или лёд, 3 уровня у каждой башни, 8 волн от дня до ночи, босс в конце и до 3 звёзд. Полноценная игра, сделанная только на узлах, без скриптов и формул.",
+    "es": "Unos esqueletos avanzan hacia el farol del pueblo: ¡construye torres para detenerlos! Arqueros, catapulta o hielo, 3 niveles por torre, 8 oleadas del día a la noche, un jefe al final y hasta 3 estrellas. Un juego completo, hecho solo con nodos, sin scripts ni fórmulas.",
+    "de": "Skelette marschieren auf die Laterne des Dorfes zu: Baue Türme, um sie aufzuhalten! Bogenschützen, Katapult oder Eis, 3 Stufen pro Turm, 8 Wellen vom Tag bis in die Nacht, ein Boss am Ende und bis zu 3 Sterne. Ein komplettes Spiel, nur mit Knoten gemacht, ohne Skript und ohne Formel.",
+    "it": "Gli scheletri marciano verso la lanterna del villaggio: costruisci torri per fermarli! Arcieri, catapulta o ghiaccio, 3 livelli per torre, 8 ondate dal giorno alla notte, un capo alla fine e fino a 3 stelle. Un gioco completo, fatto solo con i nodi, senza script né formule.",
+    "id": "Para tengkorak berbaris menuju lentera desa: bangun menara untuk menghentikan mereka! Pemanah, katapel, atau es, 3 level per menara, 8 gelombang dari siang sampai malam, bos di akhir, dan hingga 3 bintang. Gim lengkap yang dibuat hanya dengan node, tanpa skrip atau rumus.",
+    "tr": "İskeletler köyün fenerine doğru yürüyor: onları durdurmak için kuleler kur! Okçular, mancınık veya buz, kule başına 3 seviye, gündüzden geceye 8 dalga, sonda bir patron ve en fazla 3 yıldız. Yalnızca düğümlerle yapılmış, betiksiz ve formülsüz, eksiksiz bir oyun.",
+    "ar": "تسير الهياكل العظمية نحو فانوس القرية: ابنِ أبراجًا لإيقافها! رماة أو منجنيق أو جليد، 3 مستويات لكل برج، 8 موجات من النهار إلى الليل، وزعيم في النهاية، وما يصل إلى 3 نجوم. لعبة كاملة مصنوعة بالعقد فقط، بلا سكربت ولا معادلات.",
+    "fa": "اسکلت‌ها به سوی فانوس دهکده می‌روند: برج بساز و جلویشان را بگیر! کمانداران، منجنیق یا یخ، 3 سطح برای هر برج، 8 موج از روز تا شب، یک رئیس در پایان و تا 3 ستاره. یک بازی کامل که فقط با گره‌ها ساخته شده، بدون اسکریپت و فرمول.",
+    "zh": "骷髅正走向村庄的灯笼：建造防御塔挡住它们！弓箭手、投石车或寒冰，每座塔3个等级，从白天到黑夜共8波敌人，最后还有首领，最多可得3颗星。完整的游戏，只用节点制作，没有脚本，也没有公式。",
+    "ja": "ガイコツたちが村のランタンに向かってくる：塔を建てて食い止めよう！弓、カタパルト、氷の3種類、塔ごとに3段階の強化、昼から夜まで全8ウェーブ、最後はボス、星は最大3つ。スクリプトも数式も使わず、ノードだけで作った本格ゲームです。"
+   }
+  },
+  {
    "id": "sauve_poissons",
    "fichier": "sauve_poissons-5.zip",
    "essai_min": 235,
@@ -2652,6 +2704,58 @@
     "ja": "Novelモードで作ったストーリーです。自分の名前を書いて、答えを選んで、時間切れになる前にトムのクマのぬいぐるみを見つけましょう... そして秘密のエンディングも探してください！ フランス語、英語、ポルトガル語、ロシア語で遊べます。"
    },
    "vignette": "novel_pompon-2-hd.png"
+  },
+  {
+   "id": "essai_mini_jeu",
+   "fichier": "essai_mini_jeu-1.zip",
+   "essai_min": 280,
+   "categorie": "histoire",
+   "nom": {
+    "fr": "Essai mini-jeu",
+    "en": "Mini-game test",
+    "pt": "Teste de minijogo",
+    "ru": "Проверка мини-игры",
+    "es": "Prueba de minijuego",
+    "de": "Minispiel-Test",
+    "it": "Prova minigioco",
+    "id": "Uji coba mini-game",
+    "tr": "Mini oyun denemesi",
+    "ar": "تجربة لعبة صغيرة",
+    "fa": "آزمایش مینی‌بازی",
+    "zh": "小游戏测试",
+    "ja": "ミニゲームのテスト"
+   },
+   "theme": {
+    "fr": "Mode Novel",
+    "en": "Novel mode",
+    "pt": "Modo Novel",
+    "ru": "Режим Novel",
+    "es": "Modo Novel",
+    "de": "Novel-Modus",
+    "it": "Modalità Novel",
+    "id": "Mode Novel",
+    "tr": "Novel kipi",
+    "ar": "وضع Novel",
+    "fa": "حالت Novel",
+    "zh": "Novel 模式",
+    "ja": "Novelモード"
+   },
+   "description": {
+    "fr": "Lina a perdu son ours : après le dialogue, un petit jeu s'ouvre par-dessus l'histoire. Quand Tom touche l'ours, l'histoire continue. Nœuds : « Quand le dialogue est fini », « Placer une scène », « Quand touche un tag », « Aller à la scène ».",
+    "en": "Lina has lost her bear: after the dialogue, a small game opens on top of the story. When Tom touches the bear, the story goes on. Nodes: “When the dialogue is over”, “Place a scene”, “When touching a tag”, “Go to scene”.",
+    "pt": "Lina perdeu seu ursinho: depois do diálogo, um pequeno jogo se abre por cima da história. Quando Tom toca no urso, a história continua. Nós: “Quando o diálogo termina”, “Colocar uma cena”, “Quando toca numa etiqueta”, “Ir para a cena”.",
+    "ru": "Лина потеряла мишку: после диалога поверх истории открывается маленькая игра. Когда Том касается мишки, история продолжается. Узлы: «Когда диалог окончен», «Разместить сцену», «Когда касается тега», «Перейти на сцену».",
+    "es": "Lina ha perdido su osito: después del diálogo, se abre un pequeño juego encima de la historia. Cuando Tom toca el oso, la historia sigue. Nodos: «Cuando el diálogo termina», «Colocar una escena», «Al tocar una etiqueta», «Ir a la escena».",
+    "de": "Lina hat ihren Bären verloren: Nach dem Dialog öffnet sich ein kleines Spiel über der Geschichte. Berührt Tom den Bären, geht die Geschichte weiter. Knoten: „Wenn der Dialog zu Ende ist“, „Szene einsetzen“, „Bei Berührung mit Tag“, „Zur Szene gehen“.",
+    "it": "Lina ha perso il suo orsetto: dopo il dialogo, un piccolo gioco si apre sopra la storia. Quando Tom tocca l'orso, la storia continua. Nodi: «Quando il dialogo è finito», «Metti una scena», «Quando tocca un tag», «Vai alla scena».",
+    "id": "Lina kehilangan boneka beruangnya: setelah dialog, sebuah game kecil terbuka di atas cerita. Saat Tom menyentuh beruang itu, cerita berlanjut. Node: “Saat dialog selesai”, “Taruh adegan”, “Saat menyentuh tag”, “Pergi ke adegan”.",
+    "tr": "Lina ayısını kaybetti: diyalogdan sonra hikâyenin üstünde küçük bir oyun açılır. Tom ayıya dokununca hikâye devam eder. Düğümler: “Diyalog bitince”, “Sahne yerleştir”, “Bir etikete değince”, “Sahneye git”.",
+    "ar": "أضاعت Lina دبها: بعد الحوار تُفتح لعبة صغيرة فوق القصة. وعندما يلمس Tom الدب تستمر القصة. العقد: «عند انتهاء الحوار»، «وضع مشهد»، «عند لمس وسم»، «الانتقال إلى المشهد».",
+    "fa": "Lina خرسش را گم کرده: بعد از گفتگو، یک بازی کوچک روی داستان باز می‌شود. وقتی Tom خرس را لمس کند، داستان ادامه پیدا می‌کند. گره‌ها: «وقتی گفتگو تمام شد»، «قرار دادن صحنه»، «وقتی به برچسبی می‌خورد»، «رفتن به صحنه».",
+    "zh": "Lina 的小熊不见了：对话结束后，一个小游戏会在故事上面打开。Tom 碰到小熊后，故事就继续。节点：“当对话结束时”、“放置场景”、“当碰到标签时”、“前往场景”。",
+    "ja": "リナのクマがいなくなりました。会話のあと、ストーリーの上に小さなゲームが開きます。トムがクマにさわると、ストーリーが続きます。ノード：「会話が終わったとき」「シーンを配置」「タグに触れたとき」「シーンへ移動」。"
+   },
+   "vignette": "essai_mini_jeu-1-hd.png"
   },
   {
    "id": "scripts_fleurs",
