@@ -1,0 +1,101 @@
+{
+ "format": 1,
+ "packs": [
+  {
+   "id": "bruitages",
+   "nom": {
+    "fr": "Bruitages",
+    "en": "Sound effects",
+    "es": "Efectos de sonido",
+    "de": "Soundeffekte",
+    "it": "Effetti sonori",
+    "pt": "Efeitos sonoros",
+    "ru": "Звуковые эффекты",
+    "zh": "音效",
+    "ja": "効果音"
+   },
+   "description": {
+    "fr": "435 bruitages libres : sons rétro, clics d'interface, impacts, pas, portes et objets, voix « Game over », « Level up »… (Kenney, CC0).",
+    "en": "435 free sound effects: retro sounds, interface clicks, impacts, footsteps, doors and objects, \"Game over\" and \"Level up\" voices… (Kenney, CC0).",
+    "es": "435 efectos de sonido libres: sonidos retro, clics de interfaz, impactos, pasos, puertas y objetos, voces «Game over», «Level up»… (Kenney, CC0).",
+    "de": "435 freie Soundeffekte: Retro-Sounds, Oberflächen-Klicks, Aufprall, Schritte, Türen und Objekte, Stimmen „Game over“, „Level up“ … (Kenney, CC0).",
+    "it": "435 effetti sonori liberi: suoni retro, clic dell'interfaccia, impatti, passi, porte e oggetti, voci «Game over», «Level up»… (Kenney, CC0).",
+    "pt": "435 efeitos sonoros livres: sons retrô, cliques de interface, impactos, passos, portas e objetos, vozes «Game over», «Level up»… (Kenney, CC0).",
+    "ru": "435 свободных звуковых эффектов: ретро-звуки, клики интерфейса, удары, шаги, двери и предметы, голоса «Game over», «Level up»… (Kenney, CC0).",
+    "zh": "435 个免费音效：复古音效、界面点击、撞击、脚步声、门和物品、“Game over”“Level up”语音…（Kenney，CC0）。",
+    "ja": "フリー効果音 435 個：レトロ音、画面のクリック、衝撃、足音、ドアと物、「Game over」「Level up」の声…（Kenney、CC0）。"
+   },
+   "fichier": "bruitages-1d1f05d3.zip",
+   "taille": 3524178,
+   "vignette": "bruitages.png",
+   "version": "1d1f05d3",
+   "images": 0,
+   "sons": 435,
+   "polices": 0
+  },
+  {
+   "id": "effets",
+   "nom": {
+    "fr": "Effets spéciaux",
+    "en": "Special effects",
+    "es": "Efectos especiales",
+    "de": "Spezialeffekte",
+    "it": "Effetti speciali",
+    "pt": "Efeitos especiais",
+    "ru": "Спецэффекты",
+    "zh": "特效",
+    "ja": "特殊効果"
+   },
+   "description": {
+    "fr": "Explosions, chocs, vortex, anneaux, feu animés + images pour les particules (Brackeys, Sinestesia, CC0).",
+    "en": "Animated explosions, hits, vortex, rings, fire + particle images (Brackeys, Sinestesia, CC0).",
+    "es": "Explosiones, impactos, vórtices, anillos y fuego animados + imágenes de partículas (CC0).",
+    "de": "Animierte Explosionen, Treffer, Wirbel, Ringe, Feuer + Partikelbilder (CC0).",
+    "it": "Esplosioni, impatti, vortici, anelli e fuoco animati + immagini per particelle (CC0).",
+    "pt": "Explosões, impactos, vórtices, anéis e fogo animados + imagens de partículas (CC0).",
+    "ru": "Анимированные взрывы, удары, вихри, кольца, огонь + картинки частиц (CC0).",
+    "zh": "动画爆炸、冲击、漩涡、光环、火焰 + 粒子图片（CC0）。",
+    "ja": "アニメーションする爆発・衝撃・渦・リング・炎 + パーティクル画像（CC0）。"
+   },
+   "fichier": "effets-3933386b.zip",
+   "taille": 4873443,
+   "vignette": "effets.png",
+   "version": "3933386b",
+   "images": 53,
+   "sons": 0,
+   "polices": 0
+  },
+  {
+   "id": "emojis",
+   "nom": {
+    "fr": "Emojis",
+    "en": "Emojis",
+    "es": "Emojis",
+    "de": "Emojis",
+    "it": "Emoji",
+    "pt": "Emojis",
+    "ru": "Эмодзи",
+    "zh": "表情符号",
+    "ja": "絵文字"
+   },
+   "description": {
+    "fr": "1056 emojis en images (128 px, fond transparent) : visages, cœurs, mains, animaux, nourriture, objets, symboles… Noto Emoji de Google, licence Apache 2.0.",
+    "en": "1056 emojis as images (128 px, transparent background): faces, hearts, hands, animals, food, objects, symbols… Noto Emoji by Google, Apache 2.0 license.",
+    "es": "1056 emojis como imágenes (128 px, fondo transparente): caras, corazones, manos, animales, comida, objetos, símbolos… Noto Emoji de Google, licencia Apache 2.0.",
+    "de": "1056 Emojis als Bilder (128 px, transparenter Hintergrund): Gesichter, Herzen, Hände, Tiere, Essen, Gegenstände, Symbole … Noto Emoji von Google, Apache-2.0-Lizenz.",
+    "it": "1056 emoji come immagini (128 px, sfondo trasparente): volti, cuori, mani, animali, cibo, oggetti, simboli… Noto Emoji di Google, licenza Apache 2.0.",
+    "pt": "1056 emojis como imagens (128 px, fundo transparente): rostos, corações, mãos, animais, comida, objetos, símbolos… Noto Emoji do Google, licença Apache 2.0.",
+    "ru": "1056 эмодзи в виде картинок (128 px, прозрачный фон): лица, сердца, руки, животные, еда, предметы, символы… Noto Emoji от Google, лицензия Apache 2.0.",
+    "zh": "1056 个表情符号图片（128 像素，透明背景）：表情、爱心、手势、动物、食物、物品、符号…Google 的 Noto Emoji，Apache 2.0 许可。",
+    "ja": "絵文字 1056 個を画像で（128px、透明背景）：顔、ハート、手、動物、食べ物、物、記号…Google の Noto Emoji、Apache 2.0 ライセンス。"
+   },
+   "fichier": "emojis-c43c0b12.zip",
+   "taille": 2204348,
+   "vignette": "emojis.png",
+   "version": "c43c0b12",
+   "images": 1056,
+   "sons": 0,
+   "polices": 0
+  }
+ ]
+}

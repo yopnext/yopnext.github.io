@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yopnext.github.io/sitemap.xml
