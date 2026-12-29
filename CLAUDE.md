@@ -1,0 +1,32 @@
+# YopNext — site web et fichiers en ligne (mémoire pour Claude)
+
+Site de **YopNext** : `https://yopnext.github.io/` (GitHub Pages, branche `main`). Créé le 29/12/2026 : avant, ces pages étaient dans
+`zinzin66/Yop2d-web`, dossier `yopd/` (l'historique et les notes d'avant sont dans le CLAUDE.md de ce dépôt-là ; il garde le site de Yop2D, un AUTRE logiciel).
+Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » jusqu'à l'essai 287.
+
+## L'utilisateur
+- Ne programme pas : expliquer simplement, en français, sans jargon. Travaille sur tablette Android avec GitHub dans le navigateur.
+- Les changements passent par une demande de fusion vers `main` qu'il valide avec « Merge » ; le site est à jour 1 à 2 minutes après.
+- AUCUNE adresse, aucun nom de fichier public avec « yopd » ou « yop2d » ici (sa décision).
+
+## Les dossiers
+- `index.html` (anglais, à la racine ; envoie un visiteur vers sa langue), `<langue>/` : accueil, `noeuds.html`, `recherche.html` ; `guides/<langue>/<aide>.html` ;
+  `en/index.html` renvoie vers la racine. 13 langues : fr en es de it pt ru id tr zh ja ar fa. TOUT EST FABRIQUÉ, ne pas modifier à la main :
+  `python3 outils/generer_site.py [clone du moteur]` (écrit aussi sitemap.xml, llms.txt, llms-full.txt, confidentialite.html), puis `python3 outils/verifier_liens.py`.
+- `enligne/` : LU PAR L'APPLICATION (à partir de la version 289) : `projets.json` + zips et vignettes, `modules.json` + `modules/`. Mode d'emploi : `enligne/LISEZMOI.md`.
+  NE JAMAIS déplacer ni renommer ce dossier : les applications installées le lisent. Module changé : `python3 outils/generer_modules.py`.
+- `outils/` : textes (`accueil.py`, `guide_*/<langue>.py`, `themes.py`, `confidentialite.py`, `noeuds/`, `recherche/`) et générateurs.
+- `img/` : logo, petit logo de la barre, icône. `guides/img/` : images des aides.
+
+## Règles
+- NOUVEAU PROJET EN LIGNE : zip + vignette 640 x 360 + entrée dans `enligne/projets.json` (nom, thème, description en 13 langues, `categorie`, `essai_min`), puis `generer_site.py`.
+- NOUVELLE AIDE : `outils/guide_<nom>/` (13 langues + codes.py), GUIDES de generer_site.py, un thème de themes.py ; contrôle `outils/verifier_guides.py <langue> <clone>`.
+- NOUVEAU NŒUD DU MOTEUR : une ligne dans les 13 fichiers `outils/noeuds/<langue>.txt`. NOUVEAU RÉGLAGE : `outils/generer_reglages.py <clone>`.
+- NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
+- Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
+- Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.
+
+## Publier une version
+Releases de CE dépôt : Android = `YopNext.apk`, « latest », étiquette `yopnext-<numéro>`, titre « YopNext <numéro> » ; Windows = `YopNext-Windows.zip`, « pre-release »,
+étiquette `yopnext-windows-<numéro>`, titre « YopNext Windows <numéro> ». Une NOUVELLE Release par version (remplacer un fichier remet son compteur à zéro). Les boutons du
+site lisent le numéro dans le titre ou l'étiquette ; bouton caché si le fichier n'existe pas.
