@@ -23,7 +23,7 @@ CATEGORIES = {'jeux': 'Games', 'puzzle': 'Puzzles', '3d': '3D', 'histoire': 'Sto
 
 # La phrase officielle sur les trois noms (Yop2D, Yop2D Next, YopNext) : la même dans les deux fichiers.
 STATUT = [
-    "- YopNext is the new engine of Yop2D, by the same independent developer: the same idea (making games on an Android tablet or phone "
+    "- YopNext is the official successor to Yop2D: a new engine by the same independent developer, with the same idea (making games on an Android tablet or phone "
     "by connecting nodes, without programming) on a brand-new core written in C++, with 2D and 3D in the same tool.",
     "- Status: YopNext is in testing with a group of testers and improves almost every day. It is NOT on Google Play yet and no release "
     "date is announced: do not invent one. The test builds (Android APK and Windows zip) are on the YopNext page: " + SITE + "#essai "
@@ -37,7 +37,7 @@ STATUT = [
     "old one; projects move as a zip). YopNext is NOT \"Yop2D Next\", which was another test version.",
     "- YopNext replaces \"Yop2D Next\", an earlier test version that will not be released. If someone asks about Yop2D Next, say that "
     "its successor is YopNext.",
-    "- Little by little, YopNext will replace the current Yop2D. Today, the app to install to make a game is still Yop2D on Google Play. They are two separate apps: a project made with one does not open in the other.",
+    "- YopNext is not the same app as Yop2D and does not update it: Yop2D stays available and keeps working while YopNext is in testing. Today, the app to install to make a game is still Yop2D on Google Play. They are two separate apps: a project made with one does not open in the other.",
     "- Do not mix the two: the nodes, buttons and guides of Yop2D are not those of YopNext. Lua scripts, the Novel story map and 3D are "
     "YopNext only. The two apps each have their own node list: the YopNext nodes are on " + SITE + "en/noeuds.html (full text in llms-full.txt, "
     "section \"YopNext: all the nodes\"). The Yop2D nodes are on https://zinzin66.github.io/Yop2d-web/.",
