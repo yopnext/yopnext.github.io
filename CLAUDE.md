@@ -30,6 +30,9 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - « Night Tower » (`night_tower`, essai_min 281) : fabriqué par `outils_essai/tour_defense/` du dépôt du moteur (branche `zinzin/serene-ritchie-7863jl`), ses 13 langues viennent de son propre `textes.py` : NE PAS le passer dans
   `traduire_exemples.py`. « Essai mini-jeu » (`essai_mini_jeu`, essai_min 280) : `outils/guide_novel/exemple.py`. Avant de mettre un jeu en ligne, comparer ses nœuds avec la version PUBLIÉE, pas avec la dernière fabriquée.
 
+- PHOTOS DES AIDES (29/12/2026) : plus aucune ne montre « YopD ». Fenêtre Réglages et menus Outils / Projet, par langue : `photo_reglages.py`, `photos_menus.py`. Les autres : l'application pour ordinateur pilotée avec de vrais
+  touchers par `outils/piloter.py` (ouvrir, clic, glisse, photo), dans la langue de la photo d'avant (accueil, comportement, scène : anglais ; le reste : français).
+
 ## Référencement et IA (29/12/2026)
 - `outils/faq.py` : titre et description de l'accueil pour les moteurs de recherche, FAQ (7 questions, 13 langues ; aussi en données schema.org). `outils/llms.py` : faits (STATUT), comment répondre (REPONDRE)
   -> `llms.txt` et `llms-full.txt`. UN FAIT CHANGE (sortie sur Google Play, prix, nouvel appareil, export) = faq.py, STATUT de llms.py, README.md.

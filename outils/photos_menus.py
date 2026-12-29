@@ -19,7 +19,7 @@ def photo(langue, ecran):
     p = json.loads(p)
     p = json.dumps(dict(p, nom=JEU[langue], scenes=[dict(s, nom=JEU[langue]) for s in p['scenes'][:1]]), ensure_ascii=False)
     cas = 'photo_%s_menus' % langue
-    r = R.robot.lancer(R.BIN, R.SORTIE, cas, ['menuhaut', 'fenetre=1600x738', 'taille=2', 'gestes=0', 'langue=' + langue], lambda b: R.robot.ecrire(b, p, None), ecran=ecran)
+    r = R.robot.lancer(R.BIN, R.SORTIE, cas, ['menuhaut', 'fenetre=1600x738', 'taille=1', 'gestes=0', 'langue=' + langue], lambda b: R.robot.ecrire(b, p, None), ecran=ecran)
     os.makedirs(os.path.join(IMAGES, langue), exist_ok=True)
     for numero, nom in ((1, 'outils'), (5, 'projet')):
         im = Image.open(os.path.join(R.SORTIE, 'cas', cas, 'menu_haut_%d.png' % numero)).convert('RGB')

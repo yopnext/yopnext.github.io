@@ -13,7 +13,7 @@ from photos_menus import JEU
 from PIL import Image
 import json
 IMAGES = os.path.join(ICI, '../guides/img/reglages')
-ESSAI = os.environ.get('ESSAI', '287')
+ESSAI = os.environ.get('ESSAI', '290')
 
 
 def photo(langue, ecran):
