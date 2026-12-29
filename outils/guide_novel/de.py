@@ -51,6 +51,7 @@ BLOCS = [
   "**{N:Champ de texte}**: Der Spieler schreibt etwas (seinen Namen, einen Code…).",
   "**{N:Langues}**: die Geschichte in mehreren Sprachen.",
  ]),
+ ('tip', "Um einen schon geschriebenen Text **einzufügen**: Halte den Finger eine halbe Sekunde auf das Feld (oder Rechtsklick am PC) und tippe dann auf **{N:Coller}**. Ein langer Text kommt vollständig an. Mit **{N:Tout sélectionner}** erscheinen **{N:Copier}** und **{N:Couper}**. (Ab Version 290; Windows 38.)"),
 
  ('h2', "5. Das Fenster „Weiter“: wann die nächste Szene kommt", 'suite'),
  ('p', "Jeder Pfeil der Karte steht hier, mit dem Namen der Szene, zu der er führt. Bei jedem sagt **{N:quand :}**, was ihn auslöst:"),

@@ -53,6 +53,7 @@ BLOCS = [
   "**{N:Champ de texte}** : le joueur écrit (son prénom, un code…).",
   "**{N:Langues}** : l'histoire dans plusieurs langues.",
  ]),
+ ('tip', "Pour **coller** un texte déjà écrit : garde le doigt une demi-seconde sur la case (ou clic droit sur PC), puis touche **{N:Coller}**. Un long texte arrive en entier. **{N:Tout sélectionner}** fait apparaître **{N:Copier}** et **{N:Couper}**. (À partir de la version 290 ; Windows 38.)"),
 
  ('h2', "5. La fenêtre Suite : quand passer à la scène suivante", 'suite'),
  ('p', "Chaque flèche de la carte se retrouve ici, avec le nom de la scène où elle mène. Pour chacune, **{N:quand :}** dit ce qui la déclenche :"),

@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Skor gibi değişen bir sayıyı göstermek için **{N:+ Variable}** düğmesine dokun ve değişkenini seç. Değişken süslü parantez içinde yazılır, örneğin `{score}`; oyun onun yerine değerini koyar."),
  ('tip', "Bir skor çok uzayabilir. Yerin yetip yetmediğini hemen görmek için **{N:Essai : grands nombres}** düğmesine dokun."),
+ ('tip', "Önceden yazılmış bir metni **yapıştırmak** için: parmağını yarım saniye kutunun üzerinde tut (PC'de sağ tıkla), sonra **{N:Coller}** düğmesine dokun. Uzun bir metin eksiksiz gelir. **{N:Tout sélectionner}** düğmesi **{N:Copier}** ve **{N:Couper}** düğmelerini gösterir. (290 sürümünden itibaren; Windows 38.)"),
 
  ('h2', "3. Yerleştir", 'placer'),
  ('img', 'texte_2.jpg', "{N:Placer} sayfası: sarı çerçeve oyunun ekranı, mavi çerçeve metnin kutusu"),

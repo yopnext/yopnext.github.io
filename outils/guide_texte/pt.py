@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Para mostrar um número que muda, como uma pontuação, toque em **{N:+ Variable}** e escolha a sua variável. Ela é escrita entre chaves, por exemplo `{score}`, e o jogo a troca pelo valor dela."),
  ('tip', "Uma pontuação pode ficar muito comprida. Toque em **{N:Essai : grands nombres}** para ver na hora se há espaço suficiente."),
+ ('tip', "Para **colar** um texto já escrito: mantém o dedo meio segundo sobre a caixa (ou clique direito no PC) e toca em **{N:Coller}**. Um texto longo chega inteiro. **{N:Tout sélectionner}** faz aparecer **{N:Copier}** e **{N:Couper}**. (A partir da versão 290; Windows 38.)"),
 
  ('h2', "3. Posicionar", 'placer'),
  ('img', 'texte_2.jpg', "A página {N:Placer}: a moldura amarela é a tela do jogo, a moldura azul é a caixa do texto"),

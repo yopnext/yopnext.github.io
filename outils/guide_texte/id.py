@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Untuk menampilkan angka yang berubah, misalnya skor, sentuh **{N:+ Variable}** dan pilih variabelmu. Variabel ditulis di antara kurung kurawal, misalnya `{score}`, dan game menggantinya dengan nilainya."),
  ('tip', "Skor bisa menjadi sangat panjang. Sentuh **{N:Essai : grands nombres}** untuk langsung melihat apakah tempatnya cukup."),
+ ('tip', "Untuk **menempel** teks yang sudah ditulis: tahan jari setengah detik di kotak (atau klik kanan di PC), lalu sentuh **{N:Coller}**. Teks panjang masuk seluruhnya. **{N:Tout sélectionner}** memunculkan **{N:Copier}** dan **{N:Couper}**. (Mulai versi 290; Windows 38.)"),
 
  ('h2', "3. Menaruh", 'placer'),
  ('img', 'texte_2.jpg', "Halaman {N:Placer}: bingkai kuning adalah layar game, bingkai biru adalah kotak teks"),
