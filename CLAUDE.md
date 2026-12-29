@@ -22,6 +22,7 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - NOUVEAU PROJET EN LIGNE : zip + vignette 640 x 360 + entrée dans `enligne/projets.json` (nom, thème, description en 13 langues, `categorie`, `essai_min`), puis `generer_site.py`.
 - NOUVELLE AIDE : `outils/guide_<nom>/` (13 langues + codes.py), GUIDES de generer_site.py, un thème de themes.py ; contrôle `outils/verifier_guides.py <langue> <clone>`.
 - NOUVEAU NŒUD DU MOTEUR : une ligne dans les 13 fichiers `outils/noeuds/<langue>.txt`. NOUVEAU RÉGLAGE : `outils/generer_reglages.py <clone>`.
+  (Avant generer_site.py : `python3 outils/generer_noeuds.py <clone>`, sinon le nouveau nœud est dit « n'existe plus ».) 29/12/2026, version 293 : « Ouvrir un lien » (nœud, mini fiche `bases#ouvrir-lien`, idée `ouvrir-lien`), couleurs des cartes, « Style » du Novel.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.

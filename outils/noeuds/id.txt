@@ -87,6 +87,7 @@ N_FUIR: Objek pertama terus menjauh dari objek kedua, sampai {N:Arrêter}.
 N_ORIENTER: Objek pertama berputar satu kali untuk menghadap objek kedua.
 N_ANGLE: Memberi objek sudut ini. 0 = tegak.
 N_PENCHER_OBJET: Memiringkan objek sampai sudut ini, dalam waktu ini (0 = langsung): jembatan angkat, pintu jebakan, jungkat-jungkit. {N:Tout droit} menegakkannya. {N:Ce qui ne bouge pas} = engselnya.
+N_LIEN: Membuka halaman web di browser pemain. Hanya alamat https, dan hanya tepat setelah sentuhan. Versi 293.
 N_POUSSER: Memberi objek dorongan ke satu arah: 0° = ke kanan, 90° = ke atas. Gayanya adalah kecepatan dalam m/s. Untuk objek padat di 3D: {N:Pousser (3D)}.
 N_VITESSE: Memberi objek kecepatan ke kanan (X) dan ke atas (Y), dalam m/s. Untuk objek padat di 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: Objek tidak bisa lagi keluar dari layar.
@@ -105,7 +106,7 @@ N_FONDU: Objek muncul atau menghilang sedikit demi sedikit, dalam waktu ini.
 N_CLIGNOTER: Objek berkedip selama waktu ini. Contoh: pahlawan baru saja kena pukul.
 N_MIROIR: Membalik gambar objek seperti di cermin. {N:À l'endroit} menghapus semua pembalikan.
 N_ORDRE: Memindahkan objek ke depan atau ke belakang objek lain.
-N_COULEUR: Mengubah warna objek, dengan kode seperti #ff0000 (merah).
+N_COULEUR: Mengubah warna objek, dengan kode seperti #ff0000 (merah). Ketuk kotak warna kecil untuk memilihnya, bisa juga dengan pipet.
 N_IMAGE_DE: Objek pertama memakai gambar objek kedua. Di 3D, objek itu memakai modelnya.
 N_TOAST: Menampilkan pesan kecil di bagian bawah layar selama 2.5 detik.
 N_TEXTE_AJOUTER: Menambahkan potongan teks di akhir teks yang sudah tertulis pada objek.
@@ -114,8 +115,8 @@ N_CAMERA_FIXE: Kamera berhenti mengikuti dan tetap di tempatnya.
 N_CAMERA_PLACER: Menaruh kamera di tempat ini. Kamera tidak lagi mengikuti objek.
 N_ZOOM: Mendekatkan atau menjauhkan pandangan dengan halus. 1 = normal, 2 = dua kali lebih dekat.
 N_TREMBLER: Seluruh layar bergetar selama waktu ini. Contoh: ledakan.
-N_FLASH: Kilatan putih menutupi seluruh layar.
-N_FONDU_ECRAN: Layar menjadi hitam sedikit demi sedikit, atau gambar muncul lagi dari hitam.
+N_FLASH: Kilatan putih menutupi seluruh layar. {N:Couleur} memilih warna lain.
+N_FONDU_ECRAN: Layar menjadi hitam sedikit demi sedikit, atau gambar muncul lagi dari hitam. {N:Couleur} memilih warna lain.
 N_SCENE_SUIVANTE: Pindah ke adegan berikutnya di daftar adegan. Di adegan terakhir, tidak terjadi apa-apa.
 N_SCENE_PRECEDENTE: Pindah ke adegan sebelumnya di daftar adegan. Di adegan pertama, tidak terjadi apa-apa.
 N_RECOMMENCER_SCENE: Adegan dimulai lagi dari awal. Nilai variabel game tetap sama: kembalikan sendiri ke nilai awal jika perlu.
@@ -135,7 +136,7 @@ N_PARALLAXE: Hiasan mengikuti sebagian gerakan kamera: latar yang jauh tampak be
 N_CAMERA_LIMITES: Kamera tidak pernah menampilkan apa pun di luar objek ini. Pilih gambar latar levelnya.
 N_CAMERA_DOUCEUR: Kamera mengikuti dengan sedikit terlambat, lebih halus. 0 = menempel pada objek.
 N_CAMERA_DOIGT: Pemain bisa menggeser pandangan dengan jari. Di 3D, “Mengitari jagoan (3D)” memutar kamera di sekeliling karakter dan tetap mengikutinya.
-N_TEINTE_ECRAN: Menaruh lapisan warna di seluruh layar. Contoh: biru untuk malam hari.
+N_TEINTE_ECRAN: Menaruh lapisan warna di seluruh layar. Contoh: biru untuk malam hari. Ketuk kotak warna kecil untuk memilihnya, bisa juga dengan pipet.
 N_VITESSE_ANIM: Mempercepat atau memperlambat animasi objek. 0 = berhenti.
 N_EFFACER_PARTIE: Menghapus permainan yang disimpan oleh {N:Garder la partie}.
 N_PENCHE_ZERO: Cara perangkat dipegang sekarang menjadi posisi “lurus”.
@@ -153,7 +154,7 @@ N_OBSCURITE: Membuat adegan menjadi malam. Objek yang punya {N:Lumière} meneran
 N_LUMIERE: Objek menerangi sekitarnya, sampai jarak ini, saat ada {N:Obscurité}. 0 = mati.
 N_VIGNETTE: Menggelapkan tepi layar.
 N_AMBIANCE: Menaruh hujan, salju, malam, kabut, atau matahari terbenam di seluruh layar.
-N_HALO: Menaruh cahaya berwarna ini di sekeliling objek. Di 3D, pada lampu sorot, ini menjadi berkas cahaya.
+N_HALO: Menaruh cahaya berwarna ini di sekeliling objek. Di 3D, pada lampu sorot, ini menjadi berkas cahaya. {N:Autre...}: warna apa saja.
 N_OMBRE: Menaruh bayangan bulat kecil di bawah objek.
 N_BARRE: Menampilkan bar di atas objek, seperti bar nyawa. Jalankan lagi node ini saat nilainya berubah. Maksimum 0 = hapus bar.
 N_REBOND: Mengatur seberapa kuat objek memantul dan seberapa licin geraknya. Gesekan 0 = seperti di atas es.
@@ -195,7 +196,7 @@ N_JOURNAL: Menulis satu baris untukmu, di jendela “Variabel” selama permaina
 N_PERSONNAGE: Karakter cerita masuk sambil meluncur ke tempat ini, atau pergi.
 N_DECOR: Gambar objek ini memenuhi layar, di belakang semuanya. Latar yang lama memudar.
 N_ATTAQUER: Objek pertama menerjang objek kedua, yang kehilangan nyawa dan berkedip. Pada 0, {N:Quand n'a plus de vie} berjalan.
-N_SCENE_FONDU: Layar menjadi hitam, adegan berganti, lalu gambar muncul lagi.
+N_SCENE_FONDU: Layar menjadi hitam, adegan berganti, lalu gambar muncul lagi. {N:Couleur} memilih warna lain.
 N_FLOTTER: Objek naik turun perlahan di tempat. Tinggi 0 = objek berhenti.
 N_SAUT_VERS: Objek pertama melompat melengkung ke objek kedua. {N:Quand arrive au bout du chemin} berjalan saat tiba.
 N_TROUVER_PROCHE: Mencari objek terdekat yang punya tag ini. Keluaran “ya”: objek yang terlibat adalah yang ditemukan. 0 meter = tanpa batas.
@@ -206,7 +207,7 @@ N_SOIGNER: Mengembalikan poin nyawa, tanpa melewati maksimum. Maksimum 0 = tanpa
 N_TAG_PLUS: Memberi objek satu tag lagi; tag lainnya tetap ada.
 N_TAG_MOINS: Menghapus tag ini dari objek; tag lainnya tetap ada.
 N_DEGATS_ZONE: Mengurangi nyawa semua objek yang punya nyawa, pada jarak ini atau lebih dekat. Objek itu sendiri tidak kehilangan nyawa.
-N_TRANSITION: Lingkaran atau tirai hitam menutup atau membuka layar. Setelah {N:Rond qui se ferme}, layar tetap hitam sampai {N:Rond qui s'ouvre}, bahkan di adegan lain.
+N_TRANSITION: Lingkaran atau tirai hitam menutup atau membuka layar. Setelah {N:Rond qui se ferme}, layar tetap hitam sampai {N:Rond qui s'ouvre}, bahkan di adegan lain. {N:Couleur} memilih warna lain.
 N_FILTRE: Mengubah seluruh gambar game: hitam putih, pendar, buram. Penghitung dan tombol game tidak berubah.
 N_VERS_POINT: Objek berputar satu kali untuk menghadap titik ini. Di 3D, kotaknya adalah X dan Z (di tanah).
 N_SOLEIL: Menempatkan matahari, dalam derajat. Tinggi 90 = tengah hari, 10 = matahari sangat rendah.
@@ -280,7 +281,7 @@ N_VIDEO_PAUSE: Video berhenti di posisinya sekarang; {N:Jouer la vidéo} melanju
 N_VIDEO_ARRETER: Menghentikan video dan kembali ke awalnya.
 N_VIDEO_FINIE: Berjalan di akhir video (tidak pernah jika videonya berulang).
 N_FLOU: Membuat gambar objek menjadi buram. 0 = tajam. Berfungsi pada gambar, bukan pada bentuk atau teks.
-N_EQUIPE: Mengganti satu warna pada gambar dengan warna tim. Gambar bagian yang akan diubah dengan warna merah muda terang #FF00FF.
+N_EQUIPE: Mengganti satu warna pada gambar dengan warna tim. Gambar bagian yang akan diubah dengan warna merah muda terang #FF00FF. Ketuk kotak warna kecil untuk memilihnya, bisa juga dengan pipet.
 N_ENNEMI_ATTAQUE: Berjalan saat musuh dengan perilaku {N:Patrouille} yang mengejar pahlawan berhasil mencapainya, lalu setiap detik selama musuh tetap di sana. {N:L'objet concerné} adalah musuhnya.
 N_GR_FORME: Memilih petak persegi, heksagon, atau belah ketupat. 0 = sesuai {N:Taille des cases}. Lakukan sebelum mengatur ketinggian dan medan.
 N_GR_HAUTEUR: Memberi ketinggian ini pada semua petak di bawah objek: taruh persegi panjang di adegan. Menyerang dari atas memberi kerusakan lebih besar.

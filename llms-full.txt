@@ -516,6 +516,14 @@ A tap on **btn1** closes the game.
 - **When an object is tapped**: choose **btn1**.
 Tip: In YopNext, the game stops and you go back to your project.
 
+#### A button that opens a link
+
+A tap on **btn1** opens your web page: your site, your social media.
+- **When an object is tapped**: choose **btn1**.
+- **Address**: the address of your page, for example `https://yopnext.github.io`.
+Tip: The page opens in the browser, only right after the player touches the screen, and only with a secure address (https). (From version 293; Windows 41.)
+Tip: Is your game for children? Before publishing it on Google Play, read their rules about links.
+
 ### YopNext help: YopNext essentials: files, units, positions
 (https://yopnext.github.io/guides/en/essentiel.html)
 
@@ -1069,6 +1077,7 @@ Open a card: it is a YopNext scene, with its background and its characters. A ba
 - **Text field**: the player types something (their name, a code…).
 - **Languages**: the story in several languages.
 Tip: To **paste** a text you have already written: hold your finger on the box for half a second (or right-click on a PC), then tap **Paste**. A long text arrives in full. **Select all** brings up **Copy** and **Cut**. (From version 290; Windows 38.)
+Tip: In **Style**, the band background, the text and the name each have their color: tap it to open the Colour window, with the eyedropper. The background also has its opacity. (From version 293; Windows 41.)
 
 #### 5. The Next window: when to move on to the next scene
 
@@ -2896,7 +2905,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 332 nodes of YopNext (test build 287): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 333 nodes of YopNext (test build 287): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3100,7 +3109,7 @@ How to read the list:
 - Select [Sélectionner] (#selectionner): Selects this object (only one at a time). In 2D, a yellow ring surrounds it. Settings: Object: one object of the scene.
 - Deselect [Désélectionner] (#deselectionner): No object is selected any more.
 - Attack [Attaquer] (#attaquer): The first object leaps at the second one, which loses health and blinks. At 0, "When out of health" fires. Settings: Object: two objects of the scene; Damage: at first: 1.
-- Go to scene with a fade [Aller à la scène en fondu] (#scene_fondu): The screen turns black, the scene changes, then the picture comes back. Settings: Slider: from 0.25 to 3 s (at first: 0.5 s); List: the scenes of the project.
+- Go to scene with a fade [Aller à la scène en fondu] (#scene_fondu): The screen turns black, the scene changes, then the picture comes back. "Colour" picks another color. Settings: Slider: from 0.25 to 3 s (at first: 0.5 s); List: the scenes of the project.
 - Mark as played [Marquer comme ayant joué] (#a_joue): Notes that this object has already played this turn. "Next turn" resets everyone. Settings: Object: one object of the scene; Choices: Has played · Can play again.
 - Heal [Soigner] (#soigner): Gives health points back, without going over the maximum. Maximum 0 = no limit. Settings: Object: one object of the scene; Points: at first: 1; Maximum: at first: 5.
 - Damage around [Dégâts autour] (#degats_zone): Takes health from all the objects that have some, at this distance or closer. The object itself does not lose any. Settings: Object: one object of the scene; Metres: at first: 2; Damage: at first: 1.
@@ -3116,6 +3125,7 @@ How to read the list:
 - Game in a slot [Partie dans un emplacement] (#partie_empl) (only offered in a Novel project): Saves, loads or deletes a game in one of the 6 slots. "Continue" resumes the automatically saved game. Settings: Choices: Save · Load · Erase · Continue; Slot (1 to 6): at first: 1.
 - Run a script [Lancer un script] (#script): Runs a Lua script of the Scripts folder. The chosen object is called self in the script. Settings: Object: one object of the scene; List: the scripts of the project.
 - Stop a script [Arrêter un script] (#script_stop): Stops this script. Settings: List: the scripts of the project.
+- Open a link [Ouvrir un lien] (#lien): Opens a web page in the player's browser. Only an https address, and only right after a touch. Version 293. Settings: Address: at first: https://.
 
 #### YopNext nodes, "Conditions" group of the "+" menu
 
@@ -3160,13 +3170,13 @@ How to read the list:
 - Blink [Clignoter] (#clignoter): The object blinks for this long. Example: the hero has just been hit. Settings: Object: one object of the scene; Slider: from 0.25 to 10 s (at first: 1 s).
 - Mirror [Miroir] (#miroir) (2D only): Flips the object's image like in a mirror. "Right way round" removes all flips. Settings: Object: one object of the scene; Choices: Left / right · Up / down · Right way round.
 - In front / behind [Devant / derrière] (#ordre) (2D only): Moves the object in front of or behind the others. Settings: Object: one object of the scene; Choices: To front · To back · One step forward · One step back.
-- Change the colour [Changer la couleur] (#couleur): Changes the color of the object, with a code such as #ff0000 (red). Settings: Object: one object of the scene; Colour (#rrggbb): at first: #ff0000.
+- Change the colour [Changer la couleur] (#couleur): Changes the color of the object, with a code such as #ff0000 (red). Tap the small color square to pick it, with the eyedropper if you like. Settings: Object: one object of the scene; Colour (#rrggbb): at first: #ff0000.
 - Take the image of [Prendre l'image de] (#image_de): The first object takes the image of the second one. In 3D, it takes its model. Settings: Object: two objects of the scene.
 - Animation speed [Vitesse de l'animation] (#vitesse_anim): Speeds up or slows down the object's animation. 0 = stopped. Settings: Object: one object of the scene; Slider: from 0 to 3 x (at first: 1 x).
 - Particles [Particules] (#particules): Attaches a lasting effect to the object: fire, smoke, rain… or an effect made with the Particles tool. "Stop" removes it. Settings: Object: one object of the scene; Choices: Fire · Smoke · Sparks · Magic · Rain · Snow · Bubbles · Trail · Stop.
 - Particle burst [Salve de particules] (#salve): Launches a short effect at the object's place: explosion, confetti… Settings: Object: one object of the scene; Choices: Explosion · Confetti · Sparks · Dust · Stars.
 - Light [Lumière] (#lumiere): The object lights up what is around it, up to this distance, when there is "Darkness". 0 = off. Settings: Object: one object of the scene; Slider: from 0 to 30 m (at first: 4 m).
-- Glow [Halo lumineux] (#halo): Puts a glow of this color around the object. In 3D, on a spotlight, it is a beam of light. Settings: Object: one object of the scene; Choices: White · Yellow · Orange · Red · Green · Blue · Purple · Remove.
+- Glow [Halo lumineux] (#halo): Puts a glow of this color around the object. In 3D, on a spotlight, it is a beam of light. "Other...": any color. Settings: Object: one object of the scene; Choices: White · Yellow · Orange · Red · Green · Blue · Purple · Remove · Other....
 - Shadow on the ground [Ombre au sol] (#ombre) (2D only): Puts a small round shadow under the object. Settings: Object: one object of the scene; Choices: Add · Remove.
 - Electric shock [Électrocution] (#elec): The object flashes blue and yellow and throws sparks for this long. Settings: Object: one object of the scene; Slider: from 0.1 to 5 s (at first: 0.6 s).
 - Passing in the background [Passage dans le décor] (#passage) (2D only): Copies of the object cross the screen at its height: clouds, birds… A new one leaves each time these seconds have passed. Negative speed = to the left. Settings: Object: one object of the scene; Seconds: at first: 4; Speed: at first: 2.
@@ -3175,7 +3185,7 @@ How to read the list:
 - Bounce around [Sautiller] (#sautiller) (2D only): The object's image shakes on the spot, without moving the object. Strength 0.1 = small shake. Settings: Object: one object of the scene; Choices: For the duration · While it moves · Stop; Strength: at first: 0.1; Seconds: at first: 0.5.
 - Change image [Changer l'image] (#changer_image) (2D only): The object takes an image of the project: write its name, for example star. Settings: Object: one object of the scene; Image name.
 - Object blur [Flou de l'objet] (#flou) (2D only): Makes the object's image blurry. 0 = sharp. Works with an image, not with a shape or a text. Settings: Object: one object of the scene; Slider: from 0 to 60 px (at first: 4 px).
-- Team colour [Couleur d'équipe] (#equipe) (2D only): Replaces a color of the image with the team's color. Draw the part to change in bright pink #FF00FF. Settings: Object: one object of the scene; Choices: Normal · Precise · Wide; Colour: at first: #3A7BFF; To replace: at first: #FF00FF.
+- Team colour [Couleur d'équipe] (#equipe) (2D only): Replaces a color of the image with the team's color. Draw the part to change in bright pink #FF00FF. Tap the small color square to pick it, with the eyedropper if you like. Settings: Object: one object of the scene; Choices: Normal · Precise · Wide; Colour: at first: #3A7BFF; To replace: at first: #FF00FF.
 
 #### YopNext nodes, "Camera and screen" group of the "+" menu
 
@@ -3184,13 +3194,13 @@ How to read the list:
 - Place the camera [Placer la caméra] (#camera_placer): Puts the camera at this place. It no longer follows an object. Settings: X; Y.
 - Zoom [Zoom] (#zoom): Smoothly brings the view closer or farther. 1 = normal, 2 = twice as close. Settings: Slider: from 0.2 to 5 x (at first: 1.5 x).
 - Screen shake [Tremblement] (#trembler): The whole screen shakes for this long. Example: an explosion. Settings: Slider: from 0.1 to 3 s (at first: 0.4 s).
-- Flash [Flash] (#flash): A white flash covers the whole screen. Settings: Slider: from 0.1 to 3 s (at first: 0.3 s).
-- Screen fade [Fondu de l'écran] (#fondu_ecran): The screen turns black little by little, or the picture comes back from black. Settings: Slider: from 0.25 to 5 s (at first: 1 s); Choices: To black · From black.
+- Flash [Flash] (#flash): A white flash covers the whole screen. "Colour" picks another color. Settings: Slider: from 0.1 to 3 s (at first: 0.3 s).
+- Screen fade [Fondu de l'écran] (#fondu_ecran): The screen turns black little by little, or the picture comes back from black. "Colour" picks another color. Settings: Slider: from 0.25 to 5 s (at first: 1 s); Choices: To black · From black.
 - Background scrolling [Défilement du décor] (#parallaxe) (2D only): The scenery follows part of the camera's movement: a distant background seems to move more slowly. 100% = fixed to the screen. Settings: Object: one object of the scene; Slider: from 0 to 100% (at first: 50%).
 - Camera limits [Limites de la caméra] (#camera_limites) (2D only): The camera never shows anything beyond this object. Choose the background image of the level. Settings: Object: one object of the scene.
 - Camera smoothness [Douceur de la caméra] (#camera_douceur): The camera follows with a small, smoother delay. 0 = glued to the object. Settings: Slider: from 0 to 100% (at first: 30%).
 - Move the camera by finger [Caméra au doigt] (#camera_doigt): The player can move the view by sliding a finger. In 3D, “Around the hero (3D)” turns the camera around the character and keeps following them. Settings: Choices: Yes · No · Around the hero (3D).
-- Screen tint [Teinte de l'écran] (#teinte_ecran): Puts a veil of color over the whole screen. Example: blue for the night. Settings: Choices: Light · Medium · Strong · Remove; Colour (#rrggbb): at first: #203080.
+- Screen tint [Teinte de l'écran] (#teinte_ecran): Puts a veil of color over the whole screen. Example: blue for the night. Tap the small color square to pick it, with the eyedropper if you like. Settings: Choices: Light · Medium · Strong · Remove; Colour (#rrggbb): at first: #203080.
 - Darkness [Obscurité] (#obscurite): Brings night down on the scene. Objects that have a "Light" light up what is around them. Settings: Slider: from 0 to 100% (at first: 80%).
 - Darkened edges [Bords assombris] (#vignette): Darkens the edges of the screen. Settings: Slider: from 0 to 100% (at first: 50%).
 - Mood [Ambiance] (#ambiance): Puts rain, snow, night, fog or a sunset over the whole screen. Settings: Choices: Rain · Snow · Night · Fog · Sunset · None.
@@ -3199,7 +3209,7 @@ How to read the list:
 - 3D mood [Ambiance 3D] (#ambiance_3d) (3D only): Changes the sky, the fog and the sun of a 3D scene. Settings: Choices: Day · Sunset · Night · Fog · Space · As at the start.
 - Day and night cycle [Cycle jour et nuit] (#cycle_jour): Day and night follow each other by themselves. The time set is that of one full day; 0 stops it. Settings: Slider: from 0 to 600 s (at first: 60 s).
 - Rotating camera (3D) [Caméra qui tourne (3D)] (#camera_tourne) (3D only): The camera turns around the scene by itself. 0 = it stops. Settings: Slider: from -180 to 180 °/s (at first: 20 °/s).
-- Screen transition [Transition de l'écran] (#transition): A black circle or curtain closes or opens the screen. After "Closing circle", the screen stays black until "Opening circle", even in another scene. Settings: Slider: from 0.25 to 3 s (at first: 0.5 s); Choices: Closing circle · Opening circle · Closing curtain · Opening curtain.
+- Screen transition [Transition de l'écran] (#transition): A black circle or curtain closes or opens the screen. After "Closing circle", the screen stays black until "Opening circle", even in another scene. "Colour" picks another color. Settings: Slider: from 0.25 to 3 s (at first: 0.5 s); Choices: Closing circle · Opening circle · Closing curtain · Opening curtain.
 - Screen filter [Filtre d'écran] (#filtre): Changes the whole picture of the game: black and white, glow, blur. The game's counters and buttons do not change. Settings: Choices: Black and white · Glow · Blur · None.
 - Sun (3D) [Soleil (3D)] (#soleil) (3D only): Places the sun, in degrees. Height 90 = noon, 10 = very low sun. Settings: Height: at first: 52; Direction: at first: 35.
 - 3D quality [Qualité 3D] (#qualite) (3D only): Sets how beautiful the 3D is. "Low" removes the shadows: faster on a small device. Settings: Choices: Low · Medium · High.

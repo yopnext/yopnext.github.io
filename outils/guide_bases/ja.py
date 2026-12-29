@@ -491,4 +491,14 @@ BLOCS = [
   "**{N:Au clic sur un objet}**：選ぶもの：**btn1**。",
  ]),
  ('tip', "YopNextの中では、ゲームが止まってプロジェクトに戻ります。"),
+
+ ('h2', "リンクを開くボタン", 'ouvrir-lien'),
+ ('p', "**btn1** にタッチすると、自分のサイトや SNS のページが開きます。"),
+ ('img', 'bases/{langue}/ouvrir_lien.png', "{N:Au clic sur un objet} → {N:Ouvrir un lien}"),
+ ('ul', [
+  "**{N:Au clic sur un objet}**：選ぶもの：**btn1**。",
+  "**{N:Adresse}**：ページのアドレス。例：`https://yopnext.github.io`。",
+ ]),
+ ('tip', "ページはブラウザーで開きます。プレイヤーのタッチの直後だけ、安全なアドレス（https）だけです。（バージョン 293 から。Windows は 41。）"),
+ ('tip', "子ども向けのゲームですか？Google Play で公開する前に、リンクについてのルールを読みましょう。"),
 ]

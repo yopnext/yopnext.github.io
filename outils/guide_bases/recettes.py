@@ -148,6 +148,7 @@ def recettes(langue='fr'):
         'couper_son': ([btn, btn2], [clic(1, 2), N(2, 'Volume général', choix=0, valeur=0.0), N(3, 'Au clic sur un objet', 4, objet=1, x=20, y=170), N(4, 'Volume général', choix=0, valeur=100.0, x=250, y=170)],
                        {}, ['gestes=0;0.5:0.75;0;0.81:0.75;0'], [], {}),
         'quitter': ([btn], [clic(1, 2), N(2, 'Quitter le jeu')], {}, ['gestes=0;0.5:0.75;0;0'], [], {}),
+        'ouvrir_lien': ([btn], [clic(1, 2), N(2, 'Ouvrir un lien', texte='https://yopnext.github.io')], {}, ['gestes=0;0.5:0.75;0;0'], [], {}),
         'attendre': ([btn, player], [clic(1, 2), N(2, 'Attendre', 3, valeur=2.0), N(3, 'Cacher', objet=1)], {}, ['gestes=0.5:0.75', 'photo1=1.8'], [], {}),
     }
 

@@ -15,7 +15,7 @@ FICHES = [
     ('👾', 'ennemis', ['poursuivre', 'apparaitre', 'tirer', 'toucher-ennemi', 'plusieurs-coups', 'tir-delai']),
     ('⭐', 'score', ['afficher-score', 'ramasser', 'score-10', 'record', 'garder-partie', 'perdre-vie', 'clignoter', 'barre-vie', 'recommencer']),
     ('📦', 'objets_f', ['cacher-montrer', 'toucher-detruire', 'cle-porte', 'zone', 'poser', 'changer-image', 'grandir', 'changer-texte']),
-    ('🎬', 'jeu', ['changer-scene', 'fondu', 'camera-suit', 'dialogue', 'pause', 'attendre', 'temps', 'temps-fini', 'hasard', 'quitter']),
+    ('🎬', 'jeu', ['changer-scene', 'fondu', 'camera-suit', 'dialogue', 'pause', 'attendre', 'temps', 'temps-fini', 'hasard', 'quitter', 'ouvrir-lien']),
     ('🔊', 'sons', ['jouer-son', 'couper-son', 'musique', 'trembler', 'etoiles']),
 ]
 _CLES = ['debuter', 'noeuds', 'objets', 'images', 'histoires', 'partager', 'bouger', 'ennemis', 'score', 'objets_f', 'jeu', 'sons']

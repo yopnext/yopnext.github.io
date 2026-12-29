@@ -116,6 +116,10 @@ I('zone', 'objets', '🔲', {
     'fr': ("Savoir quand on entre dans une zone", "zone entrer entre entrée sortir sortie dedans détecter détection invisible déclencher déclencheur trigger arrivée passage piège secteur endroit"),
     'en': ("Know when someone enters a zone", "zone area enter entering leave exit inside detect detection invisible trigger finish line trap region")},
   noeuds=['Quand se touchent', 'Ne se touchent plus'], guides=['bases#zone', 'comportement#decor', 'zone'], aussi=['Quand touche un tag', 'Si se touchent'])
+I('ouvrir-lien', 'interface', '🔗', {
+    'fr': ("Ouvrir une page internet (lien)", "lien liens url adresse site web internet page navigateur réseaux sociaux ouvrir discord youtube instagram crédits publicité"),
+    'en': ("Open a web page (link)", "link links url address website web internet page browser social media open discord youtube instagram credits hyperlink")},
+  noeuds=['Ouvrir un lien'], guides=['bases#ouvrir-lien'], aussi=['Au clic sur un objet'])
 I('detruire', 'objets', '🗑️', {
     'fr': ("Faire disparaître un objet", "détruire supprimer disparaître enlever effacer cacher montrer invisible apparaître"),
     'en': ("Make an object disappear", "destroy delete remove disappear erase hide show invisible appear")},

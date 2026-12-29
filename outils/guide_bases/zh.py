@@ -491,4 +491,14 @@ BLOCS = [
   "**{N:Au clic sur un objet}**：选择 **btn1**。",
  ]),
  ('tip', "在 YopNext 中，游戏会停止，并回到你的项目。"),
+
+ ('h2', "打开链接的按钮", 'ouvrir-lien'),
+ ('p', "点一下 **btn1** 就会打开你的网页：你的网站或社交媒体。"),
+ ('img', 'bases/{langue}/ouvrir_lien.png', "{N:Au clic sur un objet} → {N:Ouvrir un lien}"),
+ ('ul', [
+  "**{N:Au clic sur un objet}**：选择 **btn1**。",
+  "**{N:Adresse}**：你的网页地址，例如 `https://yopnext.github.io`。",
+ ]),
+ ('tip', "网页会在浏览器中打开，只能在玩家触摸之后马上打开，而且只接受安全网址（https）。（从版本 293 开始；Windows 41。）"),
+ ('tip', "你的游戏是给儿童的吗？在 Google Play 发布之前，请先阅读关于链接的规定。"),
 ]

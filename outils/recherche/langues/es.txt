@@ -63,6 +63,7 @@ defense | Defender una torre (tower defense) | defensa defender torre torres tor
 ramasser | Recoger monedas u objetos | recoger recolectar coger agarrar juntar moneda monedas estrella gema bonus tesoro coleccionar ítem
 toucher | Saber si dos objetos se tocan | colisión colisiones colisionar chocar choque contacto tocar tocan detectar entrar zona hitbox
 zone | Saber cuándo se entra en una zona | zona área entrar entra salir sale dentro detectar detección invisible disparador trigger activar meta trampa
+ouvrir-lien | Abrir una página web (enlace) | enlace enlaces url dirección sitio web internet página navegador redes sociales abrir créditos
 detruire | Hacer desaparecer un objeto | destruir eliminar borrar quitar desaparecer desaparece ocultar esconder mostrar invisible aparecer
 mouvement | Mover, girar o hacer flotar un objeto | mover mueve movimiento girar giro rotar rotación flotar deslizar balancear ida vuelta
 plateforme-mobile | Una plataforma móvil o un ascensor | plataforma móvil mueve ascensor elevador subir sube bajar baja transportar

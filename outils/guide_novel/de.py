@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Langues}**: die Geschichte in mehreren Sprachen.",
  ]),
  ('tip', "Um einen schon geschriebenen Text **einzufügen**: Halte den Finger eine halbe Sekunde auf das Feld (oder Rechtsklick am PC) und tippe dann auf **{N:Coller}**. Ein langer Text kommt vollständig an. Mit **{N:Tout sélectionner}** erscheinen **{N:Copier}** und **{N:Couper}**. (Ab Version 290; Windows 38.)"),
+ ('tip', "In **{N:Style}** haben der Hintergrund des Textbands, der Text und der Name jeweils ihre Farbe: Tippe darauf, um das Fenster {N:Couleur} mit der Pipette zu öffnen. Der Hintergrund hat auch eine Deckkraft. (Ab Version 293; Windows 41.)"),
 
  ('h2', "5. Das Fenster „Weiter“: wann die nächste Szene kommt", 'suite'),
  ('p', "Jeder Pfeil der Karte steht hier, mit dem Namen der Szene, zu der er führt. Bei jedem sagt **{N:quand :}**, was ihn auslöst:"),

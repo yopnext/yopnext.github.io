@@ -491,4 +491,14 @@ BLOCS = [
   "**{N:Au clic sur un objet}**: pilih **btn1**.",
  ]),
  ('tip', "Di YopNext, permainan berhenti dan kamu kembali ke proyekmu."),
+
+ ('h2', "Tombol yang membuka tautan", 'ouvrir-lien'),
+ ('p', "Ketukan pada **btn1** membuka halaman web kamu: situs atau media sosialmu."),
+ ('img', 'bases/{langue}/ouvrir_lien.png', "{N:Au clic sur un objet} → {N:Ouvrir un lien}"),
+ ('ul', [
+  "**{N:Au clic sur un objet}**: pilih **btn1**.",
+  "**{N:Adresse}**: alamat halamanmu, misalnya `https://yopnext.github.io`.",
+ ]),
+ ('tip', "Halaman terbuka di browser, hanya tepat setelah pemain menyentuh layar, dan hanya dengan alamat aman (https). (Mulai versi 293; Windows 41.)"),
+ ('tip', "Gamemu untuk anak-anak? Sebelum menerbitkannya di Google Play, baca aturan mereka tentang tautan."),
 ]

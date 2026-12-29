@@ -19,8 +19,8 @@ def corps(code, debut, fin):
 
 
 def sans_commentaires(texte):
-    # (les // dans une chaîne n'existent pas dans ces deux tables)
-    return re.sub(r"//[^\n]*", "", texte)
+    # (un // dans une chaîne est gardé : « Ouvrir un lien » a « https:// » dans sa case)
+    return re.sub(r'("(?:[^"\\\n]|\\.)*")|//[^\n]*', lambda m: m.group(1) or "", texte)
 
 
 def champs(ligne):
