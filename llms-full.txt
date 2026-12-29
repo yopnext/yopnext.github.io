@@ -1068,6 +1068,7 @@ Open a card: it is a YopNext scene, with its background and its characters. A ba
 - **Timer**: a time limit to answer.
 - **Text field**: the player types something (their name, a code…).
 - **Languages**: the story in several languages.
+Tip: To **paste** a text you have already written: hold your finger on the box for half a second (or right-click on a PC), then tap **Paste**. A long text arrives in full. **Select all** brings up **Copy** and **Cut**. (From version 290; Windows 38.)
 
 #### 5. The Next window: when to move on to the next scene
 
@@ -1681,6 +1682,7 @@ It also works with buttons, panels, notes and bubbles. In a 3D scene, the text i
 3. Tap **OK** when you are done.
 To show a number that changes, such as a score, tap **+ Variable** and choose your variable. It is written between braces, for example `{score}`, and the game replaces it with its value.
 Tip: A score can become very long. Tap **Test: big numbers** to see right away whether there is enough room.
+Tip: To **paste** a text you have already written: hold your finger on the box for half a second (or right-click on a PC), then tap **Paste**. A long text arrives in full. **Select all** brings up **Copy** and **Cut**. (From version 290; Windows 38.)
 
 #### 3. Place
 

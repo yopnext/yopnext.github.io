@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Per mostrare un numero che cambia, come un punteggio, tocca **{N:+ Variable}** e scegli la tua variabile. Si scrive tra parentesi graffe, per esempio `{score}`, e il gioco la sostituisce con il suo valore."),
  ('tip', "Un punteggio può diventare molto lungo. Tocca **{N:Essai : grands nombres}** per vedere subito se lo spazio basta."),
+ ('tip', "Per **incollare** un testo già scritto: tieni il dito mezzo secondo sulla casella (o clic destro su PC), poi tocca **{N:Coller}**. Un testo lungo arriva per intero. **{N:Tout sélectionner}** fa apparire **{N:Copier}** e **{N:Couper}**. (Dalla versione 290; Windows 38.)"),
 
  ('h2', "3. Posizionare", 'placer'),
  ('img', 'texte_2.jpg', "La pagina {N:Placer}: la cornice gialla è lo schermo del gioco, la cornice blu è il riquadro del testo"),

@@ -51,6 +51,7 @@ BLOCS = [
   "**{N:Champ de texte}**: pemain menulis sesuatu (namanya, sebuah kode…).",
   "**{N:Langues}**: cerita dalam beberapa bahasa.",
  ]),
+ ('tip', "Untuk **menempel** teks yang sudah ditulis: tahan jari setengah detik di kotak (atau klik kanan di PC), lalu sentuh **{N:Coller}**. Teks panjang masuk seluruhnya. **{N:Tout sélectionner}** memunculkan **{N:Copier}** dan **{N:Couper}**. (Mulai versi 290; Windows 38.)"),
 
  ('h2', "5. Jendela Lanjutan: kapan pindah ke adegan berikutnya", 'suite'),
  ('p', "Setiap panah di peta juga ada di sini, dengan nama adegan tujuannya. Untuk masing-masing, **{N:quand :}** menentukan apa yang memicunya:"),

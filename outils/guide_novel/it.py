@@ -51,6 +51,7 @@ BLOCS = [
   "**{N:Champ de texte}**: il giocatore scrive qualcosa (il suo nome, un codice…).",
   "**{N:Langues}**: la storia in più lingue.",
  ]),
+ ('tip', "Per **incollare** un testo già scritto: tieni il dito mezzo secondo sulla casella (o clic destro su PC), poi tocca **{N:Coller}**. Un testo lungo arriva per intero. **{N:Tout sélectionner}** fa apparire **{N:Copier}** e **{N:Couper}**. (Dalla versione 290; Windows 38.)"),
 
  ('h2', "5. La finestra Seguito: quando passare alla scena successiva", 'suite'),
  ('p', "Ogni freccia della mappa appare qui, con il nome della scena a cui porta. Per ognuna, **{N:quand :}** dice che cosa la fa partire:"),

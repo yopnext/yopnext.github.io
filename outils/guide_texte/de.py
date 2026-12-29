@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Um eine Zahl zu zeigen, die sich ändert, zum Beispiel einen Punktestand, tippe auf **{N:+ Variable}** und wähle deine Variable. Sie steht dann in geschweiften Klammern, zum Beispiel `{score}`, und das Spiel ersetzt sie durch ihren Wert."),
  ('tip', "Ein Punktestand kann sehr lang werden. Tippe auf **{N:Essai : grands nombres}**, um sofort zu sehen, ob der Platz reicht."),
+ ('tip', "Um einen schon geschriebenen Text **einzufügen**: Halte den Finger eine halbe Sekunde auf das Feld (oder Rechtsklick am PC) und tippe dann auf **{N:Coller}**. Ein langer Text kommt vollständig an. Mit **{N:Tout sélectionner}** erscheinen **{N:Copier}** und **{N:Couper}**. (Ab Version 290; Windows 38.)"),
 
  ('h2', "3. Platzieren", 'placer'),
  ('img', 'texte_2.jpg', "Die Seite {N:Placer}: Der gelbe Rahmen ist der Bildschirm des Spiels, der blaue Rahmen ist der Kasten des Textes"),

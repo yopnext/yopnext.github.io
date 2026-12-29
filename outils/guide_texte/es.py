@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "Para mostrar un número que cambia, como una puntuación, toca **{N:+ Variable}** y elige tu variable. Se escribe entre llaves, por ejemplo `{score}`, y el juego la sustituye por su valor."),
  ('tip', "Una puntuación puede llegar a ser muy larga. Toca **{N:Essai : grands nombres}** para ver enseguida si hay sitio suficiente."),
+ ('tip', "Para **pegar** un texto ya escrito: mantén el dedo medio segundo sobre la casilla (o clic derecho en PC) y toca **{N:Coller}**. Un texto largo llega entero. **{N:Tout sélectionner}** hace aparecer **{N:Copier}** y **{N:Couper}**. (A partir de la versión 290; Windows 38.)"),
 
  ('h2', "3. Colocar", 'placer'),
  ('img', 'texte_2.jpg', "La página {N:Placer}: el marco amarillo es la pantalla del juego, el marco azul es la caja del texto"),

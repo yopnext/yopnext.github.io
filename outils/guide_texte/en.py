@@ -28,6 +28,7 @@ BLOCS = [
  ]),
  ('p', "To show a number that changes, such as a score, tap **{N:+ Variable}** and choose your variable. It is written between braces, for example `{score}`, and the game replaces it with its value."),
  ('tip', "A score can become very long. Tap **{N:Essai : grands nombres}** to see right away whether there is enough room."),
+ ('tip', "To **paste** a text you have already written: hold your finger on the box for half a second (or right-click on a PC), then tap **{N:Coller}**. A long text arrives in full. **{N:Tout sélectionner}** brings up **{N:Copier}** and **{N:Couper}**. (From version 290; Windows 38.)"),
 
  ('h2', "3. Place", 'placer'),
  ('img', 'texte_2.jpg', "The {N:Placer} page: the yellow frame is the game screen, the blue frame is the text box"),

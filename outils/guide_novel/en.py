@@ -51,6 +51,7 @@ BLOCS = [
   "**{N:Champ de texte}**: the player types something (their name, a code…).",
   "**{N:Langues}**: the story in several languages.",
  ]),
+ ('tip', "To **paste** a text you have already written: hold your finger on the box for half a second (or right-click on a PC), then tap **{N:Coller}**. A long text arrives in full. **{N:Tout sélectionner}** brings up **{N:Copier}** and **{N:Couper}**. (From version 290; Windows 38.)"),
 
  ('h2', "5. The Next window: when to move on to the next scene", 'suite'),
  ('p', "Every arrow of the map appears here, with the name of the scene it leads to. For each one, **{N:quand :}** says what sets it off:"),
