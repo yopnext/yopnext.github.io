@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}**: untick it to hide the object when the game starts. The **{N:Montrer}** node will make it appear.",
   "**{N:Fixé à l'écran}** (in 2D): the object stays in place even when the camera moves. Tick it for a score or a button.",
   "**{N:Opacité}**: 100 % = normal, 0 % = it can no longer be seen.",
+  "**{N:Flou : %1}** and **{N:Défilement : %1 %}** (a 2D image, from version 303): make it blurry, make it scroll slower than the ground. Read [A parallax background](guide:parallaxe).",
   "**{N:Miroir}** and **{N:Tête en bas}** (in 2D): flip the image.",
   "**{N:Animation au repos}**: what the object plays when it does nothing, if it has several animations.",
   "**{N:Couleur}**: tints the image. In white, it keeps its real colours.",

@@ -184,9 +184,9 @@ I('pousser', 'objets', '📦', {
     'en': ("Push crates", "push crate crates box boxes sokoban block barrel")},
   noeuds=["Avancer d'une case"], aussi=['Si la case voisine est libre'], projets=['pousse_caisses', 'camion_pousse_tout'])
 I('decor-defile', 'objets', '🏞️', {
-    'fr': ("Un décor qui défile en profondeur", "décor fond défile défiler défilement parallaxe parallax arrière-plan profondeur paysage nuages passage"),
-    'en': ("A scrolling background with depth", "background scroll scrolling parallax depth landscape scenery clouds layers")},
-  noeuds=['Défilement du décor', 'Passage dans le décor'], projets=['balade_soleil'])
+    'fr': ("Un décor qui défile en profondeur", "décor fond défile défiler défilement parallaxe parallax arrière-plan profondeur flou floue flouter paysage nuages passage"),
+    'en': ("A scrolling background with depth", "background scroll scrolling parallax depth blur blurry landscape scenery clouds layers")},
+  noeuds=['Défilement du décor', 'Passage dans le décor'], aussi=["Flou de l'objet"], guides=['parallaxe'], projets=['essai_parallaxe', 'balade_soleil'])
 
 # ----- Score, vies, partie -----
 I('score', 'partie', '🔢', {

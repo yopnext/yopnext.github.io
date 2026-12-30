@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}**: desmárcalo para ocultar el objeto al empezar el juego. El nodo **{N:Montrer}** lo hará aparecer.",
   "**{N:Fixé à l'écran}** (en 2D): el objeto se queda en su sitio aunque la cámara se mueva. Márcalo para una puntuación o un botón.",
   "**{N:Opacité}**: 100 % = normal, 0 % = ya no se ve.",
+  "**{N:Flou : %1}** y **{N:Défilement : %1 %}** (una imagen en 2D, a partir de la versión 303): ponerla borrosa, hacer que se desplace más despacio que el suelo. Lee [Un fondo con paralaje](guide:parallaxe).",
   "**{N:Miroir}** y **{N:Tête en bas}** (en 2D): dar la vuelta a la imagen.",
   "**{N:Animation au repos}**: lo que reproduce el objeto cuando no hace nada, si tiene varias animaciones.",
   "**{N:Couleur}**: tiñe la imagen. En blanco, conserva sus colores reales.",

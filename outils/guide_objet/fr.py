@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}** : décoche pour cacher l'objet au début du jeu. Le nœud **{N:Montrer}** le fera apparaître.",
   "**{N:Fixé à l'écran}** (en 2D) : l'objet reste à sa place même quand la caméra bouge. À cocher pour un score ou un bouton.",
   "**{N:Opacité}** : 100 % = normal, 0 % = on ne le voit plus.",
+  "**{N:Flou : %1}** et **{N:Défilement : %1 %}** (une image en 2D, à partir de la version 303) : la rendre floue, la faire défiler moins vite que le sol. Lis [Un décor en parallaxe](guide:parallaxe).",
   "**{N:Miroir}** et **{N:Tête en bas}** (en 2D) : retourner l'image.",
   "**{N:Animation au repos}** : ce que joue l'objet quand il ne fait rien, s'il a plusieurs animations.",
   "**{N:Couleur}** : teinte l'image. En blanc, elle garde ses vraies couleurs.",

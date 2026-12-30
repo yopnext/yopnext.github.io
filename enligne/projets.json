@@ -2862,6 +2862,58 @@
    "vignette": "essai_animation-1-hd.png"
   },
   {
+   "id": "essai_parallaxe",
+   "fichier": "essai_parallaxe-1.zip",
+   "essai_min": 303,
+   "categorie": "demo",
+   "nom": {
+    "fr": "Essai parallaxe",
+    "en": "Parallax test",
+    "pt": "Teste de paralaxe",
+    "ru": "Проверка параллакса",
+    "es": "Prueba de paralaje",
+    "de": "Parallaxe-Test",
+    "it": "Prova parallasse",
+    "id": "Uji coba paralaks",
+    "tr": "Paralaks denemesi",
+    "ar": "تجربة البارالاكس",
+    "fa": "آزمایش پارالاکس",
+    "zh": "视差测试",
+    "ja": "パララックスのテスト"
+   },
+   "theme": {
+    "fr": "Décors",
+    "en": "Backgrounds",
+    "pt": "Cenários",
+    "ru": "Фоны",
+    "es": "Fondos",
+    "de": "Hintergründe",
+    "it": "Sfondi",
+    "id": "Latar",
+    "tr": "Arka planlar",
+    "ar": "الخلفيات",
+    "fa": "پس‌زمینه‌ها",
+    "zh": "背景",
+    "ja": "背景"
+   },
+   "description": {
+    "fr": "Un décor qui a de la profondeur : montagnes floues, collines, arbres et nuage défilent chacun à leur vitesse. Aucun nœud, tout est dans les réglages.",
+    "en": "A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.",
+    "pt": "Um cenário com profundidade: montanhas desfocadas, colinas, árvores e uma nuvem passam cada uma na sua velocidade. Nenhum nó, tudo está nos ajustes.",
+    "ru": "Фон с глубиной: размытые горы, холмы, деревья и облако движутся каждый со своей скоростью. Ни одного узла, всё в настройках.",
+    "es": "Un fondo con profundidad: montañas borrosas, colinas, árboles y una nube se desplazan cada uno a su velocidad. Ningún nodo, todo está en los ajustes.",
+    "de": "Ein Hintergrund mit Tiefe: Unscharfe Berge, Hügel, Bäume und eine Wolke ziehen jeweils in ihrem eigenen Tempo vorbei. Kein Knoten, alles steckt in den Einstellungen.",
+    "it": "Uno sfondo con profondità: montagne sfocate, colline, alberi e una nuvola scorrono ognuno alla propria velocità. Nessun nodo, tutto è nelle impostazioni.",
+    "id": "Latar yang punya kedalaman: gunung buram, bukit, pohon, dan awan bergulir dengan kecepatannya masing-masing. Tanpa node, semuanya ada di pengaturan.",
+    "tr": "Derinliği olan bir arka plan: bulanık dağlar, tepeler, ağaçlar ve bir bulut, her biri kendi hızında kayar. Hiç düğüm yok, her şey ayarlarda.",
+    "ar": "خلفية لها عمق: جبال مموّهة وتلال وأشجار وسحابة، يمر كل منها بسرعته. دون أي عقدة، كل شيء في الإعدادات.",
+    "fa": "پس‌زمینه‌ای با عمق: کوه‌های تار، تپه‌ها، درخت‌ها و یک ابر، هر کدام با سرعت خودش رد می‌شود. بدون هیچ گره‌ای، همه چیز در تنظیمات است.",
+    "zh": "有纵深感的背景：模糊的远山、小山、树和云各自以不同的速度滚动。不用节点，全部在设置里完成。",
+    "ja": "奥行きのある背景。ぼやけた山、丘、木、雲がそれぞれの速さで流れます。ノードなし、すべて設定だけです。"
+   },
+   "vignette": "essai_parallaxe-1-hd.png"
+  },
+  {
    "id": "essai_voiture",
    "fichier": "essai_voiture-2.zip",
    "essai_min": 282,

@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}**: togli la spunta per nascondere l'oggetto all'inizio del gioco. Il nodo **{N:Montrer}** lo farà apparire.",
   "**{N:Fixé à l'écran}** (in 2D): l'oggetto resta al suo posto anche quando la telecamera si muove. Da spuntare per un punteggio o un pulsante.",
   "**{N:Opacité}**: 100 % = normale, 0 % = non si vede più.",
+  "**{N:Flou : %1}** e **{N:Défilement : %1 %}** (un'immagine in 2D, dalla versione 303): sfocarla, farla scorrere più piano del terreno. Leggi [Uno sfondo in parallasse](guide:parallaxe).",
   "**{N:Miroir}** e **{N:Tête en bas}** (in 2D): capovolgere l'immagine.",
   "**{N:Animation au repos}**: ciò che l'oggetto riproduce quando non fa niente, se ha più animazioni.",
   "**{N:Couleur}**: tinge l'immagine. In bianco, mantiene i suoi veri colori.",
