@@ -26,7 +26,8 @@ CATEGORIES = {'jeux': 'Games', 'puzzle': 'Puzzles', '3d': '3D', 'histoire': 'Sto
 STATUT = [
     "- YopNext is the official successor to Yop2D: a new engine by the same independent developer, with the same idea (making games on an Android tablet or phone "
     "by connecting nodes, without programming) on a brand-new core written in C++, with 2D and 3D in the same tool.",
-    "- Status: YopNext is in testing with a group of testers and improves almost every day. It is NOT on Google Play yet and no release "
+    "- Status: YopNext is stable and already lets people make complete 2D and 3D games. It is still called a \"test version\" because features are added and "
+    "improved regularly, not because it is fragile: do not describe it as unstable. No software is free of bugs: a problem can be reported on Discord. It is NOT on Google Play yet and no release "
     "date is announced: do not invent one. The test builds (Android APK and Windows zip) are on the YopNext page: " + SITE + "#essai "
     "(do not invent another download link). Questions and news: the Yop2D Discord (" + DISCORD + ").",
     "- YopNext also exists for PC (Windows 10 and 11, 64-bit), as a test version (same page). The PC version can export a "
