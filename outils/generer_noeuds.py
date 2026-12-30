@@ -19,7 +19,7 @@ sys.path.insert(0, ICI)
 DOSSIER = os.path.join(ICI, 'noeuds')
 LANGUES_NOEUDS = [l for l in ('fr', 'en', 'es', 'de', 'it', 'pt', 'ru', 'id', 'tr', 'zh', 'ja', 'ar', 'fa') if os.path.exists(os.path.join(DOSSIER, l + '.txt'))]
 VALEURS = 99          # le « groupe » des nœuds verts
-ICONES = {0: '⚡', 1: '🏃', 2: '📦', 3: '🔢', 4: '💬', 5: '🎮', 6: '❓', 7: '🎨', 8: '🎥', 9: '🧲', 10: '⏱️', 99: '🟢'}
+ICONES = {0: '⚡', 1: '❓', 2: '🏃', 3: '📦', 4: '🎨', 5: '🔊', 6: '🔢', 7: '⏱️', 8: '🎮', 9: '🎥', 10: '🧲', 11: '💬', 12: '🧩', 99: '🟢'}  # (l'ordre du menu « + »)
 BOUCLES = ('N_POUR_ELEMENT', 'N_POUR_LIGNE', 'N_FOIS', 'N_POUR_TAG', 'N_POUR_PROCHE')
 # Les petits titres écrits dans le code hors de la table (sinon la case n'a pas de titre)
 CASES = {'N_MODIFIER': ["Nouvelle valeur"], 'N_AJOUTER': ["Combien en plus"], 'N_CONDITION': ["Vraie si"], 'N_LIMITER': ["Pas moins que", "Pas plus que"],
@@ -238,7 +238,11 @@ def faire_page(langue, data, gen):
     s.append('<div id="liste">')
     for g, nom_g in ordre_groupes(data):
         s.append('<section class="groupe" data-g="%d"><h2 id="g%d">%s %s</h2>' % (g, g, ICONES[g], html.escape(N(nom_g) if nom_g else p['valeurs'])))
-        for d in sorted((d for d in data['noeuds'] if d['groupe'] == g), key=lambda d: trier(N(d['nom']))):
+        avant = None
+        for d in sorted((d for d in data['noeuds'] if d['groupe'] == g), key=lambda d: (d.get('rang', 0), trier(N(d['nom'])))):
+            if d.get('sous') and d['sous'] != avant:  # les sous-titres du menu, dans son ordre
+                avant = d['sous']
+                s.append('<p class="sous">%s</p>' % html.escape(N(avant)))
             badges = [p['d2'] if d['mode'] == '2D' else p['d3']] if d['mode'] else []
             badges += [p['novel']] if d.get('novel') else []
             lignes = ''.join('<li><b>%s</b>%s</li>' % (html.escape(a), html.escape(DEUX_POINTS.get(langue, ': ') + b) if b else '') for a, b in reglages(d, langue, N))
@@ -286,7 +290,8 @@ def langue_noeuds(langue):
     return langue if langue in LANGUES_NOEUDS else 'en'
 
 
-STYLE = '''.groupe, #liste { display: flex; flex-direction: column; }
+STYLE = '''.sous { color: var(--ambre); font-weight: 600; font-size: 1.1rem; margin: 1.1rem 0 0.2rem; } .sous[hidden] { display: none; }
+.groupe, #liste { display: flex; flex-direction: column; }
 .boite { position: relative; max-width: 620px; margin: 1.2rem auto 0; }
 #q { width: 100%; font: inherit; font-size: 1.15rem; padding-block: 0.85rem; padding-inline: 1.1rem 3.2rem; border-radius: 14px; border: 2px solid var(--teal);
  background: var(--fond-sombre); color: var(--text); }
@@ -339,6 +344,7 @@ function filtrer() {
     [...g.querySelectorAll('.noeud')].forEach(f => f.style.order = mots.length && !bon(f, 'n') ? 1 : 0);
   });
   const cherche = mots.length > 0;
+  document.querySelectorAll('.sous').forEach(e => e.hidden = cherche);
   $('x').hidden = !q.value; $('rien').hidden = n > 0; document.querySelector('.lire').hidden = cherche || !!groupe;
   $('compte').hidden = !cherche && !groupe; $('compte').textContent = TROUVES.replace('{n}', n).replace('(s)', n > 1 ? 's' : '');
 }
@@ -366,9 +372,11 @@ def liste_ia(site):
     s += ['- ' + simple(x) for x in p['aide']]
     for g, nom in ordre_groupes(data):
         s += ['', '#### ' + ('YopNext nodes, "%s" group of the "+" menu' % N(nom) if nom else 'YopNext green nodes (values to plug into a box or a slider)'), '']
-        for d in data['noeuds']:
-            if d['groupe'] != g:
-                continue
+        avant = None
+        for d in sorted((d for d in data['noeuds'] if d['groupe'] == g), key=lambda d: d.get('rang', 0)):
+            if d.get('sous') and d['sous'] != avant:
+                avant = d['sous']
+                s.append('(%s)' % N(avant))
             plus = [x for x in (d['mode'] and p['d%s' % d['mode'][0]], 'only offered in a Novel project' if d.get('novel') else None) if x]
             r = '; '.join('%s: %s' % (a, b) if b else a for a, b in reglages(d, 'en', N))
             s.append('- %s [%s] (#%s)%s: %s%s' % (N(d['nom']), d['nom'], ancre(d), ' (%s)' % ', '.join(plus) if plus else '', simple(d['texte']['en']), ' Settings: %s.' % r if r else ''))
