@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "Der Reiter {N:Caméra} einer 2D-Szene"),
  ('img', 'scene_6.jpg', "Der Reiter {N:Caméra} einer 3D-Szene"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (in 2D, Version 304): wie viele Meter über das Objekt die Kamera schaut. `0` = das Objekt bleibt in der Bildschirmmitte.",
   "**{N:Vue}** (in 3D): **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}** oder **{N:De dessus}**. Dafür musst du zuerst ein Objekt zum Folgen wählen.",
   "**{N:Champ de vision}** (in 3D): Eine große Zahl zeigt mehr Umgebung, eine kleine zoomt heran.",
   "**{N:Distance de vue}** (in 3D): Was weiter weg ist, wird nicht mehr gezeichnet.",

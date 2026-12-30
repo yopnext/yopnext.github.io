@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**La molette** : zoomer, dans la scène comme sur la page des nœuds.",
   "**Le bouton droit ou celui du milieu, tenu** : déplacer la vue de la scène.",
+  "**Le bouton droit, dans l'outil {N:Retouche}** (version 304) : effacer, sans changer d'outil.",
   "**La touche F11** : passer en plein écran, ou en sortir.",
   "**La touche Échap** : arrête le jeu que tu essaies. Dans l'éditeur, elle ferme ce qui est ouvert, une chose à la fois : un menu, puis une fenêtre.",
   "**Ctrl + Z et Ctrl + Y** : annuler et refaire.",

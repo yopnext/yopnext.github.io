@@ -222,9 +222,9 @@ I('deux-joueurs', 'partie', '👥', {
 
 # ----- Boutons et menus -----
 I('bouton', 'interface', '🔘', {
-    'fr': ("Un bouton à toucher", "bouton cliquer clic toucher appuyer presser touche jouer action style arrondi cadre"),
+    'fr': ("Un bouton à toucher", "bouton cliquer clic toucher appuyer presser touche jouer action style arrondi cadre image dessin dessiné logo"),
     'en': ("A button to tap", "button click tap touch press key play action style rounded border")},
-  noeuds=['Au clic sur un objet', 'Bouton appuyé'], aussi=['Bouton relâché'], objets=['ui_bouton'], guides=['bases#deplacer-bouton', 'bases#tenir', 'interface'], projets=['menu_jeu', 'essai_video'])
+  noeuds=['Au clic sur un objet', 'Bouton appuyé'], aussi=['Bouton relâché'], objets=['ui_bouton'], guides=['bases#deplacer-bouton', 'bases#tenir', 'interface', 'interface#style'], projets=['menu_jeu', 'essai_video'])
 I('menu', 'interface', '📋', {
     'fr': ("Un menu, un écran titre", "menu écran titre accueil démarrer jouer options réglages onglets panneau fenêtre quitter"),
     'en': ("A menu or a title screen", "menu title screen home start play options settings tabs panel window quit")},
@@ -311,7 +311,7 @@ I('lumiere', 'effets', '🔦', {
 I('force-lampe', 'effets', '💡', {
     'fr': ("Régler la force d'une lampe, l'allumer ou l'éteindre", "intensité force puissance lumière lampe torche projecteur régler baisser augmenter allumer éteindre variateur ampoule couleur 3d nœud faible fort grésille grésiller vaciller clignoter scintiller tremble néon panne"),
     'en': ("Change the strength of a lamp, turn it on or off", "intensity strength brightness power light lamp torch spotlight dim brighten raise lower turn on off switch bulb colour color 3d node weak strong flicker flickering blink buzz sizzle neon broken faulty")},
-  noeuds=['Changer la couleur', 'Une chance sur 100', 'Lumière', 'Obscurité'], objets=['forme_lampe', 'forme_torche', 'forme_projecteur'], guides=['lumieres#jeu', 'lumieres#lampe', 'lumieres#gresille'])
+  noeuds=['Force de la lampe (3D)', 'Changer la couleur', 'Une chance sur 100', 'Lumière', 'Obscurité'], objets=['forme_lampe', 'forme_torche', 'forme_projecteur'], guides=['lumieres#jeu', 'lumieres#lampe', 'lumieres#gresille'])
 I('jour-nuit', 'effets', '🌗', {
     'fr': ("Le jour et la nuit qui passent", "jour nuit cycle matin soir soleil heure ciel"),
     'en': ("Day and night cycle", "day night cycle morning evening sun time sky")}, noeuds=['Cycle jour et nuit', 'Soleil (3D)'])

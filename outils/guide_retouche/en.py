@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (for {N:Pot} and {N:Fond}): at 0, only the exact colour is taken; higher, close colours too. Raise it if the background is not one single colour.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: fill only the area you tap, or every place of that colour at once.",
  ]),
+ ('tip', "On PC (version 304): with **{N:Pinceau}**, hold the **right mouse button** to erase. Release it and you draw again."),
 
  ('h2', "4. Change the whole image", 'image'),
  ('p', "Tap **{N:Image}** (next to **{N:Outil}**) for the settings that affect the entire image:"),

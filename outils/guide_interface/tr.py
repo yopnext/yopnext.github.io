@@ -38,6 +38,7 @@ BLOCS = [
  ]),
  ('p', "**{N:Style de départ}** her şeyi baştaki hâline getirir."),
  ('tip', "Joystick ve eylem düğmesinde de **{N:Style...}** var (260 numaralı deneme sürümünden itibaren): renkler, taban ve top resmi, düğmenin metni ve resmi."),
+ ('tip', "Yazısı dahil tamamen çizilmiş bir düğme için (sürüm 304): çizimini **{N:Image}** içinden seç, sonra **{N:Place de l'image}** → **{N:Remplit le bouton}**. Yalnızca resim görünür, hiç esnemez ve parmağın altında koyulaşır."),
 
  ('h2', "Oyuncunun joystick'ini ve düğmelerini değiştirmek", 'hud'),
  ('p', "YopNext kendiliğinden bir joystick ve bir zıplama düğmesi gösterir. Kendininkileri koymak için bir **HUD** yap: oyunun üstüne konan bir sahne."),

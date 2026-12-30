@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**Roda mouse**: zoom, di scene maupun di halaman node.",
   "**Tombol kanan atau tengah, ditahan**: menggeser tampilan scene.",
+  "**Tombol kanan, di alat {N:Retouche}** (versi 304): menghapus tanpa mengganti alat.",
   "**Tombol F11**: masuk ke layar penuh atau keluar darinya.",
   "**Tombol Esc**: menghentikan game yang sedang kamu coba. Di editor, tombol ini menutup yang terbuka, satu per satu: menu, lalu jendela.",
   "**Ctrl + Z dan Ctrl + Y**: membatalkan dan mengulangi.",

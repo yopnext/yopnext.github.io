@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Sonra lambana dokun. **{N:Réglages}** penceresinde:"),
  ('ul', [
-  "**{N:Couleur}**: ışığın rengini **ve gücünü** belirler. Açık renk çok, koyu renk az aydınlatır.",
+  "**{N:Couleur}**: ışığın rengi. Koyu bir renk, açık bir renkten daha az aydınlatır.",
+  "**{N:Force de la lumière : %1 %}** (sürüm 304): `0` (kapalı) ile `300` (üç kat güçlü) arası. `100` = normal. Sonuç hemen görünür.",
   "**{N:Largeur, hauteur, profondeur}**: nesne ne kadar büyükse o kadar uzağı aydınlatır. Sonucu iyi görmek için **{N:▶  Jouer}** düğmesine dokun.",
  ]),
  ('img', 'lumieres_2.jpg', "Aynı lamba, üç renkle: `#ffffff`, `#808080` ve `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: çok koyu bir renk seç, örneğin gece mavisi.",
  ]),
  ('h2', "3D'de: oyun sırasında lambayı değiştirme", 'jeu'),
- ('p', "**{N:Changer la couleur}** düğümü lambanın ışığını da değiştirir. Burada lambaya dokununca daha az ışık verir:"),
+ ('p', "En kolayı (sürüm 304): **{N:Force de la lampe (3D)}** düğümü. Lambayı seç, **{N:Force (%)}** için `0` ile `300` arası bir değer ve **{N:Secondes}** için süreyi yaz. `0` saniye = hemen; `2` = yumuşakça değişir."),
+ ('p', "**{N:Changer la couleur}** düğümü de olur: rengi ve gücü birlikte değiştirir. Burada lambaya dokununca daha az aydınlatır:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Bir dokunuş lambayı kısar"),
  ('ul', [
   "`#ffffff`: tam güç, beyaz.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**3D lamba hiçbir şeyi aydınlatmıyor**: sahne çok aydınlık ya da dekor çok uzak. Geceyi yap veya lambayı büyüt.",
   "**2D'de {N:Lumière} düğümü bir şey yapmıyor**: **{N:Obscurité}** düğümü eksik ya da değeri `0`.",
-  "**Lamba yeterince güçlü değil**: beyaz `#ffffff` en yüksek değerdir. Yanına ikinci bir lamba koy.",
+  "**Lamba yeterince güçlü değil**: **{N:Force de la lumière : %1 %}** değerini `300`'e kadar artır ya da yanına ikinci bir lamba koy.",
   "**{N:Halo lumineux} dekoru aydınlatmıyor**: bu yalnızca nesnenin çevresine çizilen bir parıltıdır.",
  ]),
  ('h2', "Daha fazlası", 'plus'),

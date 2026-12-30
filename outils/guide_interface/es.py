@@ -38,6 +38,7 @@ BLOCS = [
  ]),
  ('p', "**{N:Style de départ}** lo deja todo como al principio."),
  ('tip', "El joystick y el botón de acción también tienen **{N:Style...}** (a partir de la versión de prueba 260): colores, imagen de la base y de la bola, texto e imagen del botón."),
+ ('tip', "Para un botón totalmente dibujado, con su texto (versión 304): elige tu dibujo en **{N:Image}** y luego **{N:Place de l'image}** → **{N:Remplit le bouton}**. Solo se ve la imagen, nunca estirada, y se oscurece bajo el dedo."),
 
  ('h2', "Cambiar el joystick y los botones del jugador", 'hud'),
  ('p', "YopNext muestra solo un joystick y un botón de salto. Para poner los tuyos, haz un **HUD**: una escena que se pone encima del juego."),

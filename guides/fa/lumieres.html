@@ -148,13 +148,14 @@ main [id] { scroll-margin-top: 5rem; }
 <p>روی <strong>+ افزودن...</strong> بزن و گروه <strong>نورها</strong> را باز کن:</p>
 <div class="method"><ul><li><strong>چراغ</strong>: همه‌جای اطرافش را روشن می‌کند.</li><li><strong>مشعل</strong>: همان‌طور، با یک شعله، و نورش کمی می‌لرزد.</li><li><strong>نورافکن</strong>: به یک جهت نور می‌دهد. برای نشانه‌گیری شیء را بچرخان. منوی <strong>جلوه</strong> گزینه‌های <strong>رو به جلو</strong>، <strong>به پایین</strong> و <strong>نمایش (لکهٔ تیز، سایه‌ها)</strong> را دارد.</li></ul></div>
 <p>بعد روی چراغت بزن. در پنجره <strong>تنظیمات</strong>:</p>
-<div class="method"><ul><li><strong>رنگ</strong>: رنگ <strong>و قدرت</strong> نور را تعیین می‌کند. رنگ روشن نور زیاد و رنگ تیره نور کم می‌دهد.</li><li><strong>عرض، ارتفاع، عمق</strong>: هرچه شیء بزرگ‌تر باشد، نورش دورتر می‌رود. برای دیدن درست نتیجه روی <strong>▶  اجرا</strong> بزن.</li></ul></div>
+<div class="method"><ul><li><strong>رنگ</strong>: رنگ نور. رنگ تیره کمتر از رنگ روشن نور می‌دهد.</li><li><strong>شدت نور</strong> (نسخه 304): از <code>0</code> (خاموش) تا <code>300</code> (سه برابر قوی‌تر). <code>100</code> = عادی. نتیجه فوراً دیده می‌شود.</li><li><strong>عرض، ارتفاع، عمق</strong>: هرچه شیء بزرگ‌تر باشد، نورش دورتر می‌رود. برای دیدن درست نتیجه روی <strong>▶  اجرا</strong> بزن.</li></ul></div>
 <figure class="capture"><img src="../img/lumieres_2.jpg" alt="همان چراغ با سه رنگ: #ffffff، #808080 و #303030" loading="lazy"><figcaption>همان چراغ با سه رنگ: <code>#ffffff</code>، <code>#808080</code> و <code>#303030</code></figcaption></figure>
 <h2 id="nuit-3d">در 3D: ساختن شب</h2>
 <p>در روز روشن، نور چراغ به‌سختی دیده می‌شود. <strong>تنظیمات صحنه</strong> را باز کن، زبانه <strong>حال‌وهوا</strong>:</p>
 <div class="method"><ul><li><strong>نیرو</strong> (بخش <strong>خورشید</strong>): کمش کن. <code>0</code> = بدون خورشید.</li><li><strong>نور کلی</strong>: یک رنگ خیلی تیره انتخاب کن، مثلاً آبی شب.</li></ul></div>
 <h2 id="jeu">در 3D: تغییر چراغ هنگام بازی</h2>
-<p>گره <strong>تغییر رنگ</strong> نور چراغ را هم تغییر می‌دهد. اینجا با زدن روی چراغ، نورش کمتر می‌شود:</p>
+<p>ساده‌ترین راه (نسخه 304): گره <strong>شدت چراغ (3D)</strong>. چراغ را انتخاب کنید، <strong>شدت (%)</strong> را از <code>0</code> تا <code>300</code> و زمان را در <strong>ثانیه</strong> بگذارید. <code>0</code> ثانیه = فوراً؛ <code>2</code> = نرم تغییر می‌کند.</p>
+<p>گره <strong>تغییر رنگ</strong> هم کار می‌کند: رنگ و شدت را با هم عوض می‌کند. اینجا چراغ را لمس می‌کنیم و کمتر نور می‌دهد:</p>
 <figure class="capture"><img src="../img/lumieres/fa/lampe_couleur.png" alt="یک لمس نور چراغ را کم می‌کند" loading="lazy"><figcaption>یک لمس نور چراغ را کم می‌کند</figcaption></figure>
 <div class="method"><ul><li><code>#ffffff</code>: بیشترین قدرت، سفید.</li><li><code>#808080</code>: ضعیف‌تر.</li><li><code>#303030</code>: خیلی ضعیف.</li><li><code>#000000</code>: خاموش.</li></ul></div>
 <p class="tip">💡 برای نور گرم، <code>#ffb060</code> را امتحان کن و بعد <code>#805830</code> را برای همان رنگ ولی ضعیف‌تر.</p>
@@ -167,7 +168,7 @@ main [id] { scroll-margin-top: 5rem; }
 <div class="method"><ul><li><strong>تکرار هر</strong>: <code>0.1</code> ثانیه، و <code>0</code> بار تا هرگز نایستد. خروجی <strong>هر</strong> را وصل کن.</li><li><strong>شانس از 100</strong>: در <code>70</code> ٪ مواقع چراغ قوی نور می‌دهد (خروجی <strong>بله</strong>). وگرنه ضعیف نور می‌دهد (خروجی <strong>نه</strong>).</li><li>برای چراغی که تقریباً خراب است، <code>40</code> ٪ بگذار. برای خاموشی کامل، به‌جای <code>#303030</code> بنویس <code>#000000</code>.</li></ul></div>
 <p class="tip">💡 برای شعله لرزان، از شیء <strong>مشعل</strong> استفاده کن: خودش این کار را می‌کند، بدون گره.</p>
 <h2 id="souci">اگر کار نکرد</h2>
-<div class="method"><ul><li><strong>چراغ 3D چیزی را روشن نمی‌کند</strong>: صحنه خیلی روشن است یا دکور خیلی دور است. شب را بساز یا چراغ را بزرگ‌تر کن.</li><li><strong>در 2D گره نور کاری نمی‌کند</strong>: گره <strong>تاریکی</strong> نیست، یا مقدارش <code>0</code> است.</li><li><strong>چراغ به‌اندازه کافی قوی نیست</strong>: سفید <code>#ffffff</code> بیشترین مقدار است. یک چراغ دوم کنارش بگذار.</li><li><strong>هاله نور دکور را روشن نمی‌کند</strong>: فقط درخششی است که دور شیء کشیده می‌شود.</li></ul></div>
+<div class="method"><ul><li><strong>چراغ 3D چیزی را روشن نمی‌کند</strong>: صحنه خیلی روشن است یا دکور خیلی دور است. شب را بساز یا چراغ را بزرگ‌تر کن.</li><li><strong>در 2D گره نور کاری نمی‌کند</strong>: گره <strong>تاریکی</strong> نیست، یا مقدارش <code>0</code> است.</li><li><strong>چراغ به اندازه کافی قوی نیست</strong>: <strong>شدت نور</strong> را تا <code>300</code> بالا ببرید، یا چراغ دومی کنارش بگذارید.</li><li><strong>هاله نور دکور را روشن نمی‌کند</strong>: فقط درخششی است که دور شیء کشیده می‌شود.</li></ul></div>
 <h2 id="plus">برای ادامه</h2>
 <p>این‌ها را هم بخوان: <a href="scene.html">تنظیم‌های صحنه</a> · <a href="bases.html">مبانی کار با گره‌ها</a></p>
 <p class="tip">🚀 <strong>YopNext مرتب بهتر می‌شود!</strong> شاید کمی از این راهنما جلوتر باشد: ممکن است جای دکمه‌ای عوض شده باشد یا چیز تازه‌ای هنوز توضیح داده نشده باشد. می‌خواهید امتحان کنید، سؤال یا ایده‌ای دارید؟ در <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> به ما سر بزنید، با کمال میل پاسخ می‌دهیم.</p>

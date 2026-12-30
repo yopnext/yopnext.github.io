@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Lalu sentuh lampumu. Di jendela **{N:Réglages}**:"),
  ('ul', [
-  "**{N:Couleur}**: menentukan warna **dan kekuatan** cahaya. Warna terang menerangi dengan kuat, warna gelap hanya sedikit.",
+  "**{N:Couleur}**: warna cahaya. Warna gelap menerangi lebih lemah daripada warna terang.",
+  "**{N:Force de la lumière : %1 %}** (versi 304): dari `0` (mati) sampai `300` (tiga kali lebih kuat). `100` = normal. Hasilnya langsung terlihat.",
   "**{N:Largeur, hauteur, profondeur}**: makin besar objeknya, makin jauh cahayanya. Sentuh **{N:▶  Jouer}** untuk melihat hasilnya dengan jelas.",
  ]),
  ('img', 'lumieres_2.jpg', "Lampu yang sama dengan tiga warna: `#ffffff`, `#808080`, dan `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: pilih warna yang sangat gelap, misalnya biru malam.",
  ]),
  ('h2', "Dalam 3D: mengubah lampu saat bermain", 'jeu'),
- ('p', "Node **{N:Changer la couleur}** juga mengubah cahaya lampu. Di sini, lampu disentuh dan cahayanya berkurang:"),
+ ('p', "Cara termudah (versi 304): node **{N:Force de la lampe (3D)}**. Pilih lampunya, **{N:Force (%)}** dari `0` sampai `300`, dan waktunya di **{N:Secondes}**. `0` detik = langsung; `2` = berubah perlahan."),
+ ('p', "Node **{N:Changer la couleur}** juga bisa: warna dan kekuatannya berubah bersamaan. Di sini, lampu disentuh lalu cahayanya melemah:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Satu sentuhan meredupkan lampu"),
  ('ul', [
   "`#ffffff`: kekuatan penuh, putih.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**Lampu 3D tidak menerangi apa pun**: adegan terlalu terang, atau dekorasinya terlalu jauh. Buat malam, atau perbesar lampunya.",
   "**Dalam 2D, node {N:Lumière} tidak berpengaruh**: node **{N:Obscurité}** belum ada, atau nilainya `0`.",
-  "**Lampu kurang kuat**: putih `#ffffff` adalah batas tertinggi. Pasang lampu kedua di sebelahnya.",
+  "**Lampunya kurang kuat**: naikkan **{N:Force de la lumière : %1 %}** sampai `300`, atau taruh lampu kedua di sebelahnya.",
   "**{N:Halo lumineux} tidak menerangi dekorasi**: itu hanya pendar yang digambar di sekitar objek.",
  ]),
  ('h2', "Lebih lanjut", 'plus'),

@@ -53,6 +53,7 @@ BLOCS = [
  ]),
  ('tip', "Untuk **menempel** teks yang sudah ditulis: tahan jari setengah detik di kotak (atau klik kanan di PC), lalu sentuh **{N:Coller}**. Teks panjang masuk seluruhnya. **{N:Tout sélectionner}** memunculkan **{N:Copier}** dan **{N:Couper}**. (Mulai versi 290; Windows 38.)"),
  ('tip', "Di **{N:Style}**, latar pita, teks, dan nama masing-masing punya warna: ketuk untuk membuka jendela {N:Couleur}, dengan pipet. Latar juga punya opasitas. (Mulai versi 293; Windows 41.)"),
+ ('tip', "Di adegan **{N:Écran titre}**, kamu bisa menaruh logo dan tombol gambarmu sendiri: [caranya](guide:interface#style). Mulai versi 304, jendela simpanan tetap di depan logomu."),
 
  ('h2', "5. Jendela Lanjutan: kapan pindah ke adegan berikutnya", 'suite'),
  ('p', "Setiap panah di peta juga ada di sini, dengan nama adegan tujuannya. Untuk masing-masing, **{N:quand :}** menentukan apa yang memicunya:"),

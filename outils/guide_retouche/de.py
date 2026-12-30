@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (für {N:Pot} und {N:Fond}): Bei 0 wird nur die genaue Farbe genommen; höher auch ähnliche Farben. Stelle sie höher, wenn der Hintergrund nicht aus einer einzigen Farbe besteht.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: nur die Fläche füllen, auf die du tippst, oder alle Stellen mit dieser Farbe auf einmal.",
  ]),
+ ('tip', "Am PC (Version 304): Halte mit **{N:Pinceau}** die **rechte Maustaste** gedrückt, um zu radieren. Lass sie los, und du zeichnest wieder."),
 
  ('h2', "4. Das ganze Bild ändern", 'image'),
  ('p', "Tippe auf **{N:Image}** (neben **{N:Outil}**), um die Einstellungen zu sehen, die das gesamte Bild betreffen:"),

@@ -38,6 +38,7 @@ BLOCS = [
  ]),
  ('p', "**{N:Style de départ}** puts everything back as it was at first."),
  ('tip', "The joystick and the action button also have their **{N:Style...}** window (from build 260): colours, picture of the base and of the stick, text and picture of the button."),
+ ('tip', "For a fully drawn button, text included (version 304): choose your drawing in **{N:Image}**, then **{N:Place de l'image}** → **{N:Remplit le bouton}**. Only the image is shown, never stretched, and it darkens under the finger."),
 
  ('h2', "Changing the joystick and the player's buttons", 'hud'),
  ('p', "YopNext shows a joystick and a jump button by itself. To use your own, make a **HUD**: a scene placed on top of the game."),

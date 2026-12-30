@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "L'onglet {N:Caméra} d'une scène 2D"),
  ('img', 'scene_6.jpg', "L'onglet {N:Caméra} d'une scène 3D"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (en 2D, version 304) : combien de mètres au-dessus de l'objet la caméra regarde. `0` = l'objet reste au milieu de l'écran.",
   "**{N:Vue}** (en 3D) : **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}** ou **{N:De dessus}**. Il faut d'abord choisir un objet à suivre.",
   "**{N:Champ de vision}** (en 3D) : un grand nombre montre plus de décor, un petit fait un zoom.",
   "**{N:Distance de vue}** (en 3D) : au-delà, le décor n'est plus dessiné.",

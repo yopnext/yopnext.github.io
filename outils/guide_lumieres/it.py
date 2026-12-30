@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Poi tocca la tua lampada. Nella finestra **{N:Réglages}**:"),
  ('ul', [
-  "**{N:Couleur}**: dà il colore **e la forza** della luce. Un colore chiaro illumina molto, un colore scuro illumina poco.",
+  "**{N:Couleur}**: il colore della luce. Un colore scuro illumina meno di uno chiaro.",
+  "**{N:Force de la lumière : %1 %}** (versione 304): da `0` (spenta) a `300` (tre volte più forte). `100` = normale. Il risultato si vede subito.",
   "**{N:Largeur, hauteur, profondeur}**: più l'oggetto è grande, più illumina lontano. Tocca **{N:▶  Jouer}** per vedere bene il risultato.",
  ]),
  ('img', 'lumieres_2.jpg', "La stessa lampada con tre colori: `#ffffff`, `#808080` e `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: scegli un colore molto scuro, per esempio un blu notte.",
  ]),
  ('h2', "In 3D: cambiare la lampada durante il gioco", 'jeu'),
- ('p', "Il nodo **{N:Changer la couleur}** cambia anche la luce della lampada. Qui si tocca la lampada e illumina meno:"),
+ ('p', "Il modo più semplice (versione 304): il nodo **{N:Force de la lampe (3D)}**. Scegli la lampada, la sua **{N:Force (%)}** da `0` a `300` e il tempo in **{N:Secondes}**. `0` secondi = subito; `2` = cambia dolcemente."),
+ ('p', "Anche il nodo **{N:Changer la couleur}** funziona: cambia insieme il colore e la forza. Qui si tocca la lampada e illumina meno:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Un tocco abbassa la lampada"),
  ('ul', [
   "`#ffffff`: la forza massima, in bianco.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**La lampada 3D non illumina niente**: la scena è troppo chiara o lo sfondo è troppo lontano. Fai la notte o ingrandisci la lampada.",
   "**In 2D il nodo {N:Lumière} non fa niente**: manca il nodo **{N:Obscurité}**, oppure è a `0`.",
-  "**La lampada non è abbastanza forte**: il bianco `#ffffff` è il massimo. Metti una seconda lampada accanto.",
+  "**La lampada non è abbastanza forte**: alza **{N:Force de la lumière : %1 %}** fino a `300`, o metti una seconda lampada accanto.",
   "**{N:Halo lumineux} non illumina lo sfondo**: è solo un bagliore disegnato intorno all'oggetto.",
  ]),
  ('h2', "Per andare oltre", 'plus'),

@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Then tap your lamp. In the **{N:Réglages}** window:"),
  ('ul', [
-  "**{N:Couleur}**: it sets the colour **and the strength** of the light. A bright colour lights a lot, a dark colour lights a little.",
+  "**{N:Couleur}**: the colour of the light. A dark colour lights less than a light one.",
+  "**{N:Force de la lumière : %1 %}** (version 304): from `0` (off) to `300` (three times stronger). `100` = normal. You see the result at once.",
   "**{N:Largeur, hauteur, profondeur}**: the bigger the object, the farther it lights. Tap **{N:▶  Jouer}** to see the result properly.",
  ]),
  ('img', 'lumieres_2.jpg', "The same lamp with three colours: `#ffffff`, `#808080` and `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: choose a very dark colour, for example a midnight blue.",
  ]),
  ('h2', "In 3D: changing the lamp during the game", 'jeu'),
- ('p', "The **{N:Changer la couleur}** node also changes the light of the lamp. Here, you tap the lamp and it gives less light:"),
+ ('p', "The easiest way (version 304): the node **{N:Force de la lampe (3D)}**. Choose the lamp, its **{N:Force (%)}** from `0` to `300`, and the time in **{N:Secondes}**. `0` seconds = at once; `2` = it changes smoothly."),
+ ('p', "The node **{N:Changer la couleur}** works too: it changes the colour and the strength together. Here, tapping the lamp makes it dimmer:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "One tap dims the lamp"),
  ('ul', [
   "`#ffffff`: full strength, in white.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**The 3D lamp lights nothing**: the scene is too bright, or the scenery is too far away. Make it night, or make the lamp bigger.",
   "**In 2D, the {N:Lumière} node does nothing**: the **{N:Obscurité}** node is missing, or it is set to `0`.",
-  "**The lamp is not strong enough**: white `#ffffff` is the maximum. Place a second lamp next to it.",
+  "**The lamp is not strong enough**: raise **{N:Force de la lumière : %1 %}** up to `300`, or put a second lamp next to it.",
   "**{N:Halo lumineux} does not light the scenery**: it is only a glow drawn around the object.",
  ]),
  ('h2', "Going further", 'plus'),

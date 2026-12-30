@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**La rotella**: zoom, nella scena e nella pagina dei nodi.",
   "**Il tasto destro o centrale, tenuto premuto**: spostare la vista della scena.",
+  "**Il tasto destro, nello strumento {N:Retouche}** (versione 304): cancellare, senza cambiare strumento.",
   "**Il tasto F11**: entrare o uscire dallo schermo intero.",
   "**Il tasto Esc**: ferma il gioco che stai provando. Nell'editor chiude ciò che è aperto, una cosa alla volta: un menu, poi una finestra.",
   "**Ctrl + Z e Ctrl + Y**: annullare e rifare.",

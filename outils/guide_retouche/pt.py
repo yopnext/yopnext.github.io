@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (para {N:Pot} e {N:Fond}): em 0, só a cor exata é pega; mais alto, as cores parecidas também. Aumente se o fundo não for de uma cor só.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: preencher só a área que você toca, ou todos os lugares dessa cor de uma vez.",
  ]),
+ ('tip', "No PC (versão 304): com **{N:Pinceau}**, segure o **botão direito** do mouse para apagar. Solte e você volta a desenhar."),
 
  ('h2', "4. Mudar a imagem inteira", 'image'),
  ('p', "Toque em **{N:Image}** (ao lado de **{N:Outil}**) para ver os ajustes que mexem na imagem inteira:"),

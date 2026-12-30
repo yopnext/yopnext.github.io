@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**Tekerlek**: hem sahnede hem düğümler sayfasında yakınlaştırma.",
   "**Sağ veya orta düğmeyi basılı tutmak**: sahnenin görünümünü kaydırır.",
+  "**Sağ tuş, {N:Retouche} aracında** (sürüm 304): araç değiştirmeden silmek.",
   "**F11 tuşu**: tam ekrana geçer veya çıkar.",
   "**Esc tuşu**: denediğin oyunu durdurur. Düzenleyicide açık olanları teker teker kapatır: önce bir menü, sonra bir pencere.",
   "**Ctrl + Z ve Ctrl + Y**: geri al ve yinele.",

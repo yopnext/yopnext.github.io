@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "2D 场景的{N:Caméra}标签页"),
  ('img', 'scene_6.jpg', "3D 场景的{N:Caméra}标签页"),
  ('ul', [
+  "**{N:Hauteur de la caméra}**（2D，版本 304）：镜头看向物体上方多少米。`0` = 物体保持在屏幕中央。",
   "**{N:Vue}**（3D）：**{N:Comme dans l'éditeur}**、**{N:Derrière lui}**、**{N:Dans ses yeux}**或**{N:De dessus}**。要先选好跟随的对象。",
   "**{N:Champ de vision}**（3D）：数字大，看到的景物多；数字小，画面拉近。",
   "**{N:Distance de vue}**（3D）：超过这个距离的景物不再绘制。",

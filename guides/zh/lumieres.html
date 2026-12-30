@@ -148,13 +148,14 @@ main [id] { scroll-margin-top: 5rem; }
 <p>点 <strong>+ 添加...</strong>，打开 <strong>光照</strong> 分类：</p>
 <div class="method"><ul><li><strong>灯</strong>：照亮四周。</li><li><strong>火把</strong>：一样，但带火焰，光会微微晃动。</li><li><strong>聚光灯</strong>：朝一个方向照。转动物体来对准。<strong>特效</strong> 菜单里有 <strong>向前</strong>、<strong>向下</strong> 和 <strong>舞台（清晰光斑，有阴影）</strong>。</li></ul></div>
 <p>然后点你的灯。在 <strong>设置</strong> 窗口中：</p>
-<div class="method"><ul><li><strong>颜色</strong>：决定光的颜色<strong>和强度</strong>。浅色照得亮，深色照得暗。</li><li><strong>宽度、高度、深度</strong>：物体越大，照得越远。点 <strong>▶  运行</strong> 才能看清效果。</li></ul></div>
+<div class="method"><ul><li><strong>颜色</strong>：灯光的颜色。深色比浅色照得弱。</li><li><strong>灯光强度</strong>（版本 304）：从 <code>0</code>（熄灭）到 <code>300</code>（三倍强）。<code>100</code> = 正常。效果立刻可见。</li><li><strong>宽度、高度、深度</strong>：物体越大，照得越远。点 <strong>▶  运行</strong> 才能看清效果。</li></ul></div>
 <figure class="capture"><img src="../img/lumieres_2.jpg" alt="同一盏灯的三种颜色：#ffffff、#808080 和 #303030" loading="lazy"><figcaption>同一盏灯的三种颜色：<code>#ffffff</code>、<code>#808080</code> 和 <code>#303030</code></figcaption></figure>
 <h2 id="nuit-3d">3D：制作夜晚</h2>
 <p>白天几乎看不出灯光。打开 <strong>场景设置</strong>，<strong>氛围</strong> 标签页：</p>
 <div class="method"><ul><li><strong>力</strong>（<strong>太阳</strong> 部分）：调低。<code>0</code> = 没有太阳。</li><li><strong>整体光照</strong>：选一个很深的颜色，比如深夜蓝。</li></ul></div>
 <h2 id="jeu">3D：在游戏中改变灯</h2>
-<p><strong>更改颜色</strong> 节点也会改变灯的光。这里点一下灯，它就变暗：</p>
+<p>最简单的方法（版本 304）：节点 <strong>灯光强度 (3D)</strong>。选择灯，把 <strong>强度 (%)</strong> 设为 <code>0</code> 到 <code>300</code>，再在 <strong>秒</strong> 里填时间。<code>0</code> 秒 = 立刻；<code>2</code> = 慢慢变化。</p>
+<p>节点 <strong>更改颜色</strong> 也可以：它同时改变颜色和强度。这里点一下灯，它就变暗：</p>
 <figure class="capture"><img src="../img/lumieres/zh/lampe_couleur.png" alt="点一下，灯就变暗" loading="lazy"><figcaption>点一下，灯就变暗</figcaption></figure>
 <div class="method"><ul><li><code>#ffffff</code>：最强，白色。</li><li><code>#808080</code>：弱一些。</li><li><code>#303030</code>：很弱。</li><li><code>#000000</code>：熄灭。</li></ul></div>
 <p class="tip">💡 想要暖光，试试 <code>#ffb060</code>；同样的颜色但更弱，用 <code>#805830</code>。</p>
@@ -167,7 +168,7 @@ main [id] { scroll-margin-top: 5rem; }
 <div class="method"><ul><li><strong>重复间隔</strong>：<code>0.1</code> 秒，次数填 <code>0</code> 就永不停止。连接它的 <strong>每个</strong> 出口。</li><li><strong>百分之几的概率</strong>：<code>70</code>% 的时候灯很亮（<strong>是</strong> 出口），否则很暗（<strong>否</strong> 出口）。</li><li>想要快坏的灯，用 <code>40</code>%。想要完全熄灭，用 <code>#000000</code> 代替 <code>#303030</code>。</li></ul></div>
 <p class="tip">💡 想要晃动的火焰，用 <strong>火把</strong> 物体：它自己就会晃动，不需要节点。</p>
 <h2 id="souci">如果不行</h2>
-<div class="method"><ul><li><strong>3D 灯什么也照不亮</strong>：场景太亮，或者布景太远。制作夜晚，或把灯放大。</li><li><strong>2D 中 光照 节点没有效果</strong>：缺少 <strong>黑暗</strong> 节点，或者它的值是 <code>0</code>。</li><li><strong>灯不够亮</strong>：白色 <code>#ffffff</code> 就是最大值。在旁边再放一盏灯。</li><li><strong>光晕 照不亮布景</strong>：它只是画在物体周围的光晕。</li></ul></div>
+<div class="method"><ul><li><strong>3D 灯什么也照不亮</strong>：场景太亮，或者布景太远。制作夜晚，或把灯放大。</li><li><strong>2D 中 光照 节点没有效果</strong>：缺少 <strong>黑暗</strong> 节点，或者它的值是 <code>0</code>。</li><li><strong>灯不够亮</strong>：把 <strong>灯光强度</strong> 调到 <code>300</code>，或者在旁边再放一盏灯。</li><li><strong>光晕 照不亮布景</strong>：它只是画在物体周围的光晕。</li></ul></div>
 <h2 id="plus">更进一步</h2>
 <p>另请阅读 <a href="scene.html">场景设置</a> · <a href="bases.html">用节点做基础功能</a></p>
 <p class="tip">🚀 <strong>YopNext 一直在不断改进！</strong> 它可能比这份帮助稍微新一点：也许某个按钮换了位置，或者某个新功能还没有写进来。想试试看，有问题或想法？欢迎来 <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> 找我们，我们很乐意回答。</p>

@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Touche ensuite ta lampe. Dans la fenêtre **{N:Réglages}** :"),
  ('ul', [
-  "**{N:Couleur}** : elle donne la couleur **et la force** de la lumière. Une couleur claire éclaire fort, une couleur sombre éclaire peu.",
+  "**{N:Couleur}** : la couleur de la lumière. Une couleur sombre éclaire moins qu'une couleur claire.",
+  "**{N:Force de la lumière : %1 %}** (version 304) : de `0` (éteinte) à `300` (trois fois plus fort). `100` = normal. Le résultat se voit tout de suite.",
   "**{N:Largeur, hauteur, profondeur}** : plus l'objet est grand, plus il éclaire loin. Touche **{N:▶  Jouer}** pour bien voir le résultat.",
  ]),
  ('img', 'lumieres_2.jpg', "La même lampe, avec trois couleurs : `#ffffff`, `#808080` et `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}** : choisis une couleur très sombre, par exemple un bleu nuit.",
  ]),
  ('h2', "En 3D : changer la lampe pendant le jeu", 'jeu'),
- ('p', "Le nœud **{N:Changer la couleur}** change aussi la lumière de la lampe. Ici, on touche la lampe et elle éclaire moins :"),
+ ('p', "Le plus simple (version 304) : le nœud **{N:Force de la lampe (3D)}**. Choisis la lampe, sa **{N:Force (%)}** de `0` à `300`, et le temps en **{N:Secondes}**. `0` seconde = tout de suite ; `2` = elle change en douceur."),
+ ('p', "Le nœud **{N:Changer la couleur}** marche aussi : il change la couleur et la force en même temps. Ici, on touche la lampe et elle éclaire moins :"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Un toucher baisse la lampe"),
  ('ul', [
   "`#ffffff` : la force maximum, en blanc.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**La lampe 3D n'éclaire rien** : la scène est trop claire, ou le décor est trop loin. Fais la nuit, ou agrandis la lampe.",
   "**En 2D, le nœud {N:Lumière} ne fait rien** : il manque le nœud **{N:Obscurité}**, ou il est à `0`.",
-  "**La lampe n'est pas assez forte** : le blanc `#ffffff` est le maximum. Pose une deuxième lampe à côté.",
+  "**La lampe n'est pas assez forte** : monte **{N:Force de la lumière : %1 %}** jusqu'à `300`, ou pose une deuxième lampe à côté.",
   "**{N:Halo lumineux} n'éclaire pas le décor** : c'est seulement une lueur dessinée autour de l'objet.",
  ]),
  ('h2', "Pour aller plus loin", 'plus'),

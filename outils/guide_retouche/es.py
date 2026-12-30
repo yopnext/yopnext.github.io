@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (para {N:Pot} y {N:Fond}): a 0, solo se coge el color exacto; más alto, también los colores parecidos. Súbela si el fondo no es de un solo color.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: rellenar solo la zona que tocas, o todos los sitios de ese color de una vez.",
  ]),
+ ('tip', "En PC (versión 304): con **{N:Pinceau}**, mantén pulsado el **botón derecho** del ratón para borrar. Suéltalo y vuelves a dibujar."),
 
  ('h2', "4. Cambiar toda la imagen", 'image'),
  ('p', "Toca **{N:Image}** (al lado de **{N:Outil}**) para ver los ajustes que afectan a la imagen entera:"),

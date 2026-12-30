@@ -88,6 +88,11 @@ N_ORIENTER: Il primo oggetto si gira una volta verso il secondo.
 N_ANGLE: Dà questo angolo all'oggetto. 0 = dritto.
 N_PENCHER_OBJET: Inclina l'oggetto fino a questo angolo, in questo tempo (0 = di colpo): ponte levatoio, botola, altalena. {N:Tout droit} lo raddrizza. {N:Ce qui ne bouge pas} = la cerniera.
 N_LIEN: Apre una pagina web nel browser del giocatore. Solo un indirizzo https, e solo subito dopo un tocco. Versione 293.
+N_LAMPE: Cambia la forza di una lampada, una torcia o un proiettore: 0 = spenta, 100 = normale, 300 = tre volte più forte. Secondi: 0 = subito, altrimenti dolcemente. Versione 304.
+N_PF_CASSER: Burattino fisico: rompe i giunti che tengono questo pezzo (il suo nome), che cade. Vuoto = tutti i giunti. Versione 300.
+N_PF_MOTEUR: Burattino fisico: regola il motore che tiene questo pezzo (vuoto = tutti). Giri al secondo; un numero negativo gira al contrario. Per una cerniera che punta a un angolo: quell'angolo in gradi. Versione 300.
+N_PF_PIECE: Burattino fisico: mostra, nasconde, ingrandisce o appesantisce un pezzo durante il gioco, o ne regola il rimbalzo e l'attrito. Un pezzo nascosto non tocca più nulla. Versione 302.
+N_PF_LIAISON: Burattino fisico: regola durante il gioco il giunto che tiene questo pezzo: la rigidità (molla più dura), lo smorzamento (rimbalza meno) o la forza del motore. Versione 302.
 N_POUSSER: Dà una spinta all'oggetto in una direzione: 0° = verso destra, 90° = verso l'alto. La forza è una velocità in m/s. Per un oggetto solido in 3D: {N:Pousser (3D)}.
 N_VITESSE: Dà all'oggetto una velocità verso destra (X) e verso l'alto (Y), in m/s. Per un oggetto solido in 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: L'oggetto non può più uscire dallo schermo.
@@ -276,7 +281,7 @@ N_DELAI: Come {N:Pas plus souvent que}, ma ogni oggetto ha la sua attesa, per es
 N_PLAN_CINEMA: Filma l'oggetto come al cinema o in TV, fino al prossimo nodo della telecamera. Passaggio dolce 0 = stacco netto.
 N_SCRIPT: Avvia uno script Lua della cartella Script. L'oggetto scelto si chiama self nello script.
 N_SCRIPT_STOP: Ferma questo script.
-N_VIDEO_JOUER: Riproduce il video di un oggetto Video.
+N_VIDEO_JOUER: Riproduce il video di un oggetto Video. Si ferma con la pausa del gioco e segue il volume generale (versione 304).
 N_VIDEO_PAUSE: Il video si ferma dov'è; {N:Jouer la vidéo} lo fa riprendere.
 N_VIDEO_ARRETER: Ferma il video e torna al suo inizio.
 N_VIDEO_FINIE: Scatta alla fine del video (mai se è in ciclo).

@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**Das Mausrad**: zoomen, in der Szene und auf der Seite der Knoten.",
   "**Rechte oder mittlere Taste gedrückt halten**: die Ansicht der Szene verschieben.",
+  "**Die rechte Taste im Werkzeug {N:Retouche}** (Version 304): radieren, ohne das Werkzeug zu wechseln.",
   "**Die Taste F11**: Vollbild ein- oder ausschalten.",
   "**Die Taste Esc**: hält das Spiel an, das du gerade testest. Im Editor schließt sie, was offen ist, eins nach dem anderen: ein Menü, dann ein Fenster.",
   "**Strg + Z und Strg + Y**: rückgängig machen und wiederherstellen.",

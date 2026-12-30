@@ -89,6 +89,11 @@ N_ORIENTER: The first object turns once toward the second one.
 N_ANGLE: Gives the object this angle. 0 = straight.
 N_PENCHER_OBJET: Tilts the object to this angle, in this time (0 = at once): drawbridge, trapdoor, seesaw. {N:Tout droit} puts it upright. {N:Ce qui ne bouge pas} = the hinge.
 N_LIEN: Opens a web page in the player's browser. Only an https address, and only right after a touch. Version 293.
+N_LAMPE: Changes the strength of a lamp, a torch or a spotlight: 0 = off, 100 = normal, 300 = three times stronger. Seconds: 0 = at once, otherwise smoothly. Version 304.
+N_PF_CASSER: Physics puppet: breaks the joints that hold this part (its name), so it falls off. Empty = all the joints. Version 300.
+N_PF_MOTEUR: Physics puppet: sets the motor that holds this part (empty = all). Turns per second; a negative number turns the other way. For a hinge that aims at an angle: that angle in degrees. Version 300.
+N_PF_PIECE: Physics puppet: shows, hides, enlarges or makes a part heavier during the game, or sets its bounce and friction. A hidden part no longer touches anything. Version 302.
+N_PF_LIAISON: Physics puppet: during the game, sets the joint that holds this part: its stiffness (harder spring), its damping (bounces less) or the strength of its motor. Version 302.
 N_POUSSER: Gives the object a push in a direction: 0° = to the right, 90° = up. The strength is a speed in m/s. For a solid object in 3D: {N:Pousser (3D)}.
 N_VITESSE: Gives the object a speed to the right (X) and up (Y), in m/s. For a solid object in 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: The object can no longer leave the screen.
@@ -277,7 +282,7 @@ N_DELAI: Like {N:Pas plus souvent que}, but each object has its own delay, for e
 N_PLAN_CINEMA: Films the object like in a movie or on TV, until the next camera node. Smooth change 0 = clean cut.
 N_SCRIPT: Runs a Lua script of the Scripts folder. The chosen object is called self in the script.
 N_SCRIPT_STOP: Stops this script.
-N_VIDEO_JOUER: Plays the video of a Video object.
+N_VIDEO_JOUER: Plays the video of a Video object. It stops when the game is paused and follows the master volume (version 304).
 N_VIDEO_PAUSE: The video stops where it is; {N:Jouer la vidéo} resumes it.
 N_VIDEO_ARRETER: Stops the video and goes back to its beginning.
 N_VIDEO_FINIE: Fires at the end of the video (never if it is looping).

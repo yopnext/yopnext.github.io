@@ -90,6 +90,11 @@ N_ORIENTER: Le premier objet se tourne une fois vers le deuxième.
 N_ANGLE: Donne cet angle à l'objet. 0 = droit.
 N_PENCHER_OBJET: Penche l'objet jusqu'à cet angle, en ce temps (0 = d'un coup) : pont-levis, trappe, bascule. {N:Tout droit} le redresse. {N:Ce qui ne bouge pas} = la charnière.
 N_LIEN: Ouvre une page internet dans le navigateur du joueur. Seulement une adresse https, et seulement juste après un toucher. Version 293.
+N_LAMPE: Change la force d'une lampe, d'une torche ou d'un projecteur : 0 = éteinte, 100 = normale, 300 = trois fois plus fort. Secondes : 0 = tout de suite, sinon en douceur. Version 304.
+N_PF_CASSER: Pantin physique : casse les liaisons qui tiennent cette pièce (son nom), elle tombe. Vide = toutes les liaisons. Version 300.
+N_PF_MOTEUR: Pantin physique : règle le moteur qui tient cette pièce (vide = tous). Tours par seconde ; un nombre négatif tourne dans l'autre sens. Pour une charnière qui vise un angle : cet angle en degrés. Version 300.
+N_PF_PIECE: Pantin physique : montre, cache, agrandit ou alourdit une pièce pendant le jeu, ou règle son rebond et son frottement. Une pièce cachée ne touche plus rien. Version 302.
+N_PF_LIAISON: Pantin physique : règle pendant le jeu la liaison qui tient cette pièce : sa raideur (ressort plus dur), son amortissement (rebondit moins) ou la force de son moteur. Version 302.
 N_POUSSER: Donne un élan à l'objet dans une direction : 0° = à droite, 90° = en haut. La force est une vitesse en m/s. Pour un objet solide en 3D : {N:Pousser (3D)}.
 N_VITESSE: Donne à l'objet une vitesse vers la droite (X) et vers le haut (Y), en m/s. Pour un objet solide en 3D : {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: L'objet ne peut plus sortir de l'écran.
@@ -278,7 +283,7 @@ N_DELAI: Comme {N:Pas plus souvent que}, mais chaque objet a son propre délai, 
 N_PLAN_CINEMA: Filme l'objet comme au cinéma ou à la télé, jusqu'au prochain nœud de caméra. Passage en douceur 0 = changement net.
 N_SCRIPT: Lance un script Lua du dossier Scripts. L'objet choisi s'appelle self dans le script.
 N_SCRIPT_STOP: Arrête ce script.
-N_VIDEO_JOUER: Joue la vidéo d'un objet Vidéo.
+N_VIDEO_JOUER: Joue la vidéo d'un objet Vidéo. Elle s'arrête avec la pause du jeu et suit le volume général (version 304).
 N_VIDEO_PAUSE: La vidéo s'arrête où elle en est ; {N:Jouer la vidéo} la reprend.
 N_VIDEO_ARRETER: Arrête la vidéo et revient à son début.
 N_VIDEO_FINIE: Part à la fin de la vidéo (jamais si elle est en boucle).

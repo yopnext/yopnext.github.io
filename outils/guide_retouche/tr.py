@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** ({N:Pot} ve {N:Fond} için): 0'da yalnızca tam o renk alınır; daha yüksekte yakın renkler de alınır. Arka plan tek renk değilse bu değeri yükselt.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: yalnızca dokunduğun alanı ya da o renkteki bütün yerleri bir kerede doldurur.",
  ]),
+ ('tip', "Bilgisayarda (sürüm 304): **{N:Pinceau}** ile silmek için farenin **sağ tuşunu** basılı tut. Bırakınca yeniden çizersin."),
 
  ('h2', "4. Resmin tamamını değiştir", 'image'),
  ('p', "Resmin bütününü etkileyen ayarlar için **{N:Image}** sayfasına (**{N:Outil}** sayfasının yanında) dokun:"),

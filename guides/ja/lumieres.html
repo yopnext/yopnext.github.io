@@ -148,13 +148,14 @@ main [id] { scroll-margin-top: 5rem; }
 <p><strong>+ 追加...</strong> をタップして、<strong>光</strong> のグループを開きます：</p>
 <div class="method"><ul><li><strong>ランプ</strong>：まわり全体を照らします。</li><li><strong>たいまつ</strong>：同じですが、炎がついていて、光が少しゆれます。</li><li><strong>スポットライト</strong>：一方向を照らします。オブジェクトを回して向きを決めます。<strong>エフェクト</strong> メニューでは <strong>前向き</strong>、<strong>下へ</strong>、<strong>ショー（くっきり光、影つき）</strong> を選べます。</li></ul></div>
 <p>次にランプをタップします。<strong>設定</strong> ウィンドウで：</p>
-<div class="method"><ul><li><strong>色</strong>：光の色<strong>と強さ</strong>が決まります。明るい色は強く、暗い色は弱く照らします。</li><li><strong>幅、高さ、奥行き</strong>：オブジェクトが大きいほど遠くまで照らします。<strong>▶  再生</strong> をタップすると結果がよくわかります。</li></ul></div>
+<div class="method"><ul><li><strong>色</strong>：光の色。暗い色は明るい色より弱く照らします。</li><li><strong>光の強さ</strong>（バージョン 304）：<code>0</code>（消灯）から <code>300</code>（3 倍の強さ）まで。<code>100</code> = ふつう。結果はすぐに見えます。</li><li><strong>幅、高さ、奥行き</strong>：オブジェクトが大きいほど遠くまで照らします。<strong>▶  再生</strong> をタップすると結果がよくわかります。</li></ul></div>
 <figure class="capture"><img src="../img/lumieres_2.jpg" alt="同じランプを3つの色で：#ffffff、#808080、#303030" loading="lazy"><figcaption>同じランプを3つの色で：<code>#ffffff</code>、<code>#808080</code>、<code>#303030</code></figcaption></figure>
 <h2 id="nuit-3d">3D：夜にする</h2>
 <p>昼間はランプの光がほとんど見えません。<strong>シーンの設定</strong> の <strong>雰囲気</strong> タブを開きます：</p>
 <div class="method"><ul><li><strong>力</strong>（<strong>太陽</strong> の部分）：下げます。<code>0</code> = 太陽なし。</li><li><strong>全体の光</strong>：とても暗い色を選びます。たとえば濃い夜の青。</li></ul></div>
 <h2 id="jeu">3D：ゲーム中にランプを変える</h2>
-<p><strong>色を変更</strong> ノードはランプの光も変えます。ここでは、ランプをタップすると光が弱くなります：</p>
+<p>いちばん簡単な方法（バージョン 304）：ノード <strong>ランプの強さ (3D)</strong>。ランプを選び、<strong>強さ (%)</strong> を <code>0</code> から <code>300</code>、時間を <strong>秒</strong> で決めます。<code>0</code> 秒 = すぐに、<code>2</code> = なめらかに変わります。</p>
+<p>ノード <strong>色を変更</strong> も使えます。色と強さが同時に変わります。ここではランプをタップすると暗くなります：</p>
 <figure class="capture"><img src="../img/lumieres/ja/lampe_couleur.png" alt="1回のタップでランプが暗くなります" loading="lazy"><figcaption>1回のタップでランプが暗くなります</figcaption></figure>
 <div class="method"><ul><li><code>#ffffff</code>：いちばん強い、白い光。</li><li><code>#808080</code>：弱め。</li><li><code>#303030</code>：とても弱い。</li><li><code>#000000</code>：消灯。</li></ul></div>
 <p class="tip">💡 暖かい光には <code>#ffb060</code>、同じ色で弱くするには <code>#805830</code> を試してみましょう。</p>
@@ -167,7 +168,7 @@ main [id] { scroll-margin-top: 5rem; }
 <div class="method"><ul><li><strong>繰り返す間隔</strong>：<code>0.1</code> 秒、回数は <code>0</code> にするとずっと続きます。<strong>毎回</strong> の出口をつなぎます。</li><li><strong>確率（100回中）</strong>：<code>70</code>% の確率でランプが強く光ります（<strong>はい</strong> の出口）。それ以外は弱く光ります（<strong>いいえ</strong> の出口）。</li><li>こわれかけのランプには <code>40</code>%。完全に消すには <code>#303030</code> の代わりに <code>#000000</code> を使います。</li></ul></div>
 <p class="tip">💡 ゆれる炎には <strong>たいまつ</strong> のオブジェクトを使いましょう。ノードなしで、ひとりでにゆれます。</p>
 <h2 id="souci">うまくいかないとき</h2>
-<div class="method"><ul><li><strong>3Dのランプが何も照らさない</strong>：シーンが明るすぎるか、背景が遠すぎます。夜にするか、ランプを大きくしましょう。</li><li><strong>2Dで 光 ノードの効果がない</strong>：<strong>暗さ</strong> ノードがないか、<code>0</code> になっています。</li><li><strong>ランプの光が弱い</strong>：白の <code>#ffffff</code> が最大です。となりにもう1つランプを置きましょう。</li><li><strong>光の輪 は背景を照らさない</strong>：オブジェクトのまわりに描かれる光のにじみだけです。</li></ul></div>
+<div class="method"><ul><li><strong>3Dのランプが何も照らさない</strong>：シーンが明るすぎるか、背景が遠すぎます。夜にするか、ランプを大きくしましょう。</li><li><strong>2Dで 光 ノードの効果がない</strong>：<strong>暗さ</strong> ノードがないか、<code>0</code> になっています。</li><li><strong>ランプの明るさが足りない</strong>：<strong>光の強さ</strong> を <code>300</code> まで上げるか、となりにもう 1 つランプを置きます。</li><li><strong>光の輪 は背景を照らさない</strong>：オブジェクトのまわりに描かれる光のにじみだけです。</li></ul></div>
 <h2 id="plus">もっと知りたいとき</h2>
 <p>こちらも読んでみましょう： <a href="scene.html">シーンの設定</a> · <a href="bases.html">ノードの基本</a></p>
 <p class="tip">🚀 <strong>YopNext は定期的に良くなっています！</strong> このヘルプより少し先に進んでいることがあります。ボタンの場所が変わっていたり、新しい機能の説明がまだなかったりするかもしれません。試してみたい、質問がある、アイデアがある、そんなときは <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> に気軽に来てください。喜んでお答えします。</p>

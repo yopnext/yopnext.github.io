@@ -148,13 +148,14 @@ main [id] { scroll-margin-top: 5rem; }
 <p>المس <strong>+ إضافة...</strong> وافتح مجموعة <strong>الأضواء</strong>:</p>
 <div class="method"><ul><li><strong>مصباح</strong>: يضيء كل ما حوله.</li><li><strong>شعلة</strong>: مثله، مع لهب، وضوؤها يرتجف قليلًا.</li><li><strong>كشاف</strong>: يضيء في اتجاه واحد. أدر العنصر لتوجيهه. تعرض قائمة <strong>تأثير</strong> الخيارات <strong>إلى الأمام</strong> و<strong>نحو الأسفل</strong> و<strong>عرض (بقعة حادة وظلال)</strong>.</li></ul></div>
 <p>ثم المس مصباحك. في نافذة <strong>الإعدادات</strong>:</p>
-<div class="method"><ul><li><strong>اللون</strong>: يحدد لون الضوء <strong>وقوته</strong>. اللون الفاتح يضيء بقوة، واللون الداكن يضيء قليلًا.</li><li><strong>العرض، الارتفاع، العمق</strong>: كلما كبر العنصر وصل ضوؤه أبعد. المس <strong>▶  تشغيل</strong> لترى النتيجة جيدًا.</li></ul></div>
+<div class="method"><ul><li><strong>اللون</strong>: لون الضوء. اللون الداكن يضيء أقل من اللون الفاتح.</li><li><strong>قوة الضوء</strong> (الإصدار 304): من <code>0</code> (مطفأ) إلى <code>300</code> (أقوى بثلاث مرات). <code>100</code> = عادي. تظهر النتيجة فورًا.</li><li><strong>العرض، الارتفاع، العمق</strong>: كلما كبر العنصر وصل ضوؤه أبعد. المس <strong>▶  تشغيل</strong> لترى النتيجة جيدًا.</li></ul></div>
 <figure class="capture"><img src="../img/lumieres_2.jpg" alt="المصباح نفسه بثلاثة ألوان: #ffffff و#808080 و#303030" loading="lazy"><figcaption>المصباح نفسه بثلاثة ألوان: <code>#ffffff</code> و<code>#808080</code> و<code>#303030</code></figcaption></figure>
 <h2 id="nuit-3d">في 3D: صنع الليل</h2>
 <p>في وضح النهار يكاد المصباح لا يُرى. افتح <strong>إعدادات المشهد</strong>، تبويب <strong>الأجواء</strong>:</p>
 <div class="method"><ul><li><strong>القوة</strong> (قسم <strong>الشمس</strong>): خفّضها. <code>0</code> = بلا شمس.</li><li><strong>الإضاءة العامة</strong>: اختر لونًا داكنًا جدًا، مثل الأزرق الليلي.</li></ul></div>
 <h2 id="jeu">في 3D: تغيير المصباح أثناء اللعب</h2>
-<p>عُقدة <strong>تغيير اللون</strong> تغيّر ضوء المصباح أيضًا. هنا نلمس المصباح فيقلّ ضوؤه:</p>
+<p>الأسهل (الإصدار 304): العقدة <strong>قوة المصباح (3D)</strong>. اختر المصباح، و<strong>القوة (%)</strong> من <code>0</code> إلى <code>300</code>، والوقت في <strong>ثوانٍ</strong>. <code>0</code> ثانية = فورًا؛ <code>2</code> = يتغير بنعومة.</p>
+<p>العقدة <strong>تغيير اللون</strong> تعمل أيضًا: تغيّر اللون والقوة معًا. هنا نلمس المصباح فيضيء أقل:</p>
 <figure class="capture"><img src="../img/lumieres/ar/lampe_couleur.png" alt="لمسة واحدة تخفّض ضوء المصباح" loading="lazy"><figcaption>لمسة واحدة تخفّض ضوء المصباح</figcaption></figure>
 <div class="method"><ul><li><code>#ffffff</code>: أقصى قوة، بالأبيض.</li><li><code>#808080</code>: أضعف.</li><li><code>#303030</code>: ضعيف جدًا.</li><li><code>#000000</code>: مطفأ.</li></ul></div>
 <p class="tip">💡 لضوء دافئ، جرّب <code>#ffb060</code>، ثم <code>#805830</code> للون نفسه لكن أضعف.</p>
@@ -167,7 +168,7 @@ main [id] { scroll-margin-top: 5rem; }
 <div class="method"><ul><li><strong>تكرار كل</strong>: <code>0.1</code> ثانية، و<code>0</code> مرات كي لا يتوقف أبدًا. صِل مخرج <strong>كل</strong>.</li><li><strong>احتمال من 100</strong>: في <code>70</code> % من الوقت يضيء المصباح بقوة (مخرج <strong>نعم</strong>). وإلا يضيء بضعف (مخرج <strong>لا</strong>).</li><li>لمصباح شبه معطّل، ضع <code>40</code> %. ولانقطاع كامل، ضع <code>#000000</code> بدلًا من <code>#303030</code>.</li></ul></div>
 <p class="tip">💡 للهب يرتجف، استعمل عنصر <strong>شعلة</strong>: يفعل ذلك وحده، بلا عُقد.</p>
 <h2 id="souci">إذا لم ينجح الأمر</h2>
-<div class="method"><ul><li><strong>مصباح 3D لا يضيء شيئًا</strong>: المشهد مضيء جدًا، أو الديكور بعيد جدًا. اصنع الليل، أو كبّر المصباح.</li><li><strong>في 2D، عُقدة ضوء لا تفعل شيئًا</strong>: عُقدة <strong>الظلام</strong> ناقصة، أو قيمتها <code>0</code>.</li><li><strong>المصباح ليس قويًا بما يكفي</strong>: الأبيض <code>#ffffff</code> هو الحد الأقصى. ضع مصباحًا ثانيًا بجانبه.</li><li><strong>هالة ضوئية لا يضيء الديكور</strong>: إنه مجرد توهّج مرسوم حول العنصر.</li></ul></div>
+<div class="method"><ul><li><strong>مصباح 3D لا يضيء شيئًا</strong>: المشهد مضيء جدًا، أو الديكور بعيد جدًا. اصنع الليل، أو كبّر المصباح.</li><li><strong>في 2D، عُقدة ضوء لا تفعل شيئًا</strong>: عُقدة <strong>الظلام</strong> ناقصة، أو قيمتها <code>0</code>.</li><li><strong>المصباح ليس قويًا بما يكفي</strong>: ارفع <strong>قوة الضوء</strong> حتى <code>300</code>، أو ضع مصباحًا ثانيًا بجانبه.</li><li><strong>هالة ضوئية لا يضيء الديكور</strong>: إنه مجرد توهّج مرسوم حول العنصر.</li></ul></div>
 <h2 id="plus">للمزيد</h2>
 <p>اقرأ أيضًا <a href="scene.html">إعدادات المشهد</a> · <a href="bases.html">الأساسيات باستخدام العقد</a></p>
 <p class="tip">🚀 <strong>يتحسّن YopNext بانتظام!</strong> قد يسبق هذه المساعدة قليلًا: ربما تغيّر مكان زر، أو لم تُشرح ميزة جديدة بعد. هل تريد التجربة، أو لديك سؤال أو فكرة؟ زُرنا على <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>، وسنجيبك بكل سرور.</p>

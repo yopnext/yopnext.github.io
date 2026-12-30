@@ -38,6 +38,7 @@ BLOCS = [
  ]),
  ('p', "**{N:Style de départ}** mengembalikan semuanya seperti semula."),
  ('tip', "Joystick dan tombol aksi juga punya **{N:Style...}** (mulai versi uji 260): warna, gambar alas dan bola, teks dan gambar tombol."),
+ ('tip', "Untuk tombol yang seluruhnya digambar, termasuk teksnya (versi 304): pilih gambarmu di **{N:Image}**, lalu **{N:Place de l'image}** → **{N:Remplit le bouton}**. Hanya gambarnya yang terlihat, tidak pernah ditarik, dan menggelap saat disentuh."),
 
  ('h2', "Mengubah joystick dan tombol pemain", 'hud'),
  ('p', "YopNext menampilkan sendiri sebuah joystick dan tombol lompat. Untuk memakai milikmu, buat **HUD**: adegan yang diletakkan di atas permainan."),

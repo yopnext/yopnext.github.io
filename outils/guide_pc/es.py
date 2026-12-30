@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**La rueda**: hacer zoom, en la escena y en la página de los nodos.",
   "**El botón derecho o el central, mantenido**: mover la vista de la escena.",
+  "**El botón derecho, en la herramienta {N:Retouche}** (versión 304): borrar, sin cambiar de herramienta.",
   "**La tecla F11**: entrar en pantalla completa o salir de ella.",
   "**La tecla Esc**: detiene el juego que estás probando. En el editor, cierra lo que está abierto, una cosa cada vez: un menú, luego una ventana.",
   "**Ctrl + Z y Ctrl + Y**: deshacer y rehacer.",
