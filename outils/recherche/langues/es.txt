@@ -165,3 +165,4 @@ grille-3d | Construir una casa, unir piezas en 3D | construir edificio casa pare
 prendre | Coger, sostener y lanzar un objeto | coger recoger agarrar tomar sostener mano lanzar tirar arrojar soltar arco parábola pelota granada piedra arma primera persona fps
 hud | Cambiar el joystick y los botones del jugador | hud interfaz joystick palanca mando controles botón salto acción color imagen personalizar aspecto pantalla jugador
 zone-contact | Ajustar la zona de contacto de una imagen | zona contacto colisión colisiones hitbox precisa forma círculo rectángulo polígono puntos contorno automático transparente vacío alrededor tocar
+terrain-3d | Hacer un paisaje: montañas, bosques, ríos (3D) | terreno paisaje relieve montaña colina valle isla duna acantilado hierba suelo pintar plantar árbol árboles bosque roca agua lago río mar lava esculpir cavar subir mapa mundo abierto

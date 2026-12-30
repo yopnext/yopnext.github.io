@@ -2405,6 +2405,115 @@ For a quick test, tick **Shown in game**: its name and value are written at the 
 
 To write a nice score on the screen, read Text (https://yopnext.github.io/guides/en/texte.html). For the other settings, read Object settings (https://yopnext.github.io/guides/en/objet.html).
 
+### YopNext help: Data tables in YopNext
+(https://yopnext.github.io/guides/en/tableaux.html)
+
+Keep your monsters, weapons or shop prices in a table, then use them in the game with YopNext nodes.
+ℹ️ For YopNext, from version 304. The screenshots are in French.
+
+
+#### What it is for
+
+A table keeps information in order: one row per monster, one column per feature (life, attack...). You change a number in one place, and the whole game follows. Very handy for enemies, weapons, a shop or a quiz.
+
+#### Creating a table
+
+1. Tap **Tools** → **Data tables...**, then **+ New table**. To practise, tap **Create the “Monsters” example** instead.
+2. Tap the **+** at the top right to add a column. Give it a name and a kind: **Text**, **Number** or **Yes / No**.
+3. Tap **+ Add a row**, at the bottom, for each monster or item.
+4. Tap a cell to write in it, then **Done** when everything is filled in.
+Tip: Tap the name of a row to copy it, move it up or down, or delete it.
+
+#### Giving a monster its values
+
+The simplest way: one node fills all the variables of the object at once.
+1. Choose your monster and give it object variables with **the same names as the columns**: “life”, “attack”. It is all explained in Variables (https://yopnext.github.io/guides/en/variables.html).
+2. Place the **Fill from the table** node: choose the monster, the table, and write the name of the row.
+Tip: Capital letters and accents do not matter: the “Life” column fills the “life” variable.
+
+#### A random monster
+
+Instead of the name, the row accepts a number: 1 is the first one. Tap the green diamond of **Row** and plug in **Random number**.
+
+#### Reading a single cell
+
+The green node **Table cell** gives one cell: write the row and the column. It plugs into any field of another node.
+
+#### Showing the whole table: a shop
+
+The **For each row** node does the same thing again for each row. You need the “Shop” table (Name, price) and a Text object named “row”, placed off the screen: it is the model.
+1. **For each row**: the top output runs once per item.
+2. **Create a copy at**: a copy of the text. **Current number** × -1 places it 1 metre lower each time.
+3. **Change the text** of **The object involved** (the copy): **Current item** gives the name of the row, “Sword”.
+4. **Add to the text**: **Table cell** adds its price.
+Tip: Add an item to the table: it appears in the shop, without touching the nodes.
+
+#### If it does not work
+
+- **The monster keeps its old values**: the variable does not have the same name as the column, or it is a game variable. You need a variable **of the object**.
+- **Nothing happens, or it is empty**: the name of the row is not written as in the table. Watch out for spaces.
+- **All the lines are in the same place**: plug the calculation into **Y**, not X.
+- **I want to change a cell during the game**: a table does not change while playing. Copy the value into a variable, and change the variable.
+
+#### Going further
+
+In **Examples**, open “The bestiary”: five monsters come out of a table, with their colour, size and cry. Read also Variables (https://yopnext.github.io/guides/en/variables.html).
+
+### YopNext help: Put a video in your game with YopNext
+(https://yopnext.github.io/guides/en/video.html)
+
+An intro, a cutscene or a TV screen: import a video into YopNext, place it in the scene and control it with nodes.
+ℹ️ For YopNext, from version 304. The screenshots are in French.
+
+
+#### What it is for
+
+An intro before the menu, a film scene between two levels, a TV in a background: you place the video in a 2D scene like a picture, and nodes control it.
+
+#### Importing and placing the video
+
+1. Tap **Tools** → **Assets...**, then the **Videos** folder.
+2. Tap **Import...** and choose your file: MP4 or WebM, 50 MB at most.
+3. Tap the video, then **Place**: it arrives in the open 2D scene. Enlarge it with its handles.
+
+#### The settings
+
+- **Video**: the file to play.
+- **Play at start**: Yes = it starts by itself when the scene begins. No = it waits for a node.
+- **In a loop**: it starts again endlessly. Good for a TV or an animated background.
+- **Volume (%)**: 0 = no sound.
+Tip: In the editor, you see a dark screen with ▶: this is normal, the video only plays in the game. It keeps its shape: if the object has a different one, there are black bars.
+
+#### An intro, then the game
+
+Make a scene with only the video, big enough to fill the yellow frame. Leave **Play at start** on Yes and **In a loop** on No. At the end, we change scene:
+Think of those who have already seen it: add a small “Skip” button.
+
+#### Controlling the video with nodes
+
+- **Play video**: Where it was, or From the start.
+- **Pause video**: the picture stays, the sound stops.
+- **Stop video**: pause, and back to the beginning.
+- **When video ends**: starts what comes next. A looping video never ends.
+
+#### Good to know
+
+- The video goes in a 2D scene. To show it during a 3D game, put it in a HUD (https://yopnext.github.io/guides/en/interface.html#hud).
+- It works on Android and in a web game. **On PC (Windows), it does not play yet.**
+- Four videos can play at the same time, no more.
+- A video adds its full weight to your game. 1280 × 720 is more than enough.
+
+#### If it does not work
+
+- **The screen stays black**: the device cannot read this file. Convert it to MP4 (H.264), 1280 × 720.
+- **The file is refused**: it is over 50 MB, or it is neither an MP4 nor a WebM. A .mov or .avi file must be converted.
+- **No sound in a web game**: the browser waits for the player to touch the screen a first time.
+- **Nothing happens at the end**: **In a loop** is on Yes.
+
+#### Going further
+
+In **Examples**, open “Video test”: four buttons show each node. Read also Novel mode (https://yopnext.github.io/guides/en/novel.html) to tell a story between two videos.
+
 ### YopNext help: Scene settings in YopNext
 (https://yopnext.github.io/guides/en/scene.html)
 
@@ -2711,6 +2820,82 @@ Tip: Do it again for each kind of piece: floor, door, window. This button also w
 #### Going further
 
 In **Examples**, open the online project “Snap grid test”: a finished house and pieces to put together. Also read Behaviour (https://yopnext.github.io/guides/en/comportement.html) and Prefab (https://yopnext.github.io/guides/en/prefab.html).
+
+### YopNext help: Create a 3D landscape in YopNext
+(https://yopnext.github.io/guides/en/terrain.html)
+
+Mountains, rivers, forests: sculpt, paint and plant a 3D landscape with your finger in YopNext, then walk on it in the game.
+ℹ️ For YopNext, from version 304. The screenshots are in French.
+
+
+#### What it is for
+
+With this tool, you make the ground of your 3D game with your finger: mountains, valleys, paths, forests, lakes. You can also start from a ready-made landscape and change it.
+
+#### Your first landscape in 1 minute
+
+1. Open a 3D scene, then **Tools** → **3D terrain...**.
+2. In the **Sculpt** tab, choose a model in the list under **Whole terrain**: **Hills**, **Mountains**, **Valley and river**, **Islands**, **Dunes** or **Cliffs**.
+3. Tap **Create**. The landscape appears, already coloured.
+Tip: One finger paints, two fingers move the view. The **View** button lets you turn around with one finger, **Top** shows everything from above. **↶** undoes the last stroke.
+
+#### Sculpting the ground
+
+Choose a tool, then slide your finger on the ground. The longer you insist, the more it does:
+- **Up** and **Dig**: a hill, a hole. The six yellow circles change the shape of the brush.
+- **Flatten**: a flat place, for a house or a road.
+- **Smooth**: softens slopes that are too steep.
+- **Bumps**: uneven, more natural ground.
+- **Terraces**: big steps.
+- **Size** and **Strength**: the width of the brush and its power.
+**Flat** resets everything, **Smooth all** softens the whole landscape. **Image → terrain** makes the relief from a grey picture of your project: black = low, white = high.
+Tip: Objects placed on the ground go up and down with it.
+
+#### Painting the ground
+
+You have four layers. Tap a layer, choose its picture below (grass, dirt, rock, sand, snow...), then paint.
+- **Automatic colors**: YopNext paints by itself according to height and slope. As soon as you paint by hand, the box is unticked.
+- **Fill**: puts the chosen layer everywhere.
+- **Your own pictures**: import them as PNG in the Assets, **Images** folder. They come after YopNext's own, with the ▶ arrow.
+
+#### Planting trees and rocks
+
+1. Tap what you want to plant. You can choose several, YopNext mixes them.
+2. Tap **Plant**, then slide your finger on the ground. **Density** packs them more or less, **Size** changes their size.
+3. To remove some, tap **Remove** and go over them again.
+Tip: Your imported 3D models are there too. There can be 2,000 plants at most. They are scenery: the player walks through them and a node cannot choose them. For a tree that blocks, place a real object.
+
+#### Adding water
+
+Tick **Water**: it fills everything lower than its height. For a lake, dig a hole; for a river, a long hollow.
+- **Height**: raises or lowers the water level.
+- **Lagoon**, **Ocean**, **Swamp**, **Mud**, **Lava**: ready-made colours. **Other...**: any colour you like.
+- **Opacity** and **Waves**: see the bottom or not, and the movement of the water.
+
+#### In the game
+
+Close the tool with the cross, then tap **▶  Play**: the terrain is already solid, there is nothing to set.
+- A **Character (joystick, jump)** walks on the slopes, a **Falls (gravity)** object rolls down to the bottom.
+- A simple piece of scenery placed on the ground also follows the relief when a node moves it.
+- Water does not block and does not drown anyone. To react when the player enters it, place a Cube in it, set to **Scenery (pass through)**, opacity 0, and use the **When they touch** node.
+
+#### Keeping and reusing a landscape
+
+In **Settings**, write a name and tap **Save**: your landscape is stored in the Assets, **3D maps** folder.
+- **Load**: puts a saved map in the open scene. It is a copy: changing the scene does not change the map.
+- **Terrain size**: 100, 200 or 300 m on each side. The bigger it is, the less detailed the relief.
+- **Share**, in the Assets: sends your map to someone, who opens it with **Import...**.
+
+#### If it does not work
+
+- **The tool does not open**: it needs a 3D scene.
+- **The game is slow**: use fewer plants, and untick **Plant shadows** in **Settings**.
+- **An object is buried or floating**: choose it and change its **Y** position (the height).
+- **My finger moves the view instead of painting**: the **View** button is on, tap it.
+
+#### Going further
+
+Read also Building with the grid (https://yopnext.github.io/guides/en/grille.html), Camera of a 3D scene (https://yopnext.github.io/guides/en/camera-3d.html) and Making a car (https://yopnext.github.io/guides/en/voiture.html): it drives very well in the hills.
 
 ### YopNext help: Setting up lights in 2D and 3D in YopNext
 (https://yopnext.github.io/guides/en/lumieres.html)
