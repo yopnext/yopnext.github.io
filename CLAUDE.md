@@ -26,6 +26,7 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   29/12/2026, version 294 : aide « Parents, enfants et groupes » (`parents`, `outils/guide_parents/`, 13 langues, hors fr / en PAS RELUES ; 2 photos du robot du moteur, en français : `parents_1.jpg`, `parents_2.jpg`), idée `parents` de la recherche. À PUBLIER (fusionner) seulement quand la 294 est dans les Releases.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
+- STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py) ; ne plus écrire « il peut rester des défauts ».
 - Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.
 
 - Scripts dans les aides (`guide_scripts`, `guide_noeud_script`) : le français garde ses noms, les 12 autres langues montrent des noms anglais (CODES_EN et ORDRES_EN de codes.py). Nouveau morceau de script = sa version dans CODES_EN.
