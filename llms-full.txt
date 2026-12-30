@@ -2010,6 +2010,7 @@ Tip: Faster with your finger: drag the object to move it, the squares to resize 
 - **Visible**: untick it to hide the object when the game starts. The **Show** node will make it appear.
 - **Fixed to the screen** (in 2D): the object stays in place even when the camera moves. Tick it for a score or a button.
 - **Opacity**: 100 % = normal, 0 % = it can no longer be seen.
+- **Blur** and **Scrolling** (a 2D image, from version 303): make it blurry, make it scroll slower than the ground. Read A parallax background (https://yopnext.github.io/guides/en/parallaxe.html).
 - **Mirror** and **Upside down** (in 2D): flip the image.
 - **Idle animation**: what the object plays when it does nothing, if it has several animations.
 - **Colour**: tints the image. In white, it keeps its real colours.
@@ -2279,6 +2280,63 @@ Tip: **Duplicate** on a parent also copies its children. If you delete a parent,
 #### Going further
 
 All the settings of the window are in The settings of an object (https://yopnext.github.io/guides/en/objet.html). For an object made of several pieces that you reuse, see Create a prefab (https://yopnext.github.io/guides/en/prefab.html).
+
+### YopNext help: A parallax background
+(https://yopnext.github.io/guides/en/parallaxe.html)
+
+Give depth to a 2D background in YopNext: the mountains are blurry and move slowly, the ground scrolls fast. Two sliders, no node.
+ℹ️ For YopNext, from version 303.
+
+
+#### What it is for
+
+Look out of a train window: the trees rush by, the mountains hardly move. A **parallax** background does the same, and your 2D game gets depth right away. A little blur on what is far away makes it even better.
+
+#### 1. Prepare the images
+
+1. You need one image per layer: sky, mountains, hills, ground... Except for the sky, the background of the image must be transparent.
+2. Place them in the scene, then sort them with **Z**: the biggest number is in front.
+3. Use images wider than the screen, or place two copies side by side.
+
+#### 2. Set each layer
+
+Tap an image, then open **Settings**, section **Look**. Under the opacity, there are two sliders:
+- **Blur**: 0 = sharp image, 60 = very blurry. You see the result right away in the scene.
+- **Scrolling**: 0 = the image scrolls like the ground, 100 = it stays still on the screen, like a sky. You see it during the game.
+
+#### Values to start with
+
+
+| Layer | Blur | Scrolling |
+| --- | --- | --- |
+| Sky | 0 | 100 |
+| Mountains | 8 | 85 |
+| Hills | 4 | 60 |
+| Trees | 2 | 30 |
+| Ground and hero | 0 | 0 |
+| Leaves in front | 12 | 0 |
+
+Tip: The further away, the bigger both numbers. Then adjust by eye.
+
+#### 3. Make the camera move
+
+If the camera does not move, nothing scrolls. Open **Scene settings...**, tab **Camera**, and pick your hero in **Follow object**. Tap **▶  Play** and move forward.
+
+#### Change the blur during the game
+
+The sliders give the starting values. During the game, the **Object blur** node changes the blur, and the **Background scrolling** node changes the scrolling. When you stop the game, your settings come back.
+Tip: A cloud can scroll and move by itself: give it the **Patrol** way of moving with a gravity of 0.
+
+#### If it does not work
+
+- **I cannot see the sliders**: they are there for a 2D image, not for a shape, a text, a button or a 3D object.
+- **The scrolling slider is missing**: untick **Fixed to the screen**.
+- **Nothing scrolls**: the camera does not move, see step 3.
+- **The edge of an image shows**: use a wider image, or add a copy next to it.
+
+#### Going further
+
+The “Parallax test” example, in **Examples**, contains this background. The other settings are in Object settings (https://yopnext.github.io/guides/en/objet.html) and Scene settings (https://yopnext.github.io/guides/en/scene.html).
 
 ### YopNext help: Variables in YopNext
 (https://yopnext.github.io/guides/en/variables.html)
@@ -3345,7 +3403,7 @@ How to read the list:
 
 ### YopNext online projects
 
-69 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+70 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
@@ -3416,6 +3474,7 @@ Demos and tests:
 - Like the current Yop2D (from test build 166): What YopNext learned from the current Yop2D: a short story (expressions, entrances, effects, letters one by one), then the 32 screen filters and ten transition shapes. Watch above all whether a filter stays black or freezes the screen.
 - Flower rain (scripts) (from test build 202): Catch 15 flowers with the basket! The whole game fits in two small scripts explained line by line: open the Scripts folder of the Assets to read and change them.
 - Animation test (from test build 245): A penguin walks, jumps and turns around with a single animation made of keys and image blocks. Tap the star: the “Play named animation” node makes it spin. In the Assets, a sprite sheet to cut up yourself.
+- Parallax test (from test build 303): A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.
 - Car test (from test build 282): Drive a small truck: a ramp, a slalom, crates to knock over and bumps. It drives without a single node.
 - Tilt test (from test build 280): A slide, a plank to tilt and a roof to finish. Tap the plank, then “Rotate”, and drag the red ring. Start the game: the ball rolls.
 - Drawbridge test (from test build 281): Walk on the yellow slab: the bridge comes down and you cross. The blue one raises it, the red one opens the trapdoor. All made with the “Tilt an object (3D)” node.

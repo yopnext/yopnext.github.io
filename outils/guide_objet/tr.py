@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}**: oyunun başında nesneyi gizlemek için işareti kaldır. **{N:Montrer}** düğümü onu gösterir.",
   "**{N:Fixé à l'écran}** (2D'de): kamera hareket etse bile nesne yerinde kalır. Skor ya da düğme için işaretle.",
   "**{N:Opacité}**: 100 % = normal, 0 % = artık görünmez.",
+  "**{N:Flou : %1}** ve **{N:Défilement : %1 %}** (2D görsel, 303 sürümünden itibaren): onu bulanıklaştırmak, zeminden daha yavaş kaydırmak. [Paralaks arka plan](guide:parallaxe) rehberini oku.",
   "**{N:Miroir}** ve **{N:Tête en bas}** (2D'de): resmi ters çevirir.",
   "**{N:Animation au repos}**: birkaç animasyonu varsa, nesnenin hiçbir şey yapmazken oynattığı animasyon.",
   "**{N:Couleur}**: resmi boyar. Beyazda resim gerçek renklerini korur.",

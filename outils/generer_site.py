@@ -58,6 +58,7 @@ GUIDES = [
     ('comportement', 'guide_comportement'),
     ('zone', 'guide_zone'),
     ('parents', 'guide_parents'),
+    ('parallaxe', 'guide_parallaxe'),
     ('variables', 'guide_variables'),
     ('scene', 'guide_scene'),
     ('camera-3d', 'guide_camera3d'),
@@ -259,15 +260,20 @@ def lire_noms(dossier, clone):
     return noms
 
 
+def sans_valeur(nom):
+    """« Flou : %1 » (le titre d'un curseur dans YopNext) se montre « Flou »."""
+    return re.sub(r'\s*[:：]\s*%1\s*%?$', '', nom)
+
+
 def forme(texte, langue, ici, noms=None):
     """Mise en forme d'un texte ; `ici` = chemin de la page, pour les liens (guide:x)."""
     def nom(m):
         fr, _, montre_fr = m.group(1).partition('|')   # {N:clé|texte} : le français montre « texte » (ex. {N:Suite de la scène|Suite})
         if langue == 'fr':
-            return montre_fr or fr
+            return montre_fr or sans_valeur(fr)
         if noms is None or fr not in noms.get(langue, {}):
             sys.exit('Nom de YopNext inconnu en %s : « %s » (relancer avec le clone de YopNext)' % (langue, fr))
-        return noms[langue][fr]
+        return sans_valeur(noms[langue][fr])
     texte = html.escape(re.sub(r'\{N:([^}]+)\}', nom, texte), quote=False)
 
     def lien(m):

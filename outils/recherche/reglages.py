@@ -41,6 +41,17 @@ def G(ident, lieu, noms, textes):
     REGLAGES.append(dict(id=ident, lieu=lieu, noms=list(noms), textes=textes))
 
 
+# ---------- Ajoutés le 30/12/2026 : ils manquaient (parents et groupes, zone de contact)
+G('parent', 'place', ['Parent'], {
+    'fr': ("L'objet suit son parent : il bouge, tourne et grandit avec lui. {N:(aucun)} le rend libre.", None, "parent enfant attacher accrocher suivre suit coller épée chapeau"),
+    'en': ("The object follows its parent: it moves, turns and grows with it. {N:(aucun)} makes it free.", None, "parent child attach stick follow follows sword hat")})
+G('groupe', 'place', ['Groupe'], {
+    'fr': ("Range l'objet dans un groupe de la liste {N:Objets de la scène}, comme un dossier. Il ne fait rien bouger.", "pour un objet qui n'a pas de parent.", "groupe grouper dossier ranger liste"),
+    'en': ("Puts the object in a group of the {N:Objets de la scène} list, like a folder. It does not move anything.", "for an object that has no parent.", "group folder tidy sort list")})
+G('zone-contact', 'comportement', ['Zone de contact...'], {
+    'fr': ("Ouvre l'outil qui règle la partie de l'image qui touche les autres objets : rectangle, rond, contour automatique ou points à la main.", "en 2D.", "zone contact collision toucher hitbox contour transparent vide"),
+    'en': ("Opens the tool that sets which part of the image touches the other objects: rectangle, circle, automatic outline or points placed by hand.", "in 2D.", "contact zone collision hitbox touch outline transparent empty")})
+
 # ---------- En haut de l'Inspecteur
 G('renommer', 'haut', [], {
     'fr': ("Touche le crayon, sous le nom de l'objet. Les nœuds qui utilisent cet objet suivent le nouveau nom.", None,
@@ -141,6 +152,16 @@ G('opacite', 'apparence', ['Opacité', 'Opacité : %1 %'], {
            "« {N:Fondu} ».", None, "opacité transparent transparence invisible fantôme translucide estomper voir travers"),
     'en': ("The further left the slider, the more see-through the object. 100% = normal, 0% = you cannot see it. During the game: the “{N:Opacité}” or “{N:Fondu}” node.",
            None, "opacity transparent transparency see through ghost translucent alpha invisible fade")})
+G('flou', 'apparence', ['Flou', 'Flou : %1'], {
+    'fr': ("0 = l'image est nette, 60 = très floue. Le résultat se voit tout de suite dans la scène. Pendant le jeu : le nœud « {N:Flou de l'objet} ». Voir aussi l'aide « Un décor en parallaxe ».",
+           "en 2D, pour une image.", "flou floue flouter net nette image fond loin lointain profondeur parallaxe adoucir"),
+    'en': ("0 = the image is sharp, 60 = very blurry. You see the result right away in the scene. During the game: the “{N:Flou de l'objet}” node. See also the “A parallax background” guide.",
+           "in 2D, for an image.", "blur blurry blurred sharp image background far depth parallax soften")})
+G('defilement', 'apparence', ['Défilement : %1 %'], {
+    'fr': ("0 = l'image défile comme le sol, 100 = elle ne bouge pas à l'écran, comme un ciel. Pour un décor en parallaxe. Il se voit pendant le jeu, quand la caméra bouge. Le nœud « {N:Défilement du décor} » peut le changer.",
+           "en 2D, pour une image qui n'est pas fixée à l'écran.", "défilement défiler parallaxe décor fond ciel montagnes loin lentement vitesse profondeur", "Défilement"),
+    'en': ("0 = the image scrolls like the ground, 100 = it stays still on the screen, like a sky. For a parallax background. You see it during the game, when the camera moves. The “{N:Défilement du décor}” node can change it.",
+           "in 2D, for an image that is not fixed to the screen.", "scroll scrolling parallax background sky mountains far slow speed depth", "Scrolling")})
 G('miroir', 'apparence', ['Miroir', 'Tête en bas'], {
     'fr': ("{N:Miroir} retourne l'image entre la gauche et la droite. {N:Tête en bas} la retourne entre le haut et le bas. Touche encore pour annuler.", "en 2D.",
            "miroir image dessin retourner retourne inverser gauche droite envers regarder sens symétrie tête bas haut"),

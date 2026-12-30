@@ -24,6 +24,9 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - NOUVEAU NŒUD DU MOTEUR : une ligne dans les 13 fichiers `outils/noeuds/<langue>.txt`. NOUVEAU RÉGLAGE : `outils/generer_reglages.py <clone>`.
   (Avant generer_site.py : `python3 outils/generer_noeuds.py <clone>`, sinon le nouveau nœud est dit « n'existe plus ».) 29/12/2026, version 293 : « Ouvrir un lien » (nœud, mini fiche `bases#ouvrir-lien`, idée `ouvrir-lien`), couleurs des cartes, « Style » du Novel.
   29/12/2026, version 294 : aide « Parents, enfants et groupes » (`parents`, `outils/guide_parents/`, 13 langues, hors fr / en PAS RELUES ; 2 photos du robot du moteur, en français : `parents_1.jpg`, `parents_2.jpg`), idée `parents` de la recherche. À PUBLIER (fusionner) seulement quand la 294 est dans les Releases.
+  30/12/2026, version 303 : aide « Un décor en parallaxe » (`parallaxe`, `outils/guide_parallaxe/`, 13 langues, hors fr / en PAS RELUES ; 2 photos du robot du moteur, en français), réglages « Flou » et « Défilement » (aide `objet`, fiches de la recherche),
+  projet en ligne `essai_parallaxe` (essai_min 303, fabriqué par `outils_essai/essai_parallaxe/` du dépôt du moteur). À PUBLIER (fusionner) seulement quand la 303 est dans les Releases. Un curseur dont le titre est « Flou : %1 » dans le moteur s'écrit `{N:Flou : %1}` : la page montre « Flou ».
+  MANQUENT ENCORE : les explications des 4 nœuds du pantin physique (versions 300 et 302) : d'ici là, lancer generer_site.py SANS clone (avec le clone il s'arrête).
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».

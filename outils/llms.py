@@ -56,7 +56,7 @@ def _simple(texte, noms=None):
         fr = m.group(1).partition('|')[0]
         if noms is None or fr not in noms.get('en', {}):
             sys.exit('Nom de YopNext inconnu en anglais : « %s » (relancer generer_site.py avec le clone de YopNext)' % fr)
-        return noms['en'][fr]
+        return re.sub(r'\s*:\s*%1\s*%?$', '', noms['en'][fr])   # (le titre d'un curseur : « Blur: %1 »)
     texte = re.sub(r'\{N:([^}]+)\}', nom, texte)
 
     def lien(m):

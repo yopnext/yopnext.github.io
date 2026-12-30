@@ -42,6 +42,7 @@ BLOCS = [
   "**{N:Visible}**: hilangkan centang untuk menyembunyikan objek saat permainan dimulai. Node **{N:Montrer}** akan memunculkannya.",
   "**{N:Fixé à l'écran}** (dalam 2D): objek tetap di tempatnya walau kamera bergerak. Centang untuk skor atau tombol.",
   "**{N:Opacité}**: 100 % = normal, 0 % = tidak terlihat lagi.",
+  "**{N:Flou : %1}** dan **{N:Défilement : %1 %}** (gambar 2D, mulai versi 303): membuatnya buram, membuatnya bergulir lebih lambat dari tanah. Baca [Latar dengan efek paralaks](guide:parallaxe).",
   "**{N:Miroir}** dan **{N:Tête en bas}** (dalam 2D): membalik gambar.",
   "**{N:Animation au repos}**: yang dimainkan objek saat diam, jika punya beberapa animasi.",
   "**{N:Couleur}**: mewarnai gambar. Dengan putih, gambar tetap berwarna asli.",

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Uno sfondo in parallasse | YopNext</title>
+<meta name="description" content="Dare profondità a uno sfondo 2D in YopNext: le montagne sono sfocate e si muovono piano, il terreno scorre veloce. Due cursori, nessun nodo.">
+<link rel="canonical" href="https://yopnext.github.io/guides/it/parallaxe.html">
+<meta property="og:title" content="Uno sfondo in parallasse | YopNext">
+<meta property="og:description" content="Dare profondità a uno sfondo 2D in YopNext: le montagne sono sfocate e si muovono piano, il terreno scorre veloce. Due cursori, nessun nodo.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/parallaxe.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/parallaxe.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/parallaxe.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/parallaxe.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/parallaxe.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/parallaxe.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/parallaxe.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/parallaxe.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/parallaxe.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/parallaxe.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/parallaxe.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/parallaxe.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/parallaxe.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/parallaxe.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../it/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Aiuto ▾</summary><div class="liste">
+<details><summary>🚀 Per iniziare</summary><a href="accueil.html">La schermata iniziale</a><a href="bases.html">Le basi con i nodi</a><a href="essentiel.html">L&#x27;essenziale</a><a href="langue.html">Scegliere la lingua</a></details>
+<details><summary>🧩 Nodi, variabili e script</summary><a href="../../it/noeuds.html">🧩 Tutti i nodi</a><a href="variables.html">Variabili</a><a href="scripts.html">Gli script in YopNext</a><a href="noeud-script.html">Creare un nodo con uno script</a></details>
+<details open><summary>🎮 Oggetti e scene</summary><a href="objet.html">Impostazioni di un oggetto</a><a href="parents.html">Genitori e gruppi</a><a href="comportement.html">Comportamento</a><a href="zone.html">Zona di contatto</a><a href="voiture.html">Creare un&#x27;auto (3D)</a><a href="prendre.html">Prendere e lanciare un oggetto</a><a href="prefab.html">Prefab</a><a href="interface.html">Pulsanti e interfaccia</a><a href="scene.html">Impostazioni della scena</a><a href="parallaxe.html" class="ici" aria-current="page">Sfondo in parallasse</a><a href="lumieres.html">Regolare le luci</a><a href="camera-3d.html">Telecamera di una scena 3D</a><a href="bandeau.html">Spostare, ruotare, inclinare (3D)</a><a href="grille.html">Costruire con la griglia (3D)</a></details>
+<details><summary>🎨 Immagini, testi e musica</summary><a href="texte.html">Testo</a><a href="titres.html">Titoli</a><a href="retouche.html">Ritocco</a><a href="animation.html">Animazione</a><a href="animation-3d.html">Animazione 3D</a><a href="particules.html">Effetti di particelle</a><a href="bruitages.html">Effetti sonori</a><a href="musique.html">Musica</a></details>
+<details><summary>📖 Storie e ritratti</summary><a href="novel.html">La modalità Novel</a><a href="portrait.html">Ritratto animato</a></details>
+<details><summary>📦 Condividere il gioco, YopNext su PC</summary><a href="projet.html">Menu Progetto</a><a href="pc.html">YopNext su PC</a></details>
+</div></details>
+<a class="chercher" href="../../it/recherche.html">🔍 Cerca</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/it/">← Yop2D</a>
+</nav>
+<header>
+<h1>Uno sfondo in parallasse</h1>
+<p>Guida · con immagini</p>
+<p class="langues" dir="ltr"><a href="../fr/parallaxe.html" hreflang="fr">Français</a> · <a href="../en/parallaxe.html" hreflang="en">English</a> · <a href="../es/parallaxe.html" hreflang="es">Español</a> · <a href="../de/parallaxe.html" hreflang="de">Deutsch</a> · <strong>Italiano</strong> · <a href="../pt/parallaxe.html" hreflang="pt">Português</a> · <a href="../ru/parallaxe.html" hreflang="ru">Русский</a> · <a href="../id/parallaxe.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parallaxe.html" hreflang="tr">Türkçe</a> · <a href="../zh/parallaxe.html" hreflang="zh">中文</a> · <a href="../ja/parallaxe.html" hreflang="ja">日本語</a> · <a href="../ar/parallaxe.html" hreflang="ar">العربية</a> · <a href="../fa/parallaxe.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ Per YopNext, dalla versione 303.</p>
+<h2 id="but">A cosa serve</h2>
+<p>Guarda dal finestrino di un treno: gli alberi passano veloci, le montagne si muovono appena. Uno sfondo in <strong>parallasse</strong> fa lo stesso, e il tuo gioco 2D acquista subito profondità. Un po' di sfocatura su ciò che è lontano rafforza l'effetto.</p>
+<figure class="capture"><img src="../img/parallaxe_1.jpg" alt="Lo stesso sfondo durante il gioco: montagne e foglie sfocate, l&#x27;eroe nitido" loading="lazy"><figcaption>Lo stesso sfondo durante il gioco: montagne e foglie sfocate, l'eroe nitido</figcaption></figure>
+<h2 id="images">1. Preparare le immagini</h2>
+<div class="method"><ol><li>Serve un'immagine per ogni livello: cielo, montagne, colline, terreno... Tranne che per il cielo, lo sfondo dell'immagine deve essere trasparente.</li><li>Mettile nella scena e ordinale con <strong>Z</strong>: il numero più grande sta davanti.</li><li>Usa immagini più larghe dello schermo, oppure metti due copie una accanto all'altra.</li></ol></div>
+<h2 id="regler">2. Regolare ogni livello</h2>
+<p>Tocca un'immagine e apri <strong>Impostazioni</strong>, parte <strong>Aspetto</strong>. Sotto l'opacità ci sono due cursori:</p>
+<div class="method"><ul><li><strong>Sfocatura</strong>: 0 = immagine nitida, 60 = molto sfocata. Il risultato si vede subito nella scena.</li><li><strong>Scorrimento</strong>: 0 = l'immagine scorre come il terreno, 100 = resta ferma sullo schermo, come un cielo. Si vede durante il gioco.</li></ul></div>
+<figure class="capture"><img src="../img/parallaxe_2.jpg" alt="Le montagne sono scelte: sfocatura 8, scorrimento 85" loading="lazy"><figcaption>Le montagne sono scelte: sfocatura 8, scorrimento 85</figcaption></figure>
+<h2 id="valeurs">Valori per cominciare</h2>
+<table class="ordres fiche"><tr><th>Livello</th><th>Sfocatura</th><th>Scorrimento</th></tr>
+<tr><td>Cielo</td><td>0</td><td>100</td></tr>
+<tr><td>Montagne</td><td>8</td><td>85</td></tr>
+<tr><td>Colline</td><td>4</td><td>60</td></tr>
+<tr><td>Alberi</td><td>2</td><td>30</td></tr>
+<tr><td>Terreno ed eroe</td><td>0</td><td>0</td></tr>
+<tr><td>Foglie davanti a tutto</td><td>12</td><td>0</td></tr>
+</table>
+<p class="tip">💡 Più è lontano, più i due numeri sono grandi. Poi regola a occhio.</p>
+<h2 id="camera">3. Far muovere la telecamera</h2>
+<p>Se la telecamera non si muove, non scorre nulla. Apri <strong>Impostazioni della scena...</strong>, scheda <strong>Telecamera</strong>, e scegli il tuo eroe in <strong>Segui l'oggetto</strong>. Tocca <strong>▶  Gioca</strong> e vai avanti.</p>
+<h2 id="noeuds">Cambiare la sfocatura durante il gioco</h2>
+<p>I cursori danno i valori iniziali. Durante il gioco, il nodo <strong>Sfocatura dell'oggetto</strong> cambia la sfocatura e il nodo <strong>Scorrimento dello sfondo</strong> cambia lo scorrimento. Quando fermi il gioco, le tue impostazioni tornano.</p>
+<p class="tip">💡 Una nuvola può scorrere e avanzare da sola: dalle il modo di muoversi <strong>Pattuglia</strong> con una gravità di 0.</p>
+<h2 id="souci">Se non funziona</h2>
+<div class="method"><ul><li><strong>Non vedo i cursori</strong>: ci sono per un'immagine in 2D, non per una forma, un testo, un pulsante o un oggetto 3D.</li><li><strong>Manca lo scorrimento</strong>: togli la spunta a <strong>Fisso sullo schermo</strong>.</li><li><strong>Non scorre nulla</strong>: la telecamera non si muove, guarda il passo 3.</li><li><strong>Si vede il bordo di un'immagine</strong>: usa un'immagine più larga o aggiungi una copia accanto.</li></ul></div>
+<h2 id="plus">Per andare oltre</h2>
+<p>L'esempio «Prova parallasse», in <strong>Esempi</strong>, contiene questo sfondo. Le altre impostazioni sono in <a href="objet.html">Le impostazioni di un oggetto</a> e <a href="scene.html">Le impostazioni della scena</a>.</p>
+<p class="tip">🚀 <strong>YopNext migliora regolarmente!</strong> Può essere un po' più avanti di questa guida: forse un pulsante ha cambiato posto o una novità non è ancora spiegata. Vuoi provarlo, hai una domanda o un'idea? Vieni a trovarci su <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, ti risponderemo con piacere.</p>
+</main>
+<footer>YopNext · Sfondo in parallasse<br><a href="../../confidentialite.html#en">Privacy</a></footer>
+</body>
+</html>
