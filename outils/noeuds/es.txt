@@ -88,6 +88,11 @@ N_ORIENTER: El primer objeto se gira una vez hacia el segundo.
 N_ANGLE: Da este ángulo al objeto. 0 = recto.
 N_PENCHER_OBJET: Inclina el objeto hasta este ángulo, en este tiempo (0 = de golpe): puente levadizo, trampilla, balancín. {N:Tout droit} lo endereza. {N:Ce qui ne bouge pas} = la bisagra.
 N_LIEN: Abre una página web en el navegador del jugador. Solo una dirección https, y solo justo después de un toque. Versión 293.
+N_LAMPE: Cambia la fuerza de una lámpara, una antorcha o un foco: 0 = apagada, 100 = normal, 300 = tres veces más fuerte. Segundos: 0 = enseguida; si no, suavemente. Versión 304.
+N_PF_CASSER: Marioneta física: rompe las uniones que sujetan esta pieza (su nombre), y se cae. Vacío = todas las uniones. Versión 300.
+N_PF_MOTEUR: Marioneta física: ajusta el motor que sujeta esta pieza (vacío = todos). Vueltas por segundo; un número negativo gira al revés. Para una bisagra que apunta a un ángulo: ese ángulo en grados. Versión 300.
+N_PF_PIECE: Marioneta física: muestra, oculta, agranda o hace más pesada una pieza durante el juego, o ajusta su rebote y su fricción. Una pieza oculta ya no toca nada. Versión 302.
+N_PF_LIAISON: Marioneta física: ajusta durante el juego la unión que sujeta esta pieza: su rigidez (muelle más duro), su amortiguación (rebota menos) o la fuerza de su motor. Versión 302.
 N_POUSSER: Da un empujón al objeto en una dirección: 0° = hacia la derecha, 90° = hacia arriba. La fuerza es una velocidad en m/s. Para un objeto sólido en 3D: {N:Pousser (3D)}.
 N_VITESSE: Da al objeto una velocidad hacia la derecha (X) y hacia arriba (Y), en m/s. Para un objeto sólido en 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: El objeto ya no puede salir de la pantalla.
@@ -276,7 +281,7 @@ N_DELAI: Como {N:Pas plus souvent que}, pero cada objeto tiene su propia espera,
 N_PLAN_CINEMA: Filma el objeto como en el cine o en la tele, hasta el siguiente nodo de cámara. Cambio suave 0 = corte seco.
 N_SCRIPT: Lanza un script Lua de la carpeta Scripts. El objeto elegido se llama self en el script.
 N_SCRIPT_STOP: Detiene este script.
-N_VIDEO_JOUER: Reproduce el vídeo de un objeto Vídeo.
+N_VIDEO_JOUER: Reproduce el vídeo de un objeto Vídeo. Se detiene con la pausa del juego y sigue el volumen general (versión 304).
 N_VIDEO_PAUSE: El vídeo se para donde está; {N:Jouer la vidéo} lo reanuda.
 N_VIDEO_ARRETER: Detiene el vídeo y vuelve a su principio.
 N_VIDEO_FINIE: Se activa al final del vídeo (nunca si está en bucle).

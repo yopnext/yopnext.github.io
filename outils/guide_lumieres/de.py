@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Tippe dann auf deine Lampe. Im Fenster **{N:Réglages}**:"),
  ('ul', [
-  "**{N:Couleur}**: Sie bestimmt die Farbe **und die Stärke** des Lichts. Eine helle Farbe leuchtet stark, eine dunkle nur schwach.",
+  "**{N:Couleur}**: die Farbe des Lichts. Eine dunkle Farbe leuchtet schwächer als eine helle.",
+  "**{N:Force de la lumière : %1 %}** (Version 304): von `0` (aus) bis `300` (dreimal so stark). `100` = normal. Das Ergebnis siehst du sofort.",
   "**{N:Largeur, hauteur, profondeur}**: Je größer das Objekt, desto weiter leuchtet es. Tippe auf **{N:▶  Jouer}**, um das Ergebnis gut zu sehen.",
  ]),
  ('img', 'lumieres_2.jpg', "Dieselbe Lampe mit drei Farben: `#ffffff`, `#808080` und `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: Wähle eine sehr dunkle Farbe, zum Beispiel ein Nachtblau.",
  ]),
  ('h2', "In 3D: die Lampe im Spiel ändern", 'jeu'),
- ('p', "Der Knoten **{N:Changer la couleur}** ändert auch das Licht der Lampe. Hier tippt man auf die Lampe und sie leuchtet schwächer:"),
+ ('p', "Am einfachsten (Version 304): der Knoten **{N:Force de la lampe (3D)}**. Wähle die Lampe, ihre **{N:Force (%)}** von `0` bis `300` und die Zeit in **{N:Secondes}**. `0` Sekunden = sofort; `2` = sie ändert sich sanft."),
+ ('p', "Der Knoten **{N:Changer la couleur}** geht auch: Er ändert Farbe und Stärke zugleich. Hier tippt man auf die Lampe und sie leuchtet schwächer:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Ein Tippen macht die Lampe schwächer"),
  ('ul', [
   "`#ffffff`: volle Stärke, in Weiß.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**Die 3D-Lampe erhellt nichts**: Die Szene ist zu hell oder die Umgebung zu weit weg. Mach Nacht oder vergrößere die Lampe.",
   "**In 2D macht der Knoten {N:Lumière} nichts**: Der Knoten **{N:Obscurité}** fehlt oder steht auf `0`.",
-  "**Die Lampe ist nicht stark genug**: Weiß `#ffffff` ist das Maximum. Stelle eine zweite Lampe daneben.",
+  "**Die Lampe ist nicht stark genug**: Stelle **{N:Force de la lumière : %1 %}** bis auf `300`, oder setze eine zweite Lampe daneben.",
   "**{N:Halo lumineux} erhellt die Umgebung nicht**: Das ist nur ein Schein, der um das Objekt gezeichnet wird.",
  ]),
  ('h2', "Weiter geht's", 'plus'),

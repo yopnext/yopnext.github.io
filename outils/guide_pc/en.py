@@ -23,6 +23,7 @@ BLOCS = [
  ('ul', [
   "**The wheel**: zoom, in the scene and on the nodes page.",
   "**The right or middle button, held down**: move the view of the scene.",
+  "**The right button, in the {N:Retouche} tool** (version 304): erase, without changing tool.",
   "**The F11 key**: enter or leave full screen.",
   "**The Esc key**: stops the game you are testing. In the editor, it closes what is open, one thing at a time: a menu, then a window.",
   "**Ctrl + Z and Ctrl + Y**: undo and redo.",

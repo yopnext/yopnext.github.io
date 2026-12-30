@@ -88,6 +88,11 @@ N_ORIENTER: Birinci nesne bir kez ikinciye doğru döner.
 N_ANGLE: Nesneye bu açıyı verir. 0 = düz.
 N_PENCHER_OBJET: Nesneyi bu sürede bu açıya kadar eğer (0 = bir anda): asma köprü, kapak, tahterevalli. {N:Tout droit} onu dikleştirir. {N:Ce qui ne bouge pas} = menteşe.
 N_LIEN: Oyuncunun tarayıcısında bir web sayfası açar. Yalnızca https adresi ve yalnızca bir dokunuştan hemen sonra. Sürüm 293.
+N_LAMPE: Bir lambanın, meşalenin ya da projektörün gücünü değiştirir: 0 = kapalı, 100 = normal, 300 = üç kat güçlü. Saniye: 0 = hemen, yoksa yumuşakça. Sürüm 304.
+N_PF_CASSER: Fizikli kukla: bu parçayı (adı) tutan bağlantıları koparır, parça düşer. Boş = tüm bağlantılar. Sürüm 300.
+N_PF_MOTEUR: Fizikli kukla: bu parçayı tutan motoru ayarlar (boş = hepsi). Saniyede tur; negatif sayı ters yöne döndürür. Bir açıya yönelen menteşe için: derece olarak o açı. Sürüm 300.
+N_PF_PIECE: Fizikli kukla: oyun sırasında bir parçayı gösterir, gizler, büyütür ya da ağırlaştırır; sekmesini ve sürtünmesini ayarlar. Gizli parça hiçbir şeye değmez. Sürüm 302.
+N_PF_LIAISON: Fizikli kukla: oyun sırasında bu parçayı tutan bağlantıyı ayarlar: sertlik (daha sert yay), sönümleme (daha az seker) ya da motorunun gücü. Sürüm 302.
 N_POUSSER: Nesneyi bir yöne iter: 0° = sağa, 90° = yukarı. Güç, m/s olarak bir hızdır. 3D'de katı bir nesne için: {N:Pousser (3D)}.
 N_VITESSE: Nesneye sağa (X) ve yukarı (Y) doğru bir hız verir, m/s olarak. 3D'de katı bir nesne için: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: Nesne artık ekrandan çıkamaz.
@@ -276,7 +281,7 @@ N_DELAI: {N:Pas plus souvent que} gibidir, ama her nesnenin kendi süresi vardı
 N_PLAN_CINEMA: Nesneyi sinemadaki ya da televizyondaki gibi çeker, bir sonraki kamera düğümüne kadar. Yumuşak geçiş 0 = ani değişim.
 N_SCRIPT: Betik klasöründeki bir Lua betiğini çalıştırır. Seçilen nesnenin betikteki adı self olur.
 N_SCRIPT_STOP: Bu betiği durdurur.
-N_VIDEO_JOUER: Bir Video nesnesinin videosunu oynatır.
+N_VIDEO_JOUER: Bir Video nesnesinin videosunu oynatır. Oyun duraklatılınca durur ve genel sesi izler (sürüm 304).
 N_VIDEO_PAUSE: Video olduğu yerde durur; {N:Jouer la vidéo} onu sürdürür.
 N_VIDEO_ARRETER: Videoyu durdurur ve başına döner.
 N_VIDEO_FINIE: Video bitince çalışır (video döngüdeyse hiç çalışmaz).

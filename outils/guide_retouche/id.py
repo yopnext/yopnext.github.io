@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (untuk {N:Pot} dan {N:Fond}): pada 0, hanya warna yang persis sama yang diambil; lebih tinggi, warna yang mirip juga. Naikkan kalau latarnya tidak satu warna saja.",
   "**{N:Zone touchée}** / **{N:Toute l'image}**: mengisi hanya area yang kamu sentuh, atau semua tempat berwarna itu sekaligus.",
  ]),
+ ('tip', "Di PC (versi 304): dengan **{N:Pinceau}**, tahan **tombol kanan** mouse untuk menghapus. Lepaskan, dan kamu menggambar lagi."),
 
  ('h2', "4. Mengubah seluruh gambar", 'image'),
  ('p', "Sentuh **{N:Image}** (di samping **{N:Outil}**) untuk pengaturan yang mengenai seluruh gambar:"),

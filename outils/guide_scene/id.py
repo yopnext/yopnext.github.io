@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "Tab {N:Caméra} pada adegan 2D"),
  ('img', 'scene_6.jpg', "Tab {N:Caméra} pada adegan 3D"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (di 2D, versi 304): berapa meter di atas objek kamera melihat. `0` = objek tetap di tengah layar.",
   "**{N:Vue}** (dalam 3D): **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}**, atau **{N:De dessus}**. Kamu harus memilih dulu objek yang diikuti.",
   "**{N:Champ de vision}** (dalam 3D): angka besar menampilkan lebih banyak pemandangan, angka kecil memperbesar.",
   "**{N:Distance de vue}** (dalam 3D): lebih jauh dari itu, pemandangan tidak digambar lagi.",

@@ -162,6 +162,11 @@ G('defilement', 'apparence', ['Défilement : %1 %'], {
            "en 2D, pour une image qui n'est pas fixée à l'écran.", "défilement défiler parallaxe décor fond ciel montagnes loin lentement vitesse profondeur", "Défilement"),
     'en': ("0 = the image scrolls like the ground, 100 = it stays still on the screen, like a sky. For a parallax background. You see it during the game, when the camera moves. The “{N:Défilement du décor}” node can change it.",
            "in 2D, for an image that is not fixed to the screen.", "scroll scrolling parallax background sky mountains far slow speed depth", "Scrolling")})
+G('force-lumiere', 'apparence', ['Force de la lumière : %1 %'], {
+    'fr': ("0 = la lumière est éteinte, 100 = normale, 300 = trois fois plus forte. Le résultat se voit tout de suite. Pendant le jeu : le nœud « {N:Force de la lampe (3D)} ».",
+           "en 3D, pour une lampe, une torche ou un projecteur.", "force intensité puissance lumière lampe torche projecteur éclairer fort faible éteindre", "Force de la lumière"),
+    'en': ("0 = the light is off, 100 = normal, 300 = three times stronger. You see the result right away. During the game: the “{N:Force de la lampe (3D)}” node.",
+           "in 3D, for a lamp, a torch or a spotlight.", "strength intensity power brightness light lamp torch spotlight strong dim off", "Light strength")})
 G('miroir', 'apparence', ['Miroir', 'Tête en bas'], {
     'fr': ("{N:Miroir} retourne l'image entre la gauche et la droite. {N:Tête en bas} la retourne entre le haut et le bas. Touche encore pour annuler.", "en 2D.",
            "miroir image dessin retourner retourne inverser gauche droite envers regarder sens symétrie tête bas haut"),

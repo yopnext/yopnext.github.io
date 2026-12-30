@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Tolérance}** (pour {N:Pot} et {N:Fond}) : à 0, seule la couleur exacte est prise ; plus haut, les couleurs proches aussi. Monte-la si le fond n'est pas d'une seule couleur.",
   "**{N:Zone touchée}** / **{N:Toute l'image}** : remplir seulement la zone qu'on touche, ou tous les endroits de cette couleur d'un coup.",
  ]),
+ ('tip', "Sur PC (version 304) : avec **{N:Pinceau}**, garde le **bouton droit** de la souris appuyé pour effacer. Tu le lâches, et tu dessines de nouveau."),
 
  ('h2', "4. Changer toute l'image", 'image'),
  ('p', "Touche **{N:Image}** (à côté de **{N:Outil}**) pour les réglages qui touchent l'image entière :"),

@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "2D シーンの {N:Caméra} タブ"),
  ('img', 'scene_6.jpg', "3D シーンの {N:Caméra} タブ"),
  ('ul', [
+  "**{N:Hauteur de la caméra}**（2D、バージョン 304）：カメラがオブジェクトの何メートル上を見るか。`0` = オブジェクトが画面の中央になります。",
   "**{N:Vue}**（3D）：**{N:Comme dans l'éditeur}**、**{N:Derrière lui}**、**{N:Dans ses yeux}**、**{N:De dessus}**。先に、追うオブジェクトを選んでください。",
   "**{N:Champ de vision}**（3D）：数字が大きいと広く見え、小さいとズームになります。",
   "**{N:Distance de vue}**（3D）：これより遠い景色は描かれません。",

@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "2D bir sahnenin {N:Caméra} sekmesi"),
  ('img', 'scene_6.jpg', "3D bir sahnenin {N:Caméra} sekmesi"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (2D'de, sürüm 304): kamera nesnenin kaç metre üstüne bakar. `0` = nesne ekranın ortasında kalır.",
   "**{N:Vue}** (3D'de): **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}** ya da **{N:De dessus}**. Önce izlenecek bir nesne seçmek gerekir.",
   "**{N:Champ de vision}** (3D'de): büyük sayı daha çok dekor gösterir, küçük sayı yakınlaştırır.",
   "**{N:Distance de vue}** (3D'de): bunun ötesinde dekor çizilmez.",

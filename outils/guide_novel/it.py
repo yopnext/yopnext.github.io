@@ -53,6 +53,7 @@ BLOCS = [
  ]),
  ('tip', "Per **incollare** un testo già scritto: tieni il dito mezzo secondo sulla casella (o clic destro su PC), poi tocca **{N:Coller}**. Un testo lungo arriva per intero. **{N:Tout sélectionner}** fa apparire **{N:Copier}** e **{N:Couper}**. (Dalla versione 290; Windows 38.)"),
  ('tip', "In **{N:Style}**, lo sfondo della fascia, il testo e il nome hanno ciascuno il proprio colore: toccalo per aprire la finestra {N:Couleur}, con il contagocce. Lo sfondo ha anche la sua opacità. (Dalla versione 293; Windows 41.)"),
+ ('tip', "Nella scena **{N:Écran titre}** puoi mettere il tuo logo e i tuoi pulsanti disegnati: [come fare](guide:interface#style). Dalla versione 304, la finestra delle partite resta davanti al logo."),
 
  ('h2', "5. La finestra Seguito: quando passare alla scena successiva", 'suite'),
  ('p', "Ogni freccia della mappa appare qui, con il nome della scena a cui porta. Per ognuna, **{N:quand :}** dice che cosa la fa partire:"),

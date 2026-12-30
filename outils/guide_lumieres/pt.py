@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Depois toque na sua lâmpada. Na janela **{N:Réglages}**:"),
  ('ul', [
-  "**{N:Couleur}**: dá a cor **e a força** da luz. Uma cor clara ilumina muito, uma cor escura ilumina pouco.",
+  "**{N:Couleur}**: a cor da luz. Uma cor escura ilumina menos que uma cor clara.",
+  "**{N:Force de la lumière : %1 %}** (versão 304): de `0` (apagada) a `300` (três vezes mais forte). `100` = normal. O resultado aparece na hora.",
   "**{N:Largeur, hauteur, profondeur}**: quanto maior o objeto, mais longe ele ilumina. Toque em **{N:▶  Jouer}** para ver bem o resultado.",
  ]),
  ('img', 'lumieres_2.jpg', "A mesma lâmpada com três cores: `#ffffff`, `#808080` e `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: escolha uma cor muito escura, por exemplo um azul-noite.",
  ]),
  ('h2', "Em 3D: mudar a lâmpada durante o jogo", 'jeu'),
- ('p', "O nó **{N:Changer la couleur}** também muda a luz da lâmpada. Aqui, você toca na lâmpada e ela ilumina menos:"),
+ ('p', "O mais simples (versão 304): o nó **{N:Force de la lampe (3D)}**. Escolha a lâmpada, a sua **{N:Force (%)}** de `0` a `300` e o tempo em **{N:Secondes}**. `0` segundos = na hora; `2` = ela muda suavemente."),
+ ('p', "O nó **{N:Changer la couleur}** também serve: muda a cor e a força ao mesmo tempo. Aqui, tocamos na lâmpada e ela ilumina menos:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Um toque diminui a lâmpada"),
  ('ul', [
   "`#ffffff`: a força máxima, em branco.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**A lâmpada 3D não ilumina nada**: a cena está clara demais ou o cenário está longe demais. Faça a noite ou aumente a lâmpada.",
   "**Em 2D, o nó {N:Lumière} não faz nada**: falta o nó **{N:Obscurité}**, ou ele está em `0`.",
-  "**A lâmpada não é forte o bastante**: o branco `#ffffff` é o máximo. Coloque uma segunda lâmpada ao lado.",
+  "**A lâmpada não é forte o bastante**: aumente **{N:Force de la lumière : %1 %}** até `300`, ou ponha uma segunda lâmpada ao lado.",
   "**{N:Halo lumineux} não ilumina o cenário**: é só um brilho desenhado ao redor do objeto.",
  ]),
  ('h2', "Para ir mais longe", 'plus'),

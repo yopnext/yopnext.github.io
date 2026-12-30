@@ -25,7 +25,8 @@ BLOCS = [
  ]),
  ('p', "Después toca tu lámpara. En la ventana **{N:Réglages}**:"),
  ('ul', [
-  "**{N:Couleur}**: da el color **y la fuerza** de la luz. Un color claro ilumina mucho, un color oscuro ilumina poco.",
+  "**{N:Couleur}**: el color de la luz. Un color oscuro ilumina menos que uno claro.",
+  "**{N:Force de la lumière : %1 %}** (versión 304): de `0` (apagada) a `300` (tres veces más fuerte). `100` = normal. El resultado se ve enseguida.",
   "**{N:Largeur, hauteur, profondeur}**: cuanto más grande es el objeto, más lejos ilumina. Toca **{N:▶  Jouer}** para ver bien el resultado.",
  ]),
  ('img', 'lumieres_2.jpg', "La misma lámpara con tres colores: `#ffffff`, `#808080` y `#303030`"),
@@ -36,7 +37,8 @@ BLOCS = [
   "**{N:Lumière générale}**: elige un color muy oscuro, por ejemplo un azul noche.",
  ]),
  ('h2', "En 3D: cambiar la lámpara durante el juego", 'jeu'),
- ('p', "El nodo **{N:Changer la couleur}** también cambia la luz de la lámpara. Aquí, tocas la lámpara e ilumina menos:"),
+ ('p', "Lo más sencillo (versión 304): el nodo **{N:Force de la lampe (3D)}**. Elige la lámpara, su **{N:Force (%)}** de `0` a `300` y el tiempo en **{N:Secondes}**. `0` segundos = enseguida; `2` = cambia suavemente."),
+ ('p', "El nodo **{N:Changer la couleur}** también sirve: cambia el color y la fuerza a la vez. Aquí, tocamos la lámpara e ilumina menos:"),
  ('img', 'lumieres/{langue}/lampe_couleur.png', "Un toque baja la lámpara"),
  ('ul', [
   "`#ffffff`: la fuerza máxima, en blanco.",
@@ -61,7 +63,7 @@ BLOCS = [
  ('ul', [
   "**La lámpara 3D no ilumina nada**: la escena es demasiado clara o el decorado está demasiado lejos. Haz que sea de noche o agranda la lámpara.",
   "**En 2D, el nodo {N:Lumière} no hace nada**: falta el nodo **{N:Obscurité}** o está en `0`.",
-  "**La lámpara no es bastante fuerte**: el blanco `#ffffff` es el máximo. Pon una segunda lámpara al lado.",
+  "**La lámpara no es bastante fuerte**: sube **{N:Force de la lumière : %1 %}** hasta `300`, o pon una segunda lámpara al lado.",
   "**{N:Halo lumineux} no ilumina el decorado**: es solo un resplandor dibujado alrededor del objeto.",
  ]),
  ('h2', "Para ir más lejos", 'plus'),

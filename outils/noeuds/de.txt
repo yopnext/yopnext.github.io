@@ -88,6 +88,11 @@ N_ORIENTER: Das erste Objekt dreht sich einmal zum zweiten hin.
 N_ANGLE: Gibt dem Objekt diesen Winkel. 0 = gerade.
 N_PENCHER_OBJET: Neigt das Objekt in dieser Zeit bis zu diesem Winkel (0 = sofort): Zugbrücke, Falltür, Wippe. {N:Tout droit} richtet es auf. {N:Ce qui ne bouge pas} = das Scharnier.
 N_LIEN: Öffnet eine Webseite im Browser des Spielers. Nur eine https-Adresse und nur direkt nach einer Berührung. Version 293.
+N_LAMPE: Ändert die Stärke einer Lampe, Fackel oder eines Scheinwerfers: 0 = aus, 100 = normal, 300 = dreimal so stark. Sekunden: 0 = sofort, sonst sanft. Version 304.
+N_PF_CASSER: Physik-Hampelmann: bricht die Verbindungen, die dieses Teil (sein Name) halten; es fällt ab. Leer = alle Verbindungen. Version 300.
+N_PF_MOTEUR: Physik-Hampelmann: stellt den Motor ein, der dieses Teil hält (leer = alle). Umdrehungen pro Sekunde; eine negative Zahl dreht andersherum. Bei einem Scharnier mit Zielwinkel: dieser Winkel in Grad. Version 300.
+N_PF_PIECE: Physik-Hampelmann: zeigt, versteckt, vergrößert oder beschwert ein Teil im Spiel, oder stellt sein Abprallen und seine Reibung ein. Ein verstecktes Teil berührt nichts mehr. Version 302.
+N_PF_LIAISON: Physik-Hampelmann: stellt im Spiel die Verbindung ein, die dieses Teil hält: Steifheit (härtere Feder), Dämpfung (federt weniger) oder die Kraft des Motors. Version 302.
 N_POUSSER: Gibt dem Objekt einen Stoß in eine Richtung: 0° = nach rechts, 90° = nach oben. Die Kraft ist ein Tempo in m/s. Für ein festes Objekt in 3D: {N:Pousser (3D)}.
 N_VITESSE: Gibt dem Objekt ein Tempo nach rechts (X) und nach oben (Y), in m/s. Für ein festes Objekt in 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: Das Objekt kann den Bildschirm nicht mehr verlassen.
@@ -276,7 +281,7 @@ N_DELAI: Wie {N:Pas plus souvent que}, aber jedes Objekt hat seine eigene Wartez
 N_PLAN_CINEMA: Filmt das Objekt wie im Kino oder im Fernsehen, bis zum nächsten Kamera-Knoten. Sanfter Wechsel 0 = harter Schnitt.
 N_SCRIPT: Startet ein Lua-Skript aus dem Ordner für Skripte. Das gewählte Objekt heißt im Skript self.
 N_SCRIPT_STOP: Stoppt dieses Skript.
-N_VIDEO_JOUER: Spielt das Video eines Video-Objekts ab.
+N_VIDEO_JOUER: Spielt das Video eines Video-Objekts ab. Es hält bei Spielpause an und folgt der Gesamtlautstärke (Version 304).
 N_VIDEO_PAUSE: Das Video bleibt stehen, wo es ist; {N:Jouer la vidéo} lässt es weiterlaufen.
 N_VIDEO_ARRETER: Stoppt das Video und geht zu seinem Anfang zurück.
 N_VIDEO_FINIE: Startet am Ende des Videos (nie, wenn es endlos läuft).

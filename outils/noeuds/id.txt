@@ -88,6 +88,11 @@ N_ORIENTER: Objek pertama berputar satu kali untuk menghadap objek kedua.
 N_ANGLE: Memberi objek sudut ini. 0 = tegak.
 N_PENCHER_OBJET: Memiringkan objek sampai sudut ini, dalam waktu ini (0 = langsung): jembatan angkat, pintu jebakan, jungkat-jungkit. {N:Tout droit} menegakkannya. {N:Ce qui ne bouge pas} = engselnya.
 N_LIEN: Membuka halaman web di browser pemain. Hanya alamat https, dan hanya tepat setelah sentuhan. Versi 293.
+N_LAMPE: Mengubah kekuatan lampu, obor, atau lampu sorot: 0 = mati, 100 = normal, 300 = tiga kali lebih kuat. Detik: 0 = langsung, selain itu perlahan. Versi 304.
+N_PF_CASSER: Boneka fisika: memutus sambungan yang menahan bagian ini (namanya), lalu bagian itu jatuh. Kosong = semua sambungan. Versi 300.
+N_PF_MOTEUR: Boneka fisika: mengatur motor yang menahan bagian ini (kosong = semua). Putaran per detik; angka negatif berputar ke arah lain. Untuk engsel yang menuju sudut: sudut itu dalam derajat. Versi 300.
+N_PF_PIECE: Boneka fisika: menampilkan, menyembunyikan, memperbesar, atau memperberat bagian saat bermain, atau mengatur pantulan dan gesekannya. Bagian yang tersembunyi tidak menyentuh apa pun. Versi 302.
+N_PF_LIAISON: Boneka fisika: saat bermain, mengatur sambungan yang menahan bagian ini: kekakuan (pegas lebih keras), redaman (memantul lebih sedikit), atau tenaga motornya. Versi 302.
 N_POUSSER: Memberi objek dorongan ke satu arah: 0° = ke kanan, 90° = ke atas. Gayanya adalah kecepatan dalam m/s. Untuk objek padat di 3D: {N:Pousser (3D)}.
 N_VITESSE: Memberi objek kecepatan ke kanan (X) dan ke atas (Y), dalam m/s. Untuk objek padat di 3D: {N:Régler la vitesse (3D)}.
 N_GARDER_ECRAN: Objek tidak bisa lagi keluar dari layar.
@@ -276,7 +281,7 @@ N_DELAI: Seperti {N:Pas plus souvent que}, tetapi setiap objek punya waktu tungg
 N_PLAN_CINEMA: Merekam objek seperti di film atau di TV, sampai node kamera berikutnya. Pindah halus 0 = langsung berganti.
 N_SCRIPT: Menjalankan skrip Lua dari folder Skrip. Objek yang dipilih disebut self di dalam skrip.
 N_SCRIPT_STOP: Menghentikan skrip ini.
-N_VIDEO_JOUER: Memutar video dari objek Video.
+N_VIDEO_JOUER: Memutar video dari objek Video. Video berhenti saat permainan dijeda dan mengikuti volume umum (versi 304).
 N_VIDEO_PAUSE: Video berhenti di posisinya sekarang; {N:Jouer la vidéo} melanjutkannya.
 N_VIDEO_ARRETER: Menghentikan video dan kembali ke awalnya.
 N_VIDEO_FINIE: Berjalan di akhir video (tidak pernah jika videonya berulang).

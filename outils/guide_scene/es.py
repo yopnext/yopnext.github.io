@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "La pestaña {N:Caméra} de una escena 2D"),
  ('img', 'scene_6.jpg', "La pestaña {N:Caméra} de una escena 3D"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (en 2D, versión 304): cuántos metros por encima del objeto mira la cámara. `0` = el objeto queda en el centro de la pantalla.",
   "**{N:Vue}** (en 3D): **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}** o **{N:De dessus}**. Primero hay que elegir un objeto que seguir.",
   "**{N:Champ de vision}** (en 3D): un número grande muestra más decorado; uno pequeño acerca la imagen.",
   "**{N:Distance de vue}** (en 3D): más allá, el decorado ya no se dibuja.",

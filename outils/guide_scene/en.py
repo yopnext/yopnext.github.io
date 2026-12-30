@@ -33,6 +33,7 @@ BLOCS = [
  ('img', 'scene_3.jpg', "The {N:Caméra} tab of a 2D scene"),
  ('img', 'scene_6.jpg', "The {N:Caméra} tab of a 3D scene"),
  ('ul', [
+  "**{N:Hauteur de la caméra}** (in 2D, version 304): how many metres above the object the camera looks. `0` = the object stays in the middle of the screen.",
   "**{N:Vue}** (in 3D): **{N:Comme dans l'éditeur}**, **{N:Derrière lui}**, **{N:Dans ses yeux}** or **{N:De dessus}**. You must first pick an object to follow.",
   "**{N:Champ de vision}** (in 3D): a large number shows more scenery, a small one zooms in.",
   "**{N:Distance de vue}** (in 3D): beyond it, the scenery is no longer drawn.",
