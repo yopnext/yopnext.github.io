@@ -531,19 +531,19 @@ PORTRAIT = {
 # Bouton « Télécharger l'essai » (24/12/2026) : (titre au-dessus des 2 boutons, mot des compteurs, note en dessous).
 # Le fichier est dans les « Releases » de CE dépôt (voir TELECHARGEMENT de generer_site.py). Hors fr / en : traduits par Claude, PAS RELUS.
 TELECHARGER = {
- 'fr': ("Télécharger l'essai", "Téléchargements", "C'est une version de test : il peut rester des défauts, dites-les-nous sur [le Discord](%s)."),
- 'en': ("Download the test build", "Downloads", "This is a test version: some defects may remain, tell us about them on [Discord](%s)."),
- 'es': ("Descargar la versión de prueba", "Descargas", "Es una versión de prueba: pueden quedar defectos, cuéntanoslos en [Discord](%s)."),
- 'de': ("Testversion herunterladen", "Downloads", "Das ist eine Testversion: Es können noch Fehler vorkommen, melde sie uns auf [Discord](%s)."),
- 'it': ("Scarica la versione di prova", "Download", "È una versione di prova: possono restare dei difetti, segnalaceli su [Discord](%s)."),
- 'pt': ("Baixar a versão de teste", "Downloads", "É uma versão de teste: ainda pode haver defeitos, conte-nos no [Discord](%s)."),
- 'ru': ("Скачать тестовую версию", "Скачиваний", "Это тестовая версия: в ней могут остаться недочёты, расскажите о них в [Discord](%s)."),
- 'id': ("Unduh versi uji coba", "Unduhan", "Ini versi uji coba: mungkin masih ada kekurangan, beri tahu kami di [Discord](%s)."),
- 'tr': ("Deneme sürümünü indir", "İndirme", "Bu bir deneme sürümüdür: hatalar kalmış olabilir, bize [Discord](%s) üzerinden bildirin."),
- 'zh': ("下载测试版", "下载次数", "这是测试版，可能还有问题，欢迎在 [Discord](%s) 告诉我们。"),
- 'ja': ("テスト版をダウンロード", "ダウンロード数", "テスト版なので不具合が残っているかもしれません。[Discord](%s) で教えてください。"),
- 'ar': ("تنزيل النسخة التجريبية", "مرات التنزيل", "هذه نسخة تجريبية: قد تبقى فيها بعض العيوب، أخبرنا بها على [Discord](%s)."),
- 'fa': ("دانلود نسخهٔ آزمایشی", "تعداد دانلود", "این یک نسخهٔ آزمایشی است: ممکن است هنوز ایرادهایی داشته باشد، در [Discord](%s) به ما بگویید."),
+ 'fr': ("Télécharger l'essai", "Téléchargements", "YopNext est stable et permet déjà de créer des jeux complets. Il s'enrichit régulièrement : si vous voyez un défaut, dites-le-nous sur [le Discord](%s)."),
+ 'en': ("Download the test build", "Downloads", "YopNext is stable and already lets you make complete games. It keeps getting better: if you spot a problem, tell us on [Discord](%s)."),
+ 'es': ("Descargar la versión de prueba", "Descargas", "YopNext es estable y ya permite crear juegos completos. Mejora con frecuencia: si ves un defecto, cuéntanoslo en [Discord](%s)."),
+ 'de': ("Testversion herunterladen", "Downloads", "YopNext ist stabil, und du kannst damit schon komplette Spiele erstellen. Es wird regelmäßig erweitert: Wenn du einen Fehler siehst, melde ihn uns auf [Discord](%s)."),
+ 'it': ("Scarica la versione di prova", "Download", "YopNext è stabile e permette già di creare giochi completi. Si arricchisce regolarmente: se vedi un difetto, segnalacelo su [Discord](%s)."),
+ 'pt': ("Baixar a versão de teste", "Downloads", "O YopNext é estável e já permite criar jogos completos. Ele melhora regularmente: se você vir um defeito, conte-nos no [Discord](%s)."),
+ 'ru': ("Скачать тестовую версию", "Скачиваний", "YopNext работает стабильно, и в нём уже можно создавать полноценные игры. Он регулярно пополняется новыми возможностями: если заметите недочёт, расскажите о нём в [Discord](%s)."),
+ 'id': ("Unduh versi uji coba", "Unduhan", "YopNext stabil dan sudah bisa dipakai untuk membuat game yang lengkap. Fiturnya terus bertambah: jika Anda menemukan kekurangan, beri tahu kami di [Discord](%s)."),
+ 'tr': ("Deneme sürümünü indir", "İndirme", "YopNext kararlıdır ve şimdiden eksiksiz oyunlar yapmanızı sağlar. Düzenli olarak gelişiyor: bir hata görürseniz bize [Discord](%s) üzerinden bildirin."),
+ 'zh': ("下载测试版", "下载次数", "YopNext 运行稳定，现在就能制作完整的游戏。功能还在不断增加：如果发现问题，欢迎在 [Discord](%s) 告诉我们。"),
+ 'ja': ("テスト版をダウンロード", "ダウンロード数", "YopNext は安定していて、すでに完成したゲームを作れます。機能は定期的に増えています。不具合を見つけたら、[Discord](%s) で教えてください。"),
+ 'ar': ("تنزيل النسخة التجريبية", "مرات التنزيل", "YopNext مستقر ويتيح لك من الآن صنع ألعاب كاملة. وهو يتطور بانتظام: إذا لاحظت عيبًا، أخبرنا به على [Discord](%s)."),
+ 'fa': ("دانلود نسخهٔ آزمایشی", "تعداد دانلود", "YopNext پایدار است و همین حالا می‌توانید با آن بازی‌های کامل بسازید. مرتب کامل‌تر می‌شود: اگر ایرادی دیدید، در [Discord](%s) به ما بگویید."),
 }
 TELECHARGER = {l: (b, c, n % DISCORD) for l, (b, c, n) in TELECHARGER.items()}
 
