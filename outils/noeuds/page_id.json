@@ -11,7 +11,7 @@
  "trouves": "Node: {n}",
  "lire": "Cara membaca halaman ini",
  "concerne": "Objek yang terlibat",
- "version": "Daftar ini diambil dari versi uji {e} YopNext.",
+ "version": "Daftar ini diambil dari versi {e} YopNext.",
  "aide": [
   "**Node** adalah kartu kecil. Node dihubungkan dengan kabel: saat yang pertama selesai, yang berikutnya mulai.",
   "**{N:Événements}**: memulai rangkaian (“saat sesuatu disentuh…”). Node lain dipasang di belakangnya.",

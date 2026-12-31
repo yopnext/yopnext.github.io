@@ -11,7 +11,7 @@
  "trouves": "Nodi: {n}",
  "lire": "Come leggere questa pagina",
  "concerne": "L'oggetto coinvolto",
- "version": "Lista presa dalla versione di prova {e} di YopNext.",
+ "version": "Lista presa dalla versione {e} di YopNext.",
  "aide": [
   "**Un nodo** è una piccola scheda. Le schede si collegano con un filo: quando la prima ha finito, parte la successiva.",
   "**{N:Événements}**: fanno partire una catena («quando si tocca…»). Gli altri nodi si mettono dopo.",

@@ -34,7 +34,7 @@ PAGE = {
   description="La liste complète des {n} nœuds de YopNext : à quoi sert chaque nœud, ses réglages, ses choix, ses sorties, 2D ou 3D.",
   chercher="Chercher un nœud : sauter, vie, caméra…", effacer="Effacer", tout="Tous", valeurs="Valeurs (nœuds verts)",
   rien="Aucun nœud trouvé. Essaie un autre mot, ou la page « Je veux faire… » :", trouves="{n} nœud(s)",
-  lire="Comment lire cette page", concerne="L'objet concerné", version="Liste tirée de l'essai {e} de YopNext.",
+  lire="Comment lire cette page", concerne="L'objet concerné", version="Liste tirée de la version {e} de YopNext.",
   aide=["**Un nœud** est une petite carte. On les relie par un fil : quand le premier a fini, le suivant commence.",
         "**{N:Événements}** : ils commencent une suite (« quand on touche… »). Les autres nœuds se mettent derrière.",
         "**{N:Conditions}** : ils posent une question. La suite part par « oui » ou par « non », puis par « ensuite » dans les deux cas.",
@@ -53,7 +53,7 @@ PAGE = {
   description="The complete list of the {n} nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.",
   chercher="Search for a node: jump, health, camera…", effacer="Clear", tout="All", valeurs="Values (green nodes)",
   rien="No node found. Try another word, or the \"I want to make…\" page:", trouves="{n} node(s)",
-  lire="How to read this page", concerne="The object involved", version="List taken from YopNext test build {e}.",
+  lire="How to read this page", concerne="The object involved", version="List taken from YopNext version {e}.",
   aide=["**A node** is a small card. Cards are joined by a wire: when the first one is done, the next one starts.",
         "**{N:Événements}**: they start a chain (\"when something is touched…\"). The other nodes go behind them.",
         "**{N:Conditions}**: they ask a question. The chain leaves through \"yes\" or \"no\", then through \"then\" in both cases.",
@@ -123,9 +123,9 @@ def charger(clone=None):
             data['textes'][l].update({k: table[k] for k in utiles if k in table})
             data['textes'][l] = dict(sorted(data['textes'][l].items()))
         ancien = json.load(open(fichier, encoding='utf-8')) if os.path.exists(fichier) else {}
-        # Le numéro de l'essai : le plus grand « ESSAI N » écrit dans le CLAUDE.md du clone
+        # Le numéro de l'essai : le plus grand « ESSAI N » ou « VERSION N (Android) » écrit dans le CLAUDE.md du clone
         memoire = open(os.path.join(clone, 'CLAUDE.md'), encoding='utf-8').read()
-        data['essai'] = max([int(x) for x in re.findall(r'ESSAI (\d{3}) FABRIQUÉ|ESSAI (\d{3}) \(Android\)', memoire) for x in x if x] or [ancien.get('essai', 0)])
+        data['essai'] = max([int(x) for x in re.findall(r'ESSAI (\d{3}) FABRIQUÉ|(?:ESSAI|VERSION) (\d{3}) \(Android\)', memoire) for x in x if x] or [ancien.get('essai', 0)])
         with open(fichier, 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=1)
             f.write('\n')
@@ -366,7 +366,7 @@ def liste_ia(site):
     N, p = data['traduire']('en'), PAGE['en']
     simple = lambda x: re.sub(r'\{N:([^}]+)\}', lambda m: '"%s"' % N(m.group(1)), x).replace('**', '')
     s = ['### YopNext: all the nodes', '(%s)' % (site + page('en')), '',
-         'The complete list of the %d nodes of YopNext (test build %d): exact English name, French name in brackets, what it does, its settings. '
+         'The complete list of the %d nodes of YopNext (version %d): exact English name, French name in brackets, what it does, its settings. '
          'Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. '
          'Direct link to a node: the page above + the #anchor given after its name.' % (len(data['noeuds']), data['essai']), '', p['lire'].replace('this page', 'the list') + ':', '']
     s += ['- ' + simple(x) for x in p['aide']]
