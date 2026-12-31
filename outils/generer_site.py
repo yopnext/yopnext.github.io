@@ -57,6 +57,7 @@ GUIDES = [
     ('objet', 'guide_objet'),
     ('comportement', 'guide_comportement'),
     ('zone', 'guide_zone'),
+    ('pantin', 'guide_pantin'),
     ('parents', 'guide_parents'),
     ('parallaxe', 'guide_parallaxe'),
     ('variables', 'guide_variables'),

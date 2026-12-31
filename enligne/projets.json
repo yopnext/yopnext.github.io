@@ -529,7 +529,7 @@
    "vignette": "liaisons-1-hd.png",
    "nom": {
     "fr": "Toutes les liaisons",
-    "en": "All the joints",
+    "en": "All the links",
     "es": "Todas las uniones",
     "de": "Alle Verbindungen",
     "it": "Tutti i legami",
@@ -559,7 +559,7 @@
    },
    "description": {
     "fr": "Attrape les pièces avec le doigt et vois comment elles tiennent ensemble : charnière, soudure, ressort, corde, roue, glissière et poulie, puis un petit chariot qui mélange plusieurs liaisons. Pour découvrir le pantin physique ; aucun nœud à écrire.",
-    "en": "Grab the pieces with your finger and see how they hold together: hinge, weld, spring, rope, wheel, slider and pulley, then a little cart that mixes several joints. A way to discover the physics puppet; no nodes needed.",
+    "en": "Grab the pieces with your finger and see how they hold together: hinge, weld, spring, rope, wheel, slider and pulley, then a little cart that mixes several links. A way to discover the physics puppet; no nodes needed.",
     "es": "Agarra las piezas con el dedo y mira cómo se mantienen unidas: bisagra, soldadura, muelle, cuerda, rueda, corredera y polea, y luego un carrito que mezcla varias uniones. Para descubrir el títere físico; sin ningún nodo.",
     "de": "Greife die Teile mit dem Finger und sieh, wie sie zusammenhalten: Gelenk, Schweißnaht, Feder, Seil, Rad, Schiene und Seilrolle, dann ein kleiner Wagen, der mehrere Verbindungen mischt. Zum Kennenlernen der Physik-Gliederpuppe; ganz ohne Knoten.",
     "it": "Afferra i pezzi con il dito e guarda come restano uniti: cerniera, saldatura, molla, corda, ruota, guida e carrucola, poi un carrellino che mescola più legami. Per scoprire il burattino fisico; nessun nodo da usare.",

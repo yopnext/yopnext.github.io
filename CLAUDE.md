@@ -32,9 +32,11 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   écran virtuel, xdotool) ; nœuds : `photos.py` de `guide_tableaux` (recettes jouées par le robot) et de `guide_video`. Idée `terrain-3d` dans « Je veux faire… », idées `tableau` et `video` reliées. À CHANGER : l'aide vidéo quand la vidéo marchera sur PC ou en 3D
   (A71 d'URGENCES.md du dépôt privé) ; l'aide terrain quand la zone existera en 3D.
   30/12/2026, version 304 : aides scene (hauteur de la caméra), lumieres (force d'une lampe), interface et novel (« Remplit le bouton »), pc et retouche (clic droit = gomme), nœud « Force de la lampe (3D) » et les 4 nœuds du pantin physique
-  (300 et 302), 13 langues, hors fr / en PAS RELUES. À fusionner quand la 304 est dans les Releases. PAS FAIT : l'aide du pantin physique (chat « buggy »). Après un nouveau nœud : `generer_noeuds.py <clone>` d'abord, puis `generer_site.py <clone>`.
+  (300 et 302), 13 langues, hors fr / en PAS RELUES. À fusionner quand la 304 est dans les Releases. Après un nouveau nœud : `generer_noeuds.py <clone>` d'abord, puis `generer_site.py <clone>`.
   30/12/2026, version 305 : 2 projets en ligne du chat « buggy » : `buggy_atelier` (essai_min 305, `outils_essai/buggy/creer_jeu_buggy.py` du dépôt du moteur ; ses langues viennent de `textes_jeu.py`) et `liaisons` (essai_min 301,
-  `creer_liaisons.py`), 13 langues, hors fr / en PAS RELUES : NE PAS les passer dans `traduire_exemples.py`. À fusionner quand la 305 est dans les Releases. RESTE À FAIRE : l'aide du pantin physique.
+  `creer_liaisons.py`), 13 langues, hors fr / en PAS RELUES : NE PAS les passer dans `traduire_exemples.py`. À fusionner quand la 305 est dans les Releases.
+  31/12/2026 : aide « Le pantin physique » (`pantin`, `outils/guide_pantin/`, 13 langues, hors fr / en PAS RELUES). Images du robot du moteur : `photos.py` du même dossier (outil en français ; exemple et nœuds par langue). Idée `pantin-physique` de la recherche.
+  À COMPLÉTER si le moteur gagne des modèles tout prêts (voiture, poupée, pont) ou une nouvelle liaison.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».
