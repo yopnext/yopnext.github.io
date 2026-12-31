@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>Dalla versione 311 contano <strong>più dita</strong> insieme: ogni oggetto reagisce al dito che lo tocca. Ogni dito ha un numero (1, 2, 3…), che conserva finché non si alza. <code>finger_x(2)</code> e <code>finger_y(2)</code> danno la posizione del dito 2, <code>finger_down(2)</code> dice se è appoggiato, <code>touch_count</code> conta le dita appoggiate. <code>self.finger</code> dà il numero del dito che tiene l'oggetto (0 se nessuno). Un dito sul joystick o su un pulsante d'azione non conta. Le stesse parole funzionano nelle formule. Esempio: ogni oggetto segue il dito che lo tiene.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Telecamera, salto, spinta</h2>
 <p>Con <code>camera(self)</code> la telecamera segue l'oggetto, <code>camera(0, 0)</code> la mette in un punto, <code>camera()</code> la lascia ferma. <code>zoom</code> e <code>shake</code> regolano lo zoom e fanno tremare lo schermo. <code>self:jump(2)</code> fa saltare l'oggetto e <code>self:push(90, 5)</code> lo spinge (angolo, forza): fanno esattamente quello che fanno i nodi con lo stesso nome.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Una formula di YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>Il joystick, da −1 a 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Dov'è il dito; è appoggiato?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Dov'è il dito 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>Il dito 2 è appoggiato? ; quante dita sono appoggiate (versione 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>L'oggetto sotto il dito; l'oggetto in questo punto (versione di prova 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Il dispositivo inclinato</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Questo pulsante del gioco è premuto?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>La sua velocità</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Questi due oggetti si toccano?</td></tr>
 <tr><td><code>self.touched</code></td><td>Il dito è sopra? (versione di prova 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>Il numero del dito che lo tiene, 0 se nessuno (versione 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Spingi (angolo, forza); salta</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Distruggilo; esiste ancora?</td></tr>
 <tr class="titre"><td colspan="2">La telecamera</td></tr>

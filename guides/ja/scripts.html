@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>バージョン311からは、<strong>複数の指</strong>を同時に使えます。それぞれのオブジェクトが、ふれている指に反応します。指には番号（1、2、3…）があり、離すまで変わりません。<code>finger_x(2)</code> と <code>finger_y(2)</code> は2番の指の位置、<code>finger_down(2)</code> はその指がふれているかどうか、<code>touch_count</code> はふれている指の数です。<code>self.finger</code> はそのオブジェクトを押さえている指の番号です（なければ0）。ジョイスティックやアクションボタンの上の指は数えません。同じ言葉は式でも使えます。例：それぞれのオブジェクトが、押さえている指についていきます。</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. カメラ、ジャンプ、押す</h2>
 <p><code>camera(self)</code> はカメラがオブジェクトを追いかけるようにし、<code>camera(0, 0)</code> はカメラをその場所に置き、<code>camera()</code> はカメラを固定します。<code>zoom</code> と <code>shake</code> は、ズームの調整と画面のゆれです。<code>self:jump(2)</code> はオブジェクトをジャンプさせ、<code>self:push(90, 5)</code> は押します（角度、力）。どちらも、同じ働きのノードとまったく同じ動きをします。</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>YopNextの式</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>ジョイスティック、−1から1まで</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>指の位置；指がふれているか？</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2番の指の位置</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>2番の指はふれているか？；ふれている指の数（バージョン311）</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>指の下のオブジェクト；その場所にあるオブジェクト（テスト版219）</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>端末のかたむき</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>ゲームのこのボタンが押されているか？</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>速度</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>この2つのオブジェクトはふれているか？</td></tr>
 <tr><td><code>self.touched</code></td><td>指がその上にあるか？（テスト版219）</td></tr>
+<tr><td><code>self.finger</code></td><td>押さえている指の番号、なければ0（バージョン311）</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>押す（角度、力）；ジャンプ</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>オブジェクトを消す；まだあるか？</td></tr>
 <tr class="titre"><td colspan="2">カメラ</td></tr>

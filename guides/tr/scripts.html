@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>311 sürümünden itibaren <strong>birden çok parmak</strong> aynı anda sayılır: her nesne kendisine dokunan parmağa tepki verir. Her parmağın bir numarası vardır (1, 2, 3…) ve kalkana kadar onu korur. <code>finger_x(2)</code> ve <code>finger_y(2)</code> 2 numaralı parmağın yerini verir, <code>finger_down(2)</code> ekranda olup olmadığını söyler, <code>touch_count</code> ekrandaki parmakları sayar. <code>self.finger</code> nesneyi tutan parmağın numarasını verir (yoksa 0). Joystick veya eylem düğmesi üzerindeki parmak sayılmaz. Aynı sözcükler formüllerde de çalışır. Örnek: her nesne kendisini tutan parmağı izler.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Kamera, zıplama, itme</h2>
 <p><code>camera(self)</code> kameraya nesneyi takip ettirir, <code>camera(0, 0)</code> onu bir yere koyar, <code>camera()</code> sabit bırakır. <code>zoom</code> yakınlaştırmayı ayarlar, <code>shake</code> ekranı sallar. <code>self:jump(2)</code> nesneyi zıplatır, <code>self:push(90, 5)</code> ise iter (açı, kuvvet): aynı adlı düğümlerin yaptığını birebir yaparlar.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Bir YopNext formülü</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>Joystick, −1 ile 1 arası</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Parmak nerede; ekrana değiyor mu?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2 numaralı parmak nerede</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>2 numaralı parmak ekranda mı? ; ekranda kaç parmak var (sürüm 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>Parmağın altındaki nesne; bu yerdeki nesne (deneme 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Cihazın eğimi</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Bu oyun düğmesi basılı mı?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Hızı</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Bu iki nesne birbirine değiyor mu?</td></tr>
 <tr><td><code>self.touched</code></td><td>Parmak üzerinde mi? (deneme 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>Onu tutan parmağın numarası, yoksa 0 (sürüm 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>İt (açı, kuvvet); zıpla</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Yok et; hâlâ var mı?</td></tr>
 <tr class="titre"><td colspan="2">Kamera</td></tr>

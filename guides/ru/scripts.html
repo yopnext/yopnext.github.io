@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>Начиная с версии 311 учитываются <strong>несколько пальцев</strong> одновременно: каждый объект реагирует на палец, который его касается. У каждого пальца есть номер (1, 2, 3…), он сохраняется, пока палец не поднимут. <code>finger_x(2)</code> и <code>finger_y(2)</code> дают место пальца № 2, <code>finger_down(2)</code> говорит, касается ли он экрана, <code>touch_count</code> считает пальцы на экране. <code>self.finger</code> даёт номер пальца, который держит объект (0, если такого нет). Палец на джойстике или на кнопке действия не считается. Те же слова работают в формулах. Пример: каждый объект следует за пальцем, который его держит.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Камера, прыжок, толчок</h2>
 <p><code>camera(self)</code> заставляет камеру следовать за объектом, <code>camera(0, 0)</code> ставит её в нужное место, <code>camera()</code> оставляет на месте. <code>zoom</code> и <code>shake</code> задают масштаб и трясут экран. <code>self:jump(2)</code> заставляет объект прыгнуть, а <code>self:push(90, 5)</code> толкает его (угол, сила): они делают ровно то же, что узлы с теми же названиями.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Формула YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>Джойстик, от −1 до 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Где палец; касается ли он экрана?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Где палец № 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>Касается ли экрана палец № 2? ; сколько пальцев на экране (версия 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>Объект под пальцем; объект в этом месте (сборка 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Наклон устройства</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Зажата ли эта кнопка игры?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Его скорость</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Касаются ли эти два объекта?</td></tr>
 <tr><td><code>self.touched</code></td><td>Палец на нём? (сборка 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>Номер пальца, который его держит, 0 — никакой (версия 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Толкнуть (угол, сила); прыгнуть</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Уничтожить; существует ли он ещё?</td></tr>
 <tr class="titre"><td colspan="2">Камера</td></tr>

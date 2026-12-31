@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "Dalla versione di prova 219, uno script sa anche **quale oggetto è sotto il dito**: `self.touched` dice se il dito è sull'oggetto, `touched_object` dà l'oggetto toccato (o `nil` se non ce n'è nessuno) e `object_at(x, y)` dà l'oggetto che si trova in un certo punto. Le stesse parole funzionano nelle formule, e ci sono i nodi **{N:Si le doigt est sur l'objet}** e **{N:Objet sous le doigt}**. Dalla versione di prova 220, uno script avviato su un oggetto può avere anche una funzione `on_tap()`: viene eseguita una sola volta, nel momento in cui il dito si posa su quell'oggetto."),
  ('code', 'doigt'),
+ ('p', "Dalla versione 311 contano **più dita** insieme: ogni oggetto reagisce al dito che lo tocca. Ogni dito ha un numero (1, 2, 3…), che conserva finché non si alza. `finger_x(2)` e `finger_y(2)` danno la posizione del dito 2, `finger_down(2)` dice se è appoggiato, `touch_count` conta le dita appoggiate. `self.finger` dà il numero del dito che tiene l'oggetto (0 se nessuno). Un dito sul joystick o su un pulsante d'azione non conta. Le stesse parole funzionano nelle formule. Esempio: ogni oggetto segue il dito che lo tiene."),
+ ('code', 'doigts'),
 
  ('h2', "8. Telecamera, salto, spinta", 'camera'),
  ('p', "Con `camera(self)` la telecamera segue l'oggetto, `camera(0, 0)` la mette in un punto, `camera()` la lascia ferma. `zoom` e `shake` regolano lo zoom e fanno tremare lo schermo. `self:jump(2)` fa saltare l'oggetto e `self:push(90, 5)` lo spinge (angolo, forza): fanno esattamente quello che fanno i nodi con lo stesso nome."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "Una nota per te: YopNext non la legge", 'o_local': "Una variabile solo dello script", 'o_var': "Una variabile del gioco o della scena",
  'o_get': "Lo stesso, con il suo nome (spazi, accenti)", 'o_if': "Se… altrimenti", 'o_for': "Ripeti 10 volte", 'o_tap': "Quando si tocca l'oggetto (versione di prova 220)", 'o_update': "A ogni fotogramma",
  'o_wait': "Aspetta 1,5 secondi, poi continua", 'o_stop': "Ferma questo script", 'o_random': "Un numero a caso da 1 a 6",
- 'o_time': "Secondi di gioco", 'o_calc': "Una formula di YopNext", 'o_joy': "Il joystick, da −1 a 1", 'o_touch': "Dov'è il dito; è appoggiato?", 'o_touched_object': "L'oggetto sotto il dito; l'oggetto in questo punto (versione di prova 219)",
+ 'o_time': "Secondi di gioco", 'o_calc': "Una formula di YopNext", 'o_joy': "Il joystick, da −1 a 1", 'o_touch': "Dov'è il dito; è appoggiato?", 'o_finger': "Dov'è il dito 2", 'o_finger_down': "Il dito 2 è appoggiato? ; quante dita sono appoggiate (versione 311)", 'o_self_finger': "Il numero del dito che lo tiene, 0 se nessuno (versione 311)", 'o_touched_object': "L'oggetto sotto il dito; l'oggetto in questo punto (versione di prova 219)",
  'o_tilt': "Il dispositivo inclinato", 'o_button': "Questo pulsante del gioco è premuto?",
  'o_message': "Un avviso per 2 secondi", 'o_show': "Un testo grande; cancellarlo", 'o_print': "Scrivi nel registro",
  'o_sound': "Riproduci un suono (il suo nome, o da 1 a 4)", 'o_music': "Riproduci una musica; fermala", 'o_scene': "Vai a una scena",

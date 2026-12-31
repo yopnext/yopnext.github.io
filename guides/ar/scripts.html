@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>ابتداءً من الإصدار 311، تُحسب <strong>عدة أصابع</strong> في الوقت نفسه: كل عنصر يستجيب للإصبع الذي يلمسه. لكل إصبع رقم (1، 2، 3…) يحتفظ به إلى أن يُرفع. <code>finger_x(2)</code> و <code>finger_y(2)</code> يعطيان مكان الإصبع رقم 2، و <code>finger_down(2)</code> يخبرك هل هو على الشاشة، و <code>touch_count</code> يعدّ الأصابع الموجودة على الشاشة. و <code>self.finger</code> يعطي رقم الإصبع الذي يمسك العنصر (0 إن لم يوجد). الإصبع على عصا التحكم أو على زر الإجراء لا يُحسب. وتعمل الكلمات نفسها في الصيغ. مثال: كل عنصر يتبع الإصبع الذي يمسكه.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. الكاميرا والقفز والدفع</h2>
 <p><code>camera(self)</code> يجعل الكاميرا تتبع العنصر، و <code>camera(0, 0)</code> يضعها في مكان محدد، و <code>camera()</code> يتركها ثابتة. ويضبط <code>zoom</code> التكبير، ويهزّ <code>shake</code> الشاشة. أما <code>self:jump(2)</code> فيجعل العنصر يقفز، و <code>self:push(90, 5)</code> يدفعه (زاوية، قوة): يفعلان تمامًا ما تفعله العقد التي تحمل الاسم نفسه.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>صيغة من صيغ YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>عصا التحكم، من ناقص 1 إلى 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>مكان الإصبع؛ هل هو على الشاشة؟</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>مكان الإصبع رقم 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>هل الإصبع رقم 2 على الشاشة؟ ؛ كم إصبعًا على الشاشة (الإصدار 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>العنصر تحت الإصبع؛ العنصر في هذا المكان (النسخة 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>إمالة الجهاز</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>هل زر اللعبة هذا مضغوط؟</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>سرعته</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>هل يتلامس هذان العنصران؟</td></tr>
 <tr><td><code>self.touched</code></td><td>هل الإصبع عليه؟ (النسخة 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>رقم الإصبع الذي يمسكه، 0 إن لم يوجد (الإصدار 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>دفع (زاوية، قوة)؛ قفز</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>تدميره؛ هل ما زال موجودًا؟</td></tr>
 <tr class="titre"><td colspan="2">الكاميرا</td></tr>

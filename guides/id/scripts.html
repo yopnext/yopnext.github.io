@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>Mulai versi 311, <strong>beberapa jari</strong> dihitung sekaligus: setiap objek bereaksi pada jari yang menyentuhnya. Setiap jari punya nomor (1, 2, 3…) yang tetap sama sampai jari itu diangkat. <code>finger_x(2)</code> dan <code>finger_y(2)</code> memberikan posisi jari nomor 2, <code>finger_down(2)</code> memberi tahu apakah jari itu sedang menyentuh, <code>touch_count</code> menghitung jari yang menyentuh. <code>self.finger</code> memberikan nomor jari yang menahan objek (0 kalau tidak ada). Jari di joystick atau di tombol aksi tidak dihitung. Kata-kata yang sama juga bisa dipakai di rumus. Contoh: setiap objek mengikuti jari yang menahannya.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Kamera, melompat, mendorong</h2>
 <p><code>camera(self)</code> membuat kamera mengikuti objek, <code>camera(0, 0)</code> menaruhnya di suatu tempat, <code>camera()</code> membuatnya diam. <code>zoom</code> dan <code>shake</code> mengatur zoom dan mengguncang layar. <code>self:jump(2)</code> membuat objek melompat dan <code>self:push(90, 5)</code> mendorongnya (sudut, kekuatan): hasilnya persis seperti node dengan nama yang sama.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Rumus YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>Joystick, dari −1 sampai 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Posisi jari; apakah jari sedang menyentuh?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Posisi jari nomor 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>Apakah jari nomor 2 sedang menyentuh? ; berapa jari yang menyentuh (versi 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>Objek di bawah jari; objek di tempat ini (versi uji 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Kemiringan perangkat</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Apakah tombol game ini sedang ditahan?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Kecepatannya</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Apakah kedua objek ini bersentuhan?</td></tr>
 <tr><td><code>self.touched</code></td><td>Apakah jari ada di atasnya? (versi uji 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>Nomor jari yang menahannya, 0 kalau tidak ada (versi 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Dorong (sudut, kekuatan); lompat</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Hancurkan; apakah masih ada?</td></tr>
 <tr class="titre"><td colspan="2">Kamera</td></tr>

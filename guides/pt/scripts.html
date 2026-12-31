@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>A partir da versão 311, <strong>vários dedos</strong> contam ao mesmo tempo: cada objeto reage ao dedo que o toca. Cada dedo tem um número (1, 2, 3…), que mantém até se levantar. <code>finger_x(2)</code> e <code>finger_y(2)</code> dão o lugar do dedo 2, <code>finger_down(2)</code> diz se ele está na tela, <code>touch_count</code> conta os dedos na tela. <code>self.finger</code> dá o número do dedo que segura o objeto (0 se nenhum). Um dedo no joystick ou num botão de ação não conta. As mesmas palavras funcionam nas fórmulas. Exemplo: cada objeto segue o dedo que o segura.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. A câmera, pular, empurrar</h2>
 <p><code>camera(self)</code> faz a câmera seguir o objeto, <code>camera(0, 0)</code> a coloca em um lugar, <code>camera()</code> a deixa fixa. <code>zoom</code> e <code>shake</code> ajustam o zoom e fazem a tela tremer. <code>self:jump(2)</code> faz o objeto pular e <code>self:push(90, 5)</code> o empurra (ângulo, força): fazem exatamente como os nós de mesmo nome.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Uma fórmula do YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>O joystick, de −1 a 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Onde está o dedo; está na tela?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Onde está o dedo 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>O dedo 2 está na tela? ; quantos dedos estão na tela (versão 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>O objeto sob o dedo; o objeto neste lugar (teste 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>O aparelho inclinado</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Este botão do jogo está pressionado?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>A velocidade</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Estes dois objetos se tocam?</td></tr>
 <tr><td><code>self.touched</code></td><td>O dedo está nele? (teste 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>O número do dedo que o segura, 0 se nenhum (versão 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Empurrar (ângulo, força); pular</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Destruí-lo; ainda existe?</td></tr>
 <tr class="titre"><td colspan="2">A câmera</td></tr>

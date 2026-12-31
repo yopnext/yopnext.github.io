@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>Ab Version 311 zählen <strong>mehrere Finger</strong> gleichzeitig: Jedes Objekt reagiert auf den Finger, der es berührt. Jeder Finger hat eine Nummer (1, 2, 3…), die er behält, bis er sich hebt. <code>finger_x(2)</code> und <code>finger_y(2)</code> geben an, wo Finger 2 ist, <code>finger_down(2)</code> sagt, ob er aufliegt, <code>touch_count</code> zählt die aufliegenden Finger. <code>self.finger</code> liefert die Nummer des Fingers, der das Objekt hält (0, wenn keiner). Ein Finger auf dem Joystick oder auf einem Aktionsknopf zählt nicht. Dieselben Wörter funktionieren in Formeln. Beispiel: Jedes Objekt folgt dem Finger, der es hält.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Kamera, Springen, Schieben</h2>
 <p>Mit <code>camera(self)</code> folgt die Kamera dem Objekt, <code>camera(0, 0)</code> setzt sie an eine Stelle, <code>camera()</code> lässt sie fest stehen. <code>zoom</code> und <code>shake</code> stellen den Zoom ein und lassen den Bildschirm wackeln. <code>self:jump(2)</code> lässt das Objekt springen und <code>self:push(90, 5)</code> schiebt es (Winkel, Kraft): Sie machen genau dasselbe wie die gleichnamigen Knoten.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>Eine YopNext-Formel</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>Der Joystick, von −1 bis 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Wo der Finger ist; berührt er den Bildschirm?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Wo Finger 2 ist</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>Liegt Finger 2 auf? ; wie viele Finger aufliegen (Version 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>Das Objekt unter dem Finger; das Objekt an dieser Stelle (Testversion 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Das geneigte Gerät</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Ist diese Spieltaste gedrückt?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Seine Geschwindigkeit</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Berühren sich diese beiden Objekte?</td></tr>
 <tr><td><code>self.touched</code></td><td>Ist der Finger darauf? (Testversion 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>Die Nummer des Fingers, der es hält, 0 wenn keiner (Version 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Schieben (Winkel, Kraft); springen</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Es zerstören; gibt es das Objekt noch?</td></tr>
 <tr class="titre"><td colspan="2">Die Kamera</td></tr>

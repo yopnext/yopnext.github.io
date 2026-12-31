@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>از نسخه 311 به بعد، <strong>چند انگشت</strong> هم‌زمان حساب می‌شوند: هر شیء به انگشتی که لمسش می‌کند واکنش نشان می‌دهد. هر انگشت یک شماره دارد (1، 2، 3…) و تا وقتی بلند نشود آن را نگه می‌دارد. <code>finger_x(2)</code> و <code>finger_y(2)</code> جای انگشت شماره 2 را می‌دهند، <code>finger_down(2)</code> می‌گوید آیا روی صفحه است، و <code>touch_count</code> انگشت‌های روی صفحه را می‌شمارد. <code>self.finger</code> شماره انگشتی را می‌دهد که شیء را نگه داشته است (0 اگر هیچ‌کدام). انگشتی که روی جوی‌استیک یا دکمه کنش باشد حساب نمی‌شود. همین واژه‌ها در فرمول‌ها هم کار می‌کنند. مثال: هر شیء دنبال انگشتی می‌رود که آن را نگه داشته است.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. دوربین، پریدن، هل دادن</h2>
 <p><code>camera(self)</code> کاری می‌کند که دوربین شیء را دنبال کند، <code>camera(0, 0)</code> آن را در یک نقطه می‌گذارد و <code>camera()</code> آن را ثابت نگه می‌دارد. <code>zoom</code> و <code>shake</code> زوم را تنظیم می‌کنند و صفحه را می‌لرزانند. <code>self:jump(2)</code> شیء را می‌پراند و <code>self:push(90, 5)</code> آن را هل می‌دهد (زاویه، نیرو): درست همان کار گره‌های هم‌نامشان.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>یک فرمول YopNext</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>جوی‌استیک، از −1 تا 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>جای انگشت؛ آیا روی صفحه است؟</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>جای انگشت شماره 2</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>آیا انگشت شماره 2 روی صفحه است؟ ؛ چند انگشت روی صفحه است (نسخه 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>شیء زیر انگشت؛ شیء در این نقطه (نسخه آزمایشی 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>کج شدن دستگاه</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>آیا این دکمه بازی نگه داشته شده؟</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>سرعت آن</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>آیا این دو شیء به هم می‌خورند؟</td></tr>
 <tr><td><code>self.touched</code></td><td>آیا انگشت روی آن است؟ (نسخه آزمایشی 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>شماره انگشتی که نگهش داشته، 0 اگر هیچ‌کدام (نسخه 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>هل دادن (زاویه، نیرو)؛ پریدن</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>نابود کردن آن؛ آیا هنوز وجود دارد؟</td></tr>
 <tr class="titre"><td colspan="2">دوربین</td></tr>
