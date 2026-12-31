@@ -386,6 +386,10 @@ I('corde', 'physique', '🪢', {
     'fr': ("Une corde, un pont, couper une corde", "corde couper pont chaîne ressort relier attacher lier pendre pendule balancer charnière"),
     'en': ("A rope, a bridge, cutting a rope", "rope cut bridge chain spring link attach tie hang pendulum swing hinge")},
   noeuds=['Relier', 'Couper les liaisons', 'Cordes et liaisons', 'Quand une corde est coupée'], projets=['coupe_corde', 'pont_cordes'])
+I('pantin-physique', 'physique', '🧸', {
+    'fr': ("Un buggy, une grue, une poupée de chiffon (pantin physique)", "pantin physique liaison liaisons buggy grue poupée chiffon ragdoll roue suspension amortisseur ressort corde charnière glissière poulie piston moteur boulet pièces"),
+    'en': ("A buggy, a crane, a rag doll (physics puppet)", "physics puppet link links joint joints buggy crane rag doll ragdoll wheel suspension shock absorber spring rope hinge slider pulley piston motor wrecking ball parts")},
+  noeuds=['Moteur du pantin', 'Casser une liaison (pantin)', 'Changer une pièce (pantin)', 'Régler une liaison (pantin)'], outils=['Pantin...'], guides=['pantin'], projets=['liaisons', 'buggy_atelier'])
 I('vehicule', 'physique', '🚗', {
     'fr': ("Une voiture, un véhicule qui roule", "voiture véhicule rouler roue roues moteur camion conduire course moto kart auto accélérer freiner frein pédale pédales volant tourner déraper dérapage drift suspension tremplin compteur vitesse pencher"),
     'en': ("A car, a rolling vehicle", "car vehicle drive wheel wheels motor truck driving race racing bike kart accelerate brake handbrake pedal pedals steering turn drift suspension ramp speedometer tilt")},

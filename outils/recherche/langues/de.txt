@@ -126,6 +126,7 @@ video | Ein Video zeigen | video videos film filmsequenz zwischensequenz cutscen
 gravite | Objekte, die fallen und abprallen | schwerkraft gravitation fallen runterfallen abprallen hüpfen springen ball kugel rollen physik reibung rutschig gewicht
 lancer | Ein Objekt mit Kraft werfen oder stoßen | werfen wurf schleudern stoßen schubsen schieben kraft katapult schießen treten impuls geschwindigkeit
 corde | Ein Seil, eine Brücke, ein Seil durchschneiden | seil schnur schneiden durchschneiden brücke kette feder verbinden festbinden hängen pendel schaukel scharnier
+pantin-physique | Ein Buggy, ein Kran, eine Stoffpuppe (Physik-Puppe) | physik puppe verbindung verbindungen buggy kran stoffpuppe ragdoll rad federung stoßdämpfer feder seil gelenk schiene seilrolle kolben motor abrissbirne teile
 vehicule | Ein Auto, ein Fahrzeug, das rollt | auto wagen fahrzeug fahren rad räder reifen motor laster lkw rennen rennspiel fahrrad motorrad kart gas bremse bremsen handbremse pedal lenkung driften drift federung tacho
 accrocher | Ein Objekt an ein anderes hängen | befestigen anhängen festmachen ankleben verbinden halten tragen hand waffe folgen
 aligner | 3 Edelsteine in eine Reihe bringen (Match 3) | match 3 drei gewinnt edelsteine steine bonbons candy crush reihe raster tauschen kombinieren

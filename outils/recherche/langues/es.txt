@@ -126,6 +126,7 @@ video | Mostrar un vídeo | vídeo video película cinemática escena intro intr
 gravite | Objetos que caen y rebotan | gravedad caer cae rebotar rebota rebote física pelota bola rodar fricción resbaladizo peso
 lancer | Lanzar o empujar un objeto con fuerza | lanzar lanza arrojar tirar empujar fuerza catapulta impulso impulsar patear velocidad
 corde | Una cuerda, un puente, cortar una cuerda | cuerda cuerdas soga cortar corta puente cadena resorte muelle atar colgar péndulo columpio bisagra
+pantin-physique | Un buggy, una grúa, un muñeco de trapo (títere físico) | títere físico unión uniones buggy grúa muñeco trapo ragdoll rueda suspensión amortiguador muelle cuerda bisagra corredera polea pistón motor bola piezas
 vehicule | Un coche, un vehículo que rueda | coche carro auto automóvil vehículo conducir manejar rueda ruedas camión carrera carreras moto kart acelerar frenar freno pedal derrapar derrape suspensión velocímetro
 accrocher | Enganchar un objeto a otro | enganchar pegar unir atar sujetar llevar sostener mano arma seguir acoplar
 aligner | Alinear 3 gemas (match 3) | alinear juntar combinar tres 3 gemas caramelos candy crush match cuadrícula línea
