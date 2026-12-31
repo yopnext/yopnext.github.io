@@ -132,6 +132,7 @@ BLOCS = [
  ('table', ["Apa", "Paling banyak"], [
   ["Ukuran file yang diimpor", "50 MB"],
   ["File yang diimpor sekaligus", "200"],
+  ["Ukuran satu level", "100.000 meter di setiap sisi dari pusat (disarankan beberapa ribu saja)"],
   ["Objek dalam satu adegan", "3000 (jauh lebih sedikit agar game tetap lancar)"],
   ["Node dalam satu adegan", "3000"],
   ["Segitiga dalam model 3D", "300.000 (untuk karakter, disarankan kurang dari 20.000)"],

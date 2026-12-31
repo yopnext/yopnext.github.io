@@ -132,6 +132,7 @@ BLOCS = [
  ('table', ["O quê", "No máximo"], [
   ["Peso de um arquivo importado", "50 MB"],
   ["Arquivos importados de uma vez", "200"],
+  ["Tamanho de uma fase", "100 000 metros de cada lado do centro (recomendado: alguns milhares)"],
   ["Objetos em uma cena", "3000 (bem menos para o jogo continuar fluido)"],
   ["Nós em uma cena", "3000"],
   ["Triângulos de um modelo 3D", "300.000 (menos de 20.000 recomendados para um personagem)"],

@@ -132,6 +132,7 @@ BLOCS = [
  ('table', ["Ne", "En fazla"], [
   ["İçe aktarılan bir dosyanın boyutu", "50 MB"],
   ["Bir kerede içe aktarılan dosyalar", "200"],
+  ["Bir bölümün boyutu", "Merkezin her yanında 100.000 metre (birkaç bin önerilir)"],
   ["Bir sahnedeki nesneler", "3000 (oyunun akıcı kalması için çok daha az)"],
   ["Bir sahnedeki düğümler", "3000"],
   ["Bir 3D modeldeki üçgenler", "300.000 (karakter için 20.000'den az önerilir)"],
