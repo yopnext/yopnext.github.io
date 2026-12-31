@@ -371,7 +371,7 @@ I('creer_musique', 'sons', '🎹', {
 I('video', 'sons', '📺', {
     'fr': ("Montrer une vidéo", "vidéo film cinématique intro mp4 clip"),
     'en': ("Show a video", "video movie cutscene cinematic intro mp4 clip")},
-  noeuds=['Jouer la vidéo', 'Quand la vidéo est finie'], aussi=['Mettre la vidéo en pause', 'Arrêter la vidéo'], objets=['video'], projets=['essai_video'])
+  noeuds=['Jouer la vidéo', 'Quand la vidéo est finie'], aussi=['Mettre la vidéo en pause', 'Arrêter la vidéo'], objets=['video'], guides=['video#importer', 'video#intro', 'video#noeuds'], projets=['essai_video'])
 
 # ----- Physique -----
 I('gravite', 'physique', '🍎', {
@@ -448,6 +448,10 @@ I('jeu-3d', '3d', '🧊', {
     'fr': ("Un jeu en 3D", "3d trois dimensions relief cube monde modèle décor"),
     'en': ("A 3D game", "3d three dimensions world cube model scenery")},
   comps=['3d1', '3d2', '3d3'], projets=['boule_chrome', 'balade_camion', 'tour_plateformes', 'bivouac'])
+I('terrain-3d', '3d', '⛰️', {
+    'fr': ("Faire un paysage : montagnes, forêts, rivières (3D)", "terrain paysage relief montagne colline vallée île dune falaise herbe sol peindre planter arbre arbres forêt rocher eau lac rivière mer lave sculpter creuser monter map carte monde ouvert"),
+    'en': ("Make a landscape: mountains, forests, rivers (3D)", "terrain landscape relief mountain hill valley island dune cliff grass ground paint plant tree trees forest rock water lake river sea lava sculpt dig raise map open world heightmap")},
+  outils=['Terrain 3D...'], guides=['terrain', 'terrain#relief', 'terrain#eau'])
 I('animer-3d', '3d', '🦴', {
     'fr': ("Animer un modèle 3D (coffre, porte, personnage)", "animer animation modèle 3d coffre porte ouvrir couvercle squelette os bras jambe pose image clé keyframe prêter glb marche"),
     'en': ("Animate a 3D model (chest, door, character)", "animate animation 3d model chest door open lid skeleton bones rig arm leg pose keyframe lend retarget glb walk")},
@@ -498,9 +502,9 @@ I('attendre', 'logique', '⏳', {
     'en': ("Wait, repeat every second", "wait delay repeat loop every second regularly later interval")},
   noeuds=['Toutes les', 'Attendre', 'Répéter', 'À chaque image'], aussi=['Pas plus souvent que'], guides=['bases#attendre', 'scripts#attendre'])
 I('tableau', 'logique', '📊', {
-    'fr': ("Un tableau de données (monstres, objets…)", "tableau données ligne colonne liste monstres fiches statistiques excel"),
-    'en': ("A data table (monsters, items…)", "table data row column list monsters stats sheet excel array")},
-  noeuds=['Pour chaque ligne', 'Remplir depuis le tableau', 'Case du tableau'], outils=['Tableaux de données...'], projets=['bestiaire'])
+    'fr': ("Un tableau de données (monstres, objets…)", "tableau données ligne colonne liste monstres fiches statistiques excel boutique magasin prix produits articles"),
+    'en': ("A data table (monsters, items…)", "table data row column list monsters stats sheet excel array shop store price products items")},
+  noeuds=['Pour chaque ligne', 'Remplir depuis le tableau', 'Case du tableau'], outils=['Tableaux de données...'], guides=['tableaux', 'tableaux#remplir', 'tableaux#liste'], projets=['bestiaire'])
 I('mes-noeuds', 'logique', '🧰', {
     'fr': ("Réutiliser ses nœuds, appeler un événement", "fonction réutiliser appeler événement mes nœuds répétition bloc regrouper"),
     'en': ("Reuse nodes, call an event", "function reuse call event my nodes block group")},

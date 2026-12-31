@@ -165,3 +165,4 @@ grille-3d | Ev inşa etmek, parçaları 3D'de birleştirmek | inşa bina ev duva
 prendre | Bir nesneyi almak, tutmak ve fırlatmak | alma al almak toplama tutma tutmak taşıma el fırlatma fırlatmak atmak kavis top bomba taş silah birinci şahıs fps
 hud | Oyuncunun joystick'ini ve düğmelerini değiştirmek | hud arayüz joystick kontrol kumanda düğme buton zıplama eylem renk resim değiştirme özelleştirme görünüm ekran oyuncu
 zone-contact | Bir resmin temas alanını ayarlamak | temas alanı çarpışma hitbox hassas şekil daire dikdörtgen çokgen nokta noktalar kontur otomatik saydam boşluk değmek
+terrain-3d | Manzara yapmak: dağlar, ormanlar, nehirler (3D) | arazi manzara kabartma dağ tepe vadi ada kumul uçurum çimen zemin boya dikmek ağaç orman kaya su göl nehir deniz lav şekillendir kazmak harita açık dünya

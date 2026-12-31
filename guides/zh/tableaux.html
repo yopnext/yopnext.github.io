@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YopNext 中的数据表格 | YopNext</title>
+<meta name="description" content="把怪物、武器或商店价格整理进表格，再用 YopNext 的节点在游戏中使用。">
+<link rel="canonical" href="https://yopnext.github.io/guides/zh/tableaux.html">
+<meta property="og:title" content="YopNext 中的数据表格 | YopNext">
+<meta property="og:description" content="把怪物、武器或商店价格整理进表格，再用 YopNext 的节点在游戏中使用。">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/tableaux.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/tableaux.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/tableaux.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/tableaux.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/tableaux.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/tableaux.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/tableaux.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/tableaux.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/tableaux.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/tableaux.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/tableaux.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/tableaux.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/tableaux.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/tableaux.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../zh/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>帮助 ▾</summary><div class="liste">
+<details><summary>🚀 入门</summary><a href="accueil.html">主页</a><a href="bases.html">用节点做基础功能</a><a href="essentiel.html">必备知识</a><a href="langue.html">选择语言</a></details>
+<details open><summary>🧩 节点、变量和脚本</summary><a href="../../zh/noeuds.html">🧩 所有节点</a><a href="variables.html">变量</a><a href="tableaux.html" class="ici" aria-current="page">数据表格</a><a href="scripts.html">YopNext 中的脚本</a><a href="noeud-script.html">用脚本创建节点</a></details>
+<details><summary>🎮 物体和场景</summary><a href="objet.html">对象设置</a><a href="parents.html">父对象和分组</a><a href="comportement.html">行为</a><a href="zone.html">接触区域</a><a href="voiture.html">做一辆汽车（3D）</a><a href="prendre.html">拿起和投掷物体</a><a href="prefab.html">Prefab</a><a href="interface.html">按钮和界面</a><a href="scene.html">场景设置</a><a href="parallaxe.html">视差背景</a><a href="lumieres.html">设置灯光</a><a href="camera-3d.html">3D 场景的摄像机</a><a href="bandeau.html">移动、旋转、倾斜（3D）</a><a href="grille.html">用网格搭建（3D）</a><a href="terrain.html">3D 地形</a></details>
+<details><summary>🎨 图片、文字和音乐</summary><a href="texte.html">文本</a><a href="titres.html">标题</a><a href="retouche.html">修图</a><a href="animation.html">动画</a><a href="animation-3d.html">3D 动画</a><a href="particules.html">粒子特效</a><a href="bruitages.html">音效</a><a href="musique.html">音乐</a><a href="video.html">视频</a></details>
+<details><summary>📖 故事和肖像</summary><a href="novel.html">Novel 模式</a><a href="portrait.html">动态头像</a></details>
+<details><summary>📦 分享游戏、电脑版 YopNext</summary><a href="projet.html">项目菜单</a><a href="pc.html">电脑版 YopNext</a></details>
+</div></details>
+<a class="chercher" href="../../zh/recherche.html">🔍 搜索</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/zh/">← Yop2D</a>
+</nav>
+<header>
+<h1>YopNext 中的数据表格</h1>
+<p>教程 · 附截图</p>
+<p class="langues" dir="ltr"><a href="../fr/tableaux.html" hreflang="fr">Français</a> · <a href="../en/tableaux.html" hreflang="en">English</a> · <a href="../es/tableaux.html" hreflang="es">Español</a> · <a href="../de/tableaux.html" hreflang="de">Deutsch</a> · <a href="../it/tableaux.html" hreflang="it">Italiano</a> · <a href="../pt/tableaux.html" hreflang="pt">Português</a> · <a href="../ru/tableaux.html" hreflang="ru">Русский</a> · <a href="../id/tableaux.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/tableaux.html" hreflang="tr">Türkçe</a> · <strong>中文</strong> · <a href="../ja/tableaux.html" hreflang="ja">日本語</a> · <a href="../ar/tableaux.html" hreflang="ar">العربية</a> · <a href="../fa/tableaux.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ 适用于 YopNext 304 及以上版本。 截图为法语界面。</p>
+<h2 id="but">有什么用</h2>
+<p>表格把信息整理好：每个怪物一行，每个特征一列（生命、攻击……）。你只在一个地方改数字，整个游戏都会跟着变。做敌人、武器、商店或问答都很方便。</p>
+<figure class="capture"><img src="../img/tableaux_1.jpg" alt="YopNext 的“怪物”示例：5 个怪物，7 列" loading="lazy"><figcaption>YopNext 的“怪物”示例：5 个怪物，7 列</figcaption></figure>
+<h2 id="creer">创建表格</h2>
+<div class="method"><ol><li>点 <strong>工具</strong> → <strong>数据表格...</strong>，再点 <strong>+ 新建表格</strong>。想练习的话，点 <strong>创建“怪物”示例</strong>。</li><li>点右上角的 <strong>+</strong> 添加一列。给它名字和类型：<strong>文本</strong>、<strong>数字</strong> 或 <strong>是 / 否</strong>。</li><li>每个怪物或物品都点一次下方的 <strong>+ 添加一行</strong>。</li><li>点一个格子在里面写，全部填好后点 <strong>完成</strong>。</li></ol></div>
+<figure class="capture"><img src="../img/tableaux_2.jpg" alt="点列名：可以改名字和类型，或删除这一列" loading="lazy"><figcaption>点列名：可以改名字和类型，或删除这一列</figcaption></figure>
+<p class="tip">💡 点行名可以复制、上移、下移或删除这一行。</p>
+<h2 id="remplir">给怪物它的数值</h2>
+<p>最简单的方法：一个节点一次填好物体的所有变量。</p>
+<div class="method"><ol><li>选中怪物，给它一些<strong>与列同名</strong>的物体变量：“life”、“attack”。详见<a href="variables.html">变量</a>。</li><li>放上节点 <strong>从表格填充</strong>：选择怪物和表格，写上行名。</li></ol></div>
+<figure class="capture"><img src="../img/tableaux/zh/remplir.png" alt="怪物得到 Orc 的生命和攻击：30 和 6" loading="lazy"><figcaption>怪物得到 Orc 的生命和攻击：30 和 6</figcaption></figure>
+<p class="tip">💡 大小写和重音符号不影响：“Life”列会填入“life”变量。</p>
+<h2 id="hasard">随机怪物</h2>
+<p>行除了名字也接受编号：1 是第一行。点 <strong>行</strong> 的绿色菱形，接上 <strong>随机数</strong>。</p>
+<figure class="capture"><img src="../img/tableaux/zh/hasard.png" alt="表格有 3 行时：1 到 3 的数字" loading="lazy"><figcaption>表格有 3 行时：1 到 3 的数字</figcaption></figure>
+<h2 id="lire">只读一个格子</h2>
+<p>绿色节点 <strong>表格单元格</strong> 给出一个格子：写上行和列。它可以接到其他节点的任何输入框。</p>
+<figure class="capture"><img src="../img/tableaux/zh/lire.png" alt="变量“price”得到剑的价格：50" loading="lazy"><figcaption>变量“price”得到剑的价格：50</figcaption></figure>
+<h2 id="liste">显示整个表格：商店</h2>
+<p>节点 <strong>对每一行</strong> 对每一行重复同样的事。你需要表格“Shop”（Name、price），以及一个名为“row”、放在屏幕外的 文本 物体：它是模板。</p>
+<figure class="capture"><img src="../img/tableaux_3.jpg" alt="游戏中的结果：每件商品一行文字" loading="lazy"><figcaption>游戏中的结果：每件商品一行文字</figcaption></figure>
+<figure class="capture"><img src="../img/tableaux/zh/boutique.png" alt="完整做法" loading="lazy"><figcaption>完整做法</figcaption></figure>
+<div class="method"><ol><li><strong>对每一行</strong>：上面的出口每件商品运行一次。</li><li><strong>创建副本到</strong>：文字的副本。<strong>当前序号</strong> × -1 让它每次低 1 米。</li><li>对 <strong>相关对象</strong>（副本）使用 <strong>修改文本</strong>：<strong>当前元素</strong> 给出行名“Sword”。</li><li><strong>追加文本</strong>：<strong>表格单元格</strong> 加上价格。</li></ol></div>
+<p class="tip">💡 在表格里加一件商品：不用动节点，它就出现在商店里。</p>
+<h2 id="souci">如果不起作用</h2>
+<div class="method"><ul><li><strong>怪物还是旧数值</strong>：变量名和列名不同，或者那是游戏变量。必须是<strong>物体的</strong>变量。</li><li><strong>没有反应，或是空的</strong>：行名和表格里写的不一样。注意空格。</li><li><strong>所有文字都在同一个位置</strong>：把计算接到 <strong>Y</strong>，不是 X。</li><li><strong>我想在游戏中改变一个格子</strong>：游戏进行时表格不会变。把数值复制到变量，再改变量。</li></ul></div>
+<h2 id="plus">更多内容</h2>
+<p>在 <strong>示例</strong> 中打开“怪物图鉴”：五个怪物从表格里生成，带着自己的颜色、大小和叫声。另请阅读<a href="variables.html">变量</a>。</p>
+<p class="tip">🚀 <strong>YopNext 一直在不断改进！</strong> 它可能比这份帮助稍微新一点：也许某个按钮换了位置，或者某个新功能还没有写进来。想试试看，有问题或想法？欢迎来 <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> 找我们，我们很乐意回答。</p>
+</main>
+<footer>YopNext · 数据表格<br><a href="../../confidentialite.html#en">隐私</a></footer>
+</body>
+</html>

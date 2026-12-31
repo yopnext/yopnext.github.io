@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Les tableaux de données dans YopNext | YopNext</title>
+<meta name="description" content="Ranger les monstres, les armes ou les prix d&#x27;une boutique dans un tableau, puis s&#x27;en servir dans le jeu avec les nœuds de YopNext.">
+<link rel="canonical" href="https://yopnext.github.io/guides/fr/tableaux.html">
+<meta property="og:title" content="Les tableaux de données dans YopNext | YopNext">
+<meta property="og:description" content="Ranger les monstres, les armes ou les prix d&#x27;une boutique dans un tableau, puis s&#x27;en servir dans le jeu avec les nœuds de YopNext.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/tableaux.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/tableaux.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/tableaux.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/tableaux.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/tableaux.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/tableaux.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/tableaux.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/tableaux.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/tableaux.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/tableaux.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/tableaux.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/tableaux.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/tableaux.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/tableaux.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../fr/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Aides ▾</summary><div class="liste">
+<details><summary>🚀 Débuter</summary><a href="accueil.html">L&#x27;écran d&#x27;accueil</a><a href="bases.html">Les bases avec les nœuds</a><a href="essentiel.html">L&#x27;essentiel à savoir</a><a href="langue.html">Choisir la langue</a></details>
+<details open><summary>🧩 Nœuds, variables et scripts</summary><a href="../../fr/noeuds.html">🧩 Tous les nœuds</a><a href="variables.html">Variables</a><a href="tableaux.html" class="ici" aria-current="page">Tableaux de données</a><a href="scripts.html">Les scripts dans YopNext</a><a href="noeud-script.html">Créer un nœud avec un script</a></details>
+<details><summary>🎮 Objets et scènes</summary><a href="objet.html">Réglages d&#x27;un objet</a><a href="parents.html">Parents et groupes</a><a href="comportement.html">Comportement</a><a href="zone.html">Zone de contact</a><a href="voiture.html">Faire une voiture (3D)</a><a href="prendre.html">Prendre et lancer un objet</a><a href="prefab.html">Prefab</a><a href="interface.html">Boutons et interface</a><a href="scene.html">Réglages de la scène</a><a href="parallaxe.html">Décor en parallaxe</a><a href="lumieres.html">Régler les lumières</a><a href="camera-3d.html">Caméra d&#x27;une scène 3D</a><a href="bandeau.html">Bouger, tourner, pencher (3D)</a><a href="grille.html">Construire avec la grille (3D)</a><a href="terrain.html">Terrain 3D</a></details>
+<details><summary>🎨 Images, textes et musique</summary><a href="texte.html">Texte</a><a href="titres.html">Titres</a><a href="retouche.html">Retouche</a><a href="animation.html">Animation</a><a href="animation-3d.html">Animation 3D</a><a href="particules.html">Effets de particules</a><a href="bruitages.html">Bruitages</a><a href="musique.html">Musique</a><a href="video.html">La vidéo</a></details>
+<details><summary>📖 Histoires et portraits</summary><a href="novel.html">Le mode Novel</a><a href="portrait.html">Portrait animé</a></details>
+<details><summary>📦 Partager son jeu, YopNext sur PC</summary><a href="projet.html">Menu Projet</a><a href="pc.html">YopNext sur PC</a></details>
+</div></details>
+<a class="chercher" href="../../fr/recherche.html">🔍 Chercher</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/fr/">← Yop2D</a>
+</nav>
+<header>
+<h1>Les tableaux de données dans YopNext</h1>
+<p>Guide · avec des captures</p>
+<p class="langues" dir="ltr"><strong>Français</strong> · <a href="../en/tableaux.html" hreflang="en">English</a> · <a href="../es/tableaux.html" hreflang="es">Español</a> · <a href="../de/tableaux.html" hreflang="de">Deutsch</a> · <a href="../it/tableaux.html" hreflang="it">Italiano</a> · <a href="../pt/tableaux.html" hreflang="pt">Português</a> · <a href="../ru/tableaux.html" hreflang="ru">Русский</a> · <a href="../id/tableaux.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/tableaux.html" hreflang="tr">Türkçe</a> · <a href="../zh/tableaux.html" hreflang="zh">中文</a> · <a href="../ja/tableaux.html" hreflang="ja">日本語</a> · <a href="../ar/tableaux.html" hreflang="ar">العربية</a> · <a href="../fa/tableaux.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ Pour YopNext, à partir de la version 304. Les captures sont en français.</p>
+<h2 id="but">À quoi ça sert</h2>
+<p>Un tableau garde des informations rangées : une ligne par monstre, une colonne par caractéristique (vie, attaque...). Tu changes un chiffre à un seul endroit, et tout le jeu suit. Très pratique pour des ennemis, des armes, une boutique ou un quiz.</p>
+<figure class="capture"><img src="../img/tableaux_1.jpg" alt="L&#x27;exemple « Monstres » de YopNext : 5 monstres, 7 colonnes" loading="lazy"><figcaption>L'exemple « Monstres » de YopNext : 5 monstres, 7 colonnes</figcaption></figure>
+<h2 id="creer">Créer un tableau</h2>
+<div class="method"><ol><li>Touche <strong>Outils</strong> → <strong>Tableaux de données...</strong>, puis <strong>+ Nouveau tableau</strong>. Pour t'entraîner, touche plutôt <strong>Créer l'exemple « Monstres »</strong>.</li><li>Touche le <strong>+</strong> en haut à droite pour ajouter une colonne. Donne-lui un nom et une sorte : <strong>Texte</strong>, <strong>Nombre</strong> ou <strong>Oui / Non</strong>.</li><li>Touche <strong>+ Ajouter une ligne</strong>, en bas, pour chaque monstre ou objet.</li><li>Touche une case pour écrire dedans, puis <strong>Terminé</strong> quand tout est rempli.</li></ol></div>
+<figure class="capture"><img src="../img/tableaux_2.jpg" alt="Toucher le nom d&#x27;une colonne : on change son nom et sa sorte, ou on la supprime" loading="lazy"><figcaption>Toucher le nom d'une colonne : on change son nom et sa sorte, ou on la supprime</figcaption></figure>
+<p class="tip">💡 Touche le nom d'une ligne pour la copier, la monter, la descendre ou la supprimer.</p>
+<h2 id="remplir">Donner à un monstre ses valeurs</h2>
+<p>Le plus simple : un nœud remplit toutes les variables de l'objet d'un coup.</p>
+<div class="method"><ol><li>Choisis ton monstre et donne-lui des variables d'objet qui portent <strong>le même nom que les colonnes</strong> : « vie », « attaque ». Tout est expliqué dans <a href="variables.html">Les variables</a>.</li><li>Pose le nœud <strong>Remplir depuis le tableau</strong> : choisis le monstre, le tableau, et écris le nom de la ligne.</li></ol></div>
+<figure class="capture"><img src="../img/tableaux/fr/remplir.png" alt="Le monstre prend la vie et l&#x27;attaque de l&#x27;Orc : 30 et 6" loading="lazy"><figcaption>Le monstre prend la vie et l'attaque de l'Orc : 30 et 6</figcaption></figure>
+<p class="tip">💡 Les majuscules et les accents ne comptent pas : la colonne « Défense » remplit la variable « defense ».</p>
+<h2 id="hasard">Un monstre au hasard</h2>
+<p>Au lieu du nom, la ligne accepte un numéro : 1 est la première. Touche le losange vert de <strong>Ligne</strong> et branche <strong>Nombre au hasard</strong>.</p>
+<figure class="capture"><img src="../img/tableaux/fr/hasard.png" alt="Avec 3 lignes dans le tableau : un nombre de 1 à 3" loading="lazy"><figcaption>Avec 3 lignes dans le tableau : un nombre de 1 à 3</figcaption></figure>
+<h2 id="lire">Lire une seule case</h2>
+<p>Le nœud vert <strong>Case du tableau</strong> donne une case : écris la ligne et la colonne. Il se branche sur n'importe quelle case d'un autre nœud.</p>
+<figure class="capture"><img src="../img/tableaux/fr/lire.png" alt="La variable « prix » prend le prix de l&#x27;épée : 50" loading="lazy"><figcaption>La variable « prix » prend le prix de l'épée : 50</figcaption></figure>
+<h2 id="liste">Afficher tout le tableau : une boutique</h2>
+<p>Le nœud <strong>Pour chaque ligne</strong> refait la même chose pour chaque ligne. Il te faut le tableau « Boutique » (Nom, prix) et un objet Texte nommé « ligne », posé hors de l'écran : c'est le modèle.</p>
+<figure class="capture"><img src="../img/tableaux_3.jpg" alt="Le résultat dans le jeu : une ligne de texte par article" loading="lazy"><figcaption>Le résultat dans le jeu : une ligne de texte par article</figcaption></figure>
+<figure class="capture"><img src="../img/tableaux/fr/boutique.png" alt="La recette complète" loading="lazy"><figcaption>La recette complète</figcaption></figure>
+<div class="method"><ol><li><strong>Pour chaque ligne</strong> : la sortie du haut repart une fois par article.</li><li><strong>Créer une copie à</strong> : une copie du texte. <strong>Numéro en cours</strong> × -1 la pose 1 mètre plus bas à chaque fois.</li><li><strong>Modifier le texte</strong> de <strong>L'objet concerné</strong> (la copie) : <strong>Élément en cours</strong> donne le nom de la ligne, « Épée ».</li><li><strong>Ajouter au texte</strong> : <strong>Case du tableau</strong> ajoute son prix.</li></ol></div>
+<p class="tip">💡 Ajoute un article dans le tableau : il apparaît dans la boutique, sans toucher aux nœuds.</p>
+<h2 id="souci">Si ça ne marche pas</h2>
+<div class="method"><ul><li><strong>Le monstre garde ses anciennes valeurs</strong> : la variable n'a pas le même nom que la colonne, ou c'est une variable du jeu. Il faut une variable <strong>de l'objet</strong>.</li><li><strong>Il ne se passe rien, ou c'est vide</strong> : le nom de la ligne n'est pas écrit comme dans le tableau. Attention aux espaces.</li><li><strong>Toutes les lignes sont au même endroit</strong> : branche bien le calcul sur <strong>Y</strong>, pas sur X.</li><li><strong>Je veux changer une case pendant le jeu</strong> : un tableau ne change pas pendant une partie. Copie la valeur dans une variable, et change la variable.</li></ul></div>
+<h2 id="plus">Pour aller plus loin</h2>
+<p>Dans <strong>Exemples</strong>, ouvre « Le bestiaire » : cinq monstres sortent d'un tableau, avec leur couleur, leur taille et leur cri. Lis aussi <a href="variables.html">Les variables</a>.</p>
+<p class="tip">🚀 <strong>YopNext s'améliore régulièrement !</strong> Il peut avoir un peu d'avance sur cette aide : un bouton a peut-être changé de place, ou une nouveauté n'est pas encore expliquée. Envie d'essayer, une question, une idée ? Viens nous voir sur <a href="https://discord.gg/nHqCcqHZNQ">le Discord</a>, on te répondra avec plaisir.</p>
+</main>
+<footer>YopNext · Tableaux de données<br><a href="../../confidentialite.html#fr">Confidentialité</a></footer>
+</body>
+</html>

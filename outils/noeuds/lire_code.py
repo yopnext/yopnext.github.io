@@ -100,7 +100,21 @@ def lire(clone):
         if cle in novel:
             d["novel"] = True
         r.append(d)
-    utiles = set(groupes)
+    # Le rangement du menu « Ajouter un nœud » (version 306) : MenuNoeudsYop.inl dit la famille et le sous-titre de chaque nœud
+    menu = open(os.path.join(clone, os.path.dirname(SOURCE), "MenuNoeudsYop.inl"), encoding="utf-8").read()
+    groupes = re.findall(r'"([^"]+)"', corps(menu, "NOMS[NB_FAMILLES_MN] = {", "};"))
+    range_, sous = {}, []
+    for fam, etoile, titre, contenu in re.findall(r'\{(\d+), (true|false), "([^"]+)", (?:"[^"]*"|nullptr), \{([^}]*)\}\}', menu):
+        if etoile == "false":
+            for n in re.findall(r"N_\w+", contenu):
+                range_[n] = (int(fam), titre, len(range_))
+            sous.append(titre)
+    for d in r:
+        if d["groupe"] != 99:
+            if d["id"] not in range_:
+                raise SystemExit(f"{d['id']} n'est dans aucun sous-titre du menu (MenuNoeudsYop.inl)")
+            d["groupe"], d["sous"], d["rang"] = range_[d["id"]]
+    utiles = set(groupes) | set(sous)
     for d in r:
         utiles.add(d["nom"])
         utiles.update(d.get("choix", []))
