@@ -2240,8 +2240,8 @@ An invisible wall, the edge of a lake, a cliff, the border of your whole level: 
 #### 1. Draw the zone
 
 1. In a 2D scene, tap **+ Add...**, then **Multi-point zone**.
-2. Tap the scene: each tap places a point.
-3. To finish, tap the first point (it is circled): the outline closes. The **Close the outline** button does the same.
+2. A rectangle with 4 points appears in the middle of the screen: drag its points to give it your shape.
+3. Prefer to start from scratch? Tap **Clear all**, then the scene: each tap places a point, and tapping the first point closes the outline.
 Tip: With two fingers you move the view without placing a point.
 
 #### 2. Choose what it does

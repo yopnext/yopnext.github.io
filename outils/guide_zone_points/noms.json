@@ -2,7 +2,6 @@
  "ar": {
   "+ Ajouter...": "+ إضافة...",
   "Enlever le point": "إزالة النقطة",
-  "Fermer le contour": "إغلاق المحيط",
   "Fini": "تم",
   "Interdit d'entrer": "ممنوع الدخول",
   "Interdit de sortir": "ممنوع الخروج",
@@ -10,12 +9,12 @@
   "Ne bloque pas": "لا تمنع",
   "Quand se touchent": "عند التلامس",
   "Réglages": "الإعدادات",
+  "Tout effacer": "مسح الكل",
   "Zone à plusieurs points": "منطقة متعددة النقاط"
  },
  "de": {
   "+ Ajouter...": "+ Hinzufügen...",
   "Enlever le point": "Punkt entfernen",
-  "Fermer le contour": "Umriss schließen",
   "Fini": "Fertig",
   "Interdit d'entrer": "Betreten verboten",
   "Interdit de sortir": "Verlassen verboten",
@@ -23,12 +22,12 @@
   "Ne bloque pas": "Blockiert nicht",
   "Quand se touchent": "Bei Berührung",
   "Réglages": "Einstellungen",
+  "Tout effacer": "Alles löschen",
   "Zone à plusieurs points": "Zone mit mehreren Punkten"
  },
  "en": {
   "+ Ajouter...": "+ Add...",
   "Enlever le point": "Remove point",
-  "Fermer le contour": "Close the outline",
   "Fini": "Done",
   "Interdit d'entrer": "No entry",
   "Interdit de sortir": "No exit",
@@ -36,12 +35,12 @@
   "Ne bloque pas": "Does not block",
   "Quand se touchent": "When they touch",
   "Réglages": "Settings",
+  "Tout effacer": "Clear all",
   "Zone à plusieurs points": "Multi-point zone"
  },
  "es": {
   "+ Ajouter...": "+ Añadir...",
   "Enlever le point": "Quitar el punto",
-  "Fermer le contour": "Cerrar contorno",
   "Fini": "Listo",
   "Interdit d'entrer": "Prohibido entrar",
   "Interdit de sortir": "Prohibido salir",
@@ -49,12 +48,12 @@
   "Ne bloque pas": "No bloquea",
   "Quand se touchent": "Cuando se tocan",
   "Réglages": "Ajustes",
+  "Tout effacer": "Borrar todo",
   "Zone à plusieurs points": "Zona de varios puntos"
  },
  "fa": {
   "+ Ajouter...": "+ افزودن...",
   "Enlever le point": "برداشتن نقطه",
-  "Fermer le contour": "بستن دورخط",
   "Fini": "تمام",
   "Interdit d'entrer": "ورود ممنوع",
   "Interdit de sortir": "خروج ممنوع",
@@ -62,12 +61,12 @@
   "Ne bloque pas": "مانع نمی‌شود",
   "Quand se touchent": "وقتی به هم برخورد کنند",
   "Réglages": "تنظیمات",
+  "Tout effacer": "پاک‌کردن همه",
   "Zone à plusieurs points": "ناحیه چندنقطه‌ای"
  },
  "id": {
   "+ Ajouter...": "+ Tambah...",
   "Enlever le point": "Hapus titik",
-  "Fermer le contour": "Tutup garis tepi",
   "Fini": "Selesai",
   "Interdit d'entrer": "Dilarang masuk",
   "Interdit de sortir": "Dilarang keluar",
@@ -75,12 +74,12 @@
   "Ne bloque pas": "Tidak menghalangi",
   "Quand se touchent": "Saat bersentuhan",
   "Réglages": "Pengaturan",
+  "Tout effacer": "Hapus semua",
   "Zone à plusieurs points": "Zona banyak titik"
  },
  "it": {
   "+ Ajouter...": "+ Aggiungi...",
   "Enlever le point": "Togli il punto",
-  "Fermer le contour": "Chiudi contorno",
   "Fini": "Fatto",
   "Interdit d'entrer": "Vietato entrare",
   "Interdit de sortir": "Vietato uscire",
@@ -88,12 +87,12 @@
   "Ne bloque pas": "Non blocca",
   "Quand se touchent": "Quando si toccano",
   "Réglages": "Impostazioni",
+  "Tout effacer": "Cancella tutto",
   "Zone à plusieurs points": "Zona a più punti"
  },
  "ja": {
   "+ Ajouter...": "+ 追加...",
   "Enlever le point": "点を外す",
-  "Fermer le contour": "輪郭を閉じる",
   "Fini": "完了",
   "Interdit d'entrer": "入れない",
   "Interdit de sortir": "出られない",
@@ -101,12 +100,12 @@
   "Ne bloque pas": "通れる",
   "Quand se touchent": "触れ合ったとき",
   "Réglages": "設定",
+  "Tout effacer": "すべて消す",
   "Zone à plusieurs points": "複数の点のゾーン"
  },
  "pt": {
   "+ Ajouter...": "+ Adicionar...",
   "Enlever le point": "Tirar o ponto",
-  "Fermer le contour": "Fechar contorno",
   "Fini": "Pronto",
   "Interdit d'entrer": "Proibido entrar",
   "Interdit de sortir": "Proibido sair",
@@ -114,12 +113,12 @@
   "Ne bloque pas": "Não bloqueia",
   "Quand se touchent": "Quando se tocam",
   "Réglages": "Ajustes",
+  "Tout effacer": "Apagar tudo",
   "Zone à plusieurs points": "Zona de vários pontos"
  },
  "ru": {
   "+ Ajouter...": "+ Добавить...",
   "Enlever le point": "Убрать точку",
-  "Fermer le contour": "Замкнуть контур",
   "Fini": "Готово",
   "Interdit d'entrer": "Вход запрещён",
   "Interdit de sortir": "Выход запрещён",
@@ -127,12 +126,12 @@
   "Ne bloque pas": "Не блокирует",
   "Quand se touchent": "При касании",
   "Réglages": "Настройки",
+  "Tout effacer": "Стереть всё",
   "Zone à plusieurs points": "Зона из нескольких точек"
  },
  "tr": {
   "+ Ajouter...": "+ Ekle...",
   "Enlever le point": "Noktayı kaldır",
-  "Fermer le contour": "Konturu kapat",
   "Fini": "Bitti",
   "Interdit d'entrer": "Girmek yasak",
   "Interdit de sortir": "Çıkmak yasak",
@@ -140,12 +139,12 @@
   "Ne bloque pas": "Engellemez",
   "Quand se touchent": "Birbirine değince",
   "Réglages": "Ayarlar",
+  "Tout effacer": "Hepsini sil",
   "Zone à plusieurs points": "Çok noktalı bölge"
  },
  "zh": {
   "+ Ajouter...": "+ 添加...",
   "Enlever le point": "移除点",
-  "Fermer le contour": "闭合轮廓",
   "Fini": "完成",
   "Interdit d'entrer": "禁止进入",
   "Interdit de sortir": "禁止离开",
@@ -153,6 +152,7 @@
   "Ne bloque pas": "不阻挡",
   "Quand se touchent": "互相碰到时",
   "Réglages": "设置",
+  "Tout effacer": "全部清除",
   "Zone à plusieurs points": "多点区域"
  }
 }
