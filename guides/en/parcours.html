@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/parcours.html" hreflang="fr">Français</a> · <strong>English</strong> · <a href="../es/parcours.html" hreflang="es">Español</a> · <a href="../de/parcours.html" hreflang="de">Deutsch</a> · <a href="../it/parcours.html" hreflang="it">Italiano</a> · <a href="../pt/parcours.html" hreflang="pt">Português</a> · <a href="../ru/parcours.html" hreflang="ru">Русский</a> · <a href="../id/parcours.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parcours.html" hreflang="tr">Türkçe</a> · <a href="../zh/parcours.html" hreflang="zh">中文</a> · <a href="../ja/parcours.html" hreflang="ja">日本語</a> · <a href="../ar/parcours.html" hreflang="ar">العربية</a> · <a href="../fa/parcours.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ For YopNext, from version 308.</p>
+<p class="depuis">ℹ️ For YopNext, from version 309.</p>
 <h2 id="but">What it is for</h2>
 <p>Monsters walking to your castle, a guard on patrol, a train on its rails: you draw a <strong>path</strong> with your finger in the scene, and your objects follow it on their own. It is invisible during the game.</p>
 <h2 id="dessiner">1. Draw the path</h2>
@@ -156,6 +156,10 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture" style="max-width:360px"><img src="../img/parcours_4.jpg" alt="The node: the object, the path, what it does at the end, its speed" loading="lazy"><figcaption>The node: the object, the path, what it does at the end, its speed</figcaption></figure>
 <h2 id="arrivee">5. When it arrives</h2>
 <p>The <strong>When it reaches the end of the path</strong> node fires at each arrival: remove a life, then destroy the enemy, for example. For a wave of monsters, make copies with <strong>Spawn</strong>, and have each copy follow the path.</p>
+<h2 id="autre-scene">6. Use it in another scene</h2>
+<p><strong>Done</strong> also stores the path in the project's files: <strong>Assets...</strong>, folder <strong>Path</strong>. You can rename, duplicate or delete it there.</p>
+<div class="method"><ul><li>Open the other scene, then <strong>Assets...</strong>, folder <strong>Path</strong>: choose it and tap <strong>Place</strong>.</li><li>It is a <strong>copy</strong>: changing it does not change the path of the first scene.</li><li><strong>Edit</strong> opens the drawing again, if this path is in the open scene.</li></ul></div>
+<figure class="capture"><img src="../img/parcours_5.jpg" alt="The paths folder, with a small drawing of each path" loading="lazy"><figcaption>The paths folder, with a small drawing of each path</figcaption></figure>
 <h2 id="savoir">Good to know</h2>
 <div class="method"><ul><li>A path that comes back to its start goes round forever: it has no end.</li><li><strong>Race (in a loop)</strong> works on a path that goes round in a loop, without a crossroads.</li><li>The path is an object of the list: you can move it, enlarge it or duplicate it.</li><li>Only in 2D scenes. In 3D, keep <strong>Steps by tag</strong>: objects with the same tag are used as steps.</li></ul></div>
 <h2 id="plus">Going further</h2>

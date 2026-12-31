@@ -4,7 +4,7 @@ MENU = 'Create a path'
 SOUS_TITRE = 'Guide · with screenshots'
 DESCRIPTION = 'In YopNext, draw with your finger the path that enemies, a car or a guard follow: bends, crossroads, pauses. The “Follow the route” node does the rest.'
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ For YopNext, from version 308.'
+DEPUIS = 'ℹ️ For YopNext, from version 309.'
 PIED = 'YopNext · Create a path'
 BLOCS = [
  ('h2', 'What it is for', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', 'The node: the object, the path, what it does at the end, its speed'),
  ('h2', '5. When it arrives', 'arrivee'),
  ('p', 'The **{N:Quand arrive au bout du chemin}** node fires at each arrival: remove a life, then destroy the enemy, for example. For a wave of monsters, make copies with **{N:Faire apparaître}**, and have each copy follow the path.'),
+ ('h2', '6. Use it in another scene', 'autre-scene'),
+ ('p', "**{N:Fini}** also stores the path in the project's files: **{N:Assets...}**, folder **{N:Parcours}**. You can rename, duplicate or delete it there."),
+ ('ul', ['Open the other scene, then **{N:Assets...}**, folder **{N:Parcours}**: choose it and tap **{N:Placer}**.', 'It is a **copy**: changing it does not change the path of the first scene.', '**{N:Modifier}** opens the drawing again, if this path is in the open scene.']),
+ ('img', 'parcours_5.jpg', 'The paths folder, with a small drawing of each path'),
  ('h2', 'Good to know', 'savoir'),
  ('ul', ['A path that comes back to its start goes round forever: it has no end.', '**{N:Course (en boucle)}** works on a path that goes round in a loop, without a crossroads.', 'The path is an object of the list: you can move it, enlarge it or duplicate it.', 'Only in 2D scenes. In 3D, keep **{N:Étapes par tag}**: objects with the same tag are used as steps.']),
  ('h2', 'Going further', 'plus'),

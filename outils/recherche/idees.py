@@ -123,7 +123,7 @@ I('zone-points', 'objets', '🧱', {
 I('parcours', 'objets', '🛤️', {
     'fr': ('Dessiner le chemin que suivent les ennemis', 'chemin parcours trajet route circuit rail train ronde garde ennemis vague tower défense suivre dessiner points carrefour aiguillage virage étapes'),
     'en': ('Draw the path that enemies follow', 'path route track waypoints rail train patrol guard enemies wave tower defense follow draw points crossroads junction branch bend')},
-  noeuds=['Suivre le parcours', 'Quand arrive au bout du chemin'], guides=['parcours', 'parcours#carrefour', 'parcours#suivre'], aussi=['Faire apparaître', 'Arrêter'], projets=['tour_garde'])
+  noeuds=['Suivre le parcours', 'Quand arrive au bout du chemin'], guides=['parcours', 'parcours#carrefour', 'parcours#suivre', 'parcours#autre-scene'], aussi=['Faire apparaître', 'Arrêter'], projets=['tour_garde'])
 I('ouvrir-lien', 'interface', '🔗', {
     'fr': ("Ouvrir une page internet (lien)", "lien liens url adresse site web internet page navigateur réseaux sociaux ouvrir discord youtube instagram crédits publicité"),
     'en': ("Open a web page (link)", "link links url address website web internet page browser social media open discord youtube instagram credits hyperlink")},

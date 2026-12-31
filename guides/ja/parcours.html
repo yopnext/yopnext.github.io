@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/parcours.html" hreflang="fr">Français</a> · <a href="../en/parcours.html" hreflang="en">English</a> · <a href="../es/parcours.html" hreflang="es">Español</a> · <a href="../de/parcours.html" hreflang="de">Deutsch</a> · <a href="../it/parcours.html" hreflang="it">Italiano</a> · <a href="../pt/parcours.html" hreflang="pt">Português</a> · <a href="../ru/parcours.html" hreflang="ru">Русский</a> · <a href="../id/parcours.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parcours.html" hreflang="tr">Türkçe</a> · <a href="../zh/parcours.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/parcours.html" hreflang="ar">العربية</a> · <a href="../fa/parcours.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNext バージョン 308 以降。</p>
+<p class="depuis">ℹ️ YopNext バージョン 309 以降。</p>
 <h2 id="but">何に使うの？</h2>
 <p>お城へ向かうモンスター、見回りをする見張り、線路を走る電車。シーンに指で<strong>コース</strong>を描けば、オブジェクトが自分でたどります。ゲーム中は見えません。</p>
 <h2 id="dessiner">1. 道を描く</h2>
@@ -156,6 +156,10 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture" style="max-width:360px"><img src="../img/parcours_4.jpg" alt="ノード：オブジェクト、コース、着いたあとの動き、速さ" loading="lazy"><figcaption>ノード：オブジェクト、コース、着いたあとの動き、速さ</figcaption></figure>
 <h2 id="arrivee">5. 着いたとき</h2>
 <p><strong>道の終わりに着いたとき</strong> ノードは着くたびに動きます。たとえばライフを減らしてから敵を消します。モンスターの波を作るには、<strong>出現させる</strong> でコピーを作り、それぞれにコースをたどらせます。</p>
+<h2 id="autre-scene">6. 別のシーンで使う</h2>
+<p><strong>完了</strong> を押すと、コースはプロジェクトのファイルにも入ります：<strong>Assets...</strong> の <strong>コース</strong> フォルダー。そこで名前の変更、複製、削除ができます。</p>
+<div class="method"><ul><li>別のシーンを開き、<strong>Assets...</strong> の <strong>コース</strong> フォルダーでコースを選んで <strong>配置</strong> をタップします。</li><li>置かれるのは<strong>コピー</strong>です。変えても、最初のシーンのコースは変わりません。</li><li>そのコースが開いているシーンにあれば、<strong>編集</strong> でもう一度描けます。</li></ul></div>
+<figure class="capture"><img src="../img/parcours_5.jpg" alt="コースのフォルダー。それぞれの道の小さな絵が付きます" loading="lazy"><figcaption>コースのフォルダー。それぞれの道の小さな絵が付きます</figcaption></figure>
 <h2 id="savoir">知っておくと便利</h2>
 <div class="method"><ul><li>スタートに戻る道はずっと回り続けます。ゴールはありません。</li><li><strong>レース（ループ）</strong> は、分かれ道のない輪の道で使えます。</li><li>コースはリストの中のオブジェクトです。動かす、大きくする、複製するもできます。</li><li>2Dシーンだけの機能です。3Dでは <strong>タグの通過点</strong> を使います。同じタグのオブジェクトが通過点になります。</li></ul></div>
 <h2 id="plus">もっと知りたい</h2>

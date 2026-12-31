@@ -4,7 +4,7 @@ MENU = 'Créer un parcours'
 SOUS_TITRE = 'Guide · avec des captures'
 DESCRIPTION = 'Dans YopNext, dessine au doigt le chemin que suivent les ennemis, une voiture ou un garde : virages, carrefours, pauses. Le nœud « Suivre le parcours » fait le reste.'
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ Pour YopNext, à partir de la version 308.'
+DEPUIS = 'ℹ️ Pour YopNext, à partir de la version 309.'
 PIED = 'YopNext · Créer un parcours'
 BLOCS = [
  ('h2', 'À quoi ça sert', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', "Le nœud : l'objet, le parcours, ce qu'il fait au bout, sa vitesse"),
  ('h2', '5. Quand il arrive', 'arrivee'),
  ('p', "Le nœud **{N:Quand arrive au bout du chemin}** part à chaque arrivée : enlève une vie, puis détruis l'ennemi, par exemple. Pour une vague de monstres, crée des copies avec **{N:Faire apparaître}**, et fais suivre le parcours à chaque copie."),
+ ('h2', "6. S'en servir dans une autre scène", 'autre-scene'),
+ ('p', "**{N:Fini}** range aussi le parcours dans les fichiers du projet : **{N:Assets...}**, dossier **{N:Parcours}**. Tu peux l'y renommer, le dupliquer ou le supprimer."),
+ ('ul', ["Ouvre l'autre scène, puis **{N:Assets...}**, dossier **{N:Parcours}** : choisis-le et touche **{N:Placer}**.", "C'est une **copie** : la changer ne change pas le parcours de la première scène.", '**{N:Modifier}** rouvre le dessin, si ce parcours est dans la scène ouverte.']),
+ ('img', 'parcours_5.jpg', 'Le dossier des parcours, avec un petit dessin de chaque chemin'),
  ('h2', 'Bon à savoir', 'savoir'),
  ('ul', ["Un chemin qui revient à son départ tourne sans fin : il n'a pas d'arrivée.", '**{N:Course (en boucle)}** marche sur un chemin qui tourne en rond, sans carrefour.', "Le parcours est un objet de la liste : tu peux le déplacer, l'agrandir ou le dupliquer.", "Seulement dans les scènes 2D. En 3D, garde **{N:Étapes par tag}** : des objets qui portent le même tag servent d'étapes."]),
  ('h2', 'Pour aller plus loin', 'plus'),

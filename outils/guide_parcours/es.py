@@ -4,7 +4,7 @@ MENU = 'Crear un recorrido'
 SOUS_TITRE = 'Guía · con capturas'
 DESCRIPTION = 'En YopNext, dibuja con el dedo el camino que siguen los enemigos, un coche o un guardia: curvas, cruces, pausas. El nodo «Seguir el recorrido» hace el resto.'
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ Para YopNext, a partir de la versión 308.'
+DEPUIS = 'ℹ️ Para YopNext, a partir de la versión 309.'
 PIED = 'YopNext · Crear un recorrido'
 BLOCS = [
  ('h2', 'Para qué sirve', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', 'El nodo: el objeto, el recorrido, qué hace al final, su velocidad'),
  ('h2', '5. Cuando llega', 'arrivee'),
  ('p', 'El nodo **{N:Quand arrive au bout du chemin}** se activa en cada llegada: quita una vida y luego destruye al enemigo, por ejemplo. Para una oleada de monstruos, crea copias con **{N:Faire apparaître}** y haz que cada copia siga el recorrido.'),
+ ('h2', '6. Usarlo en otra escena', 'autre-scene'),
+ ('p', '**{N:Fini}** también guarda el recorrido en los archivos del proyecto: **{N:Assets...}**, carpeta **{N:Parcours}**. Allí puedes renombrarlo, duplicarlo o borrarlo.'),
+ ('ul', ['Abre la otra escena y luego **{N:Assets...}**, carpeta **{N:Parcours}**: elígelo y toca **{N:Placer}**.', 'Es una **copia**: cambiarla no cambia el recorrido de la primera escena.', '**{N:Modifier}** vuelve a abrir el dibujo si ese recorrido está en la escena abierta.']),
+ ('img', 'parcours_5.jpg', 'La carpeta de los recorridos, con un pequeño dibujo de cada camino'),
  ('h2', 'Conviene saber', 'savoir'),
  ('ul', ['Un camino que vuelve a su salida da vueltas sin fin: no tiene llegada.', '**{N:Course (en boucle)}** funciona en un camino que da la vuelta, sin cruces.', 'El recorrido es un objeto de la lista: puedes moverlo, agrandarlo o duplicarlo.', 'Solo en escenas 2D. En 3D, usa **{N:Étapes par tag}**: los objetos con la misma etiqueta sirven de etapas.']),
  ('h2', 'Para ir más lejos', 'plus'),

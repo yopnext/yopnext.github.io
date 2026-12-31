@@ -4,7 +4,7 @@ MENU = 'Einen Weg erstellen'
 SOUS_TITRE = 'Anleitung · mit Bildern'
 DESCRIPTION = 'Zeichne in YopNext mit dem Finger den Weg, dem Gegner, ein Auto oder eine Wache folgen: Kurven, Kreuzungen, Pausen. Der Knoten „Strecke folgen“ erledigt den Rest.'
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ Für YopNext, ab Version 308.'
+DEPUIS = 'ℹ️ Für YopNext, ab Version 309.'
 PIED = 'YopNext · Einen Weg erstellen'
 BLOCS = [
  ('h2', 'Wozu das gut ist', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', 'Der Knoten: das Objekt, der Weg, was am Ende passiert, die Geschwindigkeit'),
  ('h2', '5. Wenn es ankommt', 'arrivee'),
  ('p', 'Der Knoten **{N:Quand arrive au bout du chemin}** startet bei jeder Ankunft: zum Beispiel ein Leben abziehen, dann den Gegner zerstören. Für eine Welle von Monstern mach Kopien mit **{N:Faire apparaître}** und lass jede Kopie dem Weg folgen.'),
+ ('h2', '6. In einer anderen Szene benutzen', 'autre-scene'),
+ ('p', '**{N:Fini}** legt den Weg auch bei den Dateien des Projekts ab: **{N:Assets...}**, Ordner **{N:Parcours}**. Dort kannst du ihn umbenennen, duplizieren oder löschen.'),
+ ('ul', ['Öffne die andere Szene, dann **{N:Assets...}**, Ordner **{N:Parcours}**: Wähle ihn und tippe auf **{N:Placer}**.', 'Es ist eine **Kopie**: Änderungen daran ändern den Weg der ersten Szene nicht.', '**{N:Modifier}** öffnet die Zeichnung wieder, wenn dieser Weg in der offenen Szene ist.']),
+ ('img', 'parcours_5.jpg', 'Der Ordner der Wege, mit einer kleinen Zeichnung von jedem'),
  ('h2', 'Gut zu wissen', 'savoir'),
  ('ul', ['Ein Weg, der zu seinem Start zurückkehrt, geht endlos im Kreis: Er hat kein Ziel.', '**{N:Course (en boucle)}** funktioniert auf einem Rundweg ohne Kreuzung.', 'Der Weg ist ein Objekt der Liste: Du kannst ihn verschieben, vergrößern oder duplizieren.', 'Nur in 2D-Szenen. In 3D nimm **{N:Étapes par tag}**: Objekte mit demselben Tag dienen als Etappen.']),
  ('h2', 'Mehr dazu', 'plus'),

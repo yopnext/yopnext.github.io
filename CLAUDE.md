@@ -40,8 +40,8 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   31/12/2026, version 307 : aide « Zone à plusieurs points » (`zone-points`, `outils/guide_zone_points/`, 13 langues, hors fr / en PAS RELUES) : dessiner, les 3 sortes, changer la forme, « Quand se touchent », bouton « Voir ce qui bloque » (`#voir`).
   4 photos du robot du moteur, en français (`zone_points_0`, `_2`, `_3`, `_4.jpg` = `zonepoints_0`, `2`, `3`, `4.png` du cas `zone_points_tablette`). Idée `zone-points` de la recherche. À fusionner quand la 307 est dans les Releases.
   « Créer un corps » et « Atelier personnage » n'existent plus dans « + Ajouter » (même chose que Pantin) : ne pas les citer.
-  31/12/2026, version 308 : aide « Créer un parcours » (`parcours`, `outils/guide_parcours/`, 13 langues, hors fr / en PAS RELUES), nœud « Suivre le parcours » mis à jour dans la page des nœuds, idée `parcours` de la recherche.
-  4 photos du robot du moteur, en français (`parcours_1` à `_4.jpg` = `parcours_1`, `2`, `3`, `5.png` du cas `parcours_tablette`). À fusionner quand la 308 est dans les Releases.
+  31/12/2026, versions 308 et 309 : aide « Créer un parcours » (`parcours`, `outils/guide_parcours/`, 13 langues, hors fr / en PAS RELUES), nœud « Suivre le parcours » mis à jour dans la page des nœuds, idée `parcours` de la recherche.
+  5 photos du robot du moteur, en français (`parcours_1` à `_5.jpg` = `parcours_1`, `2`, `3`, `5`, `6.png` du cas `parcours_tablette`). Section `#autre-scene` (Assets › Parcours) = version 309 : à fusionner quand la 309 est dans les Releases.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».

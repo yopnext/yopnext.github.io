@@ -4,7 +4,7 @@ MENU = 'Creare un percorso'
 SOUS_TITRE = 'Guida · con immagini'
 DESCRIPTION = "In YopNext disegna con il dito il percorso che seguono i nemici, un'auto o una guardia: curve, incroci, pause. Il nodo «Segui il percorso» fa il resto."
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ Per YopNext, dalla versione 308.'
+DEPUIS = 'ℹ️ Per YopNext, dalla versione 309.'
 PIED = 'YopNext · Creare un percorso'
 BLOCS = [
  ('h2', 'A cosa serve', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', "Il nodo: l'oggetto, il percorso, cosa fa alla fine, la velocità"),
  ('h2', '5. Quando arriva', 'arrivee'),
  ('p', "Il nodo **{N:Quand arrive au bout du chemin}** scatta a ogni arrivo: togli una vita, poi distruggi il nemico, per esempio. Per un'ondata di mostri crea delle copie con **{N:Faire apparaître}** e fai seguire il percorso a ogni copia."),
+ ('h2', "6. Usarlo in un'altra scena", 'autre-scene'),
+ ('p', '**{N:Fini}** mette il percorso anche tra i file del progetto: **{N:Assets...}**, cartella **{N:Parcours}**. Lì puoi rinominarlo, duplicarlo o eliminarlo.'),
+ ('ul', ["Apri l'altra scena, poi **{N:Assets...}**, cartella **{N:Parcours}**: sceglilo e tocca **{N:Placer}**.", 'È una **copia**: cambiarla non cambia il percorso della prima scena.', '**{N:Modifier}** riapre il disegno, se quel percorso è nella scena aperta.']),
+ ('img', 'parcours_5.jpg', 'La cartella dei percorsi, con un piccolo disegno di ognuno'),
  ('h2', 'Buono a sapersi', 'savoir'),
  ('ul', ['Un percorso che torna alla partenza gira senza fine: non ha un arrivo.', '**{N:Course (en boucle)}** funziona su un percorso ad anello, senza incroci.', 'Il percorso è un oggetto della lista: puoi spostarlo, ingrandirlo o duplicarlo.', 'Solo nelle scene 2D. In 3D usa **{N:Étapes par tag}**: gli oggetti con lo stesso tag fanno da tappe.']),
  ('h2', 'Per saperne di più', 'plus'),

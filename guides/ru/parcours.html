@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/parcours.html" hreflang="fr">Français</a> · <a href="../en/parcours.html" hreflang="en">English</a> · <a href="../es/parcours.html" hreflang="es">Español</a> · <a href="../de/parcours.html" hreflang="de">Deutsch</a> · <a href="../it/parcours.html" hreflang="it">Italiano</a> · <a href="../pt/parcours.html" hreflang="pt">Português</a> · <strong>Русский</strong> · <a href="../id/parcours.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parcours.html" hreflang="tr">Türkçe</a> · <a href="../zh/parcours.html" hreflang="zh">中文</a> · <a href="../ja/parcours.html" hreflang="ja">日本語</a> · <a href="../ar/parcours.html" hreflang="ar">العربية</a> · <a href="../fa/parcours.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Для YopNext, начиная с версии 308.</p>
+<p class="depuis">ℹ️ Для YopNext, начиная с версии 309.</p>
 <h2 id="but">Зачем это нужно</h2>
 <p>Монстры идут к твоему замку, стражник обходит двор, поезд едет по рельсам: ты рисуешь <strong>маршрут</strong> пальцем прямо в сцене, и объекты сами идут по нему. В игре он невидим.</p>
 <h2 id="dessiner">1. Нарисовать путь</h2>
@@ -156,6 +156,10 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture" style="max-width:360px"><img src="../img/parcours_4.jpg" alt="Узел: объект, маршрут, что делать в конце, скорость" loading="lazy"><figcaption>Узел: объект, маршрут, что делать в конце, скорость</figcaption></figure>
 <h2 id="arrivee">5. Когда он дошёл</h2>
 <p>Узел <strong>Когда дошёл до конца пути</strong> срабатывает при каждом прибытии: например, отними жизнь, затем уничтожь врага. Для волны монстров создавай копии через <strong>Создать объект</strong> и пускай каждую копию по маршруту.</p>
+<h2 id="autre-scene">6. Использовать в другой сцене</h2>
+<p><strong>Готово</strong> также сохраняет маршрут в файлах проекта: <strong>Ресурсы...</strong>, папка <strong>Маршрут</strong>. Там его можно переименовать, дублировать или удалить.</p>
+<div class="method"><ul><li>Открой другую сцену, затем <strong>Ресурсы...</strong>, папка <strong>Маршрут</strong>: выбери маршрут и коснись <strong>Поставить</strong>.</li><li>Это <strong>копия</strong>: её изменения не затрагивают маршрут первой сцены.</li><li><strong>Изменить</strong> снова открывает рисунок, если этот маршрут есть в открытой сцене.</li></ul></div>
+<figure class="capture"><img src="../img/parcours_5.jpg" alt="Папка маршрутов с маленьким рисунком каждого пути" loading="lazy"><figcaption>Папка маршрутов с маленьким рисунком каждого пути</figcaption></figure>
 <h2 id="savoir">Полезно знать</h2>
 <div class="method"><ul><li>Путь, который возвращается к старту, идёт по кругу без конца: финиша нет.</li><li><strong>Гонка (по кругу)</strong> работает на круговом пути без развилок.</li><li>Маршрут — это объект из списка: его можно двигать, увеличивать и дублировать.</li><li>Только в 2D-сценах. В 3D используй <strong>Точки по тегу</strong>: точками служат объекты с одинаковым тегом.</li></ul></div>
 <h2 id="plus">Что дальше</h2>

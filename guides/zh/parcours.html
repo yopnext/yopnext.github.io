@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/parcours.html" hreflang="fr">Français</a> · <a href="../en/parcours.html" hreflang="en">English</a> · <a href="../es/parcours.html" hreflang="es">Español</a> · <a href="../de/parcours.html" hreflang="de">Deutsch</a> · <a href="../it/parcours.html" hreflang="it">Italiano</a> · <a href="../pt/parcours.html" hreflang="pt">Português</a> · <a href="../ru/parcours.html" hreflang="ru">Русский</a> · <a href="../id/parcours.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parcours.html" hreflang="tr">Türkçe</a> · <strong>中文</strong> · <a href="../ja/parcours.html" hreflang="ja">日本語</a> · <a href="../ar/parcours.html" hreflang="ar">العربية</a> · <a href="../fa/parcours.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ 适用于 YopNext 308 及以上版本。</p>
+<p class="depuis">ℹ️ 适用于 YopNext 309 及以上版本。</p>
 <h2 id="but">有什么用</h2>
 <p>怪物走向你的城堡，守卫来回巡逻，火车在轨道上行驶：用手指在场景里画一条<strong>路线</strong>，对象就会自己沿着它走。游戏中看不见它。</p>
 <h2 id="dessiner">1. 画路线</h2>
@@ -156,6 +156,10 @@ main [id] { scroll-margin-top: 5rem; }
 <figure class="capture" style="max-width:360px"><img src="../img/parcours_4.jpg" alt="节点：对象、路线、到头后做什么、速度" loading="lazy"><figcaption>节点：对象、路线、到头后做什么、速度</figcaption></figure>
 <h2 id="arrivee">5. 到达时</h2>
 <p>每次到达都会触发 <strong>当到达路径终点时</strong> 节点：比如减一条命，再销毁敌人。想做一波怪物，用 <strong>生成对象</strong> 创建副本，再让每个副本沿路线走。</p>
+<h2 id="autre-scene">6. 用在另一个场景</h2>
+<p><strong>完成</strong> 也会把路线保存到项目文件里：<strong>Assets...</strong>，文件夹 <strong>路线</strong>。在那里可以重命名、复制或删除它。</p>
+<div class="method"><ul><li>打开另一个场景，再打开 <strong>Assets...</strong>，文件夹 <strong>路线</strong>：选中它，点 <strong>放置</strong>。</li><li>放进去的是一个<strong>副本</strong>：修改它不会改变第一个场景的路线。</li><li>如果这条路线就在打开的场景里，<strong>修改</strong> 会重新打开绘制。</li></ul></div>
+<figure class="capture"><img src="../img/parcours_5.jpg" alt="路线文件夹，每条路线都有一张小图" loading="lazy"><figcaption>路线文件夹，每条路线都有一张小图</figcaption></figure>
 <h2 id="savoir">小提示</h2>
 <div class="method"><ul><li>回到起点的路线会一直绕圈：没有终点。</li><li><strong>赛跑（循环）</strong> 适用于没有岔路的环形路线。</li><li>路线是列表里的一个对象：可以移动、放大或复制。</li><li>只用于 2D 场景。在 3D 里请用 <strong>按标签的路线点</strong>：带同一标签的对象就是路线点。</li></ul></div>
 <h2 id="plus">继续了解</h2>

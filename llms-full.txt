@@ -2281,7 +2281,7 @@ For the shape of a single image, set its contact area (https://yopnext.github.io
 (https://yopnext.github.io/guides/en/parcours.html)
 
 In YopNext, draw with your finger the path that enemies, a car or a guard follow: bends, crossroads, pauses. The “Follow the route” node does the rest.
-ℹ️ For YopNext, from version 308.
+ℹ️ For YopNext, from version 309.
 
 
 #### What it is for
@@ -2324,6 +2324,13 @@ Monsters walking to your castle, a guard on patrol, a train on its rails: you dr
 #### 5. When it arrives
 
 The **When it reaches the end of the path** node fires at each arrival: remove a life, then destroy the enemy, for example. For a wave of monsters, make copies with **Spawn**, and have each copy follow the path.
+
+#### 6. Use it in another scene
+
+**Done** also stores the path in the project's files: **Assets...**, folder **Path**. You can rename, duplicate or delete it there.
+- Open the other scene, then **Assets...**, folder **Path**: choose it and tap **Place**.
+- It is a **copy**: changing it does not change the path of the first scene.
+- **Edit** opens the drawing again, if this path is in the open scene.
 
 #### Good to know
 
@@ -3394,7 +3401,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 307): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 308): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 

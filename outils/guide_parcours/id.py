@@ -4,7 +4,7 @@ MENU = 'Membuat lintasan'
 SOUS_TITRE = 'Panduan · dengan gambar'
 DESCRIPTION = 'Di YopNext, gambar dengan jari jalan yang diikuti musuh, mobil, atau penjaga: belokan, persimpangan, jeda. Node “Ikuti rute” mengerjakan sisanya.'
 RETOUR = '← Yop2D'
-DEPUIS = 'ℹ️ Untuk YopNext, mulai versi 308.'
+DEPUIS = 'ℹ️ Untuk YopNext, mulai versi 309.'
 PIED = 'YopNext · Membuat lintasan'
 BLOCS = [
  ('h2', 'Untuk apa', 'but'),
@@ -25,6 +25,10 @@ BLOCS = [
  ('img', 'parcours_4.jpg', 'Node: objek, lintasan, apa yang dilakukan di ujung, kecepatannya'),
  ('h2', '5. Saat tiba', 'arrivee'),
  ('p', 'Node **{N:Quand arrive au bout du chemin}** berjalan setiap kali tiba: misalnya kurangi satu nyawa, lalu hancurkan musuh. Untuk gelombang monster, buat salinan dengan **{N:Faire apparaître}**, lalu suruh tiap salinan mengikuti lintasan.'),
+ ('h2', '6. Memakainya di adegan lain', 'autre-scene'),
+ ('p', '**{N:Fini}** juga menyimpan lintasan di file proyek: **{N:Assets...}**, folder **{N:Parcours}**. Di sana kamu bisa mengganti namanya, menduplikasi, atau menghapusnya.'),
+ ('ul', ['Buka adegan lain, lalu **{N:Assets...}**, folder **{N:Parcours}**: pilih lintasan dan ketuk **{N:Placer}**.', 'Ini **salinan**: mengubahnya tidak mengubah lintasan di adegan pertama.', '**{N:Modifier}** membuka gambarnya lagi, jika lintasan itu ada di adegan yang terbuka.']),
+ ('img', 'parcours_5.jpg', 'Folder lintasan, dengan gambar kecil tiap jalan'),
  ('h2', 'Perlu diketahui', 'savoir'),
  ('ul', ['Jalan yang kembali ke titik mulai berputar tanpa henti: tidak ada titik akhir.', '**{N:Course (en boucle)}** bekerja pada jalan yang melingkar, tanpa persimpangan.', 'Lintasan adalah objek dalam daftar: bisa dipindah, diperbesar, atau diduplikasi.', 'Hanya di adegan 2D. Di 3D, pakai **{N:Étapes par tag}**: objek dengan tag yang sama menjadi tahapannya.']),
  ('h2', 'Lebih lanjut', 'plus'),
