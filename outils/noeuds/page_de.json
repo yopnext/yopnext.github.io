@@ -11,7 +11,7 @@
  "trouves": "Knoten: {n}",
  "lire": "So liest du diese Seite",
  "concerne": "Das betroffene Objekt",
- "version": "Liste aus der Testversion {e} von YopNext.",
+ "version": "Liste aus der Version {e} von YopNext.",
  "aide": [
   "**Ein Knoten** ist eine kleine Karte. Die Karten werden mit einem Faden verbunden: Wenn die erste fertig ist, beginnt die nächste.",
   "**{N:Événements}**: Sie starten eine Kette („wenn man etwas berührt…“). Die anderen Knoten kommen dahinter.",

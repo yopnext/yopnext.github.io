@@ -1,6 +1,6 @@
 # YopNext: the full documentation
 
-> Make 2D and 3D games on a tablet, phone or PC by connecting nodes, without programming. YopNext is the successor to Yop2D. Test version to download, help in 13 languages.
+> Make 2D and 3D games on a tablet, phone or PC by connecting nodes, without programming. YopNext is the successor to Yop2D. Free to download, help in 13 languages.
 
 Short version: https://yopnext.github.io/llms.txt
 
@@ -3284,7 +3284,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (test build 287): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 306): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 

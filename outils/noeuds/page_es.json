@@ -11,7 +11,7 @@
  "trouves": "Nodos: {n}",
  "lire": "Cómo leer esta página",
  "concerne": "El objeto implicado",
- "version": "Lista sacada de la versión de prueba {e} de YopNext.",
+ "version": "Lista sacada de la versión {e} de YopNext.",
  "aide": [
   "**Un nodo** es una tarjeta pequeña. Las tarjetas se conectan con un hilo: cuando la primera termina, empieza la siguiente.",
   "**{N:Événements}**: ponen en marcha una cadena («cuando se toca…»). Los demás nodos van detrás.",

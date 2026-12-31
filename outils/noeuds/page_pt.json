@@ -11,7 +11,7 @@
  "trouves": "Nós: {n}",
  "lire": "Como ler esta página",
  "concerne": "O objeto envolvido",
- "version": "Lista tirada da versão de teste {e} do YopNext.",
+ "version": "Lista tirada da versão {e} do YopNext.",
  "aide": [
   "**Um nó** é um pequeno cartão. Os nós são ligados por um fio: quando o primeiro termina, o seguinte começa.",
   "**{N:Événements}**: eles iniciam uma sequência (“quando se toca em algo…”). Os outros nós vêm depois deles.",
