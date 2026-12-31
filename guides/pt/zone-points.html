@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desenhar uma zona de vários pontos | YopNext</title>
+<meta name="description" content="No YopNext, desenha com o dedo uma parede invisível, a margem de um lago ou o limite do teu nível: proibido entrar, proibido sair ou simples deteção. E um botão mostra tudo o que bloqueia na cena.">
+<link rel="canonical" href="https://yopnext.github.io/guides/pt/zone-points.html">
+<meta property="og:title" content="Desenhar uma zona de vários pontos | YopNext">
+<meta property="og:description" content="No YopNext, desenha com o dedo uma parede invisível, a margem de um lago ou o limite do teu nível: proibido entrar, proibido sair ou simples deteção. E um botão mostra tudo o que bloqueia na cena.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/zone-points.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/zone-points.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/zone-points.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/zone-points.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/zone-points.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/zone-points.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/zone-points.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/zone-points.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/zone-points.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/zone-points.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/zone-points.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/zone-points.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/zone-points.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/zone-points.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../pt/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Ajuda ▾</summary><div class="liste">
+<details><summary>🚀 Começar</summary><a href="accueil.html">A tela inicial</a><a href="bases.html">O básico com os nós</a><a href="essentiel.html">O essencial</a><a href="langue.html">Escolher o idioma</a></details>
+<details><summary>🧩 Nós, variáveis e scripts</summary><a href="../../pt/noeuds.html">🧩 Todos os nós</a><a href="variables.html">Variáveis</a><a href="tableaux.html">Tabelas de dados</a><a href="scripts.html">Os scripts no YopNext</a><a href="noeud-script.html">Criar um nó com um script</a></details>
+<details open><summary>🎮 Objetos e cenas</summary><a href="objet.html">Ajustes de um objeto</a><a href="parents.html">Pais e grupos</a><a href="comportement.html">Comportamento</a><a href="zone.html">Área de contato</a><a href="zone-points.html" class="ici" aria-current="page">Zona de vários pontos</a><a href="pantin.html">Boneco físico</a><a href="voiture.html">Fazer um carro (3D)</a><a href="prendre.html">Pegar e lançar um objeto</a><a href="prefab.html">Prefab</a><a href="interface.html">Botões e interface</a><a href="scene.html">Ajustes da cena</a><a href="parallaxe.html">Cenário em paralaxe</a><a href="lumieres.html">Ajustar as luzes</a><a href="camera-3d.html">Câmera de uma cena 3D</a><a href="bandeau.html">Mover, girar, inclinar (3D)</a><a href="grille.html">Construir com a grade (3D)</a><a href="terrain.html">Terreno 3D</a></details>
+<details><summary>🎨 Imagens, textos e música</summary><a href="texte.html">Texto</a><a href="titres.html">Títulos</a><a href="retouche.html">Retoque</a><a href="animation.html">Animação</a><a href="animation-3d.html">Animação 3D</a><a href="particules.html">Efeitos de partículas</a><a href="bruitages.html">Efeitos sonoros</a><a href="musique.html">Música</a><a href="video.html">O vídeo</a></details>
+<details><summary>📖 Histórias e retratos</summary><a href="novel.html">O modo Novel</a><a href="portrait.html">Retrato animado</a></details>
+<details><summary>📦 Compartilhar o jogo, YopNext no PC</summary><a href="projet.html">Menu Projeto</a><a href="pc.html">YopNext no PC</a></details>
+</div></details>
+<a class="chercher" href="../../pt/recherche.html">🔍 Buscar</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/pt/">← Yop2D</a>
+</nav>
+<header>
+<h1>Desenhar uma zona de vários pontos</h1>
+<p>Guia · com imagens</p>
+<p class="langues" dir="ltr"><a href="../fr/zone-points.html" hreflang="fr">Français</a> · <a href="../en/zone-points.html" hreflang="en">English</a> · <a href="../es/zone-points.html" hreflang="es">Español</a> · <a href="../de/zone-points.html" hreflang="de">Deutsch</a> · <a href="../it/zone-points.html" hreflang="it">Italiano</a> · <strong>Português</strong> · <a href="../ru/zone-points.html" hreflang="ru">Русский</a> · <a href="../id/zone-points.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/zone-points.html" hreflang="tr">Türkçe</a> · <a href="../zh/zone-points.html" hreflang="zh">中文</a> · <a href="../ja/zone-points.html" hreflang="ja">日本語</a> · <a href="../ar/zone-points.html" hreflang="ar">العربية</a> · <a href="../fa/zone-points.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ Para o YopNext, a partir da versão 307.</p>
+<h2 id="but">Para que serve</h2>
+<p>Uma parede invisível, a margem de um lago, uma falésia, o limite de todo o teu nível: a <strong>zona de vários pontos</strong> desenha-se com o dedo, diretamente na cena, com a forma que quiseres. É invisível durante o jogo.</p>
+<h2 id="dessiner">1. Desenhar a zona</h2>
+<div class="method"><ol><li>Numa cena 2D, toca em <strong>+ Adicionar...</strong> e depois em <strong>Zona de vários pontos</strong>.</li><li>Aparece um retângulo de 4 pontos no meio do ecrã: arrasta os seus pontos para lhe dares a tua forma.</li><li>Preferes começar do zero? Toca em <strong>Apagar tudo</strong> e depois na cena: cada toque põe um ponto, e tocar no primeiro ponto fecha o contorno.</li></ol></div>
+<figure class="capture"><img src="../img/zone_points_0.jpg" alt="A zona chega em retângulo: falta só mover os seus pontos" loading="lazy"><figcaption>A zona chega em retângulo: falta só mover os seus pontos</figcaption></figure>
+<p class="tip">💡 Com dois dedos moves a vista sem pôr nenhum ponto.</p>
+<h2 id="sorte">2. Escolher o que ela faz</h2>
+<div class="method"><ul><li><strong>Proibido entrar</strong> (vermelho): ninguém pode entrar. Para uma parede, uma rocha, um lago.</li><li><strong>Proibido sair</strong> (azul): o que está dentro já não pode sair. Para o limite de um nível ou de uma arena.</li><li><strong>Não bloqueia</strong> (verde): atravessa-se, mas ela sabe quando lhe tocam.</li></ul></div>
+<figure class="capture"><img src="../img/zone_points_3.jpg" alt="Proibido sair: a sombra está do lado para onde não se pode ir" loading="lazy"><figcaption>Proibido sair: a sombra está do lado para onde não se pode ir</figcaption></figure>
+<h2 id="changer">3. Mudar a forma</h2>
+<div class="method"><ul><li>Arrasta um ponto para o mover.</li><li>Arrasta um pequeno <strong>+</strong> para juntar um ponto nesse sítio.</li><li>Toca num ponto (fica branco) e depois em <strong>Tirar o ponto</strong>.</li><li>Um erro? As setas <strong>↶</strong> e <strong>↷</strong>, no cimo do ecrã.</li><li><strong>Pronto</strong> arruma a zona. Para voltar: toca nela e depois em <strong>Editar os pontos...</strong> na janela <strong>Ajustes</strong>.</li></ul></div>
+<figure class="capture"><img src="../img/zone_points_2.jpg" alt="Os pequenos + juntam um ponto; o ponto branco é o que acabou de ser tocado" loading="lazy"><figcaption>Os pequenos + juntam um ponto; o ponto branco é o que acabou de ser tocado</figcaption></figure>
+<p class="tip attention">⚠️ Se o contorno se cruzar, o YopNext avisa a laranja: enquanto se cruzar, a zona não bloqueia nada.</p>
+<h2 id="noeuds">4. Reagir quando lhe tocam</h2>
+<p>O nó <strong>Quando se tocam</strong> funciona com os três tipos: escolhe o teu herói e a zona. Com <strong>Proibido sair</strong>, dispara quando o herói chega à borda.</p>
+<h2 id="voir">5. Ver o que bloqueia</h2>
+<p>O teu herói para sem razão? Na barra de cima, toca no botão do pequeno muro de tijolos: tudo o que trava as personagens fica rodeado a vermelho, mesmo o que é invisível ou transparente. Toca outra vez para o apagar.</p>
+<figure class="capture"><img src="../img/zone_points_4.jpg" alt="A vermelho: tudo o que é sólido na cena" loading="lazy"><figcaption>A vermelho: tudo o que é sólido na cena</figcaption></figure>
+<h2 id="savoir">Bom saber</h2>
+<div class="method"><ul><li>A zona é um objeto da lista: podes movê-la, aumentá-la, rodá-la, duplicá-la.</li><li>Para a escolher com o dedo, toca no seu desenho: o interior, ou a borda para <strong>Proibido sair</strong>.</li><li>Só nas cenas 2D.</li></ul></div>
+<h2 id="plus">Para ir mais longe</h2>
+<p>Para a forma de uma só imagem, ajusta antes a sua <a href="zone.html">zona de contacto</a>. As formas de mover: <a href="comportement.html">o comportamento</a>.</p>
+<p class="tip">🚀 <strong>O YopNext melhora regularmente!</strong> Ele pode estar um pouco à frente desta ajuda: talvez um botão tenha mudado de lugar ou uma novidade ainda não esteja explicada. Quer testar, tem uma pergunta ou uma ideia? Venha nos ver no <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, vamos responder com prazer.</p>
+</main>
+<footer>YopNext · Zona de vários pontos<br><a href="../../confidentialite.html#en">Privacidade</a></footer>
+</body>
+</html>

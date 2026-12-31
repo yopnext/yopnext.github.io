@@ -167,3 +167,4 @@ prendre | Ein Objekt aufheben, halten und werfen | aufheben nehmen greifen aufsa
 hud | Den Joystick und die Buttons des Spielers ändern | hud oberfläche joystick steuerung steuerkreuz button knopf sprung aktion farbe bild anpassen aussehen bildschirm spieler
 zone-contact | Die Kontaktzone eines Bildes einstellen | kontaktzone kollision kollisionen hitbox genau form kreis rechteck polygon punkte umriss automatisch transparent leer berühren
 terrain-3d | Eine Landschaft machen: Berge, Wälder, Flüsse (3D) | gelände landschaft relief berg hügel tal insel düne klippe gras boden malen pflanzen baum bäume wald fels wasser see fluss meer lava formen graben karte offene welt
+zone-points | Eine unsichtbare Mauer oder den Levelrand zeichnen | unsichtbare mauer wand rand grenze level see klippe zaun arena umriss zeichnen zone punkte polygon verboten betreten verlassen blockiert steckt fest durchgehen

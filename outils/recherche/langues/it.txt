@@ -167,3 +167,4 @@ prendre | Prendere, tenere e lanciare un oggetto | prendere raccogliere afferrar
 hud | Cambiare il joystick e i pulsanti del giocatore | hud interfaccia joystick levetta comandi controlli pulsante bottone salto azione colore immagine personalizzare aspetto schermo giocatore
 zone-contact | Regolare la zona di contatto di un'immagine | zona contatto collisione collisioni hitbox precisa forma cerchio rettangolo poligono punti contorno automatico trasparente vuoto toccare
 terrain-3d | Fare un paesaggio: montagne, foreste, fiumi (3D) | terreno paesaggio rilievo montagna collina valle isola duna scogliera erba suolo dipingere piantare albero alberi foresta roccia acqua lago fiume mare lava scolpire scavare mappa mondo aperto
+zone-points | Disegnare un muro invisibile o il bordo del livello | muro invisibile bordo limite livello lago scogliera recinto arena contorno disegnare zona punti poligono vietato entrare uscire blocca bloccato incastrato attraversa

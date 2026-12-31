@@ -167,3 +167,4 @@ prendre | Mengambil, memegang, dan melempar objek | ambil mengambil pungut memun
 hud | Mengubah joystick dan tombol pemain | hud antarmuka joystick kontrol kendali tombol lompat aksi warna gambar ubah mengubah tampilan layar pemain
 zone-contact | Mengatur area kontak sebuah gambar | area kontak tabrakan hitbox tepat bentuk lingkaran persegi poligon titik garis tepi otomatis transparan kosong menyentuh
 terrain-3d | Membuat pemandangan: gunung, hutan, sungai (3D) | medan terrain pemandangan relief gunung bukit lembah pulau gurun tebing rumput tanah cat tanam pohon hutan batu air danau sungai laut lava pahat gali map peta dunia terbuka
+zone-points | Menggambar tembok tak terlihat atau batas level | tembok dinding tak terlihat tepi batas level danau tebing pagar arena garis tepi gambar zona titik poligon dilarang masuk keluar menghalangi terjebak tembus

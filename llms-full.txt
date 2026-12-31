@@ -2226,6 +2226,57 @@ Tap **Try**, then drag the orange ball against your drawing: YopNext tells you w
 
 Choose how your object moves with behaviour (https://yopnext.github.io/guides/en/comportement.html), or remove the background of your image with Retouch (https://yopnext.github.io/guides/en/retouche.html).
 
+### YopNext help: Draw a multi-point zone
+(https://yopnext.github.io/guides/en/zone-points.html)
+
+In YopNext, draw an invisible wall, the edge of a lake or the border of your level with your finger: no entry, no exit, or simple detection. And one button shows everything that blocks in the scene.
+ℹ️ For YopNext, from version 307.
+
+
+#### What it is for
+
+An invisible wall, the edge of a lake, a cliff, the border of your whole level: the **multi-point zone** is drawn with your finger, right in the scene, in any shape you like. It is invisible during the game.
+
+#### 1. Draw the zone
+
+1. In a 2D scene, tap **+ Add...**, then **Multi-point zone**.
+2. A rectangle with 4 points appears in the middle of the screen: drag its points to give it your shape.
+3. Prefer to start from scratch? Tap **Clear all**, then the scene: each tap places a point, and tapping the first point closes the outline.
+Tip: With two fingers you move the view without placing a point.
+
+#### 2. Choose what it does
+
+- **No entry** (red): nobody can get inside. For a wall, a rock, a lake.
+- **No exit** (blue): what is inside cannot get out. For the border of a level or an arena.
+- **Does not block** (green): you walk through it, but it knows when it is touched.
+
+#### 3. Change the shape
+
+- Drag a point to move it.
+- Drag a small **+** to add a point there.
+- Tap a point (it turns white), then **Remove point**.
+- A mistake? Use the **↶** and **↷** arrows at the top of the screen.
+- **Done** puts the zone away. To come back: tap it, then **Edit the points...** in the **Settings** window.
+Warning: If the outline crosses itself, YopNext warns you in orange: while it does, the zone blocks nothing.
+
+#### 4. React when it is touched
+
+The **When they touch** node works with all three kinds: choose your hero and the zone. With **No exit**, it fires when the hero reaches the edge.
+
+#### 5. See what blocks
+
+Your hero stops for no reason? In the top bar, tap the button with the small brick wall: everything that stops the characters is outlined in red, even what is invisible or transparent. Tap it again to turn it off.
+
+#### Good to know
+
+- The zone is an object in the list: you can move it, resize it, rotate it, duplicate it.
+- To select it with your finger, tap its drawing: the inside, or the edge for **No exit**.
+- Only in 2D scenes.
+
+#### Going further
+
+For the shape of a single image, set its contact area (https://yopnext.github.io/guides/en/zone.html) instead. Ways of moving: the behaviour (https://yopnext.github.io/guides/en/comportement.html).
+
 ### YopNext help: The physics puppet
 (https://yopnext.github.io/guides/en/pantin.html)
 
@@ -3284,7 +3335,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 306): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 307): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
