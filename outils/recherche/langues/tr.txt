@@ -167,3 +167,4 @@ prendre | Bir nesneyi almak, tutmak ve fırlatmak | alma al almak toplama tutma 
 hud | Oyuncunun joystick'ini ve düğmelerini değiştirmek | hud arayüz joystick kontrol kumanda düğme buton zıplama eylem renk resim değiştirme özelleştirme görünüm ekran oyuncu
 zone-contact | Bir resmin temas alanını ayarlamak | temas alanı çarpışma hitbox hassas şekil daire dikdörtgen çokgen nokta noktalar kontur otomatik saydam boşluk değmek
 terrain-3d | Manzara yapmak: dağlar, ormanlar, nehirler (3D) | arazi manzara kabartma dağ tepe vadi ada kumul uçurum çimen zemin boya dikmek ağaç orman kaya su göl nehir deniz lav şekillendir kazmak harita açık dünya
+zone-points | Görünmez duvar ya da seviye sınırı çizmek | görünmez duvar sınır kenar limit seviye göl uçurum çit arena kontur çizmek bölge nokta çokgen yasak girmek çıkmak engelliyor takıldı içinden geçiyor

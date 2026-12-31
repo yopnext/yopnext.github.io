@@ -167,3 +167,4 @@ prendre | Pegar, segurar e lançar um objeto | pegar apanhar agarrar segurar car
 hud | Mudar o joystick e os botões do jogador | hud interface joystick alavanca controles comandos botão pulo ação cor imagem personalizar aparência tela jogador
 zone-contact | Ajustar a área de contato de uma imagem | área contato colisão colisões hitbox precisa forma círculo retângulo polígono pontos contorno automático transparente vazio tocar
 terrain-3d | Fazer uma paisagem: montanhas, florestas, rios (3D) | terreno paisagem relevo montanha colina vale ilha duna penhasco grama chão pintar plantar árvore árvores floresta pedra água lago rio mar lava esculpir cavar mapa mundo aberto
+zone-points | Desenhar uma parede invisível ou o limite do nível | parede muro invisível borda limite nível lago falésia cercado arena contorno desenhar zona pontos polígono proibido entrar sair bloqueia bloqueado preso atravessa

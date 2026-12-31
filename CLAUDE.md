@@ -37,6 +37,9 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   `creer_liaisons.py`), 13 langues, hors fr / en PAS RELUES : NE PAS les passer dans `traduire_exemples.py`. À fusionner quand la 305 est dans les Releases.
   31/12/2026 : aide « Le pantin physique » (`pantin`, `outils/guide_pantin/`, 13 langues, hors fr / en PAS RELUES). Images du robot du moteur : `photos.py` du même dossier (outil en français ; exemple et nœuds par langue). Idée `pantin-physique` de la recherche.
   À COMPLÉTER si le moteur gagne des modèles tout prêts (voiture, poupée, pont) ou une nouvelle liaison.
+  31/12/2026, version 307 : aide « Zone à plusieurs points » (`zone-points`, `outils/guide_zone_points/`, 13 langues, hors fr / en PAS RELUES) : dessiner, les 3 sortes, changer la forme, « Quand se touchent », bouton « Voir ce qui bloque » (`#voir`).
+  4 photos du robot du moteur, en français (`zone_points_1..4.jpg` = `zonepoints_1..4.png` du cas `zone_points_tablette`). Idée `zone-points` de la recherche. À fusionner quand la 307 est dans les Releases.
+  « Créer un corps » et « Atelier personnage » n'existent plus dans « + Ajouter » (même chose que Pantin) : ne pas les citer.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».
