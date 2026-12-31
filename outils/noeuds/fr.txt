@@ -196,7 +196,7 @@ N_EFFET_LUMINEUX: L'image s'ajoute à ce qu'il y a derrière : parfait pour un f
 N_CAMERA_TOURNE: La caméra tourne toute seule autour de la scène. 0 = elle s'arrête.
 N_SI_VOIT: Oui si le deuxième objet est devant le premier, à cette distance ou plus près. Les murs n'arrêtent pas le regard.
 N_GRILLE_REMPLIR: Remplit une grille avec des copies de l'objet, une par case, vers la droite et vers le bas.
-N_PARCOURS: L'objet passe par tous les objets de ce tag, dans l'ordre de la liste des objets. {N:Course (en boucle)} : comme une voiture, qui freine avant les virages.
+N_PARCOURS: Un parcours dessiné au doigt dans une scène 2D ({N:Créer un parcours}) : l'objet part de son départ et le suit. Sans lui, {N:Étapes par tag} : l'objet passe par tous les objets de ce tag, dans l'ordre de la liste des objets. {N:Course (en boucle)} : comme une voiture, qui freine avant les virages.
 N_CASE_APPROCHER: L'objet s'approche de l'objet du tag le plus proche, d'autant de cases au plus. Sert à faire jouer l'ordinateur.
 N_JOYSTICK_BOUGE: Le joystick dirige l'objet à cette vitesse. Il apparaît tout seul à l'écran. 0 = il ne le dirige plus.
 N_JOURNAL: Écrit une ligne pour toi, dans la fenêtre « Variables » pendant le jeu. Pratique pour chercher une erreur. Les 8 dernières lignes restent.

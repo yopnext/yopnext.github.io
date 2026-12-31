@@ -194,7 +194,7 @@ N_EFFET_LUMINEUX: Resim, arkasındakinin üstüne ışık gibi eklenir: ateş, l
 N_CAMERA_TOURNE: Kamera kendiliğinden sahnenin çevresinde döner. 0 = durur.
 N_SI_VOIT: İkinci nesne birincinin önünde ve en fazla bu uzaklıktaysa evet. Duvarlar görüşü engellemez.
 N_GRILLE_REMPLIR: Bir ızgarayı nesnenin kopyalarıyla doldurur: her kareye bir kopya, sağa ve aşağıya doğru.
-N_PARCOURS: Nesne, bu etiketi taşıyan bütün nesnelerden nesne listesindeki sırayla geçer. {N:Course (en boucle)}: virajlardan önce fren yapan bir araba gibi.
+N_PARCOURS: 2D sahnede parmakla çizilen bir güzergâh ({N:Créer un parcours}): nesne başlangıcından yola çıkar ve onu izler. Yoksa, {N:Étapes par tag}: nesne, bu etiketi taşıyan bütün nesnelerden nesne listesindeki sırayla geçer. {N:Course (en boucle)}: virajlardan önce fren yapan bir araba gibi.
 N_CASE_APPROCHER: Nesne, bu etiketi taşıyan en yakın nesneye en fazla bu kadar kare yaklaşır. Bilgisayarı oynatmaya yarar.
 N_JOYSTICK_BOUGE: Joystick nesneyi bu hızla yönetir. Ekranda kendiliğinden görünür. 0 = artık onu yönetmez.
 N_JOURNAL: Oyun sırasında “Değişkenler” penceresine senin için bir satır yazar. Hata ararken kullanışlıdır. Son 8 satır kalır.
