@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "A partir de la versión de prueba 219, un script también sabe **qué objeto está bajo el dedo**: `self.touched` dice si el dedo está en el objeto, `touched_object` da el objeto tocado (o `nil` si no hay ninguno) y `object_at(x, y)` da el objeto que se encuentra en un sitio. Las mismas palabras funcionan en las fórmulas, y existen los nodos **{N:Si le doigt est sur l'objet}** y **{N:Objet sous le doigt}**. A partir de la versión de prueba 220, un script lanzado sobre un objeto también puede tener una función `on_tap()`: se ejecuta una vez, en el momento en que el dedo se posa en ese objeto."),
  ('code', 'doigt'),
+ ('p', "A partir de la versión 311, cuentan **varios dedos** a la vez: cada objeto reacciona al dedo que lo toca. Cada dedo tiene un número (1, 2, 3…), que conserva hasta que se levanta. `finger_x(2)` y `finger_y(2)` dan el lugar del dedo 2, `finger_down(2)` dice si está apoyado, `touch_count` cuenta los dedos apoyados. `self.finger` da el número del dedo que sujeta el objeto (0 si no hay ninguno). Un dedo en el joystick o en un botón de acción no cuenta. Las mismas palabras funcionan en las fórmulas. Ejemplo: cada objeto sigue al dedo que lo sujeta."),
+ ('code', 'doigts'),
 
  ('h2', "8. La cámara, saltar, empujar", 'camera'),
  ('p', "`camera(self)` hace que la cámara siga al objeto, `camera(0, 0)` la coloca en un sitio y `camera()` la deja fija. `zoom` y `shake` ajustan el zoom y hacen temblar la pantalla. `self:jump(2)` hace saltar al objeto y `self:push(90, 5)` lo empuja (ángulo, fuerza): hacen exactamente lo mismo que los nodos del mismo nombre."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "Una nota para ti: YopNext no la lee", 'o_local': "Una variable solo del script", 'o_var': "Una variable del juego o de la escena",
  'o_get': "Lo mismo, por su nombre (espacios, tildes)", 'o_if': "Si… si no", 'o_for': "Repetir 10 veces", 'o_tap': "Al tocar el objeto (versión de prueba 220)", 'o_update': "En cada fotograma",
  'o_wait': "Esperar 1,5 segundos y seguir", 'o_stop': "Detener este script", 'o_random': "Un número al azar del 1 al 6",
- 'o_time': "Los segundos de juego", 'o_calc': "Una fórmula de YopNext", 'o_joy': "El joystick, de −1 a 1", 'o_touch': "Dónde está el dedo; ¿está tocando?", 'o_touched_object': "El objeto bajo el dedo; el objeto en ese sitio (versión de prueba 219)",
+ 'o_time': "Los segundos de juego", 'o_calc': "Una fórmula de YopNext", 'o_joy': "El joystick, de −1 a 1", 'o_touch': "Dónde está el dedo; ¿está tocando?", 'o_finger': "Dónde está el dedo 2", 'o_finger_down': "¿Está apoyado el dedo 2?; cuántos dedos hay apoyados (versión 311)", 'o_self_finger': "El número del dedo que lo sujeta, 0 si ninguno (versión 311)", 'o_touched_object': "El objeto bajo el dedo; el objeto en ese sitio (versión de prueba 219)",
  'o_tilt': "El aparato inclinado", 'o_button': "¿Está pulsado este botón del juego?",
  'o_message': "Un aviso durante 2 segundos", 'o_show': "Un texto grande; borrarlo", 'o_print': "Escribir en el registro",
  'o_sound': "Reproducir un sonido (su nombre, o del 1 al 4)", 'o_music': "Reproducir una música; pararla", 'o_scene': "Ir a una escena",

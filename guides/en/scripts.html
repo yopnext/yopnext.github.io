@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>From version 311, <strong>several fingers</strong> count at the same time: each object reacts to the finger that touches it. Each finger has a number (1, 2, 3…), which it keeps until it lifts. <code>finger_x(2)</code> and <code>finger_y(2)</code> give the place of finger 2, <code>finger_down(2)</code> says whether it is down, <code>touch_count</code> counts the fingers that are down. <code>self.finger</code> gives the number of the finger holding the object (0 if none). A finger on the joystick or on an action button does not count. The same words work in formulas. Example: each object follows the finger that holds it.</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. Camera, jumping, pushing</h2>
 <p><code>camera(self)</code> makes the camera follow the object, <code>camera(0, 0)</code> places it somewhere, <code>camera()</code> leaves it fixed. <code>zoom</code> and <code>shake</code> set the zoom and shake the screen. <code>self:jump(2)</code> makes the object jump and <code>self:push(90, 5)</code> pushes it (angle, force): they do exactly what the nodes of the same name do.</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>A YopNext formula</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>The joystick, from −1 to 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Where the finger is; is it down?</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Where finger 2 is</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>Is finger 2 down? ; how many fingers are down (version 311)</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>The object under the finger; the object at this place (test build 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>The tilted device</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Is this game button held?</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Its speed</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Do these two objects touch?</td></tr>
 <tr><td><code>self.touched</code></td><td>Is the finger on it? (test build 219)</td></tr>
+<tr><td><code>self.finger</code></td><td>The number of the finger holding it, 0 if none (version 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Push (angle, force); jump</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Destroy it; does it still exist?</td></tr>
 <tr class="titre"><td colspan="2">The camera</td></tr>

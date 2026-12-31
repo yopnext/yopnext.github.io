@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "Ab Testversion 219 weiß ein Skript auch, **welches Objekt unter dem Finger ist**: `self.touched` sagt, ob der Finger auf dem Objekt ist, `touched_object` liefert das berührte Objekt (oder `nil`, wenn es keins gibt) und `object_at(x, y)` das Objekt an einer Stelle. Dieselben Wörter funktionieren in Formeln, und es gibt die Knoten **{N:Si le doigt est sur l'objet}** und **{N:Objet sous le doigt}**. Ab Testversion 220 kann ein Skript, das auf einem Objekt läuft, auch eine Funktion `on_tap()` haben: Sie läuft einmal, in dem Moment, in dem der Finger dieses Objekt berührt."),
  ('code', 'doigt'),
+ ('p', "Ab Version 311 zählen **mehrere Finger** gleichzeitig: Jedes Objekt reagiert auf den Finger, der es berührt. Jeder Finger hat eine Nummer (1, 2, 3…), die er behält, bis er sich hebt. `finger_x(2)` und `finger_y(2)` geben an, wo Finger 2 ist, `finger_down(2)` sagt, ob er aufliegt, `touch_count` zählt die aufliegenden Finger. `self.finger` liefert die Nummer des Fingers, der das Objekt hält (0, wenn keiner). Ein Finger auf dem Joystick oder auf einem Aktionsknopf zählt nicht. Dieselben Wörter funktionieren in Formeln. Beispiel: Jedes Objekt folgt dem Finger, der es hält."),
+ ('code', 'doigts'),
 
  ('h2', "8. Kamera, Springen, Schieben", 'camera'),
  ('p', "Mit `camera(self)` folgt die Kamera dem Objekt, `camera(0, 0)` setzt sie an eine Stelle, `camera()` lässt sie fest stehen. `zoom` und `shake` stellen den Zoom ein und lassen den Bildschirm wackeln. `self:jump(2)` lässt das Objekt springen und `self:push(90, 5)` schiebt es (Winkel, Kraft): Sie machen genau dasselbe wie die gleichnamigen Knoten."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "Eine Notiz für dich: YopNext liest sie nicht", 'o_local': "Eine Variable nur für das Skript", 'o_var': "Eine Variable des Spiels oder der Szene",
  'o_get': "Dasselbe, über den Namen (Leerzeichen, Umlaute)", 'o_if': "Wenn… sonst", 'o_for': "10-mal wiederholen", 'o_tap': "Wenn das Objekt angetippt wird (Testversion 220)", 'o_update': "In jedem Bild",
  'o_wait': "1,5 Sekunden warten, dann weiter", 'o_stop': "Dieses Skript stoppen", 'o_random': "Eine Zufallszahl von 1 bis 6",
- 'o_time': "Die Spielzeit in Sekunden", 'o_calc': "Eine YopNext-Formel", 'o_joy': "Der Joystick, von −1 bis 1", 'o_touch': "Wo der Finger ist; berührt er den Bildschirm?", 'o_touched_object': "Das Objekt unter dem Finger; das Objekt an dieser Stelle (Testversion 219)",
+ 'o_time': "Die Spielzeit in Sekunden", 'o_calc': "Eine YopNext-Formel", 'o_joy': "Der Joystick, von −1 bis 1", 'o_touch': "Wo der Finger ist; berührt er den Bildschirm?", 'o_finger': "Wo Finger 2 ist", 'o_finger_down': "Liegt Finger 2 auf? ; wie viele Finger aufliegen (Version 311)", 'o_self_finger': "Die Nummer des Fingers, der es hält, 0 wenn keiner (Version 311)", 'o_touched_object': "Das Objekt unter dem Finger; das Objekt an dieser Stelle (Testversion 219)",
  'o_tilt': "Das geneigte Gerät", 'o_button': "Ist diese Spieltaste gedrückt?",
  'o_message': "Ein Hinweis für 2 Sekunden", 'o_show': "Ein großer Text; ihn löschen", 'o_print': "Ins Protokoll schreiben",
  'o_sound': "Einen Ton abspielen (sein Name oder 1 bis 4)", 'o_music': "Eine Musik abspielen; sie stoppen", 'o_scene': "Zu einer Szene gehen",

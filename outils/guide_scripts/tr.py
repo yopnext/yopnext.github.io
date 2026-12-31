@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "219 numaralı deneme sürümünden itibaren betik, **parmağın altında hangi nesnenin olduğunu** da bilir: `self.touched` parmağın nesnenin üzerinde olup olmadığını söyler, `touched_object` dokunulan nesneyi verir (yoksa `nil`), `object_at(x, y)` ise bir yerde bulunan nesneyi verir. Aynı sözcükler formüllerde de çalışır; ayrıca **{N:Si le doigt est sur l'objet}** ve **{N:Objet sous le doigt}** düğümleri vardır. 220 numaralı deneme sürümünden itibaren, bir nesne üzerinde çalışan betikte `on_tap()` fonksiyonu da olabilir: parmak o nesneye değdiği anda bir kez çalışır."),
  ('code', 'doigt'),
+ ('p', "311 sürümünden itibaren **birden çok parmak** aynı anda sayılır: her nesne kendisine dokunan parmağa tepki verir. Her parmağın bir numarası vardır (1, 2, 3…) ve kalkana kadar onu korur. `finger_x(2)` ve `finger_y(2)` 2 numaralı parmağın yerini verir, `finger_down(2)` ekranda olup olmadığını söyler, `touch_count` ekrandaki parmakları sayar. `self.finger` nesneyi tutan parmağın numarasını verir (yoksa 0). Joystick veya eylem düğmesi üzerindeki parmak sayılmaz. Aynı sözcükler formüllerde de çalışır. Örnek: her nesne kendisini tutan parmağı izler."),
+ ('code', 'doigts'),
 
  ('h2', "8. Kamera, zıplama, itme", 'camera'),
  ('p', "`camera(self)` kameraya nesneyi takip ettirir, `camera(0, 0)` onu bir yere koyar, `camera()` sabit bırakır. `zoom` yakınlaştırmayı ayarlar, `shake` ekranı sallar. `self:jump(2)` nesneyi zıplatır, `self:push(90, 5)` ise iter (açı, kuvvet): aynı adlı düğümlerin yaptığını birebir yaparlar."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "Kendinize bir not: YopNext onu okumaz", 'o_local': "Yalnızca betiğe ait bir değişken", 'o_var': "Oyun ya da sahne değişkeni",
  'o_get': "Aynısı, adıyla (boşluk, özel harfler)", 'o_if': "Eğer… değilse", 'o_for': "10 kez tekrarla", 'o_tap': "Nesneye dokunulunca (deneme 220)", 'o_update': "Her karede",
  'o_wait': "1,5 saniye bekle, sonra devam et", 'o_stop': "Bu betiği durdur", 'o_random': "1 ile 6 arasında rastgele bir sayı",
- 'o_time': "Oyunun başından beri geçen saniye", 'o_calc': "Bir YopNext formülü", 'o_joy': "Joystick, −1 ile 1 arası", 'o_touch': "Parmak nerede; ekrana değiyor mu?", 'o_touched_object': "Parmağın altındaki nesne; bu yerdeki nesne (deneme 219)",
+ 'o_time': "Oyunun başından beri geçen saniye", 'o_calc': "Bir YopNext formülü", 'o_joy': "Joystick, −1 ile 1 arası", 'o_touch': "Parmak nerede; ekrana değiyor mu?", 'o_finger': "2 numaralı parmak nerede", 'o_finger_down': "2 numaralı parmak ekranda mı? ; ekranda kaç parmak var (sürüm 311)", 'o_self_finger': "Onu tutan parmağın numarası, yoksa 0 (sürüm 311)", 'o_touched_object': "Parmağın altındaki nesne; bu yerdeki nesne (deneme 219)",
  'o_tilt': "Cihazın eğimi", 'o_button': "Bu oyun düğmesi basılı mı?",
  'o_message': "2 saniyelik bir şerit", 'o_show': "Büyük bir metin; onu sil", 'o_print': "Günlüğe yaz",
  'o_sound': "Ses çal (adı ya da 1 ile 4 arası)", 'o_music': "Müzik çal; durdur", 'o_scene': "Bir sahneye git",

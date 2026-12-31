@@ -212,6 +212,13 @@ end</code></pre>
     local o = touched_object
     if o then show(o.name) end
 end</code></pre>
+<p>从版本 311 起，<strong>多根手指</strong>可以同时起作用：每个对象都会对按着它的手指作出反应。每根手指有一个编号（1、2、3……），抬起之前一直不变。<code>finger_x(2)</code> 和 <code>finger_y(2)</code> 给出 2 号手指的位置，<code>finger_down(2)</code> 告诉你它是否按着，<code>touch_count</code> 统计按着的手指数。<code>self.finger</code> 给出按住这个对象的手指编号（没有时为 0）。放在摇杆或动作按钮上的手指不计算在内。这些词在公式里也能用。例子：每个对象跟着按住它的手指走。</p>
+<pre><code>function update(dt)
+    if self.finger &gt; 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end</code></pre>
 <h2 id="camera">8. 摄像机、跳跃、推动</h2>
 <p><code>camera(self)</code> 让摄像机跟随对象，<code>camera(0, 0)</code> 把它放到某个位置，<code>camera()</code> 让它固定不动。<code>zoom</code> 和 <code>shake</code> 用来调整缩放和让屏幕震动。<code>self:jump(2)</code> 让对象跳跃，<code>self:push(90, 5)</code> 推动对象（角度、力度）：它们的效果和同名节点完全一样。</p>
 <pre><code>camera(self)
@@ -262,6 +269,8 @@ end</code></pre>
 <tr><td><code>calc("len(player_name)")</code></td><td>YopNext 的公式</td></tr>
 <tr><td><code>joystick_x  joystick_y</code></td><td>摇杆，从 −1 到 1</td></tr>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>手指的位置；手指是否按着？</td></tr>
+<tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2 号手指的位置</td></tr>
+<tr><td><code>finger_down(2)  touch_count</code></td><td>2 号手指是否按着？；有几根手指按着（版本 311）</td></tr>
 <tr><td><code>touched_object  object_at(2, 3)</code></td><td>手指下的对象；这个位置上的对象（测试版 219）</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>设备的倾斜</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>游戏的这个按钮是否被按住？</td></tr>
@@ -289,6 +298,7 @@ end</code></pre>
 <tr><td><code>self.speedx  self.speedy</code></td><td>它的速度</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>这两个对象是否互相碰到？</td></tr>
 <tr><td><code>self.touched</code></td><td>手指是否在它上面？（测试版 219）</td></tr>
+<tr><td><code>self.finger</code></td><td>按住它的手指编号，没有时为 0（版本 311）</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>推动（角度、力度）；跳跃</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>销毁它；它是否还存在？</td></tr>
 <tr class="titre"><td colspan="2">摄像机</td></tr>

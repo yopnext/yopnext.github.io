@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "À partir de l'essai 219, un script sait aussi **quel objet est sous le doigt** : `self.touched` dit si le doigt est sur l'objet, `touched_object` donne l'objet touché (ou `nil` s'il n'y en a pas) et `object_at(x, y)` donne l'objet qui se trouve à un endroit. Les mêmes mots marchent dans les formules, et il existe les nœuds **{N:Si le doigt est sur l'objet}** et **{N:Objet sous le doigt}**. À partir de l'essai 220, un script posé sur un objet peut aussi avoir une fonction `on_tap()` : elle part une fois, au moment où le doigt se pose sur cet objet."),
  ('code', 'doigt'),
+ ('p', "À partir de la version 311, **plusieurs doigts** comptent en même temps : chaque objet réagit au doigt qui le touche. Chaque doigt a un numéro (1, 2, 3…), qu'il garde jusqu'à ce qu'il se lève. `finger_x(2)` et `finger_y(2)` donnent la place du doigt n° 2, `finger_down(2)` dit s'il est posé, `touch_count` compte les doigts posés. `self.finger` donne le numéro du doigt qui tient l'objet (0 si aucun). Un doigt sur le joystick ou sur un bouton d'action ne compte pas. Les mêmes mots marchent dans les formules. Exemple : chaque objet suit le doigt qui le tient."),
+ ('code', 'doigts'),
 
  ('h2', "8. La caméra, sauter, pousser", 'camera'),
  ('p', "`camera(self)` fait suivre l'objet par la caméra, `camera(0, 0)` la place à un endroit, `camera()` la laisse fixe. `zoom` et `shake` règlent le zoom et font trembler l'écran. `self:jump(2)` fait sauter l'objet et `self:push(90, 5)` le pousse (angle, force) : ils font exactement comme les nœuds du même nom."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "Une note pour soi : YopNext ne la lit pas", 'o_local': "Une variable du script seulement", 'o_var': "Une variable du jeu ou de la scène",
  'o_get': "Pareil, par son nom (espaces, accents)", 'o_if': "Si… sinon", 'o_for': "Répéter 10 fois", 'o_tap': "Quand on touche l'objet (essai 220)", 'o_update': "À chaque image",
  'o_wait': "Attendre 1,5 seconde, puis la suite", 'o_stop': "Arrêter ce script", 'o_random': "Un nombre au hasard de 1 à 6",
- 'o_time': "Les secondes de jeu", 'o_calc': "Une formule de YopNext", 'o_joy': "Le joystick, de −1 à 1", 'o_touch': "La place du doigt ; est-il posé ?", 'o_touched_object': "L'objet sous le doigt ; l'objet à cet endroit (essai 219)",
+ 'o_time': "Les secondes de jeu", 'o_calc': "Une formule de YopNext", 'o_joy': "Le joystick, de −1 à 1", 'o_touch': "La place du doigt ; est-il posé ?", 'o_finger': "La place du doigt n° 2", 'o_finger_down': "Le doigt n° 2 est-il posé ? ; combien de doigts posés (version 311)", 'o_self_finger': "Le numéro du doigt qui le tient, 0 si aucun (version 311)", 'o_touched_object': "L'objet sous le doigt ; l'objet à cet endroit (essai 219)",
  'o_tilt': "L'appareil penché", 'o_button': "Ce bouton du jeu est-il tenu ?",
  'o_message': "Un bandeau pendant 2 secondes", 'o_show': "Un grand texte ; l'effacer", 'o_print': "Écrire dans le journal",
  'o_sound': "Jouer un son (son nom, ou 1 à 4)", 'o_music': "Jouer une musique ; l'arrêter", 'o_scene': "Aller à une scène",

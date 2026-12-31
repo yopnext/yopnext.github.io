@@ -64,6 +64,8 @@ BLOCS = [
 
  ('p', "From test build 219, a script also knows **which object is under the finger**: `self.touched` says whether the finger is on the object, `touched_object` gives the touched object (or `nil` if there is none) and `object_at(x, y)` gives the object found at a place. The same words work in formulas, and there are the nodes **{N:Si le doigt est sur l'objet}** and **{N:Objet sous le doigt}**. From test build 220, a script running on an object can also have an `on_tap()` function: it runs once, at the moment the finger lands on that object."),
  ('code', 'doigt'),
+ ('p', "From version 311, **several fingers** count at the same time: each object reacts to the finger that touches it. Each finger has a number (1, 2, 3…), which it keeps until it lifts. `finger_x(2)` and `finger_y(2)` give the place of finger 2, `finger_down(2)` says whether it is down, `touch_count` counts the fingers that are down. `self.finger` gives the number of the finger holding the object (0 if none). A finger on the joystick or on an action button does not count. The same words work in formulas. Example: each object follows the finger that holds it."),
+ ('code', 'doigts'),
 
  ('h2', "8. Camera, jumping, pushing", 'camera'),
  ('p', "`camera(self)` makes the camera follow the object, `camera(0, 0)` places it somewhere, `camera()` leaves it fixed. `zoom` and `shake` set the zoom and shake the screen. `self:jump(2)` makes the object jump and `self:push(90, 5)` pushes it (angle, force): they do exactly what the nodes of the same name do."),
@@ -102,7 +104,7 @@ ORDRES = {
  'o_note': "A note for yourself: YopNext does not read it", 'o_local': "A variable of the script only", 'o_var': "A game or scene variable",
  'o_get': "The same, by its name (spaces, accents)", 'o_if': "If… else", 'o_for': "Repeat 10 times", 'o_tap': 'When the object is tapped (build 220)', 'o_update': "Every frame",
  'o_wait': "Wait 1.5 seconds, then go on", 'o_stop': "Stop this script", 'o_random': "A random number from 1 to 6",
- 'o_time': "Seconds of play", 'o_calc': "A YopNext formula", 'o_joy': "The joystick, from −1 to 1", 'o_touch': "Where the finger is; is it down?", 'o_touched_object': "The object under the finger; the object at this place (test build 219)",
+ 'o_time': "Seconds of play", 'o_calc': "A YopNext formula", 'o_joy': "The joystick, from −1 to 1", 'o_touch': "Where the finger is; is it down?", 'o_finger': "Where finger 2 is", 'o_finger_down': "Is finger 2 down? ; how many fingers are down (version 311)", 'o_self_finger': "The number of the finger holding it, 0 if none (version 311)", 'o_touched_object': "The object under the finger; the object at this place (test build 219)",
  'o_tilt': "The tilted device", 'o_button': "Is this game button held?",
  'o_message': "A banner for 2 seconds", 'o_show': "A big text; erase it", 'o_print': "Write in the log",
  'o_sound': "Play a sound (its name, or 1 to 4)", 'o_music': "Play a music; stop it", 'o_scene': "Go to a scene",

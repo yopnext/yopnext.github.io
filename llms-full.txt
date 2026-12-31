@@ -821,6 +821,15 @@ function update(dt)
     if o then show(o.name) end
 end
 ```
+From version 311, **several fingers** count at the same time: each object reacts to the finger that touches it. Each finger has a number (1, 2, 3…), which it keeps until it lifts. `finger_x(2)` and `finger_y(2)` give the place of finger 2, `finger_down(2)` says whether it is down, `touch_count` counts the fingers that are down. `self.finger` gives the number of the finger holding the object (0 if none). A finger on the joystick or on an action button does not count. The same words work in formulas. Example: each object follows the finger that holds it.
+```lua
+function update(dt)
+    if self.finger > 0 then
+        self.x = finger_x(self.finger)
+        self.y = finger_y(self.finger)
+    end
+end
+```
 
 #### 8. Camera, jumping, pushing
 
@@ -897,6 +906,8 @@ The basics:
 - `calc("len(player_name)")`: A YopNext formula
 - `joystick_x  joystick_y`: The joystick, from −1 to 1
 - `touch_x  touch_y  touching`: Where the finger is; is it down?
+- `finger_x(2)  finger_y(2)`: Where finger 2 is
+- `finger_down(2)  touch_count`: Is finger 2 down? ; how many fingers are down (version 311)
 - `touched_object  object_at(2, 3)`: The object under the finger; the object at this place (test build 219)
 - `tilt_x  tilt_y`: The tilted device
 - `button("jump")  "left"  "right"  "action"`: Is this game button held?
@@ -928,6 +939,7 @@ Objects:
 - `self.speedx  self.speedy`: Its speed
 - `self:touches(other)`: Do these two objects touch?
 - `self.touched`: Is the finger on it? (test build 219)
+- `self.finger`: The number of the finger holding it, 0 if none (version 311)
 - `self:push(90, 5)  self:jump(2)`: Push (angle, force); jump
 - `self:destroy()  self.exists`: Destroy it; does it still exist?
 
@@ -3450,7 +3462,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 310): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 311): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
