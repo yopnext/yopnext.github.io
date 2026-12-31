@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>敵の通り道を描く | YopNext</title>
+<meta name="description" content="YopNext では、敵や車、見張りが進む道を指で描けます。曲がり角、分かれ道、ひと休みも自由自在。あとは「コースをたどる」ノードにおまかせです。">
+<link rel="canonical" href="https://yopnext.github.io/guides/ja/parcours.html">
+<meta property="og:title" content="敵の通り道を描く | YopNext">
+<meta property="og:description" content="YopNext では、敵や車、見張りが進む道を指で描けます。曲がり角、分かれ道、ひと休みも自由自在。あとは「コースをたどる」ノードにおまかせです。">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/parcours.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/parcours.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/parcours.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/parcours.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/parcours.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/parcours.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/parcours.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/parcours.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/parcours.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/parcours.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/parcours.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/parcours.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/parcours.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/parcours.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../ja/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>ヘルプ ▾</summary><div class="liste">
+<details><summary>🚀 はじめに</summary><a href="accueil.html">ホーム画面</a><a href="bases.html">ノードの基本</a><a href="essentiel.html">基本知識</a><a href="langue.html">言語を選ぶ</a></details>
+<details><summary>🧩 ノード・変数・スクリプト</summary><a href="../../ja/noeuds.html">🧩 すべてのノード</a><a href="variables.html">変数</a><a href="tableaux.html">データ表</a><a href="scripts.html">YopNextのスクリプト</a><a href="noeud-script.html">スクリプトでノードを作る</a></details>
+<details open><summary>🎮 オブジェクトとシーン</summary><a href="objet.html">オブジェクトの設定</a><a href="parents.html">親とグループ</a><a href="comportement.html">動き方</a><a href="zone.html">当たり判定</a><a href="zone-points.html">複数の点のゾーン</a><a href="parcours.html" class="ici" aria-current="page">コースを作る</a><a href="pantin.html">物理人形</a><a href="voiture.html">車を作る（3D）</a><a href="prendre.html">物を拾って投げる</a><a href="prefab.html">Prefab</a><a href="interface.html">ボタンと画面の部品</a><a href="scene.html">シーンの設定</a><a href="parallaxe.html">パララックス背景</a><a href="lumieres.html">ライトを調整する</a><a href="camera-3d.html">3D シーンのカメラ</a><a href="bandeau.html">動かす・回す・傾ける（3D）</a><a href="grille.html">グリッドで建てる（3D）</a><a href="terrain.html">3D地形</a></details>
+<details><summary>🎨 画像・文字・音楽</summary><a href="texte.html">テキスト</a><a href="titres.html">タイトル</a><a href="retouche.html">レタッチ</a><a href="animation.html">アニメーション</a><a href="animation-3d.html">3Dアニメーション</a><a href="particules.html">パーティクル効果</a><a href="bruitages.html">効果音</a><a href="musique.html">音楽</a><a href="video.html">動画</a></details>
+<details><summary>📖 物語とポートレート</summary><a href="novel.html">Novelモード</a><a href="portrait.html">動く顔絵</a></details>
+<details><summary>📦 ゲームの共有、PC版YopNext</summary><a href="projet.html">プロジェクトメニュー</a><a href="pc.html">パソコン版 YopNext</a></details>
+</div></details>
+<a class="chercher" href="../../ja/recherche.html">🔍 さがす</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/ja/">← Yop2D</a>
+</nav>
+<header>
+<h1>敵の通り道を描く</h1>
+<p>ガイド・画像つき</p>
+<p class="langues" dir="ltr"><a href="../fr/parcours.html" hreflang="fr">Français</a> · <a href="../en/parcours.html" hreflang="en">English</a> · <a href="../es/parcours.html" hreflang="es">Español</a> · <a href="../de/parcours.html" hreflang="de">Deutsch</a> · <a href="../it/parcours.html" hreflang="it">Italiano</a> · <a href="../pt/parcours.html" hreflang="pt">Português</a> · <a href="../ru/parcours.html" hreflang="ru">Русский</a> · <a href="../id/parcours.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/parcours.html" hreflang="tr">Türkçe</a> · <a href="../zh/parcours.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/parcours.html" hreflang="ar">العربية</a> · <a href="../fa/parcours.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ YopNext バージョン 309 以降。</p>
+<h2 id="but">何に使うの？</h2>
+<p>お城へ向かうモンスター、見回りをする見張り、線路を走る電車。シーンに指で<strong>コース</strong>を描けば、オブジェクトが自分でたどります。ゲーム中は見えません。</p>
+<h2 id="dessiner">1. 道を描く</h2>
+<div class="method"><ol><li>2Dシーンで <strong>+ 追加...</strong>、次に <strong>コースを作成</strong> をタップします。</li><li>3つの点の道がもう置かれています。シーンをタップすると、指の所まで道がのびます。</li><li>点をドラッグすると動き、小さな <strong>+</strong> をドラッグすると間に点が増えます。</li></ol></div>
+<figure class="capture"><img src="../img/parcours_1.jpg" alt="道は3つの点で始まります。緑がスタート、赤がゴール" loading="lazy"><figcaption>道は3つの点で始まります。緑がスタート、赤がゴール</figcaption></figure>
+<h2 id="carrefour">2. 分かれ道を作る</h2>
+<div class="method"><ol><li>道の点をタップすると、横に<strong>青い矢印</strong>が出ます。</li><li>矢印を何もない所へ引っぱると、2つ目の出口ができます。別の点まで引っぱると、そこにつながります。</li><li>点がひし形になり、出口の選び方をウィンドウで決められます。</li></ol></div>
+<div class="method"><ul><li><strong>おまかせ</strong>：出口ごとの確率を − と + で調整します。</li><li><strong>順番に</strong>：1人目は出口1、次は出口2、というように進みます。</li><li><strong>変数で決める</strong>：変数が1なら出口1、2なら出口2。線路の切り替えに便利です。</li></ul></div>
+<figure class="capture"><img src="../img/parcours_2.jpg" alt="出口が2つの分かれ道。ひし形が選んだ点です" loading="lazy"><figcaption>出口が2つの分かれ道。ひし形が選んだ点です</figcaption></figure>
+<h2 id="regler">3. 道を調整する</h2>
+<div class="method"><ul><li><strong>ここで待つ</strong>：この点で数秒止まります。</li><li><strong>ここから出発</strong>：この点から道が始まります。</li><li><strong>点を外す</strong>：両どなりの点がつながります。</li><li><strong>なめらかな曲がり角</strong>：急に向きを変えず、なめらかに曲がります。</li><li><strong>流れを見る</strong>：ゲームを始めなくても、小さな丸が道をたどります。</li><li><strong>完了</strong> でコースを閉じます。もう一度直すときは、コースをタップして <strong>設定</strong> ウィンドウの <strong>コースを編集...</strong> を押します。</li></ul></div>
+<figure class="capture"><img src="../img/parcours_3.jpg" alt="流れを見る（なめらかな曲がり角）" loading="lazy"><figcaption><strong>流れを見る</strong>（なめらかな曲がり角）</figcaption></figure>
+<h2 id="suivre">4. たどらせる</h2>
+<div class="method"><ol><li>ノード画面で、好きなイベントのあとに <strong>コースをたどる</strong> を追加します。</li><li>オブジェクトとコースを選びます。シーンの最初のコースがもう選ばれています。</li><li>ゲームを始めると、オブジェクトはスタート地点に移って進みます。</li></ol></div>
+<div class="method"><ul><li>着いたら：<strong>1回</strong> は止まり、<strong>ループ</strong> は最初から、<strong>往復</strong> は来た道を戻ります。</li><li>何人もいるとき：<strong>一列で</strong>、横に並ぶ <strong>それぞれの列で</strong>、速さが違うときは <strong>追い越し合う</strong>。</li><li>画像：左へ進むときは <strong>画像が反転</strong>、上から見た車なら <strong>画像が回転</strong>。</li></ul></div>
+<figure class="capture" style="max-width:360px"><img src="../img/parcours_4.jpg" alt="ノード：オブジェクト、コース、着いたあとの動き、速さ" loading="lazy"><figcaption>ノード：オブジェクト、コース、着いたあとの動き、速さ</figcaption></figure>
+<h2 id="arrivee">5. 着いたとき</h2>
+<p><strong>道の終わりに着いたとき</strong> ノードは着くたびに動きます。たとえばライフを減らしてから敵を消します。モンスターの波を作るには、<strong>出現させる</strong> でコピーを作り、それぞれにコースをたどらせます。</p>
+<h2 id="autre-scene">6. 別のシーンで使う</h2>
+<p><strong>完了</strong> を押すと、コースはプロジェクトのファイルにも入ります：<strong>Assets...</strong> の <strong>コース</strong> フォルダー。そこで名前の変更、複製、削除ができます。</p>
+<div class="method"><ul><li>別のシーンを開き、<strong>Assets...</strong> の <strong>コース</strong> フォルダーでコースを選んで <strong>配置</strong> をタップします。</li><li>置かれるのは<strong>コピー</strong>です。変えても、最初のシーンのコースは変わりません。</li><li>そのコースが開いているシーンにあれば、<strong>編集</strong> でもう一度描けます。</li></ul></div>
+<figure class="capture"><img src="../img/parcours_5.jpg" alt="コースのフォルダー。それぞれの道の小さな絵が付きます" loading="lazy"><figcaption>コースのフォルダー。それぞれの道の小さな絵が付きます</figcaption></figure>
+<h2 id="savoir">知っておくと便利</h2>
+<div class="method"><ul><li>スタートに戻る道はずっと回り続けます。ゴールはありません。</li><li><strong>レース（ループ）</strong> は、分かれ道のない輪の道で使えます。</li><li>コースはリストの中のオブジェクトです。動かす、大きくする、複製するもできます。</li><li>2Dシーンだけの機能です。3Dでは <strong>タグの通過点</strong> を使います。同じタグのオブジェクトが通過点になります。</li></ul></div>
+<h2 id="plus">もっと知りたい</h2>
+<p>キャラクターを止めるには：<a href="zone-points.html">複数の点のゾーン</a>。ほかの動き方：<a href="comportement.html">ふるまい</a>。</p>
+<p class="tip">🚀 <strong>YopNext は定期的に良くなっています！</strong> このヘルプより少し先に進んでいることがあります。ボタンの場所が変わっていたり、新しい機能の説明がまだなかったりするかもしれません。試してみたい、質問がある、アイデアがある、そんなときは <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> に気軽に来てください。喜んでお答えします。</p>
+</main>
+<footer>YopNext · コースを作る<br><a href="../../confidentialite.html#en">プライバシー</a></footer>
+</body>
+</html>

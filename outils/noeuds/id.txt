@@ -194,7 +194,7 @@ N_EFFET_LUMINEUX: Gambar ditambahkan ke apa yang ada di belakangnya: cocok untuk
 N_CAMERA_TOURNE: Kamera berputar sendiri mengelilingi adegan. 0 = kamera berhenti.
 N_SI_VOIT: Ya jika objek kedua ada di depan objek pertama, pada jarak ini atau lebih dekat. Dinding tidak menghalangi pandangan.
 N_GRILLE_REMPLIR: Mengisi grid dengan salinan objek, satu per petak, ke kanan dan ke bawah.
-N_PARCOURS: Objek melewati semua objek dengan tag ini, sesuai urutan di daftar objek. {N:Course (en boucle)}: seperti mobil yang mengerem sebelum tikungan.
+N_PARCOURS: Lintasan yang digambar dengan jari di adegan 2D ({N:Créer un parcours}): objek berangkat dari titik mulainya dan mengikutinya. Tanpa itu, {N:Étapes par tag}: objek melewati semua objek dengan tag ini, sesuai urutan di daftar objek. {N:Course (en boucle)}: seperti mobil yang mengerem sebelum tikungan.
 N_CASE_APPROCHER: Objek mendekati objek terdekat yang punya tag ini, paling jauh sebanyak petak ini. Pakai untuk membuat komputer ikut bermain.
 N_JOYSTICK_BOUGE: Joystick mengarahkan objek dengan kecepatan ini. Joystick muncul sendiri di layar. 0 = joystick tidak lagi mengarahkannya.
 N_JOURNAL: Menulis satu baris untukmu, di jendela “Variabel” selama permainan. Berguna untuk mencari kesalahan. 8 baris terakhir tetap ada.

@@ -195,7 +195,7 @@ N_EFFET_LUMINEUX: The image is added to what is behind it: perfect for fire, a l
 N_CAMERA_TOURNE: The camera turns around the scene by itself. 0 = it stops.
 N_SI_VOIT: Yes if the second object is in front of the first one, at this distance or closer. Walls do not block the view.
 N_GRILLE_REMPLIR: Fills a grid with copies of the object, one per cell, to the right and downward.
-N_PARCOURS: The object goes through all the objects with this tag, in the order of the list of objects. {N:Course (en boucle)}: like a car that brakes before the bends.
+N_PARCOURS: A path drawn with the finger in a 2D scene ({N:Créer un parcours}): the object starts from its beginning and follows it. Without one, {N:Étapes par tag}: the object goes through all the objects with this tag, in the order of the list of objects. {N:Course (en boucle)}: like a car that brakes before the bends.
 N_CASE_APPROCHER: The object gets closer to the nearest object with the tag, by this many cells at most. Use it to make the computer play.
 N_JOYSTICK_BOUGE: The joystick steers the object at this speed. It appears on the screen by itself. 0 = it no longer steers it.
 N_JOURNAL: Writes a line for you, in the "Variables" window during the game. Handy to look for a mistake. The last 8 lines stay.

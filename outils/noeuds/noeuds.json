@@ -5233,6 +5233,7 @@
    "Coût (pas)": "Cost (steps)",
    "Coût de la case touchée": "Touched cell cost",
    "Créer": "Create",
+   "Créer un parcours": "Create a path",
    "Créer une copie à": "Create a copy at",
    "Cycle jour et nuit": "Day and night cycle",
    "Dans ses yeux": "Through its eyes",
@@ -5797,6 +5798,7 @@
    "Élément de la liste": "List item",
    "Élément en cours": "Current item",
    "Épée, Arc, Bâton": "Sword, Bow, Staff",
+   "Étapes par tag": "Steps by tag",
    "Étincelles": "Sparks",
    "Étoiles": "Stars",
    "Événements": "Events"
@@ -5972,6 +5974,7 @@
    "Coût (pas)": "Coste (pasos)",
    "Coût de la case touchée": "Coste de la casilla tocada",
    "Créer": "Crear",
+   "Créer un parcours": "Crear un recorrido",
    "Créer une copie à": "Crear una copia en",
    "Cycle jour et nuit": "Ciclo de día y noche",
    "Dans ses yeux": "En sus ojos",
@@ -6536,6 +6539,7 @@
    "Élément de la liste": "Elemento de la lista",
    "Élément en cours": "Elemento actual",
    "Épée, Arc, Bâton": "Espada, Arco, Bastón",
+   "Étapes par tag": "Etapas por etiqueta",
    "Étincelles": "Chispas",
    "Étoiles": "Estrellas",
    "Événements": "Eventos"
@@ -6711,6 +6715,7 @@
    "Coût (pas)": "Kosten (Schritte)",
    "Coût de la case touchée": "Kosten des berührten Felds",
    "Créer": "Erstellen",
+   "Créer un parcours": "Weg erstellen",
    "Créer une copie à": "Kopie erstellen bei",
    "Cycle jour et nuit": "Tag-Nacht-Wechsel",
    "Dans ses yeux": "Durch seine Augen",
@@ -7275,6 +7280,7 @@
    "Élément de la liste": "Element der Liste",
    "Élément en cours": "Aktuelles Element",
    "Épée, Arc, Bâton": "Schwert, Bogen, Stab",
+   "Étapes par tag": "Etappen nach Tag",
    "Étincelles": "Funken",
    "Étoiles": "Sterne",
    "Événements": "Ereignisse"
@@ -7450,6 +7456,7 @@
    "Coût (pas)": "Costo (passi)",
    "Coût de la case touchée": "Costo della casella toccata",
    "Créer": "Crea",
+   "Créer un parcours": "Crea un percorso",
    "Créer une copie à": "Crea una copia a",
    "Cycle jour et nuit": "Ciclo giorno e notte",
    "Dans ses yeux": "Nei suoi occhi",
@@ -8014,6 +8021,7 @@
    "Élément de la liste": "Elemento della lista",
    "Élément en cours": "Elemento attuale",
    "Épée, Arc, Bâton": "Spada, Arco, Bastone",
+   "Étapes par tag": "Tappe per tag",
    "Étincelles": "Scintille",
    "Étoiles": "Stelle",
    "Événements": "Eventi"
@@ -8189,6 +8197,7 @@
    "Coût (pas)": "Custo (passos)",
    "Coût de la case touchée": "Custo da casa tocada",
    "Créer": "Criar",
+   "Créer un parcours": "Criar um percurso",
    "Créer une copie à": "Criar uma cópia em",
    "Cycle jour et nuit": "Ciclo dia e noite",
    "Dans ses yeux": "Pelos seus olhos",
@@ -8753,6 +8762,7 @@
    "Élément de la liste": "Elemento da lista",
    "Élément en cours": "Item atual",
    "Épée, Arc, Bâton": "Espada, Arco, Cajado",
+   "Étapes par tag": "Etapas por etiqueta",
    "Étincelles": "Faíscas",
    "Étoiles": "Estrelas",
    "Événements": "Eventos"
@@ -8928,6 +8938,7 @@
    "Coût (pas)": "Цена (шаги)",
    "Coût de la case touchée": "Цена нажатой клетки",
    "Créer": "Создать",
+   "Créer un parcours": "Создать маршрут",
    "Créer une copie à": "Создать копию в",
    "Cycle jour et nuit": "Смена дня и ночи",
    "Dans ses yeux": "Его глазами",
@@ -9492,6 +9503,7 @@
    "Élément de la liste": "Элемент списка",
    "Élément en cours": "Текущий элемент",
    "Épée, Arc, Bâton": "Меч, Лук, Посох",
+   "Étapes par tag": "Точки по тегу",
    "Étincelles": "Искры",
    "Étoiles": "Звёзды",
    "Événements": "События"
@@ -9667,6 +9679,7 @@
    "Coût (pas)": "Biaya (langkah)",
    "Coût de la case touchée": "Biaya petak tersentuh",
    "Créer": "Buat",
+   "Créer un parcours": "Buat lintasan",
    "Créer une copie à": "Buat salinan di",
    "Cycle jour et nuit": "Siklus siang dan malam",
    "Dans ses yeux": "Dari matanya",
@@ -10231,6 +10244,7 @@
    "Élément de la liste": "Elemen daftar",
    "Élément en cours": "Elemen saat ini",
    "Épée, Arc, Bâton": "Pedang, Busur, Tongkat",
+   "Étapes par tag": "Tahap per tag",
    "Étincelles": "Percikan",
    "Étoiles": "Bintang",
    "Événements": "Kejadian"
@@ -10406,6 +10420,7 @@
    "Coût (pas)": "Bedel (adım)",
    "Coût de la case touchée": "Dokunulan karenin bedeli",
    "Créer": "Oluştur",
+   "Créer un parcours": "Güzergâh oluştur",
    "Créer une copie à": "Şurada kopya oluştur",
    "Cycle jour et nuit": "Gece gündüz döngüsü",
    "Dans ses yeux": "Gözünden",
@@ -10970,6 +10985,7 @@
    "Élément de la liste": "Liste öğesi",
    "Élément en cours": "Şimdiki öğe",
    "Épée, Arc, Bâton": "Kılıç, Yay, Asa",
+   "Étapes par tag": "Etikete göre duraklar",
    "Étincelles": "Kıvılcımlar",
    "Étoiles": "Yıldızlar",
    "Événements": "Olaylar"
@@ -11145,6 +11161,7 @@
    "Coût (pas)": "التكلفة (خطوات)",
    "Coût de la case touchée": "تكلفة الخانة الملموسة",
    "Créer": "إنشاء",
+   "Créer un parcours": "إنشاء مسار",
    "Créer une copie à": "إنشاء نسخة في",
    "Cycle jour et nuit": "دورة النهار والليل",
    "Dans ses yeux": "من عينيه",
@@ -11709,6 +11726,7 @@
    "Élément de la liste": "عنصر من القائمة",
    "Élément en cours": "العنصر الحالي",
    "Épée, Arc, Bâton": "سيف, قوس, عصا",
+   "Étapes par tag": "مراحل حسب الوسم",
    "Étincelles": "شرارات",
    "Étoiles": "نجوم",
    "Événements": "الأحداث"
@@ -11884,6 +11902,7 @@
    "Coût (pas)": "هزینه (گام)",
    "Coût de la case touchée": "هزینه خانه لمس‌شده",
    "Créer": "ساختن",
+   "Créer un parcours": "ساختن مسیر",
    "Créer une copie à": "ساختن کپی در",
    "Cycle jour et nuit": "چرخه روز و شب",
    "Dans ses yeux": "از چشم او",
@@ -12448,6 +12467,7 @@
    "Élément de la liste": "عضو فهرست",
    "Élément en cours": "مورد فعلی",
    "Épée, Arc, Bâton": "شمشیر, کمان, عصا",
+   "Étapes par tag": "گام‌ها با برچسب",
    "Étincelles": "جرقه‌ها",
    "Étoiles": "ستاره‌ها",
    "Événements": "رویدادها"
@@ -12623,6 +12643,7 @@
    "Coût (pas)": "消耗（步）",
    "Coût de la case touchée": "点按的格子消耗",
    "Créer": "创建",
+   "Créer un parcours": "创建路线",
    "Créer une copie à": "创建副本到",
    "Cycle jour et nuit": "昼夜循环",
    "Dans ses yeux": "第一人称",
@@ -13187,6 +13208,7 @@
    "Élément de la liste": "列表元素",
    "Élément en cours": "当前元素",
    "Épée, Arc, Bâton": "剑, 弓, 法杖",
+   "Étapes par tag": "按标签的路线点",
    "Étincelles": "火花",
    "Étoiles": "星星",
    "Événements": "事件"
@@ -13362,6 +13384,7 @@
    "Coût (pas)": "コスト（歩）",
    "Coût de la case touchée": "タッチしたマスのコスト",
    "Créer": "作成",
+   "Créer un parcours": "コースを作成",
    "Créer une copie à": "指定位置にコピーを作成",
    "Cycle jour et nuit": "昼と夜のサイクル",
    "Dans ses yeux": "本人の目線",
@@ -13926,10 +13949,11 @@
    "Élément de la liste": "リストの項目",
    "Élément en cours": "今の要素",
    "Épée, Arc, Bâton": "剣, 弓, 杖",
+   "Étapes par tag": "タグの通過点",
    "Étincelles": "火花",
    "Étoiles": "星",
    "Événements": "イベント"
   }
  },
- "essai": 307
+ "essai": 309
 }

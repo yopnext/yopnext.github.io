@@ -2278,6 +2278,72 @@ Your hero stops for no reason? In the top bar, tap the button with the small bri
 
 For the shape of a single image, set its contact area (https://yopnext.github.io/guides/en/zone.html) instead. Ways of moving: the behaviour (https://yopnext.github.io/guides/en/comportement.html).
 
+### YopNext help: Draw the enemies' path
+(https://yopnext.github.io/guides/en/parcours.html)
+
+In YopNext, draw with your finger the path that enemies, a car or a guard follow: bends, crossroads, pauses. The “Follow the route” node does the rest.
+ℹ️ For YopNext, from version 309.
+
+
+#### What it is for
+
+Monsters walking to your castle, a guard on patrol, a train on its rails: you draw a **path** with your finger in the scene, and your objects follow it on their own. It is invisible during the game.
+
+#### 1. Draw the path
+
+1. In a 2D scene, tap **+ Add...**, then **Create a path**.
+2. A path of 3 points is already there. Tap the scene: it goes on to your finger.
+3. Drag a point to move it, or a small **+** to add one in the middle.
+
+#### 2. Make a crossroads
+
+1. Tap a point of the path: a **blue arrow** appears next to it.
+2. Pull this arrow into an empty spot: it makes a second exit. Pull it to another point: it links to it.
+3. The point becomes a diamond, and the window asks how to choose the exit.
+- **Random**: set the chance of each exit with − and +.
+- **Taking turns**: the first one takes exit 1, the next one exit 2, and so on.
+- **By a variable**: the variable is 1, it is exit 1; it is 2, it is exit 2. Handy for railway points.
+
+#### 3. Adjust the path
+
+- **Wait here**: the object stops for a few seconds on this point.
+- **Start here**: the path begins at this point.
+- **Remove point**: its neighbours join up.
+- **Rounded turns**: it turns smoothly instead of all at once.
+- **Watch it go**: small dots travel along the path, without starting the game.
+- **Done** puts the path away. To come back to it: tap it, then **Edit the path...** in the **Settings** window.
+
+#### 4. Make an object follow it
+
+1. In the nodes, add **Follow the route** after the event of your choice.
+2. Choose the object, then the path: the first one of the scene is already chosen.
+3. Start the game: the object goes to the start and sets off.
+- At the end: **Once** it stops, **In a loop** it begins again, **Back and forth** it walks back.
+- With several: **In a line**, **Each in its lane** side by side, or **They overtake** when one is faster.
+- Its image: **Image flips** when it goes left, or **Image rotates** for a car seen from above.
+
+#### 5. When it arrives
+
+The **When it reaches the end of the path** node fires at each arrival: remove a life, then destroy the enemy, for example. For a wave of monsters, make copies with **Spawn**, and have each copy follow the path.
+
+#### 6. Use it in another scene
+
+**Done** also stores the path in the project's files: **Assets...**, folder **Path**. You can rename, duplicate or delete it there.
+- Open the other scene, then **Assets...**, folder **Path**: choose it and tap **Place**.
+- It is a **copy**: changing it does not change the path of the first scene.
+- **Edit** opens the drawing again, if this path is in the open scene.
+
+#### Good to know
+
+- A path that comes back to its start goes round forever: it has no end.
+- **Race (in a loop)** works on a path that goes round in a loop, without a crossroads.
+- The path is an object of the list: you can move it, enlarge it or duplicate it.
+- Only in 2D scenes. In 3D, keep **Steps by tag**: objects with the same tag are used as steps.
+
+#### Going further
+
+To stop your characters: the multi-point zone (https://yopnext.github.io/guides/en/zone-points.html). Other ways to move: the behavior (https://yopnext.github.io/guides/en/comportement.html).
+
 ### YopNext help: The physics puppet
 (https://yopnext.github.io/guides/en/pantin.html)
 
@@ -3336,7 +3402,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 307): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 309): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3443,7 +3509,7 @@ How to read the list:
 - Chase [Poursuivre] (#poursuivre): The first object keeps running toward the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Flee [Fuir] (#fuir): The first object keeps running away from the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Back and forth [Aller-retour] (#patrouille): The object goes back and forth by itself over this distance. Settings: Object: one object of the scene; Slider: from 0.5 to 10 m (at first: 3 m).
-- Follow the route [Suivre le parcours] (#parcours): The object goes through all the objects with this tag, in the order of the list of objects. "Race (in a loop)": like a car that brakes before the bends. Settings: Object: one object of the scene; Choices: Once · In a loop · Back and forth · Race (in a loop) · Race with overtaking (in a loop); Tag of the steps; Speed: at first: 3.
+- Follow the route [Suivre le parcours] (#parcours): A path drawn with the finger in a 2D scene ("Create a path"): the object starts from its beginning and follows it. Without one, "Steps by tag": the object goes through all the objects with this tag, in the order of the list of objects. "Race (in a loop)": like a car that brakes before the bends. Settings: Object: one object of the scene; Choices: Once · In a loop · Back and forth · Race (in a loop) · Race with overtaking (in a loop); Tag of the steps; Speed: at first: 3.
 - Remember its place [Mémoriser sa place] (#memoriser): Remembers the place where the object is now. Settings: Object: one object of the scene.
 - Go back to its place [Revenir à sa place] (#revenir): The object goes back at once to the place remembered by "Remember its place". Settings: Object: one object of the scene.
 (Controlled by the player)

@@ -168,3 +168,4 @@ hud | Cambiar el joystick y los botones del jugador | hud interfaz joystick pala
 zone-contact | Ajustar la zona de contacto de una imagen | zona contacto colisión colisiones hitbox precisa forma círculo rectángulo polígono puntos contorno automático transparente vacío alrededor tocar
 terrain-3d | Hacer un paisaje: montañas, bosques, ríos (3D) | terreno paisaje relieve montaña colina valle isla duna acantilado hierba suelo pintar plantar árbol árboles bosque roca agua lago río mar lava esculpir cavar subir mapa mundo abierto
 zone-points | Dibujar un muro invisible o el borde del nivel | muro invisible borde límite nivel lago acantilado cercado arena contorno dibujar zona puntos polígono prohibido entrar salir bloquea bloqueado atascado atraviesa
+parcours | Dibujar el camino que siguen los enemigos | camino recorrido ruta trayecto vía tren ronda guardia enemigos oleada tower defense seguir dibujar puntos cruce desvío curva etapas

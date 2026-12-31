@@ -194,7 +194,7 @@ N_EFFET_LUMINEUX: La luz de la imagen se suma a lo que hay detrás: perfecto par
 N_CAMERA_TOURNE: La cámara gira sola alrededor de la escena. 0 = se para.
 N_SI_VOIT: Sí, si el segundo objeto está delante del primero, a esta distancia o más cerca. Las paredes no tapan la vista.
 N_GRILLE_REMPLIR: Rellena una cuadrícula con copias del objeto, una por casilla, hacia la derecha y hacia abajo.
-N_PARCOURS: El objeto pasa por todos los objetos que tienen esta etiqueta, en el orden de la lista de objetos. {N:Course (en boucle)}: como un coche que frena antes de las curvas.
+N_PARCOURS: Un recorrido dibujado con el dedo en una escena 2D ({N:Créer un parcours}): el objeto parte de su salida y lo sigue. Sin él, {N:Étapes par tag}: el objeto pasa por todos los objetos que tienen esta etiqueta, en el orden de la lista de objetos. {N:Course (en boucle)}: como un coche que frena antes de las curvas.
 N_CASE_APPROCHER: El objeto se acerca al objeto más cercano con la etiqueta, avanzando como máximo este número de casillas. Sirve para que juegue el ordenador.
 N_JOYSTICK_BOUGE: El joystick dirige el objeto a esta velocidad. Aparece solo en la pantalla. 0 = deja de dirigirlo.
 N_JOURNAL: Escribe una línea para ti, en la ventana «Variables» durante el juego. Práctico para buscar un error. Se quedan las 8 últimas líneas.
