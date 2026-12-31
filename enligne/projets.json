@@ -2,6 +2,58 @@
  "version": 1,
  "projets": [
   {
+   "id": "buggy_atelier",
+   "fichier": "buggy_atelier-7.zip",
+   "essai_min": 305,
+   "categorie": "jeux",
+   "vignette": "buggy_atelier-7-hd.png",
+   "nom": {
+    "fr": "L'atelier du buggy",
+    "en": "The buggy workshop",
+    "es": "El taller del buggy",
+    "de": "Die Buggy-Werkstatt",
+    "it": "L'officina del buggy",
+    "pt": "A oficina do buggy",
+    "ru": "Мастерская багги",
+    "id": "Bengkel buggy",
+    "tr": "Buggy atölyesi",
+    "ar": "ورشة العربة",
+    "fa": "کارگاه باگی",
+    "zh": "越野车工坊",
+    "ja": "バギー工房"
+   },
+   "theme": {
+    "fr": "Jeu de conduite à construire",
+    "en": "Build-and-drive game",
+    "es": "Juego de construir y conducir",
+    "de": "Bauen und fahren",
+    "it": "Gioco: costruisci e guida",
+    "pt": "Jogo de montar e dirigir",
+    "ru": "Собери и поезжай",
+    "id": "Gim merakit dan mengemudi",
+    "tr": "Kur ve sür oyunu",
+    "ar": "لعبة تركيب وقيادة",
+    "fa": "بازی ساختن و راندن",
+    "zh": "组装与驾驶游戏",
+    "ja": "組み立てて走るゲーム"
+   },
+   "description": {
+    "fr": "Construis ton buggy : roues, ressorts, moteur et accessoire, puis lance-toi sur 3 pistes. Surveille l'essence, la chaleur du moteur et les amortisseurs, et passe les pics, le sable, la scie et la boule au bout de sa chaîne. Un jeu complet, fait seulement avec des nœuds.",
+    "en": "Build your buggy: wheels, springs, engine and accessory, then take on 3 tracks. Watch the fuel, the engine heat and the shock absorbers, and get past the spikes, the sand, the saw and the ball swinging on its chain. A complete game, made only with nodes.",
+    "es": "Construye tu buggy: ruedas, muelles, motor y accesorio, y lánzate a 3 pistas. Vigila la gasolina, el calor del motor y los amortiguadores, y supera los pinchos, la arena, la sierra y la bola que cuelga de su cadena. Un juego completo, hecho solo con nodos.",
+    "de": "Baue deinen Buggy: Räder, Federn, Motor und Zubehör, und fahre dann auf 3 Strecken. Achte auf Benzin, Motorhitze und Stoßdämpfer und überwinde Stacheln, Sand, Säge und die Kugel an ihrer Kette. Ein komplettes Spiel, nur mit Knoten gemacht.",
+    "it": "Costruisci il tuo buggy: ruote, molle, motore e accessorio, poi affronta 3 piste. Controlla la benzina, il calore del motore e gli ammortizzatori, e supera gli spuntoni, la sabbia, la sega e la palla appesa alla catena. Un gioco completo, fatto solo con i nodi.",
+    "pt": "Monte seu buggy: rodas, molas, motor e acessório, e encare 3 pistas. Fique de olho na gasolina, no calor do motor e nos amortecedores, e passe pelos espinhos, pela areia, pela serra e pela bola presa na corrente. Um jogo completo, feito só com nós.",
+    "ru": "Собери свой багги: колёса, пружины, мотор и дополнение, а потом отправляйся на 3 трассы. Следи за бензином, нагревом мотора и амортизаторами, преодолей шипы, песок, пилу и шар на цепи. Полноценная игра, сделанная только на узлах.",
+    "id": "Rakit buggy-mu: roda, pegas, mesin, dan aksesori, lalu taklukkan 3 lintasan. Perhatikan bensin, panas mesin, dan peredam kejut, lalu lewati duri, pasir, gergaji, dan bola yang berayun di rantainya. Gim lengkap yang dibuat hanya dengan node.",
+    "tr": "Buggy'ni kur: tekerlekler, yaylar, motor ve aksesuar, sonra 3 pistte yola çık. Benzine, motorun ısısına ve amortisörlere dikkat et; dikenleri, kumu, testereyi ve zincirinde sallanan topu geç. Yalnızca düğümlerle yapılmış eksiksiz bir oyun.",
+    "ar": "ركّب عربتك: العجلات والنوابض والمحرك والملحق، ثم انطلق في 3 مسارات. راقب الوقود وحرارة المحرك وممتصات الصدمات، واعبر الأشواك والرمال والمنشار والكرة المعلّقة بسلسلتها. لعبة كاملة مصنوعة بالعقد فقط.",
+    "fa": "باگی خودت را بساز: چرخ‌ها، فنرها، موتور و وسیلهٔ جانبی، بعد در 3 مسیر بران. حواست به بنزین، گرمای موتور و کمک‌فنرها باشد و از خارها، شن، اره و توپ آویزان از زنجیر بگذر. یک بازی کامل که فقط با گره‌ها ساخته شده.",
+    "zh": "组装你的越野车：车轮、弹簧、发动机和配件，然后挑战3条赛道。注意汽油、发动机温度和减震器，闯过尖刺、沙地、锯片和链条上摆动的铁球。完整的游戏，只用节点制作。",
+    "ja": "タイヤ、ばね、エンジン、アクセサリーを選んでバギーを組み立て、3つのコースに挑戦しよう。ガソリン、エンジンの熱、サスペンションに気をつけて、トゲ、砂地、のこぎり、鎖で揺れる鉄球を乗り越えよう。ノードだけで作った本格ゲームです。"
+   }
+  },
+  {
    "id": "night_tower",
    "fichier": "night_tower-1.zip",
    "essai_min": 281,
@@ -468,6 +520,58 @@
     "ja": "ロープで支えられた板の橋です。板をタッチすると、その板のロープが切れます。ノード：「つなぐ」（ロープ）、「つながりを切る」、「押す（角度、力）」。"
    },
    "vignette": "pont_cordes-1-hd.png"
+  },
+  {
+   "id": "liaisons",
+   "fichier": "liaisons-1.zip",
+   "essai_min": 301,
+   "categorie": "demo",
+   "vignette": "liaisons-1-hd.png",
+   "nom": {
+    "fr": "Toutes les liaisons",
+    "en": "All the joints",
+    "es": "Todas las uniones",
+    "de": "Alle Verbindungen",
+    "it": "Tutti i legami",
+    "pt": "Todas as ligações",
+    "ru": "Все соединения",
+    "id": "Semua sambungan",
+    "tr": "Tüm bağlar",
+    "ar": "كل الروابط",
+    "fa": "همهٔ اتصال‌ها",
+    "zh": "所有连接",
+    "ja": "すべてのつながり"
+   },
+   "theme": {
+    "fr": "Physique : liaisons",
+    "en": "Physics: joints",
+    "es": "Física: uniones",
+    "de": "Physik: Verbindungen",
+    "it": "Fisica: legami",
+    "pt": "Física: ligações",
+    "ru": "Физика: соединения",
+    "id": "Fisika: sambungan",
+    "tr": "Fizik: bağlar",
+    "ar": "الفيزياء: الروابط",
+    "fa": "فیزیک: اتصال‌ها",
+    "zh": "物理：连接",
+    "ja": "物理：つながり"
+   },
+   "description": {
+    "fr": "Attrape les pièces avec le doigt et vois comment elles tiennent ensemble : charnière, soudure, ressort, corde, roue, glissière et poulie, puis un petit chariot qui mélange plusieurs liaisons. Pour découvrir le pantin physique ; aucun nœud à écrire.",
+    "en": "Grab the pieces with your finger and see how they hold together: hinge, weld, spring, rope, wheel, slider and pulley, then a little cart that mixes several joints. A way to discover the physics puppet; no nodes needed.",
+    "es": "Agarra las piezas con el dedo y mira cómo se mantienen unidas: bisagra, soldadura, muelle, cuerda, rueda, corredera y polea, y luego un carrito que mezcla varias uniones. Para descubrir el títere físico; sin ningún nodo.",
+    "de": "Greife die Teile mit dem Finger und sieh, wie sie zusammenhalten: Gelenk, Schweißnaht, Feder, Seil, Rad, Schiene und Seilrolle, dann ein kleiner Wagen, der mehrere Verbindungen mischt. Zum Kennenlernen der Physik-Gliederpuppe; ganz ohne Knoten.",
+    "it": "Afferra i pezzi con il dito e guarda come restano uniti: cerniera, saldatura, molla, corda, ruota, guida e carrucola, poi un carrellino che mescola più legami. Per scoprire il burattino fisico; nessun nodo da usare.",
+    "pt": "Pegue as peças com o dedo e veja como elas ficam unidas: dobradiça, soldadura, mola, corda, roda, corrediça e polia, e depois um carrinho que mistura várias ligações. Para descobrir o boneco físico; sem nenhum nó.",
+    "ru": "Хватай детали пальцем и смотри, как они держатся вместе: шарнир, сварка, пружина, верёвка, колесо, ползун и блок, а затем тележка, где соединений несколько. Знакомство с физической куклой; без единого узла.",
+    "id": "Pegang bagian-bagiannya dengan jari dan lihat cara mereka tersambung: engsel, las, pegas, tali, roda, rel geser, dan katrol, lalu kereta kecil yang menggabungkan beberapa sambungan. Untuk mengenal boneka fisika; tanpa node sama sekali.",
+    "tr": "Parçaları parmağınla tut ve nasıl bir arada durduklarını gör: menteşe, kaynak, yay, halat, tekerlek, kızak ve makara, sonra birkaç bağı birleştiren küçük bir araba. Fizikli kuklayı tanımak için; hiç düğüm gerekmez.",
+    "ar": "أمسك القطع بإصبعك وشاهد كيف تتماسك: مفصلة ولحام ونابض وحبل وعجلة ومنزلقة وبكرة، ثم عربة صغيرة تجمع عدة روابط. لاكتشاف الدمية الفيزيائية؛ من دون أي عقدة.",
+    "fa": "قطعه‌ها را با انگشت بگیر و ببین چطور به هم وصل می‌مانند: لولا، جوش، فنر، طناب، چرخ، کشویی و قرقره، و بعد یک گاری کوچک با چند اتصال. برای آشنایی با عروسک فیزیکی؛ بدون هیچ گره‌ای.",
+    "zh": "用手指抓住零件，看看它们怎样连在一起：铰链、焊接、弹簧、绳子、车轮、滑轨和滑轮，最后是一辆混合了多种连接的小车。用来认识物理人偶，不需要任何节点。",
+    "ja": "部品を指でつかんで、つながり方を見てみよう：ちょうつがい、溶接、ばね、ロープ、車輪、スライド、滑車、そしていくつかのつながりを組み合わせた小さな台車。物理人形を知るための例で、ノードは使いません。"
+   }
   },
   {
    "id": "cueille_fleurs",

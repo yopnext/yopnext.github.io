@@ -3672,10 +3672,11 @@ How to read the list:
 
 ### YopNext online projects
 
-70 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+72 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
+- The buggy workshop (from test build 305): Build your buggy: wheels, springs, engine and accessory, then take on 3 tracks. Watch the fuel, the engine heat and the shock absorbers, and get past the spikes, the sand, the saw and the ball swinging on its chain. A complete game, made only with nodes.
 - Night Tower (from test build 281): Skeletons are marching towards the village lantern: build towers to stop them! Archers, catapult or ice, 3 levels per tower, 8 waves from day to night, a boss at the end and up to 3 stars. A complete game, made only with nodes, with no script or formula.
 - Chrome ball (from test build 231): A chrome ball rolls on its own through a pastel world, then at night under the spotlights: tap the screen to jump. Everything explodes, everything shines, and there isn't a single line of code. Moving lights, portal, meteors, slow motion and a final wall that shatters. A demanding game: for a comfortable device.
 - Tilt ball (from test build 110): Tilt the tablet to roll the ball to the flower, around the walls. Nodes: "Move by tilting", "When they touch".
@@ -3731,6 +3732,7 @@ Demos and tests:
 
 - Fireworks (from test build 135): Touch the screen: a burst goes off under your finger. Nodes: "Particle burst", "Place at" with =touch_x, "Draw at random", "Mood".
 - The rope bridge (from test build 135): A bridge of planks held by ropes. Touch a plank to cut its ropes. Nodes: "Link" (rope), "Cut the links", "Push (angle, force)".
+- All the joints (from test build 301): Grab the pieces with your finger and see how they hold together: hinge, weld, spring, rope, wheel, slider and pulley, then a little cart that mixes several joints. A way to discover the physics puppet; no nodes needed.
 - Sunset walk (from test build 135): A platform level whose background scrolls on three layers. Nodes: "Background scrolling", "Camera follows", "Camera limits", "Mood", "Shadow on the ground".
 - The vegetable patch (from test build 135): Water each sprout 3 times: each one counts its own waterings in its own variable ("@.eau" = the variable of the touched object). Nodes: "Add to variable", "If variable", "Add a tag", "Write above", "Grow smoothly".
 - Robi the robot (from test build 135): A character made of its own pictures: 24 drawings stored in "Animations". It walks, jumps, climbs the ladder and celebrates by itself.
