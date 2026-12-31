@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Kalau tidak berhasil", 'souci'),
  ('ul', [
-  "**Saya tidak melihat tombol kisi**: tombol itu hanya ada di adegan 3D.",
+  "**Kamu berada di adegan 2D**: tombol yang sama membuka jendela lain, baca [Kisi magnet (2D)](guide:grille-2d).",
   "**Ada celah di antara bagian**: ukuran petak tidak sama dengan bagiannya. Ketuk bagian itu, lalu **{N:Comme l'objet}**.",
   "**Penghapus menyisakan satu bagian**: bagian itu terkunci. Lepas gemboknya di daftar objek.",
   "**Kuas menolak prefab**: pakai **{N:Dupliquer à côté}**.",
