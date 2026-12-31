@@ -165,3 +165,4 @@ grille-3d | Membangun rumah, menyatukan bagian dalam 3D | membangun bangun bangu
 prendre | Mengambil, memegang, dan melempar objek | ambil mengambil pungut memungut pegang memegang bawa tangan lempar melempar lontar lambung bola granat batu senjata orang pertama fps
 hud | Mengubah joystick dan tombol pemain | hud antarmuka joystick kontrol kendali tombol lompat aksi warna gambar ubah mengubah tampilan layar pemain
 zone-contact | Mengatur area kontak sebuah gambar | area kontak tabrakan hitbox tepat bentuk lingkaran persegi poligon titik garis tepi otomatis transparan kosong menyentuh
+terrain-3d | Membuat pemandangan: gunung, hutan, sungai (3D) | medan terrain pemandangan relief gunung bukit lembah pulau gurun tebing rumput tanah cat tanam pohon hutan batu air danau sungai laut lava pahat gali map peta dunia terbuka

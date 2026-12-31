@@ -1,16 +1,18 @@
 {
  "groupes": [
   "Événements",
+  "Conditions",
   "Mouvement",
   "Objets",
-  "Variables",
-  "Affichage et sons",
-  "Jeu et scènes",
-  "Conditions",
   "Apparence",
+  "Affichage et sons",
+  "Variables",
+  "Temps",
+  "Jeu et scènes",
   "Caméra et écran",
   "Physique",
-  "Temps"
+  "Histoire et dialogue",
+  "Cases et puzzles"
  ],
  "noeuds": [
   {
@@ -19,7 +21,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Départ et temps",
+   "rang": 0
   },
   {
    "id": "N_TOUCHER",
@@ -27,7 +31,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur l'écran",
+   "rang": 12
   },
   {
    "id": "N_BOUTON",
@@ -42,7 +48,9 @@
     "Action"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Boutons du jeu",
+   "rang": 4
   },
   {
    "id": "N_RELACHE",
@@ -57,7 +65,9 @@
     "Action"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Boutons du jeu",
+   "rang": 5
   },
   {
    "id": "N_CONTACT",
@@ -69,7 +79,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Contacts entre objets",
+   "rang": 18
   },
   {
    "id": "N_TOMBE",
@@ -77,7 +89,9 @@
    "famille": "evenement",
    "objets": 1,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 22
   },
   {
    "id": "N_REPETER",
@@ -92,7 +106,9 @@
     "maxi": 20.0
    },
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Départ et temps",
+   "rang": 2
   },
   {
    "id": "N_CHANGE",
@@ -101,7 +117,9 @@
    "objets": 0,
    "variable": true,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Interface, variables, vidéo",
+   "rang": 29
   },
   {
    "id": "N_AVANCER",
@@ -116,7 +134,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 58
   },
   {
    "id": "N_TOURNER",
@@ -131,7 +151,9 @@
     "maxi": 180.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Tourner",
+   "rang": 78
   },
   {
    "id": "N_SAUTER",
@@ -146,7 +168,9 @@
     "maxi": 8.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 60
   },
   {
    "id": "N_ARRETER",
@@ -154,7 +178,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 64
   },
   {
    "id": "N_PATROUILLE",
@@ -169,7 +195,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 70
   },
   {
    "id": "N_LANCER",
@@ -184,7 +212,9 @@
     "maxi": 20.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 62
   },
   {
    "id": "N_APPARAITRE",
@@ -192,7 +222,9 @@
    "famille": "action",
    "objets": 2,
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Créer",
+   "rang": 91
   },
   {
    "id": "N_DETRUIRE",
@@ -200,7 +232,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Enlever",
+   "rang": 94
   },
   {
    "id": "N_REPLACER",
@@ -208,7 +242,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Enlever",
+   "rang": 97
   },
   {
    "id": "N_CACHER",
@@ -216,7 +252,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Changer",
+   "rang": 98
   },
   {
    "id": "N_MONTRER",
@@ -224,7 +262,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Changer",
+   "rang": 99
   },
   {
    "id": "N_TAILLE",
@@ -239,7 +279,9 @@
     "maxi": 4.0
    },
    "champs": 0,
-   "groupe": 2
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 118
   },
   {
    "id": "N_CAMERA",
@@ -247,7 +289,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 197
   },
   {
    "id": "N_SON",
@@ -256,7 +300,9 @@
    "objets": 0,
    "repere": "SONS",
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Sons",
+   "rang": 143
   },
   {
    "id": "N_MUSIQUE",
@@ -265,7 +311,9 @@
    "objets": 0,
    "repere": "MUSIQUES",
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Sons",
+   "rang": 144
   },
   {
    "id": "N_STOP_MUSIQUE",
@@ -273,7 +321,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Sons",
+   "rang": 145
   },
   {
    "id": "N_MODIFIER",
@@ -282,7 +332,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Changer",
+   "rang": 156
   },
   {
    "id": "N_AJOUTER",
@@ -291,7 +343,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Changer",
+   "rang": 157
   },
   {
    "id": "N_LIMITER",
@@ -300,7 +354,9 @@
    "objets": 0,
    "variable": true,
    "champs": 2,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Changer",
+   "rang": 158
   },
   {
    "id": "N_AFFICHER",
@@ -308,7 +364,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 136
   },
   {
    "id": "N_EFFACER",
@@ -316,7 +374,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 137
   },
   {
    "id": "N_RECOMMENCER",
@@ -324,7 +384,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Le jeu",
+   "rang": 183
   },
   {
    "id": "N_SCENE",
@@ -333,7 +395,9 @@
    "objets": 0,
    "repere": "SCENES",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Changer de scène",
+   "rang": 178
   },
   {
    "id": "N_FONCTION",
@@ -342,7 +406,9 @@
    "objets": 0,
    "repere": "FONCTIONS",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Mes nœuds et scripts",
+   "rang": 193
   },
   {
    "id": "N_ATTENDRE",
@@ -357,7 +423,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Attendre",
+   "rang": 168
   },
   {
    "id": "N_SI_VARIABLE",
@@ -375,7 +443,9 @@
    ],
    "variable": true,
    "champs": 1,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 32
   },
   {
    "id": "N_CONDITION",
@@ -383,7 +453,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 1,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 33
   },
   {
    "id": "N_LISTE_AJOUTER",
@@ -392,7 +464,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Listes",
+   "rang": 161
   },
   {
    "id": "N_LISTE_RETIRER",
@@ -401,7 +475,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Listes",
+   "rang": 162
   },
   {
    "id": "N_LISTE_VIDER",
@@ -410,7 +486,9 @@
    "objets": 0,
    "variable": true,
    "champs": 0,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Listes",
+   "rang": 163
   },
   {
    "id": "N_SI_CONTIENT",
@@ -419,7 +497,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 35
   },
   {
    "id": "N_SAUVER",
@@ -427,7 +507,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Partie gardée",
+   "rang": 188
   },
   {
    "id": "N_CHARGER",
@@ -435,7 +517,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Partie gardée",
+   "rang": 189
   },
   {
    "id": "N_SI_SAUVEGARDE",
@@ -443,7 +527,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Partie et succès",
+   "rang": 55
   },
   {
    "id": "N_POUR_ELEMENT",
@@ -452,7 +538,9 @@
    "objets": 0,
    "variable": true,
    "champs": 0,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Listes",
+   "rang": 164
   },
   {
    "id": "N_POUR_LIGNE",
@@ -461,7 +549,9 @@
    "objets": 0,
    "repere": "TABLEAUX",
    "champs": 0,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Tableaux",
+   "rang": 166
   },
   {
    "id": "N_DEMANDER",
@@ -470,7 +560,9 @@
    "objets": 0,
    "variable": true,
    "champs": 1,
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Changer",
+   "rang": 160
   },
   {
    "id": "N_ANIMER",
@@ -483,7 +575,9 @@
     "Mort"
    ],
    "champs": 0,
-   "groupe": 2
+   "groupe": 4,
+   "sous": "Animation",
+   "rang": 122
   },
   {
    "id": "N_ECRIRE",
@@ -491,7 +585,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 1,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 141
   },
   {
    "id": "N_CLIC",
@@ -503,7 +599,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur un objet",
+   "rang": 7
   },
   {
    "id": "N_TEXTE",
@@ -511,7 +609,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 1,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 139
   },
   {
    "id": "N_PENCHER",
@@ -526,7 +626,9 @@
     "maxi": 15.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Commandé par le joueur",
+   "rang": 76
   },
   {
    "id": "N_PENCHE",
@@ -540,7 +642,9 @@
     "Bas"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "L'appareil bouge",
+   "rang": 16
   },
   {
    "id": "N_COMPORTEMENT",
@@ -559,7 +663,9 @@
     "Voiture (3D)"
    ],
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Autres",
+   "rang": 85
   },
   {
    "id": "N_IMAGE",
@@ -567,7 +673,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Départ et temps",
+   "rang": 1
   },
   {
    "id": "N_FIN_TOUCHER",
@@ -575,7 +683,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur l'écran",
+   "rang": 14
   },
   {
    "id": "N_TOUCHE_TENU",
@@ -583,7 +693,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur l'écran",
+   "rang": 13
   },
   {
    "id": "N_FIN_CLIC",
@@ -596,7 +708,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur un objet",
+   "rang": 8
   },
   {
    "id": "N_MAINTENU",
@@ -609,7 +723,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur un objet",
+   "rang": 9
   },
   {
    "id": "N_FIN_CONTACT",
@@ -622,7 +738,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Contacts entre objets",
+   "rang": 19
   },
   {
    "id": "N_CONTACT_TAG",
@@ -640,7 +758,9 @@
      "Tag"
     ]
    ],
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Contacts entre objets",
+   "rang": 20
   },
   {
    "id": "N_SANS_VIE",
@@ -653,7 +773,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 21
   },
   {
    "id": "N_SORT_ECRAN",
@@ -666,7 +788,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 23
   },
   {
    "id": "N_EVENEMENT",
@@ -679,7 +803,9 @@
      "Nom de l'événement"
     ]
    ],
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Interface, variables, vidéo",
+   "rang": 30
   },
   {
    "id": "N_SECOUE",
@@ -687,7 +813,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "L'appareil bouge",
+   "rang": 17
   },
   {
    "id": "N_RETOUR",
@@ -695,7 +823,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Boutons du jeu",
+   "rang": 6
   },
   {
    "id": "N_FOIS",
@@ -709,7 +839,9 @@
      "3"
     ]
    ],
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Répéter",
+   "rang": 171
   },
   {
    "id": "N_VITESSE_JEU",
@@ -724,7 +856,9 @@
     "maxi": 3.0
    },
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Le temps du jeu",
+   "rang": 176
   },
   {
    "id": "N_PAUSE",
@@ -736,7 +870,9 @@
     "Reprendre"
    ],
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Le temps du jeu",
+   "rang": 175
   },
   {
    "id": "N_GEL",
@@ -751,7 +887,9 @@
     "maxi": 2.0
    },
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Le temps du jeu",
+   "rang": 177
   },
   {
    "id": "N_DELAI_MINI",
@@ -766,7 +904,9 @@
     "maxi": 30.0
    },
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Attendre",
+   "rang": 169
   },
   {
    "id": "N_SI_SOL",
@@ -774,7 +914,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 40
   },
   {
    "id": "N_SI_BOUGE",
@@ -782,7 +924,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 41
   },
   {
    "id": "N_SI_TOUCHE",
@@ -790,7 +934,9 @@
    "famille": "condition",
    "objets": 2,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 38
   },
   {
    "id": "N_SI_HORS",
@@ -798,7 +944,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 42
   },
   {
    "id": "N_SI_EXISTE",
@@ -806,7 +954,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 43
   },
   {
    "id": "N_SI_TAG",
@@ -819,7 +969,9 @@
      "Tag"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 44
   },
   {
    "id": "N_SI_BOUTON",
@@ -834,7 +986,9 @@
     "Action"
    ],
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Doigt et boutons",
+   "rang": 48
   },
   {
    "id": "N_SI_JOYSTICK",
@@ -849,7 +1003,9 @@
     "Bougé"
    ],
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Doigt et boutons",
+   "rang": 49
   },
   {
    "id": "N_SI_DOIGT",
@@ -857,7 +1013,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Doigt et boutons",
+   "rang": 50
   },
   {
    "id": "N_SI_HASARD",
@@ -872,7 +1030,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 36
   },
   {
    "id": "N_POUR_TAG",
@@ -885,7 +1045,9 @@
      "Tag"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Plusieurs objets",
+   "rang": 52
   },
   {
    "id": "N_PLACER",
@@ -901,7 +1063,9 @@
      "Y"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 65
   },
   {
    "id": "N_DEPLACER",
@@ -919,7 +1083,9 @@
      "0"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 57
   },
   {
    "id": "N_GLISSER",
@@ -934,7 +1100,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 66
   },
   {
    "id": "N_GLISSER_POINT",
@@ -957,7 +1125,9 @@
      "Y"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 67
   },
   {
    "id": "N_POURSUIVRE",
@@ -972,7 +1142,9 @@
     "maxi": 15.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 68
   },
   {
    "id": "N_FUIR",
@@ -987,7 +1159,9 @@
     "maxi": 15.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 69
   },
   {
    "id": "N_ORIENTER",
@@ -995,7 +1169,9 @@
    "famille": "action",
    "objets": 2,
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Tourner",
+   "rang": 80
   },
   {
    "id": "N_ANGLE",
@@ -1010,7 +1186,9 @@
     "maxi": 180.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Tourner",
+   "rang": 79
   },
   {
    "id": "N_POUSSER",
@@ -1028,7 +1206,9 @@
      "5"
     ]
    ],
-   "groupe": 1
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 222
   },
   {
    "id": "N_VITESSE",
@@ -1046,7 +1226,9 @@
      "0"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 59
   },
   {
    "id": "N_GARDER_ECRAN",
@@ -1058,7 +1240,9 @@
     "Non"
    ],
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Bord de l'écran",
+   "rang": 83
   },
   {
    "id": "N_TRAVERSER",
@@ -1070,7 +1254,9 @@
     "Non"
    ],
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Bord de l'écran",
+   "rang": 84
   },
   {
    "id": "N_LIER",
@@ -1082,7 +1268,9 @@
     "Décrocher"
    ],
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Autres",
+   "rang": 86
   },
   {
    "id": "N_TAG",
@@ -1095,7 +1283,9 @@
      "Tag"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Tags",
+   "rang": 107
   },
   {
    "id": "N_DETRUIRE_TAG",
@@ -1108,7 +1298,9 @@
      "Tag"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Enlever",
+   "rang": 95
   },
   {
    "id": "N_DETRUIRE_APRES",
@@ -1123,7 +1315,9 @@
     "maxi": 30.0
    },
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Enlever",
+   "rang": 96
   },
   {
    "id": "N_TIRER",
@@ -1142,7 +1336,9 @@
     "Garder"
    ],
    "champs": 0,
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Créer",
+   "rang": 92
   },
   {
    "id": "N_CREER",
@@ -1158,7 +1354,9 @@
      "Y"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Créer",
+   "rang": 90
   },
   {
    "id": "N_VIE",
@@ -1172,7 +1370,9 @@
      "3"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 101
   },
   {
    "id": "N_DEGATS",
@@ -1186,7 +1386,9 @@
      "1"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 102
   },
   {
    "id": "N_HASARD",
@@ -1205,7 +1407,9 @@
      "6"
     ]
    ],
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Changer",
+   "rang": 159
   },
   {
    "id": "N_OPACITE",
@@ -1220,7 +1424,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 111
   },
   {
    "id": "N_FONDU",
@@ -1239,7 +1445,9 @@
     "Disparaître"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 112
   },
   {
    "id": "N_CLIGNOTER",
@@ -1254,7 +1462,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 113
   },
   {
    "id": "N_MIROIR",
@@ -1267,7 +1477,9 @@
     "À l'endroit"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 120
   },
   {
    "id": "N_ORDRE",
@@ -1281,7 +1493,9 @@
     "Un cran derrière"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 121
   },
   {
    "id": "N_COULEUR",
@@ -1295,7 +1509,9 @@
      "#ff0000"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 110
   },
   {
    "id": "N_IMAGE_DE",
@@ -1303,7 +1519,9 @@
    "famille": "action",
    "objets": 2,
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 117
   },
   {
    "id": "N_TOAST",
@@ -1317,7 +1535,9 @@
      "Bravo !"
     ]
    ],
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 138
   },
   {
    "id": "N_TEXTE_AJOUTER",
@@ -1330,7 +1550,9 @@
      "Le texte"
     ]
    ],
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 140
   },
   {
    "id": "N_VOLUME",
@@ -1350,7 +1572,9 @@
     "Sons"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Sons",
+   "rang": 146
   },
   {
    "id": "N_CAMERA_FIXE",
@@ -1358,7 +1582,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 198
   },
   {
    "id": "N_CAMERA_PLACER",
@@ -1374,7 +1600,9 @@
      "Y"
     ]
    ],
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 199
   },
   {
    "id": "N_ZOOM",
@@ -1389,7 +1617,9 @@
     "maxi": 5.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 200
   },
   {
    "id": "N_TREMBLER",
@@ -1404,7 +1634,9 @@
     "maxi": 3.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 208
   },
   {
    "id": "N_FLASH",
@@ -1419,7 +1651,9 @@
     "maxi": 3.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 209
   },
   {
    "id": "N_FONDU_ECRAN",
@@ -1438,7 +1672,9 @@
     "Depuis le noir"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 210
   },
   {
    "id": "N_SCENE_SUIVANTE",
@@ -1446,7 +1682,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Changer de scène",
+   "rang": 180
   },
   {
    "id": "N_SCENE_PRECEDENTE",
@@ -1454,7 +1692,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Changer de scène",
+   "rang": 181
   },
   {
    "id": "N_RECOMMENCER_SCENE",
@@ -1462,7 +1702,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Changer de scène",
+   "rang": 182
   },
   {
    "id": "N_QUITTER",
@@ -1470,7 +1712,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Le jeu",
+   "rang": 184
   },
   {
    "id": "N_APPELER",
@@ -1483,7 +1727,9 @@
      "Nom de l'événement"
     ]
    ],
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Mes nœuds et scripts",
+   "rang": 194
   },
   {
    "id": "N_GRAVITE",
@@ -1501,7 +1747,9 @@
      "-9.81"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 223
   },
   {
    "id": "N_EXPLOSION",
@@ -1516,7 +1764,9 @@
     "maxi": 50.0
    },
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 224
   },
   {
    "id": "N_RELIER",
@@ -1532,7 +1782,9 @@
     "Roue"
    ],
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Attacher deux objets",
+   "rang": 229
   },
   {
    "id": "N_COUPER",
@@ -1540,7 +1792,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Attacher deux objets",
+   "rang": 230
   },
   {
    "id": "N_GLISSE_DOIGT",
@@ -1555,7 +1809,9 @@
     "N'importe où"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur l'écran",
+   "rang": 15
   },
   {
    "id": "N_MINUTEUR_FINI",
@@ -1569,7 +1825,9 @@
      "chrono"
     ]
    ],
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Départ et temps",
+   "rang": 3
   },
   {
    "id": "N_DIRE",
@@ -1586,7 +1844,9 @@
      "Bonjour !"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Parler",
+   "rang": 237
   },
   {
    "id": "N_CHOIX",
@@ -1604,7 +1864,9 @@
      "Non"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Parler",
+   "rang": 238
   },
   {
    "id": "N_MINUTEUR",
@@ -1622,7 +1884,9 @@
      "10"
     ]
    ],
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Compte à rebours",
+   "rang": 173
   },
   {
    "id": "N_STOP_MINUTEUR",
@@ -1636,7 +1900,9 @@
      "chrono"
     ]
    ],
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Compte à rebours",
+   "rang": 174
   },
   {
    "id": "N_PARALLAXE",
@@ -1651,7 +1917,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 218
   },
   {
    "id": "N_CAMERA_LIMITES",
@@ -1659,7 +1927,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 201
   },
   {
    "id": "N_CAMERA_DOUCEUR",
@@ -1674,7 +1944,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 202
   },
   {
    "id": "N_CAMERA_DOIGT",
@@ -1687,7 +1959,9 @@
     "Autour du héros (3D)"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra",
+   "rang": 203
   },
   {
    "id": "N_TEINTE_ECRAN",
@@ -1707,7 +1981,9 @@
      "#203080"
     ]
    ],
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 213
   },
   {
    "id": "N_VITESSE_ANIM",
@@ -1722,7 +1998,9 @@
     "maxi": 3.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Animation",
+   "rang": 124
   },
   {
    "id": "N_EFFACER_PARTIE",
@@ -1730,7 +2008,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 3
+   "groupe": 8,
+   "sous": "Partie gardée",
+   "rang": 190
   },
   {
    "id": "N_PENCHE_ZERO",
@@ -1738,7 +2018,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 2,
+   "sous": "Commandé par le joueur",
+   "rang": 77
   },
   {
    "id": "N_LIGNE_TABLEAU",
@@ -1753,7 +2035,9 @@
      "1"
     ]
    ],
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Tableaux",
+   "rang": 165
   },
   {
    "id": "N_PARTICULES",
@@ -1772,7 +2056,9 @@
     "Arrêter"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Particules et effets",
+   "rang": 126
   },
   {
    "id": "N_SALVE",
@@ -1787,7 +2073,9 @@
     "Étoiles"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Particules et effets",
+   "rang": 127
   },
   {
    "id": "N_PRIS",
@@ -1800,7 +2088,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur un objet",
+   "rang": 10
   },
   {
    "id": "N_LACHE",
@@ -1813,7 +2103,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Doigt sur un objet",
+   "rang": 11
   },
   {
    "id": "N_CASES",
@@ -1828,7 +2120,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 259
   },
   {
    "id": "N_CASE_PLACER",
@@ -1844,7 +2138,9 @@
      "Ligne"
     ]
    ],
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 261
   },
   {
    "id": "N_CASE_AVANCER",
@@ -1858,7 +2154,9 @@
     "En bas"
    ],
    "champs": 0,
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 262
   },
   {
    "id": "N_CASE_CENTRER",
@@ -1866,7 +2164,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 265
   },
   {
    "id": "N_SI_CASE_LIBRE",
@@ -1880,7 +2180,9 @@
     "En bas"
    ],
    "champs": 0,
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 266
   },
   {
    "id": "N_OBSCURITE",
@@ -1895,7 +2197,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 216
   },
   {
    "id": "N_LUMIERE",
@@ -1910,7 +2214,9 @@
     "maxi": 30.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Lumière et ombre",
+   "rang": 129
   },
   {
    "id": "N_VIGNETTE",
@@ -1925,7 +2231,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 214
   },
   {
    "id": "N_AMBIANCE",
@@ -1941,7 +2249,9 @@
     "Aucune"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 215
   },
   {
    "id": "N_HALO",
@@ -1960,7 +2270,9 @@
     "Autre..."
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Lumière et ombre",
+   "rang": 130
   },
   {
    "id": "N_OMBRE",
@@ -1972,7 +2284,9 @@
     "Enlever"
    ],
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Lumière et ombre",
+   "rang": 132
   },
   {
    "id": "N_BARRE",
@@ -1990,7 +2304,9 @@
      "100"
     ]
    ],
-   "groupe": 4
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 106
   },
   {
    "id": "N_REBOND",
@@ -2008,7 +2324,9 @@
      "20"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 225
   },
   {
    "id": "N_FIGER",
@@ -2020,7 +2338,9 @@
     "Libérer"
    ],
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 226
   },
   {
    "id": "N_SI_TOUCHE_TAG",
@@ -2033,7 +2353,9 @@
      "Tag"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 39
   },
   {
    "id": "N_TOUR_CHANGE",
@@ -2041,7 +2363,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Tour par tour",
+   "rang": 274
   },
   {
    "id": "N_CAMERA_VUE",
@@ -2055,7 +2379,9 @@
     "Vue normale"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra 3D",
+   "rang": 204
   },
   {
    "id": "N_FOV",
@@ -2070,7 +2396,9 @@
     "maxi": 120.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra 3D",
+   "rang": 205
   },
   {
    "id": "N_HAUTEUR",
@@ -2085,7 +2413,9 @@
     "maxi": 50.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Autres",
+   "rang": 87
   },
   {
    "id": "N_AMBIANCE_3D",
@@ -2101,7 +2431,9 @@
     "Comme au début"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 219
   },
   {
    "id": "N_POUR_PROCHE",
@@ -2116,7 +2448,9 @@
     "maxi": 50.0
    },
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Plusieurs objets",
+   "rang": 53
   },
   {
    "id": "N_SI_PROCHE",
@@ -2131,7 +2465,9 @@
     "maxi": 50.0
    },
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Distance et vue",
+   "rang": 45
   },
   {
    "id": "N_TOUR_SUIVANT",
@@ -2145,7 +2481,9 @@
      "2"
     ]
    ],
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Tour par tour",
+   "rang": 273
   },
   {
    "id": "N_SI_TOUR",
@@ -2159,7 +2497,9 @@
      "1"
     ]
    ],
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Tour par tour",
+   "rang": 275
   },
   {
    "id": "N_MELANGER",
@@ -2172,7 +2512,9 @@
      "Tag"
     ]
    ],
-   "groupe": 2
+   "groupe": 12,
+   "sous": "Ranger des objets",
+   "rang": 283
   },
   {
    "id": "N_SUIT_DOIGT",
@@ -2187,7 +2529,9 @@
     "maxi": 50.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Commandé par le joueur",
+   "rang": 75
   },
   {
    "id": "N_ARRIVE",
@@ -2200,7 +2544,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 25
   },
   {
    "id": "N_CASE_ALLER",
@@ -2216,7 +2562,9 @@
      "Ligne"
     ]
    ],
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 263
   },
   {
    "id": "N_CASES_MONTRER",
@@ -2231,7 +2579,9 @@
     "maxi": 12.0
    },
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Cases accessibles et terrain",
+   "rang": 268
   },
   {
    "id": "N_CASES_CACHER",
@@ -2239,7 +2589,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Cases accessibles et terrain",
+   "rang": 269
   },
   {
    "id": "N_SI_ACCESSIBLE",
@@ -2247,7 +2599,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 0,
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Cases accessibles et terrain",
+   "rang": 270
   },
   {
    "id": "N_SI_CASE_VIDE",
@@ -2263,7 +2617,9 @@
      "Ligne"
     ]
    ],
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 267
   },
   {
    "id": "N_SELECTIONNER",
@@ -2271,7 +2627,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Choisir un pion",
+   "rang": 278
   },
   {
    "id": "N_DESELECTIONNER",
@@ -2279,7 +2637,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Choisir un pion",
+   "rang": 279
   },
   {
    "id": "N_SI_SELECTIONNE",
@@ -2287,7 +2647,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Choisir un pion",
+   "rang": 280
   },
   {
    "id": "N_SI_SELECTION",
@@ -2295,7 +2657,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 0,
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Choisir un pion",
+   "rang": 281
   },
   {
    "id": "N_MEMORISER",
@@ -2303,7 +2667,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 72
   },
   {
    "id": "N_REVENIR",
@@ -2311,7 +2677,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 73
   },
   {
    "id": "N_TAILLE_DOUCE",
@@ -2329,7 +2697,9 @@
      "0.5"
     ]
    ],
-   "groupe": 4
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 119
   },
   {
    "id": "N_CYCLE_JOUR",
@@ -2344,7 +2714,9 @@
     "maxi": 600.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 217
   },
   {
    "id": "N_EFFET_LUMINEUX",
@@ -2356,7 +2728,9 @@
     "Non"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 4,
+   "sous": "Lumière et ombre",
+   "rang": 131
   },
   {
    "id": "N_CAMERA_TOURNE",
@@ -2371,7 +2745,9 @@
     "maxi": 180.0
    },
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra 3D",
+   "rang": 206
   },
   {
    "id": "N_SI_VOIT",
@@ -2386,7 +2762,9 @@
     "maxi": 100.0
    },
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Distance et vue",
+   "rang": 46
   },
   {
    "id": "N_GRILLE_REMPLIR",
@@ -2404,7 +2782,9 @@
      "3"
     ]
    ],
-   "groupe": 2
+   "groupe": 12,
+   "sous": "Ranger des objets",
+   "rang": 282
   },
   {
    "id": "N_PARCOURS",
@@ -2428,7 +2808,9 @@
      "3"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Aller quelque part",
+   "rang": 71
   },
   {
    "id": "N_CASE_APPROCHER",
@@ -2445,7 +2827,9 @@
      "3"
     ]
    ],
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 264
   },
   {
    "id": "N_JOYSTICK_BOUGE",
@@ -2460,7 +2844,9 @@
     "maxi": 20.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Commandé par le joueur",
+   "rang": 74
   },
   {
    "id": "N_JOURNAL",
@@ -2474,7 +2860,9 @@
      "Ici"
     ]
    ],
-   "groupe": 3
+   "groupe": 6,
+   "sous": "Pour vérifier",
+   "rang": 167
   },
   {
    "id": "N_PERSONNAGE",
@@ -2488,7 +2876,9 @@
     "Le cacher"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Personnages et décor",
+   "rang": 242
   },
   {
    "id": "N_DECOR",
@@ -2496,7 +2886,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Personnages et décor",
+   "rang": 243
   },
   {
    "id": "N_ATTAQUER",
@@ -2510,7 +2902,9 @@
      "1"
     ]
    ],
-   "groupe": 5
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 104
   },
   {
    "id": "N_SCENE_FONDU",
@@ -2526,7 +2920,9 @@
    },
    "repere": "SCENES",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Changer de scène",
+   "rang": 179
   },
   {
    "id": "N_FLOTTER",
@@ -2544,7 +2940,9 @@
      "1.5"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 63
   },
   {
    "id": "N_SAUT_VERS",
@@ -2562,7 +2960,9 @@
      "0.5"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Avancer et sauter",
+   "rang": 61
   },
   {
    "id": "N_TROUVER_PROCHE",
@@ -2579,7 +2979,9 @@
      "5"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Distance et vue",
+   "rang": 47
   },
   {
    "id": "N_A_JOUE",
@@ -2591,7 +2993,9 @@
     "Peut rejouer"
    ],
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Tour par tour",
+   "rang": 276
   },
   {
    "id": "N_SI_A_JOUE",
@@ -2599,7 +3003,9 @@
    "famille": "condition",
    "objets": 1,
    "champs": 0,
-   "groupe": 6
+   "groupe": 12,
+   "sous": "Tour par tour",
+   "rang": 277
   },
   {
    "id": "N_ECHANGER",
@@ -2614,7 +3020,9 @@
     "maxi": 2.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Ranger des objets",
+   "rang": 285
   },
   {
    "id": "N_SOIGNER",
@@ -2632,7 +3040,9 @@
      "5"
     ]
    ],
-   "groupe": 5
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 103
   },
   {
    "id": "N_TAG_PLUS",
@@ -2645,7 +3055,9 @@
      "Tag"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Tags",
+   "rang": 108
   },
   {
    "id": "N_TAG_MOINS",
@@ -2658,7 +3070,9 @@
      "Tag"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Tags",
+   "rang": 109
   },
   {
    "id": "N_DEGATS_ZONE",
@@ -2676,7 +3090,9 @@
      "1"
     ]
    ],
-   "groupe": 5
+   "groupe": 3,
+   "sous": "Vie et combat",
+   "rang": 105
   },
   {
    "id": "N_TRANSITION",
@@ -2697,7 +3113,9 @@
     "Rideau qui s'ouvre"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 211
   },
   {
    "id": "N_FILTRE",
@@ -2711,7 +3129,9 @@
     "Aucun"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Effets d'écran",
+   "rang": 212
   },
   {
    "id": "N_VERS_POINT",
@@ -2727,7 +3147,9 @@
      "Y"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Tourner",
+   "rang": 81
   },
   {
    "id": "N_SOLEIL",
@@ -2745,7 +3167,9 @@
      "35"
     ]
    ],
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 220
   },
   {
    "id": "N_QUALITE",
@@ -2758,7 +3182,9 @@
     "Haute"
    ],
    "champs": 0,
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Ambiance et décor",
+   "rang": 221
   },
   {
    "id": "N_ELEC",
@@ -2773,7 +3199,9 @@
     "maxi": 5.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Particules et effets",
+   "rang": 128
   },
   {
    "id": "N_PASSAGE",
@@ -2791,7 +3219,9 @@
      "2"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Décor qui passe",
+   "rang": 134
   },
   {
    "id": "N_PASSAGE_STOP",
@@ -2799,7 +3229,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Décor qui passe",
+   "rang": 135
   },
   {
    "id": "N_RANGER",
@@ -2817,7 +3249,9 @@
      "1.2"
     ]
    ],
-   "groupe": 2
+   "groupe": 12,
+   "sous": "Ranger des objets",
+   "rang": 284
   },
   {
    "id": "N_AU_HASARD",
@@ -2831,7 +3265,9 @@
      "carte"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Plusieurs objets",
+   "rang": 54
   },
   {
    "id": "N_SUCCES",
@@ -2845,7 +3281,9 @@
      "Premier pas"
     ]
    ],
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Le jeu",
+   "rang": 185
   },
   {
    "id": "N_SI_SUCCES",
@@ -2859,7 +3297,9 @@
      "Premier pas"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Partie et succès",
+   "rang": 56
   },
   {
    "id": "N_A3",
@@ -2877,7 +3317,9 @@
      "6"
     ]
    ],
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Aligner 3",
+   "rang": 286
   },
   {
    "id": "N_A3_PIECE",
@@ -2885,7 +3327,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Aligner 3",
+   "rang": 288
   },
   {
    "id": "N_A3_FIN",
@@ -2893,7 +3337,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Aligner 3",
+   "rang": 289
   },
   {
    "id": "N_A3_REFUS",
@@ -2901,7 +3347,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Aligner 3",
+   "rang": 290
   },
   {
    "id": "N_A3_INDICE",
@@ -2909,7 +3357,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Aligner 3",
+   "rang": 287
   },
   {
    "id": "N_SUCCES_LISTE",
@@ -2917,7 +3367,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4
+   "groupe": 8,
+   "sous": "Le jeu",
+   "rang": 186
   },
   {
    "id": "N_ROMAN",
@@ -2930,7 +3382,9 @@
     "Boîte de dialogue"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Parler",
+   "rang": 240
   },
   {
    "id": "N_CORDES",
@@ -2943,7 +3397,9 @@
     "À couper au doigt"
    ],
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Attacher deux objets",
+   "rang": 231
   },
   {
    "id": "N_CORDE_COUPEE",
@@ -2951,7 +3407,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 26
   },
   {
    "id": "N_FILS",
@@ -2969,7 +3427,9 @@
      "point"
     ]
    ],
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Relier et dessiner",
+   "rang": 291
   },
   {
    "id": "N_FILS_PAIRE",
@@ -2977,7 +3437,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Relier et dessiner",
+   "rang": 292
   },
   {
    "id": "N_FILS_TOUT",
@@ -2985,7 +3447,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Relier et dessiner",
+   "rang": 293
   },
   {
    "id": "N_SMS",
@@ -3004,7 +3468,9 @@
      "Moi"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Parler",
+   "rang": 241
   },
   {
    "id": "N_DESSIN",
@@ -3023,7 +3489,9 @@
      "20"
     ]
    ],
-   "groupe": 5
+   "groupe": 12,
+   "sous": "Relier et dessiner",
+   "rang": 294
   },
   {
    "id": "N_DESSIN_FINI",
@@ -3031,7 +3499,9 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0
+   "groupe": 12,
+   "sous": "Relier et dessiner",
+   "rang": 295
   },
   {
    "id": "N_ANIM_NOM",
@@ -3050,7 +3520,9 @@
      "marche"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Animation",
+   "rang": 123
   },
   {
    "id": "N_POUSSER3D",
@@ -3068,7 +3540,9 @@
      "0"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 227
   },
   {
    "id": "N_VITESSE3D",
@@ -3086,7 +3560,9 @@
      "0"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Forces",
+   "rang": 228
   },
   {
    "id": "N_MOTEUR_ROUE",
@@ -3101,7 +3577,9 @@
     "maxi": 20.0
    },
    "champs": 0,
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Attacher deux objets",
+   "rang": 232
   },
   {
    "id": "N_SEQUENCE",
@@ -3109,7 +3587,9 @@
    "famille": "condition",
    "objets": 0,
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 37
   },
   {
    "id": "N_VIBRER",
@@ -3124,7 +3604,9 @@
     "maxi": 2000.0
    },
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Sons",
+   "rang": 147
   },
   {
    "id": "N_SELON",
@@ -3143,7 +3625,9 @@
      "2"
     ]
    ],
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Valeurs et suite",
+   "rang": 34
   },
   {
    "id": "N_POLICE",
@@ -3152,7 +3636,9 @@
    "objets": 1,
    "repere": "POLICES",
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Textes",
+   "rang": 142
   },
   {
    "id": "N_PLACER_SCENE",
@@ -3171,7 +3657,9 @@
      "0"
     ]
    ],
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Scène dans la scène",
+   "rang": 191
   },
   {
    "id": "N_RETIRER_SCENE",
@@ -3180,7 +3668,9 @@
    "objets": 0,
    "repere": "SCENES",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Scène dans la scène",
+   "rang": 192
   },
   {
    "id": "N_HUD_OUVRIR",
@@ -3189,7 +3679,9 @@
    "objets": 0,
    "repere": "SCENES",
    "champs": 0,
-   "groupe": 5
+   "groupe": 5,
+   "sous": "Interface",
+   "rang": 148
   },
   {
    "id": "N_HUD_FERMER",
@@ -3197,7 +3689,9 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 5
+   "groupe": 5,
+   "sous": "Interface",
+   "rang": 149
   },
   {
    "id": "N_PROGRESSION",
@@ -3215,7 +3709,9 @@
      "100"
     ]
    ],
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Interface",
+   "rang": 150
   },
   {
    "id": "N_VALEUR_UI",
@@ -3228,7 +3724,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Interface, variables, vidéo",
+   "rang": 27
   },
   {
    "id": "N_CHAMP_FINI",
@@ -3241,7 +3739,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Interface, variables, vidéo",
+   "rang": 28
   },
   {
    "id": "N_ACTIVER_UI",
@@ -3254,7 +3754,9 @@
     "L'inverse de maintenant"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Interface",
+   "rang": 151
   },
   {
    "id": "N_CHANGER_CHOIX",
@@ -3272,7 +3774,9 @@
      "-1"
     ]
    ],
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Interface",
+   "rang": 152
   },
   {
    "id": "N_DIALOGUE_FINI",
@@ -3280,8 +3784,10 @@
    "famille": "evenement",
    "objets": 0,
    "champs": 0,
-   "groupe": 0,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 249
   },
   {
    "id": "N_LANCER_DIALOGUE",
@@ -3289,8 +3795,10 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 250
   },
   {
    "id": "N_LIGNE_DIALOGUE",
@@ -3304,8 +3812,10 @@
      "1"
     ]
    ],
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 251
   },
   {
    "id": "N_LECTURE_AUTO",
@@ -3319,8 +3829,10 @@
      "1"
     ]
    ],
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 253
   },
   {
    "id": "N_LISTE_HISTOIRE",
@@ -3333,8 +3845,10 @@
    ],
    "variable": true,
    "champs": 0,
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 254
   },
   {
    "id": "N_PARTIE_EMPL",
@@ -3354,8 +3868,10 @@
      "1"
     ]
    ],
-   "groupe": 5,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 257
   },
   {
    "id": "N_PHRASE_AVANT",
@@ -3363,8 +3879,10 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 255
   },
   {
    "id": "N_PASSER_LU",
@@ -3372,8 +3890,10 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 256
   },
   {
    "id": "N_SI_PARTIE",
@@ -3391,8 +3911,10 @@
      "1"
     ]
    ],
-   "groupe": 6,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 258
   },
   {
    "id": "N_CACHER_DIALOGUE",
@@ -3400,8 +3922,10 @@
    "famille": "action",
    "objets": 0,
    "champs": 0,
-   "groupe": 4,
-   "novel": true
+   "groupe": 11,
+   "novel": true,
+   "sous": "Mode Novel",
+   "rang": 252
   },
   {
    "id": "N_PROPRIETE",
@@ -3435,7 +3959,9 @@
      "0"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Changer",
+   "rang": 100
   },
   {
    "id": "N_SAUTILLER",
@@ -3458,7 +3984,9 @@
      "0.5"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Animation",
+   "rang": 125
   },
   {
    "id": "N_REPETER_TOUTES",
@@ -3476,7 +4004,9 @@
      "0"
     ]
    ],
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Répéter",
+   "rang": 172
   },
   {
    "id": "N_DIALOGUE",
@@ -3489,7 +4019,9 @@
      "Nom de la phrase"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Parler",
+   "rang": 239
   },
   {
    "id": "N_CHANGER_IMAGE",
@@ -3502,7 +4034,9 @@
      "Nom de l'image"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Image et taille",
+   "rang": 116
   },
   {
    "id": "N_FIN_HISTOIRE",
@@ -3515,7 +4049,9 @@
      "Nom de la fin (facultatif)"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Début et fin",
+   "rang": 247
   },
   {
    "id": "N_JOUER_MOUVEMENT",
@@ -3528,7 +4064,9 @@
      "Nom du mouvement"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Autres",
+   "rang": 88
   },
   {
    "id": "N_ARRETER_MOUVEMENT",
@@ -3536,7 +4074,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Autres",
+   "rang": 89
   },
   {
    "id": "N_TITRE_HISTOIRE",
@@ -3549,7 +4089,9 @@
      "Titre"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Début et fin",
+   "rang": 246
   },
   {
    "id": "N_SCENE_REJOUABLE",
@@ -3566,7 +4108,9 @@
      "Nom de la scène (galerie)"
     ]
    ],
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Début et fin",
+   "rang": 248
   },
   {
    "id": "N_COMBINER",
@@ -3579,7 +4123,9 @@
      "Nom de l'objet résultat"
     ]
    ],
-   "groupe": 2
+   "groupe": 3,
+   "sous": "Créer",
+   "rang": 93
   },
   {
    "id": "N_DELAI",
@@ -3594,7 +4140,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 10
+   "groupe": 7,
+   "sous": "Attendre",
+   "rang": 170
   },
   {
    "id": "N_PLAN_CINEMA",
@@ -3618,7 +4166,9 @@
      "0"
     ]
    ],
-   "groupe": 8
+   "groupe": 9,
+   "sous": "Caméra 3D",
+   "rang": 207
   },
   {
    "id": "N_SCRIPT",
@@ -3627,7 +4177,9 @@
    "objets": 1,
    "repere": "SCRIPTS",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Mes nœuds et scripts",
+   "rang": 195
   },
   {
    "id": "N_SCRIPT_STOP",
@@ -3636,7 +4188,9 @@
    "objets": 0,
    "repere": "SCRIPTS",
    "champs": 0,
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Mes nœuds et scripts",
+   "rang": 196
   },
   {
    "id": "N_VIDEO_JOUER",
@@ -3648,7 +4202,9 @@
     "Depuis le début"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Vidéo",
+   "rang": 153
   },
   {
    "id": "N_VIDEO_PAUSE",
@@ -3656,7 +4212,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Vidéo",
+   "rang": 154
   },
   {
    "id": "N_VIDEO_ARRETER",
@@ -3664,7 +4222,9 @@
    "famille": "action",
    "objets": 1,
    "champs": 0,
-   "groupe": 4
+   "groupe": 5,
+   "sous": "Vidéo",
+   "rang": 155
   },
   {
    "id": "N_VIDEO_FINIE",
@@ -3677,7 +4237,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Interface, variables, vidéo",
+   "rang": 31
   },
   {
    "id": "N_FLOU",
@@ -3692,7 +4254,9 @@
     "maxi": 60.0
    },
    "champs": 0,
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 114
   },
   {
    "id": "N_EQUIPE",
@@ -3715,7 +4279,9 @@
      "#FF00FF"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Couleur",
+   "rang": 115
   },
   {
    "id": "N_ENNEMI_ATTAQUE",
@@ -3728,7 +4294,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 0
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 24
   },
   {
    "id": "N_GR_FORME",
@@ -3751,7 +4319,9 @@
      "0"
     ]
    ],
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Se déplacer par cases",
+   "rang": 260
   },
   {
    "id": "N_GR_HAUTEUR",
@@ -3766,7 +4336,9 @@
     "maxi": 10.0
    },
    "champs": 0,
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Cases accessibles et terrain",
+   "rang": 271
   },
   {
    "id": "N_GR_TERRAIN",
@@ -3791,7 +4363,9 @@
      "2"
     ]
    ],
-   "groupe": 1
+   "groupe": 12,
+   "sous": "Cases accessibles et terrain",
+   "rang": 272
   },
   {
    "id": "N_PT_PARLER",
@@ -3806,7 +4380,9 @@
     "maxi": 30.0
    },
    "champs": 0,
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Personnages et décor",
+   "rang": 244
   },
   {
    "id": "N_PT_PENCHER",
@@ -3820,7 +4396,9 @@
     "Toute seule"
    ],
    "champs": 0,
-   "groupe": 4
+   "groupe": 11,
+   "sous": "Personnages et décor",
+   "rang": 245
   },
   {
    "id": "N_DO_SI",
@@ -3833,7 +4411,9 @@
     "Tous ses pareils"
    ],
    "champs": 0,
-   "groupe": 6
+   "groupe": 1,
+   "sous": "Doigt et boutons",
+   "rang": 51
   },
   {
    "id": "N_PENCHER_OBJET",
@@ -3858,7 +4438,9 @@
      "1"
     ]
    ],
-   "groupe": 1
+   "groupe": 2,
+   "sous": "Tourner",
+   "rang": 82
   },
   {
    "id": "N_LIEN",
@@ -3872,7 +4454,9 @@
      "https://"
     ]
    ],
-   "groupe": 5
+   "groupe": 8,
+   "sous": "Le jeu",
+   "rang": 187
   },
   {
    "id": "N_LAMPE",
@@ -3890,7 +4474,9 @@
      "0"
     ]
    ],
-   "groupe": 7
+   "groupe": 4,
+   "sous": "Lumière et ombre",
+   "rang": 133
   },
   {
    "id": "N_PF_CASSER",
@@ -3903,7 +4489,9 @@
      "Pièce (vide : toutes)"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Pantin physique",
+   "rang": 234
   },
   {
    "id": "N_PF_MOTEUR",
@@ -3920,7 +4508,9 @@
      "1"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Pantin physique",
+   "rang": 233
   },
   {
    "id": "N_PF_PIECE",
@@ -3945,7 +4535,9 @@
      "100"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Pantin physique",
+   "rang": 235
   },
   {
    "id": "N_PF_LIAISON",
@@ -3967,7 +4559,9 @@
      "5"
     ]
    ],
-   "groupe": 9
+   "groupe": 10,
+   "sous": "Pantin physique",
+   "rang": 236
   },
   {
    "id": "N_V_VARIABLE",
@@ -4491,6 +5085,8 @@
    "Ajouter un tag": "Add a tag",
    "Ajouter à la liste": "Add to list",
    "Ajouter à variable": "Add to variable",
+   "Aligner 3": "Match 3",
+   "Aller quelque part": "Go somewhere",
    "Aller à la case": "Go to the cell",
    "Aller à la ligne du dialogue": "Go to the dialogue line",
    "Aller à la scène": "Go to scene",
@@ -4498,10 +5094,12 @@
    "Aller-retour": "Back and forth",
    "Ambiance": "Mood",
    "Ambiance 3D": "3D mood",
+   "Ambiance et décor": "Mood and scenery",
    "Amortissement (%)": "Damping (%)",
    "Angle": "Angle",
    "Angle (°)": "Angle (°)",
    "Angle vers": "Angle towards",
+   "Animation": "Animation",
    "Apparaître": "Fade in",
    "Appareil secoué": "Device shaken",
    "Apparence": "Look",
@@ -4516,6 +5114,7 @@
    "Arrêter le mouvement": "Stop the movement",
    "Arrêter les passages": "Stop the passings",
    "Arrêter un script": "Stop a script",
+   "Attacher deux objets": "Attach two objects",
    "Attaque": "Attack",
    "Attaquer": "Attack",
    "Attendre": "Wait",
@@ -4528,8 +5127,10 @@
    "Aucune": "None",
    "Autour du héros (3D)": "Around the hero (3D)",
    "Autre...": "Other...",
+   "Autres": "Others",
    "Avancer": "Move",
    "Avancer d'une case": "Move one cell",
+   "Avancer et sauter": "Move and jump",
    "Avec les centièmes": "With hundredths",
    "B": "B",
    "Barre": "Rod",
@@ -4539,6 +5140,7 @@
    "Blanc": "White",
    "Bleu": "Blue",
    "Bonjour !": "Hello!",
+   "Bord de l'écran": "Edge of the screen",
    "Bords assombris": "Darkened edges",
    "Bouger au joystick": "Move with the joystick",
    "Bouger en penchant": "Move by tilting",
@@ -4546,6 +5148,7 @@
    "Bouton appuyé": "Button pressed",
    "Bouton relâché": "Button released",
    "Bouton retour": "Back button",
+   "Boutons du jeu": "Game buttons",
    "Boîte de dialogue": "Dialogue box",
    "Bravo !": "Well done!",
    "Brouillard": "Fog",
@@ -4555,6 +5158,8 @@
    "Cacher les cases": "Hide the cells",
    "Cachées": "Hidden",
    "Calcul": "Calculation",
+   "Caméra": "Camera",
+   "Caméra 3D": "3D camera",
    "Caméra au doigt": "Move the camera by finger",
    "Caméra de télé": "TV camera",
    "Caméra et écran": "Camera and screen",
@@ -4567,12 +5172,17 @@
    "Case du tableau": "Table cell",
    "Case touchée": "Touched cell",
    "Cases": "Cells",
+   "Cases accessibles et terrain": "Reachable squares and terrain",
+   "Cases et puzzles": "Grids and puzzles",
    "Cases remplies": "Filled cells",
    "Casser une liaison (pantin)": "Break a link (puppet)",
+   "Ce qui arrive à un objet": "What happens to an object",
    "Ce qui ne bouge pas": "What stays in place",
    "Centrer sur sa case": "Centre on its cell",
    "Cet objet seulement": "This object only",
    "Champ de vision (3D)": "Field of view (3D)",
+   "Changer": "Change",
+   "Changer de scène": "Change scene",
    "Changer l'image": "Change image",
    "Changer la couleur": "Change the colour",
    "Changer la police": "Change font",
@@ -4584,6 +5194,7 @@
    "Charger": "Load",
    "Charnière": "Hinge",
    "Choisir au hasard par tag": "Pick at random by tag",
+   "Choisir un pion": "Pick a piece",
    "Choix 1": "Choice 1",
    "Choix 2": "Choice 2",
    "Choix montré": "Choice shown",
@@ -4596,6 +5207,7 @@
    "Combien en plus": "How much more",
    "Combinaison de cartes": "Card combination",
    "Combiner deux objets": "Combine two objects",
+   "Commandé par le joueur": "Controlled by the player",
    "Comme au début": "As at the start",
    "Commencer": "Start",
    "Comparer deux valeurs": "Compare two values",
@@ -4603,6 +5215,7 @@
    "Condition": "Condition",
    "Conditions": "Conditions",
    "Confettis": "Confetti",
+   "Contacts entre objets": "Objects touching",
    "Continuer": "Continue",
    "Conversation de téléphone": "Phone conversation",
    "Corde": "Rope",
@@ -4619,6 +5232,7 @@
    "Course avec dépassements (en boucle)": "Race with overtaking (in a loop)",
    "Coût (pas)": "Cost (steps)",
    "Coût de la case touchée": "Touched cell cost",
+   "Créer": "Create",
    "Créer une copie à": "Create a copy at",
    "Cycle jour et nuit": "Day and night cycle",
    "Dans ses yeux": "Through its eyes",
@@ -4637,13 +5251,19 @@
    "Disparaître": "Fade out",
    "Distance en cases": "Distance in cells",
    "Distance entre": "Distance between",
+   "Distance et vue": "Distance and sight",
+   "Doigt et boutons": "Finger and buttons",
+   "Doigt sur l'écran": "Finger on the screen",
+   "Doigt sur un objet": "Finger on an object",
    "Donner de la vie": "Give health",
    "Donner un tag": "Give a tag",
    "Douceur de la caméra": "Camera smoothness",
    "Droite": "Right",
    "Débloquer un succès": "Unlock an achievement",
    "Début de la scène": "Start of the scene",
+   "Début et fin": "Beginning and end",
    "Décor (traversable)": "Scenery (pass through)",
+   "Décor qui passe": "Passing scenery",
    "Décrocher": "Detach",
    "Défense 0": "Defence 0",
    "Défense 1": "Defence 1",
@@ -4654,6 +5274,7 @@
    "Défilement du décor": "Background scrolling",
    "Dégâts": "Damage",
    "Dégâts autour": "Damage around",
+   "Départ et temps": "Start and time",
    "Déplacer de": "Move by",
    "Désactiver (grisé)": "Disable (greyed out)",
    "Désélectionner": "Deselect",
@@ -4667,6 +5288,7 @@
    "Effacer le message": "Clear the message",
    "Effacer les traits": "Erase the lines",
    "Effet lumineux": "Glow effect",
+   "Effets d'écran": "Screen effects",
    "Emplacement": "Slot",
    "Emplacement (1 à 6)": "Slot (1 to 6)",
    "En arrière": "Backward",
@@ -4708,6 +5330,7 @@
    "Force (%)": "Strength (%)",
    "Force de la lampe (3D)": "Lamp strength (3D)",
    "Force du moteur": "Engine power",
+   "Forces": "Forces",
    "Forme de la grille": "Grid shape",
    "Forte": "Strong",
    "Forêt": "Forest",
@@ -4738,10 +5361,14 @@
    "Hauteur de la case touchée": "Touched cell height",
    "Hauteur sous un objet": "Height under object",
    "Hexagones": "Hexagons",
+   "Histoire et dialogue": "Story and dialogue",
    "Historique": "History",
    "Hélicoptère": "Helicopter",
    "Ici": "Here",
+   "Image et taille": "Picture and size",
    "Inclinaison à zéro": "Reset the tilt",
+   "Interface": "Interface",
+   "Interface, variables, vidéo": "Interface, variables, video",
    "Isométrique": "Isometric",
    "Jaune": "Yellow",
    "Jeu et scènes": "Game and scenes",
@@ -4755,6 +5382,7 @@
    "Joueur en cours": "Current player",
    "Jour": "Day",
    "Joystick": "Joystick",
+   "L'appareil bouge": "The device moves",
    "L'autre objet": "The other object",
    "L'inverse de maintenant": "The opposite of now",
    "L'objet concerné": "The object involved",
@@ -4770,8 +5398,10 @@
    "Largeur (m)": "Width (m)",
    "Le cacher": "Hide it",
    "Le contraire de A": "The opposite of A",
+   "Le jeu": "The game",
    "Le plus grand": "The larger",
    "Le plus petit": "The smaller",
+   "Le temps du jeu": "Game time",
    "Le texte": "The text",
    "Lecture auto": "Auto reading",
    "Les choix": "Choices",
@@ -4782,17 +5412,21 @@
    "Limiter variable": "Limit variable",
    "Limites de la caméra": "Camera limits",
    "Liste de l'histoire": "Story list",
+   "Listes": "Lists",
    "Lueur": "Glow",
    "Lumière": "Light",
+   "Lumière et ombre": "Light and shadow",
    "Là où elle en était": "Where it was",
    "Légère": "Light",
    "Magie": "Magic",
    "Marquer comme ayant joué": "Mark as played",
    "Maximum": "Maximum",
+   "Mes nœuds et scripts": "My nodes and scripts",
    "Mettre": "Add",
    "Mettre en pause": "Pause",
    "Mettre la vidéo en pause": "Pause video",
    "Miroir": "Mirror",
+   "Mode Novel": "Novel mode",
    "Mode SMS": "Text message mode",
    "Mode roman": "Novel mode",
    "Modifier la progression": "Set progress",
@@ -4858,9 +5492,14 @@
    "Ouvrir le HUD": "Open HUD",
    "Ouvrir un lien": "Open a link",
    "Paires reliées": "Connected pairs",
+   "Pantin physique": "Physics puppet",
+   "Parler": "Talk",
    "Particules": "Particles",
+   "Particules et effets": "Particles and effects",
    "Partie auto": "Auto save",
    "Partie dans un emplacement": "Game in a slot",
+   "Partie et succès": "Saved game and achievements",
+   "Partie gardée": "Saved game",
    "Parties gardées": "Saved games",
    "Pas moins que": "Not less than",
    "Pas plus d'une fois toutes les": "No more than once every",
@@ -4878,6 +5517,7 @@
    "Pendant la durée": "For the duration",
    "Personnage de plateforme": "Platformer character",
    "Personnage vu de dessus": "Top-down character",
+   "Personnages et décor": "Characters and backdrop",
    "Petit message": "Small message",
    "Peut rejouer": "Can play again",
    "Phrase d'avant": "Previous line",
@@ -4891,6 +5531,7 @@
    "Plan de cinéma (3D)": "Cinema shot (3D)",
    "Plateforme mobile": "Moving platform",
    "Pluie": "Rain",
+   "Plusieurs objets": "Several objects",
    "Poids": "Weight",
    "Points": "Points",
    "Points de vie": "Health points",
@@ -4903,6 +5544,7 @@
    "Pour chaque objet du tag": "For each object with the tag",
    "Pour chaque objet proche": "For each nearby object",
    "Pour chaque élément": "For each item",
+   "Pour vérifier": "To check",
    "Poursuivre": "Chase",
    "Pousser (3D)": "Push (3D)",
    "Pousser (angle, force)": "Push (angle, force)",
@@ -4942,12 +5584,14 @@
    "Quoi retirer": "What to remove",
    "Racine carrée": "Square root",
    "Raideur": "Stiffness",
+   "Ranger des objets": "Arrange objects",
    "Ranger en ligne": "Arrange in a row",
    "Rebond (%)": "Bounce (%)",
    "Rebond et frottement": "Bounce and friction",
    "Recommencer la scène": "Restart the scene",
    "Recommencer le jeu": "Restart the game",
    "Relier": "Link",
+   "Relier et dessiner": "Link and draw",
    "Relier les paires": "Connect the pairs",
    "Relier les points": "Connect the dots",
    "Remettre au départ": "Put back at start",
@@ -4981,9 +5625,11 @@
    "Sauter vers": "Jump to",
    "Sautiller": "Bounce around",
    "Sauvegarder": "Save",
+   "Scène dans la scène": "Scene inside the scene",
    "Scène précédente": "Previous scene",
    "Scène suivante": "Next scene",
    "Scène à rejouer (galerie)": "Replayable scene (gallery)",
+   "Se déplacer par cases": "Move square by square",
    "Secondes": "Seconds",
    "Selon la valeur": "Switch on value",
    "Si a déjà joué": "If has already played",
@@ -5024,9 +5670,11 @@
    "Sur le côté": "Alongside",
    "Sélectionner": "Select",
    "Séquence": "Sequence",
+   "Tableaux": "Tables",
    "Tag": "Tag",
    "Tag des points": "Tag of the dots",
    "Tag des étapes": "Tag of the steps",
+   "Tags": "Tags",
    "Taille": "Size",
    "Taille (%)": "Size (%)",
    "Taille de la liste": "List size",
@@ -5043,6 +5691,7 @@
    "Terrain sous un objet": "Terrain under object",
    "Texte": "Text",
    "Texte plein écran": "Full-screen text",
+   "Textes": "Texts",
    "Tirer": "Shoot",
    "Tirer au hasard": "Pick at random",
    "Titre": "Title",
@@ -5050,6 +5699,7 @@
    "Tombe dans le vide": "Falls into the void",
    "Touché par le doigt": "Touched by finger",
    "Tour de jeu": "Game turn",
+   "Tour par tour": "Turn by turn",
    "Tourne autour": "Circles around",
    "Tourner": "Rotate",
    "Tous ses pareils": "All of its kind",
@@ -5068,12 +5718,14 @@
    "Trouver le plus proche": "Find the nearest",
    "Un cran derrière": "One step back",
    "Un cran devant": "One step forward",
+   "Un objet": "An object",
    "Une chance sur 100": "Chance out of 100",
    "Une fois": "Once",
    "Valeur": "Value",
    "Valeur d'un objet": "Object value",
    "Valeur d'un script": "Script value",
    "Valeur de variable": "Variable value",
+   "Valeurs et suite": "Values and flow",
    "Variable changée": "Variable changed",
    "Variable par son nom": "Variable by its name",
    "Variables": "Variables",
@@ -5085,7 +5737,9 @@
    "Vert": "Green",
    "Vibration": "Vibration",
    "Vider la liste": "Empty the list",
+   "Vidéo": "Video",
    "Vie": "Health",
+   "Vie et combat": "Health and combat",
    "Violet": "Purple",
    "Visible": "Visible",
    "Visibles": "Visible",
@@ -5170,6 +5824,8 @@
    "Ajouter un tag": "Añadir una etiqueta",
    "Ajouter à la liste": "Añadir a la lista",
    "Ajouter à variable": "Sumar a variable",
+   "Aligner 3": "Alinear 3",
+   "Aller quelque part": "Ir a un sitio",
    "Aller à la case": "Ir a la casilla",
    "Aller à la ligne du dialogue": "Ir a la línea del diálogo",
    "Aller à la scène": "Ir a la escena",
@@ -5177,10 +5833,12 @@
    "Aller-retour": "Ida y vuelta",
    "Ambiance": "Ambiente",
    "Ambiance 3D": "Ambiente 3D",
+   "Ambiance et décor": "Ambiente y decorado",
    "Amortissement (%)": "Amortiguación (%)",
    "Angle": "Ángulo",
    "Angle (°)": "Ángulo (°)",
    "Angle vers": "Ángulo hacia",
+   "Animation": "Animación",
    "Apparaître": "Aparecer",
    "Appareil secoué": "Aparato sacudido",
    "Apparence": "Aspecto",
@@ -5195,6 +5853,7 @@
    "Arrêter le mouvement": "Detener el movimiento",
    "Arrêter les passages": "Parar los pasos",
    "Arrêter un script": "Detener un script",
+   "Attacher deux objets": "Unir dos objetos",
    "Attaque": "Ataque",
    "Attaquer": "Atacar",
    "Attendre": "Esperar",
@@ -5207,8 +5866,10 @@
    "Aucune": "Ninguna",
    "Autour du héros (3D)": "En torno al héroe (3D)",
    "Autre...": "Otro...",
+   "Autres": "Otros",
    "Avancer": "Avanzar",
    "Avancer d'une case": "Avanzar una casilla",
+   "Avancer et sauter": "Avanzar y saltar",
    "Avec les centièmes": "Con las centésimas",
    "B": "B",
    "Barre": "Barra",
@@ -5218,6 +5879,7 @@
    "Blanc": "Blanco",
    "Bleu": "Azul",
    "Bonjour !": "¡Hola!",
+   "Bord de l'écran": "Borde de la pantalla",
    "Bords assombris": "Bordes oscuros",
    "Bouger au joystick": "Mover con el joystick",
    "Bouger en penchant": "Mover inclinando",
@@ -5225,6 +5887,7 @@
    "Bouton appuyé": "Botón pulsado",
    "Bouton relâché": "Botón soltado",
    "Bouton retour": "Botón atrás",
+   "Boutons du jeu": "Botones del juego",
    "Boîte de dialogue": "Cuadro de diálogo",
    "Bravo !": "¡Bravo!",
    "Brouillard": "Niebla",
@@ -5234,6 +5897,8 @@
    "Cacher les cases": "Ocultar las casillas",
    "Cachées": "Ocultas",
    "Calcul": "Cálculo",
+   "Caméra": "Cámara",
+   "Caméra 3D": "Cámara 3D",
    "Caméra au doigt": "Cámara con el dedo",
    "Caméra de télé": "Cámara de tele",
    "Caméra et écran": "Cámara y pantalla",
@@ -5246,12 +5911,17 @@
    "Case du tableau": "Celda de la tabla",
    "Case touchée": "Casilla tocada",
    "Cases": "Casillas",
+   "Cases accessibles et terrain": "Casillas accesibles y terreno",
+   "Cases et puzzles": "Casillas y puzles",
    "Cases remplies": "Casillas llenas",
    "Casser une liaison (pantin)": "Romper una unión (títere)",
+   "Ce qui arrive à un objet": "Lo que le pasa a un objeto",
    "Ce qui ne bouge pas": "Lo que no se mueve",
    "Centrer sur sa case": "Centrar en su casilla",
    "Cet objet seulement": "Solo este objeto",
    "Champ de vision (3D)": "Campo de visión (3D)",
+   "Changer": "Cambiar",
+   "Changer de scène": "Cambiar de escena",
    "Changer l'image": "Cambiar la imagen",
    "Changer la couleur": "Cambiar el color",
    "Changer la police": "Cambiar la fuente",
@@ -5263,6 +5933,7 @@
    "Charger": "Cargar",
    "Charnière": "Bisagra",
    "Choisir au hasard par tag": "Elegir al azar por etiqueta",
+   "Choisir un pion": "Elegir una ficha",
    "Choix 1": "Opción 1",
    "Choix 2": "Opción 2",
    "Choix montré": "Opción mostrada",
@@ -5275,6 +5946,7 @@
    "Combien en plus": "Cuánto más",
    "Combinaison de cartes": "Combinación de cartas",
    "Combiner deux objets": "Combinar dos objetos",
+   "Commandé par le joueur": "Lo maneja el jugador",
    "Comme au début": "Como al principio",
    "Commencer": "Empezar",
    "Comparer deux valeurs": "Comparar dos valores",
@@ -5282,6 +5954,7 @@
    "Condition": "Condición",
    "Conditions": "Condiciones",
    "Confettis": "Confeti",
+   "Contacts entre objets": "Contactos entre objetos",
    "Continuer": "Continuar",
    "Conversation de téléphone": "Conversación de teléfono",
    "Corde": "Cuerda",
@@ -5298,6 +5971,7 @@
    "Course avec dépassements (en boucle)": "Carrera con adelantamientos (en bucle)",
    "Coût (pas)": "Coste (pasos)",
    "Coût de la case touchée": "Coste de la casilla tocada",
+   "Créer": "Crear",
    "Créer une copie à": "Crear una copia en",
    "Cycle jour et nuit": "Ciclo de día y noche",
    "Dans ses yeux": "En sus ojos",
@@ -5316,13 +5990,19 @@
    "Disparaître": "Desaparecer",
    "Distance en cases": "Distancia en casillas",
    "Distance entre": "Distancia entre",
+   "Distance et vue": "Distancia y vista",
+   "Doigt et boutons": "Dedo y botones",
+   "Doigt sur l'écran": "Dedo en la pantalla",
+   "Doigt sur un objet": "Dedo en un objeto",
    "Donner de la vie": "Dar vida",
    "Donner un tag": "Dar una etiqueta",
    "Douceur de la caméra": "Suavidad de la cámara",
    "Droite": "Derecha",
    "Débloquer un succès": "Desbloquear un logro",
    "Début de la scène": "Inicio de la escena",
+   "Début et fin": "Principio y final",
    "Décor (traversable)": "Decorado (se atraviesa)",
+   "Décor qui passe": "Decorado que pasa",
    "Décrocher": "Soltar",
    "Défense 0": "Defensa 0",
    "Défense 1": "Defensa 1",
@@ -5333,6 +6013,7 @@
    "Défilement du décor": "Desplazar el fondo",
    "Dégâts": "Daño",
    "Dégâts autour": "Daño alrededor",
+   "Départ et temps": "Inicio y tiempo",
    "Déplacer de": "Mover por",
    "Désactiver (grisé)": "Desactivar (gris)",
    "Désélectionner": "Deseleccionar",
@@ -5346,6 +6027,7 @@
    "Effacer le message": "Borrar el mensaje",
    "Effacer les traits": "Borrar los trazos",
    "Effet lumineux": "Efecto luminoso",
+   "Effets d'écran": "Efectos de pantalla",
    "Emplacement": "Hueco",
    "Emplacement (1 à 6)": "Hueco (1 a 6)",
    "En arrière": "Hacia atrás",
@@ -5387,6 +6069,7 @@
    "Force (%)": "Fuerza (%)",
    "Force de la lampe (3D)": "Fuerza de la lámpara (3D)",
    "Force du moteur": "Fuerza del motor",
+   "Forces": "Fuerzas",
    "Forme de la grille": "Forma de la cuadrícula",
    "Forte": "Fuerte",
    "Forêt": "Bosque",
@@ -5417,10 +6100,14 @@
    "Hauteur de la case touchée": "Altura de la casilla tocada",
    "Hauteur sous un objet": "Altura bajo un objeto",
    "Hexagones": "Hexágonos",
+   "Histoire et dialogue": "Historia y diálogo",
    "Historique": "Historial",
    "Hélicoptère": "Helicóptero",
    "Ici": "Aquí",
+   "Image et taille": "Imagen y tamaño",
    "Inclinaison à zéro": "Inclinación a cero",
+   "Interface": "Interfaz",
+   "Interface, variables, vidéo": "Interfaz, variables, vídeo",
    "Isométrique": "Isométrica",
    "Jaune": "Amarillo",
    "Jeu et scènes": "Juego y escenas",
@@ -5434,6 +6121,7 @@
    "Joueur en cours": "Jugador actual",
    "Jour": "Día",
    "Joystick": "Joystick",
+   "L'appareil bouge": "El aparato se mueve",
    "L'autre objet": "El otro objeto",
    "L'inverse de maintenant": "Lo contrario de ahora",
    "L'objet concerné": "El objeto implicado",
@@ -5449,8 +6137,10 @@
    "Largeur (m)": "Ancho (m)",
    "Le cacher": "Ocultarlo",
    "Le contraire de A": "Lo contrario de A",
+   "Le jeu": "El juego",
    "Le plus grand": "El mayor",
    "Le plus petit": "El menor",
+   "Le temps du jeu": "El tiempo del juego",
    "Le texte": "El texto",
    "Lecture auto": "Lectura auto",
    "Les choix": "Las opciones",
@@ -5461,17 +6151,21 @@
    "Limiter variable": "Limitar variable",
    "Limites de la caméra": "Límites de la cámara",
    "Liste de l'histoire": "Lista de la historia",
+   "Listes": "Listas",
    "Lueur": "Resplandor",
    "Lumière": "Luz",
+   "Lumière et ombre": "Luz y sombra",
    "Là où elle en était": "Donde se quedó",
    "Légère": "Ligera",
    "Magie": "Magia",
    "Marquer comme ayant joué": "Marcar como que ya jugó",
    "Maximum": "Máximo",
+   "Mes nœuds et scripts": "Mis nodos y scripts",
    "Mettre": "Poner",
    "Mettre en pause": "Poner en pausa",
    "Mettre la vidéo en pause": "Poner el vídeo en pausa",
    "Miroir": "Espejo",
+   "Mode Novel": "Modo Novel",
    "Mode SMS": "Modo SMS",
    "Mode roman": "Modo novela",
    "Modifier la progression": "Cambiar el progreso",
@@ -5537,9 +6231,14 @@
    "Ouvrir le HUD": "Abrir el HUD",
    "Ouvrir un lien": "Abrir un enlace",
    "Paires reliées": "Parejas unidas",
+   "Pantin physique": "Títere físico",
+   "Parler": "Hablar",
    "Particules": "Partículas",
+   "Particules et effets": "Partículas y efectos",
    "Partie auto": "Partida auto",
    "Partie dans un emplacement": "Partida en un hueco",
+   "Partie et succès": "Partida y logros",
+   "Partie gardée": "Partida guardada",
    "Parties gardées": "Partidas guardadas",
    "Pas moins que": "No menos de",
    "Pas plus d'une fois toutes les": "No más de una vez cada",
@@ -5557,6 +6256,7 @@
    "Pendant la durée": "Durante el tiempo dado",
    "Personnage de plateforme": "Personaje de plataformas",
    "Personnage vu de dessus": "Personaje visto desde arriba",
+   "Personnages et décor": "Personajes y decorado",
    "Petit message": "Mensaje pequeño",
    "Peut rejouer": "Puede volver a jugar",
    "Phrase d'avant": "Frase anterior",
@@ -5570,6 +6270,7 @@
    "Plan de cinéma (3D)": "Plano de cine (3D)",
    "Plateforme mobile": "Plataforma móvil",
    "Pluie": "Lluvia",
+   "Plusieurs objets": "Varios objetos",
    "Poids": "Peso",
    "Points": "Puntos",
    "Points de vie": "Puntos de vida",
@@ -5582,6 +6283,7 @@
    "Pour chaque objet du tag": "Para cada objeto con la etiqueta",
    "Pour chaque objet proche": "Para cada objeto cercano",
    "Pour chaque élément": "Para cada elemento",
+   "Pour vérifier": "Para comprobar",
    "Poursuivre": "Perseguir",
    "Pousser (3D)": "Empujar (3D)",
    "Pousser (angle, force)": "Empujar (ángulo, fuerza)",
@@ -5621,12 +6323,14 @@
    "Quoi retirer": "Qué quitar",
    "Racine carrée": "Raíz cuadrada",
    "Raideur": "Rigidez",
+   "Ranger des objets": "Ordenar objetos",
    "Ranger en ligne": "Ordenar en fila",
    "Rebond (%)": "Rebote (%)",
    "Rebond et frottement": "Rebote y rozamiento",
    "Recommencer la scène": "Reiniciar la escena",
    "Recommencer le jeu": "Reiniciar el juego",
    "Relier": "Unir",
+   "Relier et dessiner": "Unir y dibujar",
    "Relier les paires": "Unir las parejas",
    "Relier les points": "Unir los puntos",
    "Remettre au départ": "Volver al inicio",
@@ -5660,9 +6364,11 @@
    "Sauter vers": "Saltar hacia",
    "Sautiller": "Dar saltitos",
    "Sauvegarder": "Guardar",
+   "Scène dans la scène": "Escena dentro de la escena",
    "Scène précédente": "Escena anterior",
    "Scène suivante": "Escena siguiente",
    "Scène à rejouer (galerie)": "Escena para volver a ver (galería)",
+   "Se déplacer par cases": "Moverse por casillas",
    "Secondes": "Segundos",
    "Selon la valeur": "Según el valor",
    "Si a déjà joué": "Si ya jugó",
@@ -5703,9 +6409,11 @@
    "Sur le côté": "De lado",
    "Sélectionner": "Seleccionar",
    "Séquence": "Secuencia",
+   "Tableaux": "Tablas",
    "Tag": "Etiqueta",
    "Tag des points": "Etiqueta de los puntos",
    "Tag des étapes": "Etiqueta de las etapas",
+   "Tags": "Etiquetas",
    "Taille": "Tamaño",
    "Taille (%)": "Tamaño (%)",
    "Taille de la liste": "Tamaño de la lista",
@@ -5722,6 +6430,7 @@
    "Terrain sous un objet": "Terreno bajo un objeto",
    "Texte": "Texto",
    "Texte plein écran": "Texto a pantalla completa",
+   "Textes": "Textos",
    "Tirer": "Disparar",
    "Tirer au hasard": "Elegir al azar",
    "Titre": "Título",
@@ -5729,6 +6438,7 @@
    "Tombe dans le vide": "Cae al vacío",
    "Touché par le doigt": "Tocado por el dedo",
    "Tour de jeu": "Turno de juego",
+   "Tour par tour": "Por turnos",
    "Tourne autour": "Gira alrededor",
    "Tourner": "Girar",
    "Tous ses pareils": "Todos sus iguales",
@@ -5747,12 +6457,14 @@
    "Trouver le plus proche": "Encontrar el más cercano",
    "Un cran derrière": "Un paso detrás",
    "Un cran devant": "Un paso delante",
+   "Un objet": "Un objeto",
    "Une chance sur 100": "Una probabilidad sobre 100",
    "Une fois": "Una vez",
    "Valeur": "Valor",
    "Valeur d'un objet": "Valor de un objeto",
    "Valeur d'un script": "Valor de un script",
    "Valeur de variable": "Valor de variable",
+   "Valeurs et suite": "Valores y secuencia",
    "Variable changée": "Variable cambiada",
    "Variable par son nom": "Variable por su nombre",
    "Variables": "Variables",
@@ -5764,7 +6476,9 @@
    "Vert": "Verde",
    "Vibration": "Vibración",
    "Vider la liste": "Vaciar la lista",
+   "Vidéo": "Vídeo",
    "Vie": "Vida",
+   "Vie et combat": "Vida y combate",
    "Violet": "Violeta",
    "Visible": "Visible",
    "Visibles": "Visibles",
@@ -5849,6 +6563,8 @@
    "Ajouter un tag": "Tag hinzufügen",
    "Ajouter à la liste": "Zur Liste hinzufügen",
    "Ajouter à variable": "Zu Variable addieren",
+   "Aligner 3": "3 gleiche",
+   "Aller quelque part": "Irgendwohin gehen",
    "Aller à la case": "Zum Feld gehen",
    "Aller à la ligne du dialogue": "Zur Dialogzeile gehen",
    "Aller à la scène": "Zur Szene gehen",
@@ -5856,10 +6572,12 @@
    "Aller-retour": "Hin und her",
    "Ambiance": "Stimmung",
    "Ambiance 3D": "3D-Stimmung",
+   "Ambiance et décor": "Stimmung und Kulisse",
    "Amortissement (%)": "Dämpfung (%)",
    "Angle": "Winkel",
    "Angle (°)": "Winkel (°)",
    "Angle vers": "Winkel zu",
+   "Animation": "Animation",
    "Apparaître": "Einblenden",
    "Appareil secoué": "Gerät geschüttelt",
    "Apparence": "Aussehen",
@@ -5874,6 +6592,7 @@
    "Arrêter le mouvement": "Bewegung stoppen",
    "Arrêter les passages": "Vorbeizüge stoppen",
    "Arrêter un script": "Skript stoppen",
+   "Attacher deux objets": "Zwei Objekte verbinden",
    "Attaque": "Angriff",
    "Attaquer": "Angreifen",
    "Attendre": "Warten",
@@ -5886,8 +6605,10 @@
    "Aucune": "Keine",
    "Autour du héros (3D)": "Um den Helden (3D)",
    "Autre...": "Andere...",
+   "Autres": "Weitere",
    "Avancer": "Bewegen",
    "Avancer d'une case": "Ein Feld weiter",
+   "Avancer et sauter": "Laufen und springen",
    "Avec les centièmes": "Mit Hundertsteln",
    "B": "B",
    "Barre": "Stange",
@@ -5897,6 +6618,7 @@
    "Blanc": "Weiß",
    "Bleu": "Blau",
    "Bonjour !": "Hallo!",
+   "Bord de l'écran": "Bildschirmrand",
    "Bords assombris": "Dunkle Ränder",
    "Bouger au joystick": "Mit Joystick bewegen",
    "Bouger en penchant": "Durch Neigen bewegen",
@@ -5904,6 +6626,7 @@
    "Bouton appuyé": "Taste gedrückt",
    "Bouton relâché": "Taste losgelassen",
    "Bouton retour": "Zurück-Taste",
+   "Boutons du jeu": "Spieltasten",
    "Boîte de dialogue": "Dialogbox",
    "Bravo !": "Super!",
    "Brouillard": "Nebel",
@@ -5913,6 +6636,8 @@
    "Cacher les cases": "Felder verstecken",
    "Cachées": "Versteckt",
    "Calcul": "Rechnung",
+   "Caméra": "Kamera",
+   "Caméra 3D": "3D-Kamera",
    "Caméra au doigt": "Kamera per Finger",
    "Caméra de télé": "TV-Kamera",
    "Caméra et écran": "Kamera und Bildschirm",
@@ -5925,12 +6650,17 @@
    "Case du tableau": "Tabellenzelle",
    "Case touchée": "Berührtes Feld",
    "Cases": "Felder",
+   "Cases accessibles et terrain": "Erreichbare Felder und Gelände",
+   "Cases et puzzles": "Felder und Rätsel",
    "Cases remplies": "Gefüllte Felder",
    "Casser une liaison (pantin)": "Verbindung lösen (Puppe)",
+   "Ce qui arrive à un objet": "Was einem Objekt passiert",
    "Ce qui ne bouge pas": "Was sich nicht bewegt",
    "Centrer sur sa case": "Auf Feld zentrieren",
    "Cet objet seulement": "Nur dieses Objekt",
    "Champ de vision (3D)": "Sichtfeld (3D)",
+   "Changer": "Ändern",
+   "Changer de scène": "Szene wechseln",
    "Changer l'image": "Bild ändern",
    "Changer la couleur": "Farbe ändern",
    "Changer la police": "Schrift ändern",
@@ -5942,6 +6672,7 @@
    "Charger": "Laden",
    "Charnière": "Gelenk",
    "Choisir au hasard par tag": "Zufällig nach Tag wählen",
+   "Choisir un pion": "Eine Figur wählen",
    "Choix 1": "Auswahl 1",
    "Choix 2": "Auswahl 2",
    "Choix montré": "Gezeigte Auswahl",
@@ -5954,6 +6685,7 @@
    "Combien en plus": "Wie viel mehr",
    "Combinaison de cartes": "Kartenkombination",
    "Combiner deux objets": "Zwei Objekte kombinieren",
+   "Commandé par le joueur": "Vom Spieler gesteuert",
    "Comme au début": "Wie am Anfang",
    "Commencer": "Beginnen",
    "Comparer deux valeurs": "Zwei Werte vergleichen",
@@ -5961,6 +6693,7 @@
    "Condition": "Bedingung",
    "Conditions": "Bedingungen",
    "Confettis": "Konfetti",
+   "Contacts entre objets": "Objekte berühren sich",
    "Continuer": "Weiterspielen",
    "Conversation de téléphone": "Handy-Chat",
    "Corde": "Seil",
@@ -5977,6 +6710,7 @@
    "Course avec dépassements (en boucle)": "Rennen mit Überholen (Schleife)",
    "Coût (pas)": "Kosten (Schritte)",
    "Coût de la case touchée": "Kosten des berührten Felds",
+   "Créer": "Erstellen",
    "Créer une copie à": "Kopie erstellen bei",
    "Cycle jour et nuit": "Tag-Nacht-Wechsel",
    "Dans ses yeux": "Durch seine Augen",
@@ -5995,13 +6729,19 @@
    "Disparaître": "Ausblenden",
    "Distance en cases": "Abstand in Feldern",
    "Distance entre": "Abstand zwischen",
+   "Distance et vue": "Abstand und Sicht",
+   "Doigt et boutons": "Finger und Tasten",
+   "Doigt sur l'écran": "Finger auf dem Bildschirm",
+   "Doigt sur un objet": "Finger auf einem Objekt",
    "Donner de la vie": "Leben geben",
    "Donner un tag": "Tag geben",
    "Douceur de la caméra": "Kamera-Sanftheit",
    "Droite": "Rechts",
    "Débloquer un succès": "Erfolg freischalten",
    "Début de la scène": "Anfang der Szene",
+   "Début et fin": "Anfang und Ende",
    "Décor (traversable)": "Kulisse (durchlässig)",
+   "Décor qui passe": "Vorbeiziehende Kulisse",
    "Décrocher": "Lösen",
    "Défense 0": "Abwehr 0",
    "Défense 1": "Abwehr 1",
@@ -6012,6 +6752,7 @@
    "Défilement du décor": "Hintergrund scrollen",
    "Dégâts": "Schaden",
    "Dégâts autour": "Schaden ringsum",
+   "Départ et temps": "Start und Zeit",
    "Déplacer de": "Verschieben um",
    "Désactiver (grisé)": "Deaktivieren (grau)",
    "Désélectionner": "Abwählen",
@@ -6025,6 +6766,7 @@
    "Effacer le message": "Nachricht löschen",
    "Effacer les traits": "Striche löschen",
    "Effet lumineux": "Leuchteffekt",
+   "Effets d'écran": "Bildschirmeffekte",
    "Emplacement": "Platz",
    "Emplacement (1 à 6)": "Platz (1 bis 6)",
    "En arrière": "Nach hinten",
@@ -6066,6 +6808,7 @@
    "Force (%)": "Stärke (%)",
    "Force de la lampe (3D)": "Lampenstärke (3D)",
    "Force du moteur": "Motorkraft",
+   "Forces": "Kräfte",
    "Forme de la grille": "Form des Rasters",
    "Forte": "Stark",
    "Forêt": "Wald",
@@ -6096,10 +6839,14 @@
    "Hauteur de la case touchée": "Höhe des berührten Felds",
    "Hauteur sous un objet": "Höhe unter einem Objekt",
    "Hexagones": "Sechsecke",
+   "Histoire et dialogue": "Geschichte und Dialog",
    "Historique": "Verlauf",
    "Hélicoptère": "Hubschrauber",
    "Ici": "Hier",
+   "Image et taille": "Bild und Größe",
    "Inclinaison à zéro": "Neigung auf null",
+   "Interface": "Oberfläche",
+   "Interface, variables, vidéo": "Oberfläche, Variablen, Video",
    "Isométrique": "Isometrisch",
    "Jaune": "Gelb",
    "Jeu et scènes": "Spiel und Szenen",
@@ -6113,6 +6860,7 @@
    "Joueur en cours": "Aktueller Spieler",
    "Jour": "Tag",
    "Joystick": "Joystick",
+   "L'appareil bouge": "Das Gerät bewegt sich",
    "L'autre objet": "Das andere Objekt",
    "L'inverse de maintenant": "Das Gegenteil von jetzt",
    "L'objet concerné": "Das betroffene Objekt",
@@ -6128,8 +6876,10 @@
    "Largeur (m)": "Breite (m)",
    "Le cacher": "Verstecken",
    "Le contraire de A": "Das Gegenteil von A",
+   "Le jeu": "Das Spiel",
    "Le plus grand": "Die größere",
    "Le plus petit": "Die kleinere",
+   "Le temps du jeu": "Die Spielzeit",
    "Le texte": "Der Text",
    "Lecture auto": "Auto-Lesen",
    "Les choix": "Auswahl",
@@ -6140,17 +6890,21 @@
    "Limiter variable": "Variable begrenzen",
    "Limites de la caméra": "Kamera-Grenzen",
    "Liste de l'histoire": "Liste der Geschichte",
+   "Listes": "Listen",
    "Lueur": "Leuchten",
    "Lumière": "Licht",
+   "Lumière et ombre": "Licht und Schatten",
    "Là où elle en était": "Wo es stehen blieb",
    "Légère": "Leicht",
    "Magie": "Magie",
    "Marquer comme ayant joué": "Als gespielt markieren",
    "Maximum": "Maximum",
+   "Mes nœuds et scripts": "Meine Knoten und Skripte",
    "Mettre": "Setzen",
    "Mettre en pause": "Pausieren",
    "Mettre la vidéo en pause": "Video pausieren",
    "Miroir": "Spiegeln",
+   "Mode Novel": "Novel-Modus",
    "Mode SMS": "SMS-Modus",
    "Mode roman": "Romanmodus",
    "Modifier la progression": "Fortschritt ändern",
@@ -6216,9 +6970,14 @@
    "Ouvrir le HUD": "HUD öffnen",
    "Ouvrir un lien": "Link öffnen",
    "Paires reliées": "Verbundene Paare",
+   "Pantin physique": "Physik-Puppe",
+   "Parler": "Sprechen",
    "Particules": "Partikel",
+   "Particules et effets": "Partikel und Effekte",
    "Partie auto": "Auto-Spielstand",
    "Partie dans un emplacement": "Spielstand-Platz",
+   "Partie et succès": "Spielstand und Erfolge",
+   "Partie gardée": "Spielstand",
    "Parties gardées": "Spielstände",
    "Pas moins que": "Nicht weniger als",
    "Pas plus d'une fois toutes les": "Höchstens einmal alle",
@@ -6236,6 +6995,7 @@
    "Pendant la durée": "Für die Dauer",
    "Personnage de plateforme": "Plattform-Figur",
    "Personnage vu de dessus": "Figur von oben",
+   "Personnages et décor": "Figuren und Kulisse",
    "Petit message": "Kleine Nachricht",
    "Peut rejouer": "Darf wieder spielen",
    "Phrase d'avant": "Voriger Satz",
@@ -6249,6 +7009,7 @@
    "Plan de cinéma (3D)": "Kinoeinstellung (3D)",
    "Plateforme mobile": "Bewegliche Plattform",
    "Pluie": "Regen",
+   "Plusieurs objets": "Mehrere Objekte",
    "Poids": "Gewicht",
    "Points": "Punkte",
    "Points de vie": "Lebenspunkte",
@@ -6261,6 +7022,7 @@
    "Pour chaque objet du tag": "Für jedes Objekt mit Tag",
    "Pour chaque objet proche": "Für jedes nahe Objekt",
    "Pour chaque élément": "Für jedes Element",
+   "Pour vérifier": "Zum Prüfen",
    "Poursuivre": "Verfolgen",
    "Pousser (3D)": "Stoßen (3D)",
    "Pousser (angle, force)": "Stoßen (Winkel, Kraft)",
@@ -6300,12 +7062,14 @@
    "Quoi retirer": "Was entfernen",
    "Racine carrée": "Quadratwurzel",
    "Raideur": "Härte",
+   "Ranger des objets": "Objekte anordnen",
    "Ranger en ligne": "In Reihe aufstellen",
    "Rebond (%)": "Rückprall (%)",
    "Rebond et frottement": "Rückprall und Reibung",
    "Recommencer la scène": "Szene neu starten",
    "Recommencer le jeu": "Spiel neu starten",
    "Relier": "Verbinden",
+   "Relier et dessiner": "Verbinden und zeichnen",
    "Relier les paires": "Paare verbinden",
    "Relier les points": "Punkte verbinden",
    "Remettre au départ": "Zurück zum Start",
@@ -6339,9 +7103,11 @@
    "Sauter vers": "Springen zu",
    "Sautiller": "Hüpfeln",
    "Sauvegarder": "Speichern",
+   "Scène dans la scène": "Szene in der Szene",
    "Scène précédente": "Vorherige Szene",
    "Scène suivante": "Nächste Szene",
    "Scène à rejouer (galerie)": "Szene zum Wiederholen (Galerie)",
+   "Se déplacer par cases": "Feld für Feld gehen",
    "Secondes": "Sekunden",
    "Selon la valeur": "Je nach Wert",
    "Si a déjà joué": "Wenn schon gespielt",
@@ -6382,9 +7148,11 @@
    "Sur le côté": "Von der Seite",
    "Sélectionner": "Auswählen",
    "Séquence": "Sequenz",
+   "Tableaux": "Tabellen",
    "Tag": "Tag",
    "Tag des points": "Tag der Punkte",
    "Tag des étapes": "Tag der Etappen",
+   "Tags": "Tags",
    "Taille": "Größe",
    "Taille (%)": "Größe (%)",
    "Taille de la liste": "Länge der Liste",
@@ -6401,6 +7169,7 @@
    "Terrain sous un objet": "Gelände unter einem Objekt",
    "Texte": "Text",
    "Texte plein écran": "Text im Vollbild",
+   "Textes": "Texte",
    "Tirer": "Schießen",
    "Tirer au hasard": "Zufällig ziehen",
    "Titre": "Titel",
@@ -6408,6 +7177,7 @@
    "Tombe dans le vide": "Fällt ins Leere",
    "Touché par le doigt": "Vom Finger berührt",
    "Tour de jeu": "Spielzug",
+   "Tour par tour": "Zug um Zug",
    "Tourne autour": "Kreist darum",
    "Tourner": "Drehen",
    "Tous ses pareils": "Alle gleichen",
@@ -6426,12 +7196,14 @@
    "Trouver le plus proche": "Nächstes finden",
    "Un cran derrière": "Eins nach hinten",
    "Un cran devant": "Eins nach vorn",
+   "Un objet": "Ein Objekt",
    "Une chance sur 100": "Chance von 100",
    "Une fois": "Einmal",
    "Valeur": "Wert",
    "Valeur d'un objet": "Wert eines Objekts",
    "Valeur d'un script": "Wert eines Skripts",
    "Valeur de variable": "Wert der Variable",
+   "Valeurs et suite": "Werte und Ablauf",
    "Variable changée": "Variable geändert",
    "Variable par son nom": "Variable per Name",
    "Variables": "Variablen",
@@ -6443,7 +7215,9 @@
    "Vert": "Grün",
    "Vibration": "Vibration",
    "Vider la liste": "Liste leeren",
+   "Vidéo": "Video",
    "Vie": "Leben",
+   "Vie et combat": "Leben und Kampf",
    "Violet": "Lila",
    "Visible": "Sichtbar",
    "Visibles": "Sichtbar",
@@ -6528,6 +7302,8 @@
    "Ajouter un tag": "Aggiungi un tag",
    "Ajouter à la liste": "Aggiungi alla lista",
    "Ajouter à variable": "Aggiungi a variabile",
+   "Aligner 3": "Abbina 3",
+   "Aller quelque part": "Andare da qualche parte",
    "Aller à la case": "Vai alla casella",
    "Aller à la ligne du dialogue": "Vai alla riga del dialogo",
    "Aller à la scène": "Vai alla scena",
@@ -6535,10 +7311,12 @@
    "Aller-retour": "Avanti e indietro",
    "Ambiance": "Atmosfera",
    "Ambiance 3D": "Atmosfera 3D",
+   "Ambiance et décor": "Atmosfera e sfondo",
    "Amortissement (%)": "Smorzamento (%)",
    "Angle": "Angolo",
    "Angle (°)": "Angolo (°)",
    "Angle vers": "Angolo verso",
+   "Animation": "Animazione",
    "Apparaître": "Appari",
    "Appareil secoué": "Dispositivo scosso",
    "Apparence": "Aspetto",
@@ -6553,6 +7331,7 @@
    "Arrêter le mouvement": "Ferma il movimento",
    "Arrêter les passages": "Ferma i passaggi",
    "Arrêter un script": "Ferma uno script",
+   "Attacher deux objets": "Unire due oggetti",
    "Attaque": "Attacco",
    "Attaquer": "Attacca",
    "Attendre": "Aspetta",
@@ -6565,8 +7344,10 @@
    "Aucune": "Nessuna",
    "Autour du héros (3D)": "Attorno all'eroe (3D)",
    "Autre...": "Altro...",
+   "Autres": "Altri",
    "Avancer": "Avanza",
    "Avancer d'une case": "Avanza di una casella",
+   "Avancer et sauter": "Avanzare e saltare",
    "Avec les centièmes": "Con i centesimi",
    "B": "B",
    "Barre": "Asta",
@@ -6576,6 +7357,7 @@
    "Blanc": "Bianco",
    "Bleu": "Blu",
    "Bonjour !": "Ciao!",
+   "Bord de l'écran": "Bordo dello schermo",
    "Bords assombris": "Bordi scuriti",
    "Bouger au joystick": "Muovi col joystick",
    "Bouger en penchant": "Muovi inclinando",
@@ -6583,6 +7365,7 @@
    "Bouton appuyé": "Pulsante premuto",
    "Bouton relâché": "Pulsante rilasciato",
    "Bouton retour": "Tasto indietro",
+   "Boutons du jeu": "Pulsanti del gioco",
    "Boîte de dialogue": "Finestra di dialogo",
    "Bravo !": "Bravo!",
    "Brouillard": "Nebbia",
@@ -6592,6 +7375,8 @@
    "Cacher les cases": "Nascondi le caselle",
    "Cachées": "Nascoste",
    "Calcul": "Calcolo",
+   "Caméra": "Telecamera",
+   "Caméra 3D": "Telecamera 3D",
    "Caméra au doigt": "Telecamera col dito",
    "Caméra de télé": "Telecamera TV",
    "Caméra et écran": "Telecamera e schermo",
@@ -6604,12 +7389,17 @@
    "Case du tableau": "Cella della tabella",
    "Case touchée": "Casella toccata",
    "Cases": "Caselle",
+   "Cases accessibles et terrain": "Caselle raggiungibili e terreno",
+   "Cases et puzzles": "Caselle e puzzle",
    "Cases remplies": "Caselle riempite",
    "Casser une liaison (pantin)": "Rompi un legame (burattino)",
+   "Ce qui arrive à un objet": "Cosa succede a un oggetto",
    "Ce qui ne bouge pas": "Cosa resta fermo",
    "Centrer sur sa case": "Centra sulla sua casella",
    "Cet objet seulement": "Solo questo oggetto",
    "Champ de vision (3D)": "Campo visivo (3D)",
+   "Changer": "Cambia",
+   "Changer de scène": "Cambiare scena",
    "Changer l'image": "Cambia immagine",
    "Changer la couleur": "Cambia il colore",
    "Changer la police": "Cambia il font",
@@ -6621,6 +7411,7 @@
    "Charger": "Carica",
    "Charnière": "Cerniera",
    "Choisir au hasard par tag": "Scegli a caso per tag",
+   "Choisir un pion": "Scegliere una pedina",
    "Choix 1": "Scelta 1",
    "Choix 2": "Scelta 2",
    "Choix montré": "Scelta mostrata",
@@ -6633,6 +7424,7 @@
    "Combien en plus": "Quanto in più",
    "Combinaison de cartes": "Combinazione di carte",
    "Combiner deux objets": "Combina due oggetti",
+   "Commandé par le joueur": "Guidato dal giocatore",
    "Comme au début": "Come all'inizio",
    "Commencer": "Inizia",
    "Comparer deux valeurs": "Confronta due valori",
@@ -6640,6 +7432,7 @@
    "Condition": "Condizione",
    "Conditions": "Condizioni",
    "Confettis": "Coriandoli",
+   "Contacts entre objets": "Contatti tra oggetti",
    "Continuer": "Continua",
    "Conversation de téléphone": "Conversazione al telefono",
    "Corde": "Corda",
@@ -6656,6 +7449,7 @@
    "Course avec dépassements (en boucle)": "Corsa con sorpassi (in ciclo)",
    "Coût (pas)": "Costo (passi)",
    "Coût de la case touchée": "Costo della casella toccata",
+   "Créer": "Crea",
    "Créer une copie à": "Crea una copia a",
    "Cycle jour et nuit": "Ciclo giorno e notte",
    "Dans ses yeux": "Nei suoi occhi",
@@ -6674,13 +7468,19 @@
    "Disparaître": "Scompari",
    "Distance en cases": "Distanza in caselle",
    "Distance entre": "Distanza tra",
+   "Distance et vue": "Distanza e vista",
+   "Doigt et boutons": "Dito e pulsanti",
+   "Doigt sur l'écran": "Dito sullo schermo",
+   "Doigt sur un objet": "Dito su un oggetto",
    "Donner de la vie": "Dai vita",
    "Donner un tag": "Dai un tag",
    "Douceur de la caméra": "Morbidezza telecamera",
    "Droite": "Destra",
    "Débloquer un succès": "Sblocca un obiettivo",
    "Début de la scène": "Inizio della scena",
+   "Début et fin": "Inizio e fine",
    "Décor (traversable)": "Scenario (attraversabile)",
+   "Décor qui passe": "Sfondo che passa",
    "Décrocher": "Sgancia",
    "Défense 0": "Difesa 0",
    "Défense 1": "Difesa 1",
@@ -6691,6 +7491,7 @@
    "Défilement du décor": "Scorrimento dello sfondo",
    "Dégâts": "Danno",
    "Dégâts autour": "Danni intorno",
+   "Départ et temps": "Avvio e tempo",
    "Déplacer de": "Sposta di",
    "Désactiver (grisé)": "Disattiva (grigio)",
    "Désélectionner": "Deseleziona",
@@ -6704,6 +7505,7 @@
    "Effacer le message": "Cancella il messaggio",
    "Effacer les traits": "Cancella i tratti",
    "Effet lumineux": "Effetto luminoso",
+   "Effets d'écran": "Effetti sullo schermo",
    "Emplacement": "Slot",
    "Emplacement (1 à 6)": "Slot (da 1 a 6)",
    "En arrière": "All'indietro",
@@ -6745,6 +7547,7 @@
    "Force (%)": "Forza (%)",
    "Force de la lampe (3D)": "Forza della lampada (3D)",
    "Force du moteur": "Forza del motore",
+   "Forces": "Forze",
    "Forme de la grille": "Forma della griglia",
    "Forte": "Forte",
    "Forêt": "Foresta",
@@ -6775,10 +7578,14 @@
    "Hauteur de la case touchée": "Altezza della casella toccata",
    "Hauteur sous un objet": "Altezza sotto un oggetto",
    "Hexagones": "Esagoni",
+   "Histoire et dialogue": "Storia e dialoghi",
    "Historique": "Cronologia",
    "Hélicoptère": "Elicottero",
    "Ici": "Qui",
+   "Image et taille": "Immagine e dimensione",
    "Inclinaison à zéro": "Azzera l'inclinazione",
+   "Interface": "Interfaccia",
+   "Interface, variables, vidéo": "Interfaccia, variabili, video",
    "Isométrique": "Isometrica",
    "Jaune": "Giallo",
    "Jeu et scènes": "Gioco e scene",
@@ -6792,6 +7599,7 @@
    "Joueur en cours": "Giocatore attuale",
    "Jour": "Giorno",
    "Joystick": "Joystick",
+   "L'appareil bouge": "Il dispositivo si muove",
    "L'autre objet": "L'altro oggetto",
    "L'inverse de maintenant": "L'opposto di adesso",
    "L'objet concerné": "L'oggetto coinvolto",
@@ -6807,8 +7615,10 @@
    "Largeur (m)": "Larghezza (m)",
    "Le cacher": "Nascondilo",
    "Le contraire de A": "Il contrario di A",
+   "Le jeu": "Il gioco",
    "Le plus grand": "Il più grande",
    "Le plus petit": "Il più piccolo",
+   "Le temps du jeu": "Il tempo del gioco",
    "Le texte": "Il testo",
    "Lecture auto": "Lettura auto",
    "Les choix": "Le scelte",
@@ -6819,17 +7629,21 @@
    "Limiter variable": "Limita variabile",
    "Limites de la caméra": "Limiti della telecamera",
    "Liste de l'histoire": "Lista della storia",
+   "Listes": "Liste",
    "Lueur": "Bagliore",
    "Lumière": "Luce",
+   "Lumière et ombre": "Luce e ombra",
    "Là où elle en était": "Da dov'era",
    "Légère": "Leggera",
    "Magie": "Magia",
    "Marquer comme ayant joué": "Segna come già giocato",
    "Maximum": "Massimo",
+   "Mes nœuds et scripts": "I miei nodi e script",
    "Mettre": "Metti",
    "Mettre en pause": "Metti in pausa",
    "Mettre la vidéo en pause": "Metti in pausa il video",
    "Miroir": "Specchio",
+   "Mode Novel": "Modalità Novel",
    "Mode SMS": "Modalità SMS",
    "Mode roman": "Modalità romanzo",
    "Modifier la progression": "Modifica il progresso",
@@ -6895,9 +7709,14 @@
    "Ouvrir le HUD": "Apri l'HUD",
    "Ouvrir un lien": "Apri un link",
    "Paires reliées": "Coppie collegate",
+   "Pantin physique": "Burattino fisico",
+   "Parler": "Parla",
    "Particules": "Particelle",
+   "Particules et effets": "Particelle ed effetti",
    "Partie auto": "Partita auto",
    "Partie dans un emplacement": "Partita in uno slot",
+   "Partie et succès": "Partita e obiettivi",
+   "Partie gardée": "Partita salvata",
    "Parties gardées": "Partite salvate",
    "Pas moins que": "Non meno di",
    "Pas plus d'une fois toutes les": "Non più di una volta ogni",
@@ -6915,6 +7734,7 @@
    "Pendant la durée": "Per la durata",
    "Personnage de plateforme": "Personaggio da piattaforme",
    "Personnage vu de dessus": "Personaggio visto dall'alto",
+   "Personnages et décor": "Personaggi e sfondo",
    "Petit message": "Piccolo messaggio",
    "Peut rejouer": "Può rigiocare",
    "Phrase d'avant": "Frase prima",
@@ -6928,6 +7748,7 @@
    "Plan de cinéma (3D)": "Inquadratura cinema (3D)",
    "Plateforme mobile": "Piattaforma mobile",
    "Pluie": "Pioggia",
+   "Plusieurs objets": "Più oggetti",
    "Poids": "Peso",
    "Points": "Punti",
    "Points de vie": "Punti vita",
@@ -6940,6 +7761,7 @@
    "Pour chaque objet du tag": "Per ogni oggetto del tag",
    "Pour chaque objet proche": "Per ogni oggetto vicino",
    "Pour chaque élément": "Per ogni elemento",
+   "Pour vérifier": "Per verificare",
    "Poursuivre": "Insegui",
    "Pousser (3D)": "Spingi (3D)",
    "Pousser (angle, force)": "Spingi (angolo, forza)",
@@ -6979,12 +7801,14 @@
    "Quoi retirer": "Cosa togliere",
    "Racine carrée": "Radice quadrata",
    "Raideur": "Rigidezza",
+   "Ranger des objets": "Disporre gli oggetti",
    "Ranger en ligne": "Metti in fila",
    "Rebond (%)": "Rimbalzo (%)",
    "Rebond et frottement": "Rimbalzo e attrito",
    "Recommencer la scène": "Ricomincia la scena",
    "Recommencer le jeu": "Ricomincia il gioco",
    "Relier": "Collega",
+   "Relier et dessiner": "Collegare e disegnare",
    "Relier les paires": "Collega le coppie",
    "Relier les points": "Collega i punti",
    "Remettre au départ": "Riporta alla partenza",
@@ -7018,9 +7842,11 @@
    "Sauter vers": "Salta verso",
    "Sautiller": "Saltella",
    "Sauvegarder": "Salva",
+   "Scène dans la scène": "Scena nella scena",
    "Scène précédente": "Scena precedente",
    "Scène suivante": "Scena successiva",
    "Scène à rejouer (galerie)": "Scena da rivedere (galleria)",
+   "Se déplacer par cases": "Muoversi per caselle",
    "Secondes": "Secondi",
    "Selon la valeur": "Secondo il valore",
    "Si a déjà joué": "Se ha già giocato",
@@ -7061,9 +7887,11 @@
    "Sur le côté": "Di fianco",
    "Sélectionner": "Seleziona",
    "Séquence": "Sequenza",
+   "Tableaux": "Tabelle",
    "Tag": "Tag",
    "Tag des points": "Tag dei punti",
    "Tag des étapes": "Tag delle tappe",
+   "Tags": "Tag",
    "Taille": "Dimensione",
    "Taille (%)": "Dimensione (%)",
    "Taille de la liste": "Lunghezza della lista",
@@ -7080,6 +7908,7 @@
    "Terrain sous un objet": "Terreno sotto un oggetto",
    "Texte": "Testo",
    "Texte plein écran": "Testo a tutto schermo",
+   "Textes": "Testi",
    "Tirer": "Spara",
    "Tirer au hasard": "Estrai a caso",
    "Titre": "Titolo",
@@ -7087,6 +7916,7 @@
    "Tombe dans le vide": "Cade nel vuoto",
    "Touché par le doigt": "Toccato dal dito",
    "Tour de jeu": "Turno di gioco",
+   "Tour par tour": "A turni",
    "Tourne autour": "Gira intorno",
    "Tourner": "Ruota",
    "Tous ses pareils": "Tutti quelli uguali",
@@ -7105,12 +7935,14 @@
    "Trouver le plus proche": "Trova il più vicino",
    "Un cran derrière": "Un passo indietro",
    "Un cran devant": "Un passo avanti",
+   "Un objet": "Un oggetto",
    "Une chance sur 100": "Una probabilità su 100",
    "Une fois": "Una volta",
    "Valeur": "Valore",
    "Valeur d'un objet": "Valore di un oggetto",
    "Valeur d'un script": "Valore di uno script",
    "Valeur de variable": "Valore di variabile",
+   "Valeurs et suite": "Valori e sequenza",
    "Variable changée": "Variabile cambiata",
    "Variable par son nom": "Variabile per nome",
    "Variables": "Variabili",
@@ -7122,7 +7954,9 @@
    "Vert": "Verde",
    "Vibration": "Vibrazione",
    "Vider la liste": "Svuota la lista",
+   "Vidéo": "Video",
    "Vie": "Vita",
+   "Vie et combat": "Vita e combattimento",
    "Violet": "Viola",
    "Visible": "Visibile",
    "Visibles": "Visibili",
@@ -7207,6 +8041,8 @@
    "Ajouter un tag": "Adicionar uma etiqueta",
    "Ajouter à la liste": "Adicionar à lista",
    "Ajouter à variable": "Somar à variável",
+   "Aligner 3": "Combinar 3",
+   "Aller quelque part": "Ir a algum lugar",
    "Aller à la case": "Ir para a casa",
    "Aller à la ligne du dialogue": "Ir para a linha do diálogo",
    "Aller à la scène": "Ir para a cena",
@@ -7214,10 +8050,12 @@
    "Aller-retour": "Vai e volta",
    "Ambiance": "Ambiente",
    "Ambiance 3D": "Ambiente 3D",
+   "Ambiance et décor": "Ambiente e cenário",
    "Amortissement (%)": "Amortecimento (%)",
    "Angle": "Ângulo",
    "Angle (°)": "Ângulo (°)",
    "Angle vers": "Ângulo para",
+   "Animation": "Animação",
    "Apparaître": "Aparecer",
    "Appareil secoué": "Aparelho abanado",
    "Apparence": "Aparência",
@@ -7232,6 +8070,7 @@
    "Arrêter le mouvement": "Parar o movimento",
    "Arrêter les passages": "Parar as passagens",
    "Arrêter un script": "Parar um script",
+   "Attacher deux objets": "Prender dois objetos",
    "Attaque": "Ataque",
    "Attaquer": "Atacar",
    "Attendre": "Esperar",
@@ -7244,8 +8083,10 @@
    "Aucune": "Nenhum",
    "Autour du héros (3D)": "À volta do herói (3D)",
    "Autre...": "Outro...",
+   "Autres": "Outros",
    "Avancer": "Avançar",
    "Avancer d'une case": "Avançar uma casa",
+   "Avancer et sauter": "Avançar e pular",
    "Avec les centièmes": "Com centésimos",
    "B": "B",
    "Barre": "Barra",
@@ -7255,6 +8096,7 @@
    "Blanc": "Branco",
    "Bleu": "Azul",
    "Bonjour !": "Olá!",
+   "Bord de l'écran": "Borda da tela",
    "Bords assombris": "Bordas escurecidas",
    "Bouger au joystick": "Mover com o joystick",
    "Bouger en penchant": "Mover inclinando",
@@ -7262,6 +8104,7 @@
    "Bouton appuyé": "Botão pressionado",
    "Bouton relâché": "Botão solto",
    "Bouton retour": "Botão voltar",
+   "Boutons du jeu": "Botões do jogo",
    "Boîte de dialogue": "Caixa de diálogo",
    "Bravo !": "Muito bem!",
    "Brouillard": "Nevoeiro",
@@ -7271,6 +8114,8 @@
    "Cacher les cases": "Esconder as casas",
    "Cachées": "Escondidas",
    "Calcul": "Cálculo",
+   "Caméra": "Câmera",
+   "Caméra 3D": "Câmera 3D",
    "Caméra au doigt": "Câmera com o dedo",
    "Caméra de télé": "Câmera de TV",
    "Caméra et écran": "Câmera e tela",
@@ -7283,12 +8128,17 @@
    "Case du tableau": "Célula da tabela",
    "Case touchée": "Casa tocada",
    "Cases": "Casas",
+   "Cases accessibles et terrain": "Casas acessíveis e terreno",
+   "Cases et puzzles": "Casas e quebra-cabeças",
    "Cases remplies": "Casas preenchidas",
    "Casser une liaison (pantin)": "Quebrar uma ligação (boneco)",
+   "Ce qui arrive à un objet": "O que acontece com um objeto",
    "Ce qui ne bouge pas": "O que não se move",
    "Centrer sur sa case": "Centrar na sua casa",
    "Cet objet seulement": "Só este objeto",
    "Champ de vision (3D)": "Campo de visão (3D)",
+   "Changer": "Mudar",
+   "Changer de scène": "Mudar de cena",
    "Changer l'image": "Mudar imagem",
    "Changer la couleur": "Mudar a cor",
    "Changer la police": "Mudar a fonte",
@@ -7300,6 +8150,7 @@
    "Charger": "Carregar",
    "Charnière": "Dobradiça",
    "Choisir au hasard par tag": "Escolher ao acaso por tag",
+   "Choisir un pion": "Escolher uma peça",
    "Choix 1": "Escolha 1",
    "Choix 2": "Escolha 2",
    "Choix montré": "Opção mostrada",
@@ -7312,6 +8163,7 @@
    "Combien en plus": "Quanto a mais",
    "Combinaison de cartes": "Combinação de cartas",
    "Combiner deux objets": "Combinar dois objetos",
+   "Commandé par le joueur": "Controlado pelo jogador",
    "Comme au début": "Como no início",
    "Commencer": "Começar",
    "Comparer deux valeurs": "Comparar dois valores",
@@ -7319,6 +8171,7 @@
    "Condition": "Condição",
    "Conditions": "Condições",
    "Confettis": "Confetes",
+   "Contacts entre objets": "Contatos entre objetos",
    "Continuer": "Continuar",
    "Conversation de téléphone": "Conversa de telemóvel",
    "Corde": "Corda",
@@ -7335,6 +8188,7 @@
    "Course avec dépassements (en boucle)": "Corrida com ultrapassagens (em ciclo)",
    "Coût (pas)": "Custo (passos)",
    "Coût de la case touchée": "Custo da casa tocada",
+   "Créer": "Criar",
    "Créer une copie à": "Criar uma cópia em",
    "Cycle jour et nuit": "Ciclo dia e noite",
    "Dans ses yeux": "Pelos seus olhos",
@@ -7353,13 +8207,19 @@
    "Disparaître": "Desaparecer",
    "Distance en cases": "Distância em casas",
    "Distance entre": "Distância entre",
+   "Distance et vue": "Distância e visão",
+   "Doigt et boutons": "Dedo e botões",
+   "Doigt sur l'écran": "Dedo na tela",
+   "Doigt sur un objet": "Dedo em um objeto",
    "Donner de la vie": "Dar vida",
    "Donner un tag": "Dar uma etiqueta",
    "Douceur de la caméra": "Suavidade da câmera",
    "Droite": "Direita",
    "Débloquer un succès": "Desbloquear uma conquista",
    "Début de la scène": "Início da cena",
+   "Début et fin": "Começo e fim",
    "Décor (traversable)": "Cenário (atravessável)",
+   "Décor qui passe": "Cenário que passa",
    "Décrocher": "Soltar",
    "Défense 0": "Defesa 0",
    "Défense 1": "Defesa 1",
@@ -7370,6 +8230,7 @@
    "Défilement du décor": "Deslocação do cenário",
    "Dégâts": "Dano",
    "Dégâts autour": "Dano em volta",
+   "Départ et temps": "Início e tempo",
    "Déplacer de": "Deslocar de",
    "Désactiver (grisé)": "Desativar (cinza)",
    "Désélectionner": "Desselecionar",
@@ -7383,6 +8244,7 @@
    "Effacer le message": "Apagar a mensagem",
    "Effacer les traits": "Apagar os traços",
    "Effet lumineux": "Efeito luminoso",
+   "Effets d'écran": "Efeitos de tela",
    "Emplacement": "Espaço",
    "Emplacement (1 à 6)": "Espaço (1 a 6)",
    "En arrière": "Para trás",
@@ -7424,6 +8286,7 @@
    "Force (%)": "Força (%)",
    "Force de la lampe (3D)": "Força da lâmpada (3D)",
    "Force du moteur": "Força do motor",
+   "Forces": "Forças",
    "Forme de la grille": "Forma da grade",
    "Forte": "Forte",
    "Forêt": "Floresta",
@@ -7454,10 +8317,14 @@
    "Hauteur de la case touchée": "Altura da casa tocada",
    "Hauteur sous un objet": "Altura sob o objeto",
    "Hexagones": "Hexágonos",
+   "Histoire et dialogue": "História e diálogo",
    "Historique": "Histórico",
    "Hélicoptère": "Helicóptero",
    "Ici": "Aqui",
+   "Image et taille": "Imagem e tamanho",
    "Inclinaison à zéro": "Inclinação a zero",
+   "Interface": "Interface",
+   "Interface, variables, vidéo": "Interface, variáveis, vídeo",
    "Isométrique": "Isométrica",
    "Jaune": "Amarelo",
    "Jeu et scènes": "Jogo e cenas",
@@ -7471,6 +8338,7 @@
    "Joueur en cours": "Jogador atual",
    "Jour": "Dia",
    "Joystick": "Joystick",
+   "L'appareil bouge": "O aparelho se move",
    "L'autre objet": "O outro objeto",
    "L'inverse de maintenant": "O contrário de agora",
    "L'objet concerné": "O objeto envolvido",
@@ -7486,8 +8354,10 @@
    "Largeur (m)": "Largura (m)",
    "Le cacher": "Escondê-lo",
    "Le contraire de A": "O contrário de A",
+   "Le jeu": "O jogo",
    "Le plus grand": "O maior",
    "Le plus petit": "O menor",
+   "Le temps du jeu": "O tempo do jogo",
    "Le texte": "O texto",
    "Lecture auto": "Leitura automática",
    "Les choix": "Escolhas",
@@ -7498,17 +8368,21 @@
    "Limiter variable": "Limitar variável",
    "Limites de la caméra": "Limites da câmera",
    "Liste de l'histoire": "Lista da história",
+   "Listes": "Listas",
    "Lueur": "Luz ao redor",
    "Lumière": "Luz",
+   "Lumière et ombre": "Luz e sombra",
    "Là où elle en était": "De onde parou",
    "Légère": "Leve",
    "Magie": "Magia",
    "Marquer comme ayant joué": "Marcar como já jogou",
    "Maximum": "Máximo",
+   "Mes nœuds et scripts": "Meus nós e scripts",
    "Mettre": "Pôr",
    "Mettre en pause": "Pôr em pausa",
    "Mettre la vidéo en pause": "Pausar o vídeo",
    "Miroir": "Espelho",
+   "Mode Novel": "Modo Novel",
    "Mode SMS": "Modo SMS",
    "Mode roman": "Modo romance",
    "Modifier la progression": "Mudar o progresso",
@@ -7574,9 +8448,14 @@
    "Ouvrir le HUD": "Abrir o HUD",
    "Ouvrir un lien": "Abrir um link",
    "Paires reliées": "Pares ligados",
+   "Pantin physique": "Boneco físico",
+   "Parler": "Falar",
    "Particules": "Partículas",
+   "Particules et effets": "Partículas e efeitos",
    "Partie auto": "Jogo automático",
    "Partie dans un emplacement": "Jogo num espaço",
+   "Partie et succès": "Partida e conquistas",
+   "Partie gardée": "Partida salva",
    "Parties gardées": "Jogos salvos",
    "Pas moins que": "Não menos que",
    "Pas plus d'une fois toutes les": "No máximo uma vez a cada",
@@ -7594,6 +8473,7 @@
    "Pendant la durée": "Durante a duração",
    "Personnage de plateforme": "Personagem de plataforma",
    "Personnage vu de dessus": "Personagem visto de cima",
+   "Personnages et décor": "Personagens e cenário",
    "Petit message": "Pequena mensagem",
    "Peut rejouer": "Pode jogar de novo",
    "Phrase d'avant": "Frase anterior",
@@ -7607,6 +8487,7 @@
    "Plan de cinéma (3D)": "Plano de cinema (3D)",
    "Plateforme mobile": "Plataforma móvel",
    "Pluie": "Chuva",
+   "Plusieurs objets": "Vários objetos",
    "Poids": "Peso",
    "Points": "Pontos",
    "Points de vie": "Pontos de vida",
@@ -7619,6 +8500,7 @@
    "Pour chaque objet du tag": "Para cada objeto da etiqueta",
    "Pour chaque objet proche": "Para cada objeto próximo",
    "Pour chaque élément": "Para cada item",
+   "Pour vérifier": "Para verificar",
    "Poursuivre": "Perseguir",
    "Pousser (3D)": "Empurrar (3D)",
    "Pousser (angle, force)": "Empurrar (ângulo, força)",
@@ -7658,12 +8540,14 @@
    "Quoi retirer": "O que remover",
    "Racine carrée": "Raiz quadrada",
    "Raideur": "Rigidez",
+   "Ranger des objets": "Organizar objetos",
    "Ranger en ligne": "Arrumar em linha",
    "Rebond (%)": "Ressalto (%)",
    "Rebond et frottement": "Ressalto e atrito",
    "Recommencer la scène": "Recomeçar a cena",
    "Recommencer le jeu": "Recomeçar o jogo",
    "Relier": "Ligar",
+   "Relier et dessiner": "Ligar e desenhar",
    "Relier les paires": "Ligar os pares",
    "Relier les points": "Ligar os pontos",
    "Remettre au départ": "Voltar ao início",
@@ -7697,9 +8581,11 @@
    "Sauter vers": "Saltar para",
    "Sautiller": "Saltitar",
    "Sauvegarder": "Salvar",
+   "Scène dans la scène": "Cena dentro da cena",
    "Scène précédente": "Cena anterior",
    "Scène suivante": "Cena seguinte",
    "Scène à rejouer (galerie)": "Cena para rever (galeria)",
+   "Se déplacer par cases": "Mover-se por casas",
    "Secondes": "Segundos",
    "Selon la valeur": "Conforme o valor",
    "Si a déjà joué": "Se já jogou",
@@ -7740,9 +8626,11 @@
    "Sur le côté": "Ao lado",
    "Sélectionner": "Selecionar",
    "Séquence": "Sequência",
+   "Tableaux": "Tabelas",
    "Tag": "Etiqueta",
    "Tag des points": "Tag dos pontos",
    "Tag des étapes": "Etiqueta das etapas",
+   "Tags": "Tags",
    "Taille": "Tamanho",
    "Taille (%)": "Tamanho (%)",
    "Taille de la liste": "Tamanho da lista",
@@ -7759,6 +8647,7 @@
    "Terrain sous un objet": "Terreno sob o objeto",
    "Texte": "Texto",
    "Texte plein écran": "Texto em tela cheia",
+   "Textes": "Textos",
    "Tirer": "Disparar",
    "Tirer au hasard": "Sortear ao acaso",
    "Titre": "Título",
@@ -7766,6 +8655,7 @@
    "Tombe dans le vide": "Cai no vazio",
    "Touché par le doigt": "Tocado pelo dedo",
    "Tour de jeu": "Turno de jogo",
+   "Tour par tour": "Por turnos",
    "Tourne autour": "Gira em volta",
    "Tourner": "Girar",
    "Tous ses pareils": "Todos iguais a ele",
@@ -7784,12 +8674,14 @@
    "Trouver le plus proche": "Encontrar o mais próximo",
    "Un cran derrière": "Um nível atrás",
    "Un cran devant": "Um nível à frente",
+   "Un objet": "Um objeto",
    "Une chance sur 100": "Uma hipótese em 100",
    "Une fois": "Uma vez",
    "Valeur": "Valor",
    "Valeur d'un objet": "Valor de um objeto",
    "Valeur d'un script": "Valor de um script",
    "Valeur de variable": "Valor da variável",
+   "Valeurs et suite": "Valores e sequência",
    "Variable changée": "Variável mudou",
    "Variable par son nom": "Variável pelo nome",
    "Variables": "Variáveis",
@@ -7801,7 +8693,9 @@
    "Vert": "Verde",
    "Vibration": "Vibração",
    "Vider la liste": "Esvaziar a lista",
+   "Vidéo": "Vídeo",
    "Vie": "Vida",
+   "Vie et combat": "Vida e combate",
    "Violet": "Roxo",
    "Visible": "Visível",
    "Visibles": "Visíveis",
@@ -7886,6 +8780,8 @@
    "Ajouter un tag": "Добавить тег",
    "Ajouter à la liste": "Добавить в список",
    "Ajouter à variable": "Прибавить к переменной",
+   "Aligner 3": "Три в ряд",
+   "Aller quelque part": "Идти куда-то",
    "Aller à la case": "Идти на клетку",
    "Aller à la ligne du dialogue": "Перейти к строке диалога",
    "Aller à la scène": "Перейти на сцену",
@@ -7893,10 +8789,12 @@
    "Aller-retour": "Туда-обратно",
    "Ambiance": "Атмосфера",
    "Ambiance 3D": "Атмосфера 3D",
+   "Ambiance et décor": "Атмосфера и декорации",
    "Amortissement (%)": "Гашение (%)",
    "Angle": "Угол",
    "Angle (°)": "Угол (°)",
    "Angle vers": "Угол к",
+   "Animation": "Анимация",
    "Apparaître": "Появиться",
    "Appareil secoué": "Устройство встряхнули",
    "Apparence": "Вид",
@@ -7911,6 +8809,7 @@
    "Arrêter le mouvement": "Остановить движение",
    "Arrêter les passages": "Остановить пролёты",
    "Arrêter un script": "Остановить скрипт",
+   "Attacher deux objets": "Соединить два объекта",
    "Attaque": "Атака",
    "Attaquer": "Атаковать",
    "Attendre": "Ждать",
@@ -7923,8 +8822,10 @@
    "Aucune": "Нет",
    "Autour du héros (3D)": "Вокруг героя (3D)",
    "Autre...": "Другой...",
+   "Autres": "Другие",
    "Avancer": "Двигаться",
    "Avancer d'une case": "Сдвинуть на клетку",
+   "Avancer et sauter": "Движение и прыжки",
    "Avec les centièmes": "С сотыми",
    "B": "B",
    "Barre": "Стержень",
@@ -7934,6 +8835,7 @@
    "Blanc": "Белый",
    "Bleu": "Синий",
    "Bonjour !": "Привет!",
+   "Bord de l'écran": "Край экрана",
    "Bords assombris": "Затемнённые края",
    "Bouger au joystick": "Двигать джойстиком",
    "Bouger en penchant": "Катить наклоном",
@@ -7941,6 +8843,7 @@
    "Bouton appuyé": "Кнопка нажата",
    "Bouton relâché": "Кнопка отпущена",
    "Bouton retour": "Кнопка «Назад»",
+   "Boutons du jeu": "Кнопки игры",
    "Boîte de dialogue": "Окно диалога",
    "Bravo !": "Молодец!",
    "Brouillard": "Туман",
@@ -7950,6 +8853,8 @@
    "Cacher les cases": "Скрыть клетки",
    "Cachées": "Скрытые",
    "Calcul": "Вычисление",
+   "Caméra": "Камера",
+   "Caméra 3D": "3D-камера",
    "Caméra au doigt": "Камера пальцем",
    "Caméra de télé": "Телекамера",
    "Caméra et écran": "Камера и экран",
@@ -7962,12 +8867,17 @@
    "Case du tableau": "Ячейка таблицы",
    "Case touchée": "Клетка под пальцем",
    "Cases": "Клетки",
+   "Cases accessibles et terrain": "Доступные клетки и местность",
+   "Cases et puzzles": "Клетки и головоломки",
    "Cases remplies": "Заполненные клетки",
    "Casser une liaison (pantin)": "Сломать соединение (кукла)",
+   "Ce qui arrive à un objet": "Что случилось с объектом",
    "Ce qui ne bouge pas": "Что не движется",
    "Centrer sur sa case": "Выровнять по клетке",
    "Cet objet seulement": "Только этот объект",
    "Champ de vision (3D)": "Угол обзора (3D)",
+   "Changer": "Изменить",
+   "Changer de scène": "Смена сцены",
    "Changer l'image": "Сменить картинку",
    "Changer la couleur": "Изменить цвет",
    "Changer la police": "Сменить шрифт",
@@ -7979,6 +8889,7 @@
    "Charger": "Загрузить",
    "Charnière": "Шарнир",
    "Choisir au hasard par tag": "Выбрать случайно по тегу",
+   "Choisir un pion": "Выбрать фишку",
    "Choix 1": "Вариант 1",
    "Choix 2": "Вариант 2",
    "Choix montré": "Показанный вариант",
@@ -7991,6 +8902,7 @@
    "Combien en plus": "Сколько добавить",
    "Combinaison de cartes": "Комбинация карт",
    "Combiner deux objets": "Объединить два объекта",
+   "Commandé par le joueur": "Управляет игрок",
    "Comme au début": "Как в начале",
    "Commencer": "Начать",
    "Comparer deux valeurs": "Сравнить два значения",
@@ -7998,6 +8910,7 @@
    "Condition": "Условие",
    "Conditions": "Условия",
    "Confettis": "Конфетти",
+   "Contacts entre objets": "Касания объектов",
    "Continuer": "Продолжить",
    "Conversation de téléphone": "Переписка в телефоне",
    "Corde": "Верёвка",
@@ -8014,6 +8927,7 @@
    "Course avec dépassements (en boucle)": "Гонка с обгонами (по кругу)",
    "Coût (pas)": "Цена (шаги)",
    "Coût de la case touchée": "Цена нажатой клетки",
+   "Créer": "Создать",
    "Créer une copie à": "Создать копию в",
    "Cycle jour et nuit": "Смена дня и ночи",
    "Dans ses yeux": "Его глазами",
@@ -8032,13 +8946,19 @@
    "Disparaître": "Исчезнуть",
    "Distance en cases": "Расстояние в клетках",
    "Distance entre": "Расстояние между",
+   "Distance et vue": "Расстояние и обзор",
+   "Doigt et boutons": "Палец и кнопки",
+   "Doigt sur l'écran": "Палец на экране",
+   "Doigt sur un objet": "Палец на объекте",
    "Donner de la vie": "Дать жизнь",
    "Donner un tag": "Дать тег",
    "Douceur de la caméra": "Плавность камеры",
    "Droite": "Вправо",
    "Débloquer un succès": "Открыть достижение",
    "Début de la scène": "Начало сцены",
+   "Début et fin": "Начало и конец",
    "Décor (traversable)": "Декор (проходимый)",
+   "Décor qui passe": "Проплывающие декорации",
    "Décrocher": "Отцепить",
    "Défense 0": "Защита 0",
    "Défense 1": "Защита 1",
@@ -8049,6 +8969,7 @@
    "Défilement du décor": "Прокрутка фона",
    "Dégâts": "Урон",
    "Dégâts autour": "Урон вокруг",
+   "Départ et temps": "Начало и время",
    "Déplacer de": "Сдвинуть на",
    "Désactiver (grisé)": "Отключить (серый)",
    "Désélectionner": "Снять выбор",
@@ -8062,6 +8983,7 @@
    "Effacer le message": "Стереть сообщение",
    "Effacer les traits": "Стереть линии",
    "Effet lumineux": "Эффект свечения",
+   "Effets d'écran": "Эффекты экрана",
    "Emplacement": "Ячейка",
    "Emplacement (1 à 6)": "Ячейка (от 1 до 6)",
    "En arrière": "Назад",
@@ -8103,6 +9025,7 @@
    "Force (%)": "Сила (%)",
    "Force de la lampe (3D)": "Сила лампы (3D)",
    "Force du moteur": "Сила двигателя",
+   "Forces": "Силы",
    "Forme de la grille": "Форма сетки",
    "Forte": "Сильный",
    "Forêt": "Лес",
@@ -8133,10 +9056,14 @@
    "Hauteur de la case touchée": "Высота нажатой клетки",
    "Hauteur sous un objet": "Высота под объектом",
    "Hexagones": "Шестиугольники",
+   "Histoire et dialogue": "История и диалоги",
    "Historique": "История",
    "Hélicoptère": "Вертолёт",
    "Ici": "Здесь",
+   "Image et taille": "Картинка и размер",
    "Inclinaison à zéro": "Сбросить наклон",
+   "Interface": "Интерфейс",
+   "Interface, variables, vidéo": "Интерфейс, переменные, видео",
    "Isométrique": "Изометрия",
    "Jaune": "Жёлтый",
    "Jeu et scènes": "Игра и сцены",
@@ -8150,6 +9077,7 @@
    "Joueur en cours": "Текущий игрок",
    "Jour": "День",
    "Joystick": "Джойстик",
+   "L'appareil bouge": "Устройство двигают",
    "L'autre objet": "Другой объект",
    "L'inverse de maintenant": "Противоположное текущему",
    "L'objet concerné": "Затронутый объект",
@@ -8165,8 +9093,10 @@
    "Largeur (m)": "Ширина (м)",
    "Le cacher": "Скрыть",
    "Le contraire de A": "Противоположное A",
+   "Le jeu": "Игра",
    "Le plus grand": "Большее",
    "Le plus petit": "Меньшее",
+   "Le temps du jeu": "Время в игре",
    "Le texte": "Текст",
    "Lecture auto": "Автоматическое чтение",
    "Les choix": "Варианты",
@@ -8177,17 +9107,21 @@
    "Limiter variable": "Ограничить переменную",
    "Limites de la caméra": "Границы камеры",
    "Liste de l'histoire": "Список истории",
+   "Listes": "Списки",
    "Lueur": "Свечение",
    "Lumière": "Свет",
+   "Lumière et ombre": "Свет и тень",
    "Là où elle en était": "С того же места",
    "Légère": "Лёгкий",
    "Magie": "Магия",
    "Marquer comme ayant joué": "Отметить как сходившего",
    "Maximum": "Максимум",
+   "Mes nœuds et scripts": "Мои узлы и скрипты",
    "Mettre": "Добавить",
    "Mettre en pause": "Поставить на паузу",
    "Mettre la vidéo en pause": "Пауза видео",
    "Miroir": "Зеркало",
+   "Mode Novel": "Режим Novel",
    "Mode SMS": "Режим СМС",
    "Mode roman": "Режим романа",
    "Modifier la progression": "Изменить прогресс",
@@ -8253,9 +9187,14 @@
    "Ouvrir le HUD": "Открыть HUD",
    "Ouvrir un lien": "Открыть ссылку",
    "Paires reliées": "Соединённые пары",
+   "Pantin physique": "Физическая кукла",
+   "Parler": "Говорить",
    "Particules": "Частицы",
+   "Particules et effets": "Частицы и эффекты",
    "Partie auto": "Автосохранение",
    "Partie dans un emplacement": "Игра в ячейке",
+   "Partie et succès": "Сохранение и достижения",
+   "Partie gardée": "Сохранённая игра",
    "Parties gardées": "Сохранённые игры",
    "Pas moins que": "Не меньше",
    "Pas plus d'une fois toutes les": "Не чаще одного раза в",
@@ -8273,6 +9212,7 @@
    "Pendant la durée": "В течение времени",
    "Personnage de plateforme": "Персонаж-платформер",
    "Personnage vu de dessus": "Персонаж (вид сверху)",
+   "Personnages et décor": "Персонажи и фон",
    "Petit message": "Короткое сообщение",
    "Peut rejouer": "Может ходить снова",
    "Phrase d'avant": "Предыдущая фраза",
@@ -8286,6 +9226,7 @@
    "Plan de cinéma (3D)": "Киноплан (3D)",
    "Plateforme mobile": "Движущаяся платформа",
    "Pluie": "Дождь",
+   "Plusieurs objets": "Несколько объектов",
    "Poids": "Вес",
    "Points": "Очки",
    "Points de vie": "Очки жизни",
@@ -8298,6 +9239,7 @@
    "Pour chaque objet du tag": "Для каждого объекта с тегом",
    "Pour chaque objet proche": "Для каждого объекта рядом",
    "Pour chaque élément": "Для каждого элемента",
+   "Pour vérifier": "Для проверки",
    "Poursuivre": "Преследовать",
    "Pousser (3D)": "Толкнуть (3D)",
    "Pousser (angle, force)": "Толкнуть (угол, сила)",
@@ -8337,12 +9279,14 @@
    "Quoi retirer": "Что убрать",
    "Racine carrée": "Квадратный корень",
    "Raideur": "Жёсткость",
+   "Ranger des objets": "Расставить объекты",
    "Ranger en ligne": "Выстроить в ряд",
    "Rebond (%)": "Отскок (%)",
    "Rebond et frottement": "Отскок и трение",
    "Recommencer la scène": "Начать сцену заново",
    "Recommencer le jeu": "Начать игру заново",
    "Relier": "Соединить",
+   "Relier et dessiner": "Соединять и рисовать",
    "Relier les paires": "Соединить пары",
    "Relier les points": "Соединить точки",
    "Remettre au départ": "Вернуть на старт",
@@ -8376,9 +9320,11 @@
    "Sauter vers": "Прыгнуть к",
    "Sautiller": "Подпрыгивать",
    "Sauvegarder": "Сохранить",
+   "Scène dans la scène": "Сцена в сцене",
    "Scène précédente": "Предыдущая сцена",
    "Scène suivante": "Следующая сцена",
    "Scène à rejouer (galerie)": "Сцена для повтора (галерея)",
+   "Se déplacer par cases": "Ходить по клеткам",
    "Secondes": "Секунды",
    "Selon la valeur": "По значению",
    "Si a déjà joué": "Если уже сходил",
@@ -8419,9 +9365,11 @@
    "Sur le côté": "Сбоку",
    "Sélectionner": "Выбрать",
    "Séquence": "Последовательность",
+   "Tableaux": "Таблицы",
    "Tag": "Тег",
    "Tag des points": "Тег точек",
    "Tag des étapes": "Тег точек маршрута",
+   "Tags": "Теги",
    "Taille": "Размер",
    "Taille (%)": "Размер (%)",
    "Taille de la liste": "Размер списка",
@@ -8438,6 +9386,7 @@
    "Terrain sous un objet": "Местность под объектом",
    "Texte": "Текст",
    "Texte plein écran": "Текст на весь экран",
+   "Textes": "Тексты",
    "Tirer": "Выстрелить",
    "Tirer au hasard": "Выбрать случайно",
    "Titre": "Заголовок",
@@ -8445,6 +9394,7 @@
    "Tombe dans le vide": "Падает в пустоту",
    "Touché par le doigt": "Под пальцем",
    "Tour de jeu": "Ход игры",
+   "Tour par tour": "По очереди",
    "Tourne autour": "Облёт вокруг",
    "Tourner": "Повернуть",
    "Tous ses pareils": "Все такие же",
@@ -8463,12 +9413,14 @@
    "Trouver le plus proche": "Найти ближайший",
    "Un cran derrière": "На шаг назад",
    "Un cran devant": "На шаг вперёд",
+   "Un objet": "Один объект",
    "Une chance sur 100": "Шанс из 100",
    "Une fois": "Один раз",
    "Valeur": "Значение",
    "Valeur d'un objet": "Значение объекта",
    "Valeur d'un script": "Значение скрипта",
    "Valeur de variable": "Значение переменной",
+   "Valeurs et suite": "Значения и порядок",
    "Variable changée": "Переменная изменилась",
    "Variable par son nom": "Переменная по имени",
    "Variables": "Переменные",
@@ -8480,7 +9432,9 @@
    "Vert": "Зелёный",
    "Vibration": "Вибрация",
    "Vider la liste": "Очистить список",
+   "Vidéo": "Видео",
    "Vie": "Жизнь",
+   "Vie et combat": "Жизнь и бой",
    "Violet": "Фиолетовый",
    "Visible": "Видимый",
    "Visibles": "Видимые",
@@ -8565,6 +9519,8 @@
    "Ajouter un tag": "Tambah tag",
    "Ajouter à la liste": "Tambah ke daftar",
    "Ajouter à variable": "Tambah ke variabel",
+   "Aligner 3": "Cocokkan 3",
+   "Aller quelque part": "Pergi ke suatu tempat",
    "Aller à la case": "Pergi ke petak",
    "Aller à la ligne du dialogue": "Ke baris dialog",
    "Aller à la scène": "Pergi ke adegan",
@@ -8572,10 +9528,12 @@
    "Aller-retour": "Bolak-balik",
    "Ambiance": "Suasana",
    "Ambiance 3D": "Suasana 3D",
+   "Ambiance et décor": "Suasana dan latar",
    "Amortissement (%)": "Redaman (%)",
    "Angle": "Sudut",
    "Angle (°)": "Sudut (°)",
    "Angle vers": "Sudut ke",
+   "Animation": "Animasi",
    "Apparaître": "Muncul",
    "Appareil secoué": "Perangkat diguncang",
    "Apparence": "Tampilan",
@@ -8590,6 +9548,7 @@
    "Arrêter le mouvement": "Hentikan gerakan",
    "Arrêter les passages": "Hentikan yang lewat",
    "Arrêter un script": "Hentikan skrip",
+   "Attacher deux objets": "Menautkan dua objek",
    "Attaque": "Serangan",
    "Attaquer": "Serang",
    "Attendre": "Tunggu",
@@ -8602,8 +9561,10 @@
    "Aucune": "Tidak ada",
    "Autour du héros (3D)": "Mengitari jagoan (3D)",
    "Autre...": "Lainnya...",
+   "Autres": "Lainnya",
    "Avancer": "Maju",
    "Avancer d'une case": "Maju satu petak",
+   "Avancer et sauter": "Bergerak dan melompat",
    "Avec les centièmes": "Dengan perseratus",
    "B": "B",
    "Barre": "Batang",
@@ -8613,6 +9574,7 @@
    "Blanc": "Putih",
    "Bleu": "Biru",
    "Bonjour !": "Halo!",
+   "Bord de l'écran": "Tepi layar",
    "Bords assombris": "Tepi gelap",
    "Bouger au joystick": "Gerak dengan joystick",
    "Bouger en penchant": "Gerak dengan memiringkan",
@@ -8620,6 +9582,7 @@
    "Bouton appuyé": "Tombol ditekan",
    "Bouton relâché": "Tombol dilepas",
    "Bouton retour": "Tombol kembali",
+   "Boutons du jeu": "Tombol game",
    "Boîte de dialogue": "Kotak dialog",
    "Bravo !": "Hebat!",
    "Brouillard": "Kabut",
@@ -8629,6 +9592,8 @@
    "Cacher les cases": "Sembunyikan petak",
    "Cachées": "Tersembunyi",
    "Calcul": "Hitungan",
+   "Caméra": "Kamera",
+   "Caméra 3D": "Kamera 3D",
    "Caméra au doigt": "Kamera dengan jari",
    "Caméra de télé": "Kamera TV",
    "Caméra et écran": "Kamera dan layar",
@@ -8641,12 +9606,17 @@
    "Case du tableau": "Sel tabel",
    "Case touchée": "Petak yang disentuh",
    "Cases": "Petak",
+   "Cases accessibles et terrain": "Petak terjangkau dan medan",
+   "Cases et puzzles": "Petak dan teka-teki",
    "Cases remplies": "Petak terisi",
    "Casser une liaison (pantin)": "Putuskan sambungan (boneka)",
+   "Ce qui arrive à un objet": "Yang terjadi pada objek",
    "Ce qui ne bouge pas": "Yang tidak bergerak",
    "Centrer sur sa case": "Pusatkan di petaknya",
    "Cet objet seulement": "Hanya objek ini",
    "Champ de vision (3D)": "Bidang pandang (3D)",
+   "Changer": "Ganti",
+   "Changer de scène": "Ganti adegan",
    "Changer l'image": "Ganti Gambar",
    "Changer la couleur": "Ubah warna",
    "Changer la police": "Ganti font",
@@ -8658,6 +9628,7 @@
    "Charger": "Muat",
    "Charnière": "Engsel",
    "Choisir au hasard par tag": "Pilih acak lewat tag",
+   "Choisir un pion": "Memilih bidak",
    "Choix 1": "Pilihan 1",
    "Choix 2": "Pilihan 2",
    "Choix montré": "Pilihan yang tampil",
@@ -8670,6 +9641,7 @@
    "Combien en plus": "Tambah berapa",
    "Combinaison de cartes": "Kombinasi kartu",
    "Combiner deux objets": "Gabungkan dua objek",
+   "Commandé par le joueur": "Dikendalikan pemain",
    "Comme au début": "Seperti awal",
    "Commencer": "Mulai",
    "Comparer deux valeurs": "Bandingkan dua nilai",
@@ -8677,6 +9649,7 @@
    "Condition": "Kondisi",
    "Conditions": "Kondisi",
    "Confettis": "Konfeti",
+   "Contacts entre objets": "Objek bersentuhan",
    "Continuer": "Lanjutkan",
    "Conversation de téléphone": "Obrolan ponsel",
    "Corde": "Tali",
@@ -8693,6 +9666,7 @@
    "Course avec dépassements (en boucle)": "Balapan saling salip (berulang)",
    "Coût (pas)": "Biaya (langkah)",
    "Coût de la case touchée": "Biaya petak tersentuh",
+   "Créer": "Buat",
    "Créer une copie à": "Buat salinan di",
    "Cycle jour et nuit": "Siklus siang dan malam",
    "Dans ses yeux": "Dari matanya",
@@ -8711,13 +9685,19 @@
    "Disparaître": "Menghilang",
    "Distance en cases": "Jarak dalam petak",
    "Distance entre": "Jarak antara",
+   "Distance et vue": "Jarak dan pandangan",
+   "Doigt et boutons": "Jari dan tombol",
+   "Doigt sur l'écran": "Jari di layar",
+   "Doigt sur un objet": "Jari di objek",
    "Donner de la vie": "Beri nyawa",
    "Donner un tag": "Beri tag",
    "Douceur de la caméra": "Kehalusan kamera",
    "Droite": "Kanan",
    "Débloquer un succès": "Buka pencapaian",
    "Début de la scène": "Awal adegan",
+   "Début et fin": "Awal dan akhir",
    "Décor (traversable)": "Hiasan (bisa ditembus)",
+   "Décor qui passe": "Latar yang lewat",
    "Décrocher": "Lepas",
    "Défense 0": "Pertahanan 0",
    "Défense 1": "Pertahanan 1",
@@ -8728,6 +9708,7 @@
    "Défilement du décor": "Latar bergulir",
    "Dégâts": "Kerusakan",
    "Dégâts autour": "Kerusakan sekitar",
+   "Départ et temps": "Awal dan waktu",
    "Déplacer de": "Geser sejauh",
    "Désactiver (grisé)": "Nonaktifkan (abu-abu)",
    "Désélectionner": "Batal pilih",
@@ -8741,6 +9722,7 @@
    "Effacer le message": "Hapus pesan",
    "Effacer les traits": "Hapus goresan",
    "Effet lumineux": "Efek cahaya",
+   "Effets d'écran": "Efek layar",
    "Emplacement": "Slot",
    "Emplacement (1 à 6)": "Slot (1 sampai 6)",
    "En arrière": "Ke belakang",
@@ -8782,6 +9764,7 @@
    "Force (%)": "Kekuatan (%)",
    "Force de la lampe (3D)": "Kekuatan lampu (3D)",
    "Force du moteur": "Tenaga mesin",
+   "Forces": "Gaya",
    "Forme de la grille": "Bentuk petak",
    "Forte": "Kuat",
    "Forêt": "Hutan",
@@ -8812,10 +9795,14 @@
    "Hauteur de la case touchée": "Tinggi petak tersentuh",
    "Hauteur sous un objet": "Tinggi di bawah objek",
    "Hexagones": "Heksagon",
+   "Histoire et dialogue": "Cerita dan dialog",
    "Historique": "Riwayat",
    "Hélicoptère": "Helikopter",
    "Ici": "Di sini",
+   "Image et taille": "Gambar dan ukuran",
    "Inclinaison à zéro": "Nolkan kemiringan",
+   "Interface": "Antarmuka",
+   "Interface, variables, vidéo": "Antarmuka, variabel, video",
    "Isométrique": "Isometrik",
    "Jaune": "Kuning",
    "Jeu et scènes": "Game dan adegan",
@@ -8829,6 +9816,7 @@
    "Joueur en cours": "Pemain saat ini",
    "Jour": "Siang",
    "Joystick": "Joystick",
+   "L'appareil bouge": "Perangkat bergerak",
    "L'autre objet": "Objek yang lain",
    "L'inverse de maintenant": "Kebalikan dari sekarang",
    "L'objet concerné": "Objek yang terlibat",
@@ -8844,8 +9832,10 @@
    "Largeur (m)": "Lebar (m)",
    "Le cacher": "Sembunyikan",
    "Le contraire de A": "Kebalikan dari A",
+   "Le jeu": "Game",
    "Le plus grand": "Yang terbesar",
    "Le plus petit": "Yang terkecil",
+   "Le temps du jeu": "Waktu dalam game",
    "Le texte": "Teksnya",
    "Lecture auto": "Baca otomatis",
    "Les choix": "Pilihan",
@@ -8856,17 +9846,21 @@
    "Limiter variable": "Batasi variabel",
    "Limites de la caméra": "Batas kamera",
    "Liste de l'histoire": "Daftar cerita",
+   "Listes": "Daftar",
    "Lueur": "Pendar",
    "Lumière": "Cahaya",
+   "Lumière et ombre": "Cahaya dan bayangan",
    "Là où elle en était": "Dari posisi terakhir",
    "Légère": "Ringan",
    "Magie": "Sihir",
    "Marquer comme ayant joué": "Tandai sudah main",
    "Maximum": "Maksimum",
+   "Mes nœuds et scripts": "Node dan skrip saya",
    "Mettre": "Pasang",
    "Mettre en pause": "Jeda",
    "Mettre la vidéo en pause": "Jeda video",
    "Miroir": "Cermin",
+   "Mode Novel": "Mode Novel",
    "Mode SMS": "Mode SMS",
    "Mode roman": "Mode novel",
    "Modifier la progression": "Ubah progres",
@@ -8932,9 +9926,14 @@
    "Ouvrir le HUD": "Buka HUD",
    "Ouvrir un lien": "Buka tautan",
    "Paires reliées": "Pasangan terhubung",
+   "Pantin physique": "Boneka fisika",
+   "Parler": "Bicara",
    "Particules": "Partikel",
+   "Particules et effets": "Partikel dan efek",
    "Partie auto": "Simpanan otomatis",
    "Partie dans un emplacement": "Simpanan di slot",
+   "Partie et succès": "Simpanan dan pencapaian",
+   "Partie gardée": "Permainan tersimpan",
    "Parties gardées": "Permainan tersimpan",
    "Pas moins que": "Tidak kurang dari",
    "Pas plus d'une fois toutes les": "Paling banyak sekali tiap",
@@ -8952,6 +9951,7 @@
    "Pendant la durée": "Selama durasi",
    "Personnage de plateforme": "Karakter platform",
    "Personnage vu de dessus": "Karakter tampak atas",
+   "Personnages et décor": "Tokoh dan latar",
    "Petit message": "Pesan singkat",
    "Peut rejouer": "Bisa main lagi",
    "Phrase d'avant": "Kalimat sebelumnya",
@@ -8965,6 +9965,7 @@
    "Plan de cinéma (3D)": "Sorotan sinema (3D)",
    "Plateforme mobile": "Platform bergerak",
    "Pluie": "Hujan",
+   "Plusieurs objets": "Beberapa objek",
    "Poids": "Berat",
    "Points": "Titik",
    "Points de vie": "Poin nyawa",
@@ -8977,6 +9978,7 @@
    "Pour chaque objet du tag": "Untuk tiap objek dengan tag",
    "Pour chaque objet proche": "Untuk tiap objek dekat",
    "Pour chaque élément": "Untuk setiap elemen",
+   "Pour vérifier": "Untuk memeriksa",
    "Poursuivre": "Kejar",
    "Pousser (3D)": "Dorong (3D)",
    "Pousser (angle, force)": "Dorong (sudut, gaya)",
@@ -9016,12 +10018,14 @@
    "Quoi retirer": "Yang dihapus",
    "Racine carrée": "Akar kuadrat",
    "Raideur": "Kekakuan",
+   "Ranger des objets": "Menata objek",
    "Ranger en ligne": "Susun berjajar",
    "Rebond (%)": "Pantulan (%)",
    "Rebond et frottement": "Pantulan dan gesekan",
    "Recommencer la scène": "Ulangi adegan",
    "Recommencer le jeu": "Ulangi game",
    "Relier": "Hubungkan",
+   "Relier et dessiner": "Menghubungkan dan menggambar",
    "Relier les paires": "Hubungkan pasangan",
    "Relier les points": "Hubungkan titik",
    "Remettre au départ": "Kembalikan ke awal",
@@ -9055,9 +10059,11 @@
    "Sauter vers": "Lompat ke",
    "Sautiller": "Melonjak-lonjak",
    "Sauvegarder": "Simpan",
+   "Scène dans la scène": "Adegan di dalam adegan",
    "Scène précédente": "Adegan sebelumnya",
    "Scène suivante": "Adegan berikutnya",
    "Scène à rejouer (galerie)": "Adegan ulang (galeri)",
+   "Se déplacer par cases": "Bergerak per petak",
    "Secondes": "Detik",
    "Selon la valeur": "Menurut nilai",
    "Si a déjà joué": "Jika sudah main",
@@ -9098,9 +10104,11 @@
    "Sur le côté": "Di samping",
    "Sélectionner": "Pilih",
    "Séquence": "Urutan",
+   "Tableaux": "Tabel",
    "Tag": "Tag",
    "Tag des points": "Tag titik",
    "Tag des étapes": "Tag tahapan",
+   "Tags": "Tag",
    "Taille": "Ukuran",
    "Taille (%)": "Ukuran (%)",
    "Taille de la liste": "Ukuran daftar",
@@ -9117,6 +10125,7 @@
    "Terrain sous un objet": "Medan di bawah objek",
    "Texte": "Teks",
    "Texte plein écran": "Teks layar penuh",
+   "Textes": "Teks",
    "Tirer": "Tembak",
    "Tirer au hasard": "Ambil acak",
    "Titre": "Judul",
@@ -9124,6 +10133,7 @@
    "Tombe dans le vide": "Jatuh ke jurang",
    "Touché par le doigt": "Disentuh jari",
    "Tour de jeu": "Giliran main",
+   "Tour par tour": "Giliran",
    "Tourne autour": "Berputar mengelilingi",
    "Tourner": "Putar",
    "Tous ses pareils": "Semua yang sejenis",
@@ -9142,12 +10152,14 @@
    "Trouver le plus proche": "Cari yang terdekat",
    "Un cran derrière": "Mundur satu lapis",
    "Un cran devant": "Maju satu lapis",
+   "Un objet": "Satu objek",
    "Une chance sur 100": "Peluang dari 100",
    "Une fois": "Sekali",
    "Valeur": "Nilai",
    "Valeur d'un objet": "Nilai objek",
    "Valeur d'un script": "Nilai skrip",
    "Valeur de variable": "Nilai variabel",
+   "Valeurs et suite": "Nilai dan urutan",
    "Variable changée": "Variabel berubah",
    "Variable par son nom": "Variabel lewat nama",
    "Variables": "Variabel",
@@ -9159,7 +10171,9 @@
    "Vert": "Hijau",
    "Vibration": "Getar",
    "Vider la liste": "Kosongkan daftar",
+   "Vidéo": "Video",
    "Vie": "Nyawa",
+   "Vie et combat": "Nyawa dan pertarungan",
    "Violet": "Ungu",
    "Visible": "Terlihat",
    "Visibles": "Terlihat",
@@ -9244,6 +10258,8 @@
    "Ajouter un tag": "Etiket ekle",
    "Ajouter à la liste": "Listeye ekle",
    "Ajouter à variable": "Değişkene ekle",
+   "Aligner 3": "Üçlü eşleştirme",
+   "Aller quelque part": "Bir yere gitme",
    "Aller à la case": "Kareye git",
    "Aller à la ligne du dialogue": "Diyalog satırına git",
    "Aller à la scène": "Sahneye git",
@@ -9251,10 +10267,12 @@
    "Aller-retour": "Gidip gelme",
    "Ambiance": "Ortam",
    "Ambiance 3D": "3D ortam",
+   "Ambiance et décor": "Ortam ve dekor",
    "Amortissement (%)": "Sönümleme (%)",
    "Angle": "Açı",
    "Angle (°)": "Açı (°)",
    "Angle vers": "Şuna olan açı",
+   "Animation": "Animasyon",
    "Apparaître": "Belir",
    "Appareil secoué": "Cihaz sallanınca",
    "Apparence": "Görünüm",
@@ -9269,6 +10287,7 @@
    "Arrêter le mouvement": "Hareketi durdur",
    "Arrêter les passages": "Geçişleri durdur",
    "Arrêter un script": "Betiği durdur",
+   "Attacher deux objets": "İki nesneyi bağlama",
    "Attaque": "Saldırı",
    "Attaquer": "Saldır",
    "Attendre": "Bekle",
@@ -9281,8 +10300,10 @@
    "Aucune": "Yok",
    "Autour du héros (3D)": "Kahraman çevresi (3D)",
    "Autre...": "Başka...",
+   "Autres": "Diğerleri",
    "Avancer": "İlerle",
    "Avancer d'une case": "Bir kare ilerle",
+   "Avancer et sauter": "İlerleme ve zıplama",
    "Avec les centièmes": "Yüzde birlerle",
    "B": "B",
    "Barre": "Çubuk",
@@ -9292,6 +10313,7 @@
    "Blanc": "Beyaz",
    "Bleu": "Mavi",
    "Bonjour !": "Merhaba!",
+   "Bord de l'écran": "Ekran kenarı",
    "Bords assombris": "Koyu kenarlar",
    "Bouger au joystick": "Joystickle hareket et",
    "Bouger en penchant": "Eğerek hareket et",
@@ -9299,6 +10321,7 @@
    "Bouton appuyé": "Düğmeye basıldı",
    "Bouton relâché": "Düğme bırakıldı",
    "Bouton retour": "Geri tuşu",
+   "Boutons du jeu": "Oyun düğmeleri",
    "Boîte de dialogue": "Konuşma kutusu",
    "Bravo !": "Bravo!",
    "Brouillard": "Sis",
@@ -9308,6 +10331,8 @@
    "Cacher les cases": "Kareleri gizle",
    "Cachées": "Gizli",
    "Calcul": "Hesap",
+   "Caméra": "Kamera",
+   "Caméra 3D": "3D kamera",
    "Caméra au doigt": "Kamerayı parmakla oynat",
    "Caméra de télé": "TV kamerası",
    "Caméra et écran": "Kamera ve ekran",
@@ -9320,12 +10345,17 @@
    "Case du tableau": "Tablo hücresi",
    "Case touchée": "Dokunulan kare",
    "Cases": "Kareler",
+   "Cases accessibles et terrain": "Ulaşılabilir kareler ve arazi",
+   "Cases et puzzles": "Kareler ve bulmacalar",
    "Cases remplies": "Dolu kareler",
    "Casser une liaison (pantin)": "Bağı kopar (kukla)",
+   "Ce qui arrive à un objet": "Nesnenin başına gelenler",
    "Ce qui ne bouge pas": "Yerinde kalan",
    "Centrer sur sa case": "Karesine ortala",
    "Cet objet seulement": "Yalnızca bu nesne",
    "Champ de vision (3D)": "Görüş alanı (3D)",
+   "Changer": "Değiştir",
+   "Changer de scène": "Sahne değiştirme",
    "Changer l'image": "Resmi değiştir",
    "Changer la couleur": "Rengi değiştir",
    "Changer la police": "Yazı tipini değiştir",
@@ -9337,6 +10367,7 @@
    "Charger": "Yükle",
    "Charnière": "Menteşe",
    "Choisir au hasard par tag": "Etikete göre rastgele seç",
+   "Choisir un pion": "Taş seçme",
    "Choix 1": "Seçenek 1",
    "Choix 2": "Seçenek 2",
    "Choix montré": "Gösterilen seçenek",
@@ -9349,6 +10380,7 @@
    "Combien en plus": "Ne kadar fazla",
    "Combinaison de cartes": "Kart kombinasyonu",
    "Combiner deux objets": "İki nesneyi birleştir",
+   "Commandé par le joueur": "Oyuncu yönetir",
    "Comme au début": "Baştaki gibi",
    "Commencer": "Başla",
    "Comparer deux valeurs": "İki değeri karşılaştır",
@@ -9356,6 +10388,7 @@
    "Condition": "Koşul",
    "Conditions": "Koşullar",
    "Confettis": "Konfeti",
+   "Contacts entre objets": "Nesnelerin teması",
    "Continuer": "Devam",
    "Conversation de téléphone": "Telefon sohbeti",
    "Corde": "Halat",
@@ -9372,6 +10405,7 @@
    "Course avec dépassements (en boucle)": "Sollamalı yarış (döngüde)",
    "Coût (pas)": "Bedel (adım)",
    "Coût de la case touchée": "Dokunulan karenin bedeli",
+   "Créer": "Oluştur",
    "Créer une copie à": "Şurada kopya oluştur",
    "Cycle jour et nuit": "Gece gündüz döngüsü",
    "Dans ses yeux": "Gözünden",
@@ -9390,13 +10424,19 @@
    "Disparaître": "Kaybol",
    "Distance en cases": "Kare olarak uzaklık",
    "Distance entre": "Arasındaki uzaklık",
+   "Distance et vue": "Uzaklık ve görüş",
+   "Doigt et boutons": "Parmak ve düğmeler",
+   "Doigt sur l'écran": "Parmak ekranda",
+   "Doigt sur un objet": "Parmak nesnede",
    "Donner de la vie": "Can ver",
    "Donner un tag": "Etiket ver",
    "Douceur de la caméra": "Kamera yumuşaklığı",
    "Droite": "Sağ",
    "Débloquer un succès": "Başarım aç",
    "Début de la scène": "Sahnenin başı",
+   "Début et fin": "Başlangıç ve son",
    "Décor (traversable)": "Dekor (içinden geçilir)",
+   "Décor qui passe": "Geçen dekor",
    "Décrocher": "Ayır",
    "Défense 0": "Savunma 0",
    "Défense 1": "Savunma 1",
@@ -9407,6 +10447,7 @@
    "Défilement du décor": "Arka plan kaydırma",
    "Dégâts": "Hasar",
    "Dégâts autour": "Çevreye hasar",
+   "Départ et temps": "Başlangıç ve süre",
    "Déplacer de": "Şu kadar taşı",
    "Désactiver (grisé)": "Devre dışı (gri)",
    "Désélectionner": "Seçimi kaldır",
@@ -9420,6 +10461,7 @@
    "Effacer le message": "Mesajı sil",
    "Effacer les traits": "Çizgileri sil",
    "Effet lumineux": "Işık efekti",
+   "Effets d'écran": "Ekran efektleri",
    "Emplacement": "Yuva",
    "Emplacement (1 à 6)": "Yuva (1 - 6)",
    "En arrière": "Arkaya",
@@ -9461,6 +10503,7 @@
    "Force (%)": "Güç (%)",
    "Force de la lampe (3D)": "Lamba gücü (3D)",
    "Force du moteur": "Motor gücü",
+   "Forces": "Kuvvetler",
    "Forme de la grille": "Izgara şekli",
    "Forte": "Güçlü",
    "Forêt": "Orman",
@@ -9491,10 +10534,14 @@
    "Hauteur de la case touchée": "Dokunulan karenin yüksekliği",
    "Hauteur sous un objet": "Nesnenin altındaki yükseklik",
    "Hexagones": "Altıgen",
+   "Histoire et dialogue": "Hikâye ve diyalog",
    "Historique": "Geçmiş",
    "Hélicoptère": "Helikopter",
    "Ici": "Burada",
+   "Image et taille": "Resim ve boyut",
    "Inclinaison à zéro": "Eğimi sıfırla",
+   "Interface": "Arayüz",
+   "Interface, variables, vidéo": "Arayüz, değişkenler, video",
    "Isométrique": "İzometrik",
    "Jaune": "Sarı",
    "Jeu et scènes": "Oyun ve sahneler",
@@ -9508,6 +10555,7 @@
    "Joueur en cours": "Sıradaki oyuncu",
    "Jour": "Gündüz",
    "Joystick": "Joystick",
+   "L'appareil bouge": "Cihaz hareket eder",
    "L'autre objet": "Diğer nesne",
    "L'inverse de maintenant": "Şimdikinin tersi",
    "L'objet concerné": "İlgili nesne",
@@ -9523,8 +10571,10 @@
    "Largeur (m)": "Genişlik (m)",
    "Le cacher": "Gizle",
    "Le contraire de A": "A'nın tersi",
+   "Le jeu": "Oyun",
    "Le plus grand": "En büyüğü",
    "Le plus petit": "En küçüğü",
+   "Le temps du jeu": "Oyunun zamanı",
    "Le texte": "Metin",
    "Lecture auto": "Oto okuma",
    "Les choix": "Seçenekler",
@@ -9535,17 +10585,21 @@
    "Limiter variable": "Değişkeni sınırla",
    "Limites de la caméra": "Kamera sınırları",
    "Liste de l'histoire": "Hikâye listesi",
+   "Listes": "Listeler",
    "Lueur": "Işık halesi",
    "Lumière": "Işık",
+   "Lumière et ombre": "Işık ve gölge",
    "Là où elle en était": "Kaldığı yerden",
    "Légère": "Hafif",
    "Magie": "Büyü",
    "Marquer comme ayant joué": "Oynadı olarak işaretle",
    "Maximum": "En fazla",
+   "Mes nœuds et scripts": "Düğümlerim ve betikler",
    "Mettre": "Koy",
    "Mettre en pause": "Duraklat",
    "Mettre la vidéo en pause": "Videoyu duraklat",
    "Miroir": "Ayna",
+   "Mode Novel": "Novel modu",
    "Mode SMS": "SMS kipi",
    "Mode roman": "Roman kipi",
    "Modifier la progression": "İlerlemeyi değiştir",
@@ -9611,9 +10665,14 @@
    "Ouvrir le HUD": "HUD'u aç",
    "Ouvrir un lien": "Bağlantı aç",
    "Paires reliées": "Birleşen çiftler",
+   "Pantin physique": "Fizikli kukla",
+   "Parler": "Konuş",
    "Particules": "Parçacıklar",
+   "Particules et effets": "Parçacıklar ve efektler",
    "Partie auto": "Oto kayıt",
    "Partie dans un emplacement": "Yuvadaki kayıt",
+   "Partie et succès": "Kayıt ve başarılar",
+   "Partie gardée": "Kayıtlı oyun",
    "Parties gardées": "Kayıtlı oyunlar",
    "Pas moins que": "En az",
    "Pas plus d'une fois toutes les": "En çok şu sürede bir kez",
@@ -9631,6 +10690,7 @@
    "Pendant la durée": "Süre boyunca",
    "Personnage de plateforme": "Platform karakteri",
    "Personnage vu de dessus": "Üstten görünen karakter",
+   "Personnages et décor": "Karakterler ve dekor",
    "Petit message": "Kısa mesaj",
    "Peut rejouer": "Yeniden oynayabilir",
    "Phrase d'avant": "Önceki cümle",
@@ -9644,6 +10704,7 @@
    "Plan de cinéma (3D)": "Sinema çekimi (3D)",
    "Plateforme mobile": "Hareketli platform",
    "Pluie": "Yağmur",
+   "Plusieurs objets": "Birden çok nesne",
    "Poids": "Ağırlık",
    "Points": "Puan",
    "Points de vie": "Can puanı",
@@ -9656,6 +10717,7 @@
    "Pour chaque objet du tag": "Etiketli her nesne için",
    "Pour chaque objet proche": "Yakındaki her nesne için",
    "Pour chaque élément": "Her öğe için",
+   "Pour vérifier": "Kontrol için",
    "Poursuivre": "Kovala",
    "Pousser (3D)": "İt (3D)",
    "Pousser (angle, force)": "İt (açı, güç)",
@@ -9695,12 +10757,14 @@
    "Quoi retirer": "Ne çıkarılacak",
    "Racine carrée": "Karekök",
    "Raideur": "Sertlik",
+   "Ranger des objets": "Nesneleri dizme",
    "Ranger en ligne": "Sıraya diz",
    "Rebond (%)": "Sekme (%)",
    "Rebond et frottement": "Sekme ve sürtünme",
    "Recommencer la scène": "Sahneyi yeniden başlat",
    "Recommencer le jeu": "Oyunu yeniden başlat",
    "Relier": "Birleştir",
+   "Relier et dessiner": "Birleştirme ve çizme",
    "Relier les paires": "Çiftleri birleştir",
    "Relier les points": "Noktaları birleştir",
    "Remettre au départ": "Başa döndür",
@@ -9734,9 +10798,11 @@
    "Sauter vers": "Şuraya zıpla",
    "Sautiller": "Hoplat",
    "Sauvegarder": "Kaydet",
+   "Scène dans la scène": "Sahne içinde sahne",
    "Scène précédente": "Önceki sahne",
    "Scène suivante": "Sonraki sahne",
    "Scène à rejouer (galerie)": "Tekrar izlenecek sahne (galeri)",
+   "Se déplacer par cases": "Kare kare ilerleme",
    "Secondes": "Saniye",
    "Selon la valeur": "Değere göre",
    "Si a déjà joué": "Oynadıysa",
@@ -9777,9 +10843,11 @@
    "Sur le côté": "Yandan",
    "Sélectionner": "Seç",
    "Séquence": "Sıralama",
+   "Tableaux": "Tablolar",
    "Tag": "Etiket",
    "Tag des points": "Noktaların etiketi",
    "Tag des étapes": "Durakların etiketi",
+   "Tags": "Etiketler",
    "Taille": "Boyut",
    "Taille (%)": "Boyut (%)",
    "Taille de la liste": "Liste uzunluğu",
@@ -9796,6 +10864,7 @@
    "Terrain sous un objet": "Nesnenin altındaki arazi",
    "Texte": "Metin",
    "Texte plein écran": "Tam ekran metin",
+   "Textes": "Metinler",
    "Tirer": "Ateş et",
    "Tirer au hasard": "Rastgele çek",
    "Titre": "Başlık",
@@ -9803,6 +10872,7 @@
    "Tombe dans le vide": "Boşluğa düşer",
    "Touché par le doigt": "Parmak dokunuyor",
    "Tour de jeu": "Oyun sırası",
+   "Tour par tour": "Sırayla oynama",
    "Tourne autour": "Çevresinde döner",
    "Tourner": "Döndür",
    "Tous ses pareils": "Tüm benzerleri",
@@ -9821,12 +10891,14 @@
    "Trouver le plus proche": "En yakını bul",
    "Un cran derrière": "Bir basamak arkaya",
    "Un cran devant": "Bir basamak öne",
+   "Un objet": "Bir nesne",
    "Une chance sur 100": "100'de bir şans",
    "Une fois": "Bir kez",
    "Valeur": "Değer",
    "Valeur d'un objet": "Nesne değeri",
    "Valeur d'un script": "Betik değeri",
    "Valeur de variable": "Değişken değeri",
+   "Valeurs et suite": "Değerler ve akış",
    "Variable changée": "Değişken değişti",
    "Variable par son nom": "Adıyla değişken",
    "Variables": "Değişkenler",
@@ -9838,7 +10910,9 @@
    "Vert": "Yeşil",
    "Vibration": "Titreşim",
    "Vider la liste": "Listeyi boşalt",
+   "Vidéo": "Video",
    "Vie": "Can",
+   "Vie et combat": "Can ve dövüş",
    "Violet": "Mor",
    "Visible": "Görünür",
    "Visibles": "Görünür",
@@ -9923,6 +10997,8 @@
    "Ajouter un tag": "إضافة وسم",
    "Ajouter à la liste": "إضافة إلى القائمة",
    "Ajouter à variable": "إضافة إلى متغير",
+   "Aligner 3": "مطابقة 3",
+   "Aller quelque part": "الذهاب إلى مكان",
    "Aller à la case": "الذهاب إلى الخانة",
    "Aller à la ligne du dialogue": "الانتقال إلى سطر الحوار",
    "Aller à la scène": "الانتقال إلى المشهد",
@@ -9930,10 +11006,12 @@
    "Aller-retour": "ذهاب وإياب",
    "Ambiance": "الأجواء",
    "Ambiance 3D": "أجواء 3D",
+   "Ambiance et décor": "الأجواء والديكور",
    "Amortissement (%)": "التخميد (%)",
    "Angle": "الزاوية",
    "Angle (°)": "الزاوية (°)",
    "Angle vers": "الزاوية نحو",
+   "Animation": "حركة",
    "Apparaître": "ظهور",
    "Appareil secoué": "هز الجهاز",
    "Apparence": "المظهر",
@@ -9948,6 +11026,7 @@
    "Arrêter le mouvement": "إيقاف الحركة",
    "Arrêter les passages": "إيقاف المرور",
    "Arrêter un script": "إيقاف سكربت",
+   "Attacher deux objets": "ربط عنصرين",
    "Attaque": "هجوم",
    "Attaquer": "هجوم",
    "Attendre": "انتظار",
@@ -9960,8 +11039,10 @@
    "Aucune": "لا شيء",
    "Autour du héros (3D)": "حول البطل (3D)",
    "Autre...": "أخرى...",
+   "Autres": "أخرى",
    "Avancer": "تقدّم",
    "Avancer d'une case": "التقدم خانة واحدة",
+   "Avancer et sauter": "التقدم والقفز",
    "Avec les centièmes": "مع أجزاء المئة",
    "B": "B",
    "Barre": "قضيب",
@@ -9971,6 +11052,7 @@
    "Blanc": "أبيض",
    "Bleu": "أزرق",
    "Bonjour !": "مرحبا!",
+   "Bord de l'écran": "حافة الشاشة",
    "Bords assombris": "حواف داكنة",
    "Bouger au joystick": "التحريك بعصا التحكم",
    "Bouger en penchant": "التحريك بالإمالة",
@@ -9978,6 +11060,7 @@
    "Bouton appuyé": "عند ضغط الزر",
    "Bouton relâché": "عند ترك الزر",
    "Bouton retour": "زر الرجوع",
+   "Boutons du jeu": "أزرار اللعبة",
    "Boîte de dialogue": "مربع حوار",
    "Bravo !": "أحسنت!",
    "Brouillard": "ضباب",
@@ -9987,6 +11070,8 @@
    "Cacher les cases": "إخفاء الخانات",
    "Cachées": "مخفية",
    "Calcul": "حساب",
+   "Caméra": "الكاميرا",
+   "Caméra 3D": "كاميرا 3D",
    "Caméra au doigt": "الكاميرا بالإصبع",
    "Caméra de télé": "كاميرا تلفزيون",
    "Caméra et écran": "الكاميرا والشاشة",
@@ -9999,12 +11084,17 @@
    "Case du tableau": "خانة الجدول",
    "Case touchée": "الخانة الملموسة",
    "Cases": "خانات",
+   "Cases accessibles et terrain": "المربعات المتاحة والأرض",
+   "Cases et puzzles": "المربعات والألغاز",
    "Cases remplies": "الخانات المملوءة",
    "Casser une liaison (pantin)": "اكسر رابطًا (الدمية)",
+   "Ce qui arrive à un objet": "ما يحدث لعنصر",
    "Ce qui ne bouge pas": "الجزء الثابت",
    "Centrer sur sa case": "توسيط في خانته",
    "Cet objet seulement": "هذا العنصر فقط",
    "Champ de vision (3D)": "مجال الرؤية (3D)",
+   "Changer": "تغيير",
+   "Changer de scène": "تغيير المشهد",
    "Changer l'image": "تغيير الصورة",
    "Changer la couleur": "تغيير اللون",
    "Changer la police": "تغيير الخط",
@@ -10016,6 +11106,7 @@
    "Charger": "تحميل",
    "Charnière": "مفصلة",
    "Choisir au hasard par tag": "اختيار عشوائي حسب الوسم",
+   "Choisir un pion": "اختيار قطعة",
    "Choix 1": "خيار 1",
    "Choix 2": "خيار 2",
    "Choix montré": "الخيار المعروض",
@@ -10028,6 +11119,7 @@
    "Combien en plus": "مقدار الزيادة",
    "Combinaison de cartes": "تشكيلة أوراق اللعب",
    "Combiner deux objets": "دمج عنصرين",
+   "Commandé par le joueur": "يتحكم به اللاعب",
    "Comme au début": "كما في البداية",
    "Commencer": "بدء",
    "Comparer deux valeurs": "مقارنة قيمتين",
@@ -10035,6 +11127,7 @@
    "Condition": "شرط",
    "Conditions": "الشروط",
    "Confettis": "قصاصات ملونة",
+   "Contacts entre objets": "تلامس العناصر",
    "Continuer": "متابعة",
    "Conversation de téléphone": "محادثة هاتفية",
    "Corde": "حبل",
@@ -10051,6 +11144,7 @@
    "Course avec dépassements (en boucle)": "سباق مع تجاوزات (متكرر)",
    "Coût (pas)": "التكلفة (خطوات)",
    "Coût de la case touchée": "تكلفة الخانة الملموسة",
+   "Créer": "إنشاء",
    "Créer une copie à": "إنشاء نسخة في",
    "Cycle jour et nuit": "دورة النهار والليل",
    "Dans ses yeux": "من عينيه",
@@ -10069,13 +11163,19 @@
    "Disparaître": "اختفاء",
    "Distance en cases": "المسافة بالخانات",
    "Distance entre": "المسافة بين",
+   "Distance et vue": "المسافة والرؤية",
+   "Doigt et boutons": "الإصبع والأزرار",
+   "Doigt sur l'écran": "الإصبع على الشاشة",
+   "Doigt sur un objet": "الإصبع على عنصر",
    "Donner de la vie": "إعطاء حياة",
    "Donner un tag": "إعطاء وسم",
    "Douceur de la caméra": "سلاسة الكاميرا",
    "Droite": "يمين",
    "Débloquer un succès": "فتح إنجاز",
    "Début de la scène": "بداية المشهد",
+   "Début et fin": "البداية والنهاية",
    "Décor (traversable)": "خلفية (يمكن عبورها)",
+   "Décor qui passe": "ديكور عابر",
    "Décrocher": "فك",
    "Défense 0": "دفاع 0",
    "Défense 1": "دفاع 1",
@@ -10086,6 +11186,7 @@
    "Défilement du décor": "تمرير الخلفية",
    "Dégâts": "الضرر",
    "Dégâts autour": "ضرر في المحيط",
+   "Départ et temps": "البداية والوقت",
    "Déplacer de": "تحريك بمقدار",
    "Désactiver (grisé)": "تعطيل (رمادي)",
    "Désélectionner": "إلغاء التحديد",
@@ -10099,6 +11200,7 @@
    "Effacer le message": "مسح الرسالة",
    "Effacer les traits": "مسح الخطوط",
    "Effet lumineux": "تأثير ضوئي",
+   "Effets d'écran": "تأثيرات الشاشة",
    "Emplacement": "الخانة",
    "Emplacement (1 à 6)": "الخانة (1 إلى 6)",
    "En arrière": "إلى الخلف",
@@ -10140,6 +11242,7 @@
    "Force (%)": "القوة (%)",
    "Force de la lampe (3D)": "قوة المصباح (3D)",
    "Force du moteur": "قوة المحرك",
+   "Forces": "القوى",
    "Forme de la grille": "شكل الشبكة",
    "Forte": "قوية",
    "Forêt": "أخضر غابي",
@@ -10170,10 +11273,14 @@
    "Hauteur de la case touchée": "ارتفاع الخانة الملموسة",
    "Hauteur sous un objet": "الارتفاع تحت عنصر",
    "Hexagones": "سداسية",
+   "Histoire et dialogue": "القصة والحوار",
    "Historique": "السجل",
    "Hélicoptère": "مروحية",
    "Ici": "هنا",
+   "Image et taille": "الصورة والحجم",
    "Inclinaison à zéro": "تصفير الميل",
+   "Interface": "الواجهة",
+   "Interface, variables, vidéo": "الواجهة والمتغيرات والفيديو",
    "Isométrique": "متساوية القياس",
    "Jaune": "أصفر",
    "Jeu et scènes": "اللعبة والمشاهد",
@@ -10187,6 +11294,7 @@
    "Joueur en cours": "اللاعب الحالي",
    "Jour": "نهار",
    "Joystick": "عصا تحكم",
+   "L'appareil bouge": "الجهاز يتحرك",
    "L'autre objet": "العنصر الآخر",
    "L'inverse de maintenant": "عكس الحالة الحالية",
    "L'objet concerné": "العنصر المعني",
@@ -10202,8 +11310,10 @@
    "Largeur (m)": "العرض (م)",
    "Le cacher": "إخفاؤها",
    "Le contraire de A": "عكس A",
+   "Le jeu": "اللعبة",
    "Le plus grand": "الأكبر",
    "Le plus petit": "الأصغر",
+   "Le temps du jeu": "وقت اللعبة",
    "Le texte": "النص",
    "Lecture auto": "قراءة تلقائية",
    "Les choix": "الخيارات",
@@ -10214,17 +11324,21 @@
    "Limiter variable": "تحديد حدود متغير",
    "Limites de la caméra": "حدود الكاميرا",
    "Liste de l'histoire": "قائمة القصة",
+   "Listes": "القوائم",
    "Lueur": "توهج",
    "Lumière": "ضوء",
+   "Lumière et ombre": "الضوء والظل",
    "Là où elle en était": "من حيث توقف",
    "Légère": "خفيفة",
    "Magie": "سحر",
    "Marquer comme ayant joué": "تعليم أنه لعب",
    "Maximum": "الحد الأقصى",
+   "Mes nœuds et scripts": "عقدي والسكربتات",
    "Mettre": "إضافة",
    "Mettre en pause": "إيقاف مؤقت",
    "Mettre la vidéo en pause": "إيقاف الفيديو مؤقتًا",
    "Miroir": "مرآة",
+   "Mode Novel": "وضع Novel",
    "Mode SMS": "وضع الرسائل",
    "Mode roman": "وضع الرواية",
    "Modifier la progression": "تعديل التقدم",
@@ -10290,9 +11404,14 @@
    "Ouvrir le HUD": "فتح HUD",
    "Ouvrir un lien": "فتح رابط",
    "Paires reliées": "الأزواج الموصولة",
+   "Pantin physique": "دمية فيزيائية",
+   "Parler": "الكلام",
    "Particules": "جسيمات",
+   "Particules et effets": "الجسيمات والتأثيرات",
    "Partie auto": "حفظ تلقائي",
    "Partie dans un emplacement": "لعبة في خانة حفظ",
+   "Partie et succès": "اللعبة المحفوظة والإنجازات",
+   "Partie gardée": "اللعبة المحفوظة",
    "Parties gardées": "الألعاب المحفوظة",
    "Pas moins que": "لا يقل عن",
    "Pas plus d'une fois toutes les": "مرة واحدة على الأكثر كل",
@@ -10310,6 +11429,7 @@
    "Pendant la durée": "طوال المدة",
    "Personnage de plateforme": "شخصية منصات",
    "Personnage vu de dessus": "شخصية من الأعلى",
+   "Personnages et décor": "الشخصيات والديكور",
    "Petit message": "رسالة صغيرة",
    "Peut rejouer": "يمكنه اللعب مجددًا",
    "Phrase d'avant": "الجملة السابقة",
@@ -10323,6 +11443,7 @@
    "Plan de cinéma (3D)": "لقطة سينمائية (3D)",
    "Plateforme mobile": "منصة متحركة",
    "Pluie": "مطر",
+   "Plusieurs objets": "عدة عناصر",
    "Poids": "الوزن",
    "Points": "نقاط",
    "Points de vie": "نقاط الحياة",
@@ -10335,6 +11456,7 @@
    "Pour chaque objet du tag": "لكل عنصر له الوسم",
    "Pour chaque objet proche": "لكل عنصر قريب",
    "Pour chaque élément": "لكل عنصر في القائمة",
+   "Pour vérifier": "للتحقق",
    "Poursuivre": "مطاردة",
    "Pousser (3D)": "دفع (3D)",
    "Pousser (angle, force)": "دفع (زاوية، قوة)",
@@ -10374,12 +11496,14 @@
    "Quoi retirer": "ماذا تزيل",
    "Racine carrée": "الجذر التربيعي",
    "Raideur": "الصلابة",
+   "Ranger des objets": "ترتيب العناصر",
    "Ranger en ligne": "ترتيب في صف",
    "Rebond (%)": "الارتداد (%)",
    "Rebond et frottement": "الارتداد والاحتكاك",
    "Recommencer la scène": "إعادة بدء المشهد",
    "Recommencer le jeu": "إعادة بدء اللعبة",
    "Relier": "ربط",
+   "Relier et dessiner": "الوصل والرسم",
    "Relier les paires": "توصيل الأزواج",
    "Relier les points": "توصيل النقاط",
    "Remettre au départ": "إرجاع إلى البداية",
@@ -10413,9 +11537,11 @@
    "Sauter vers": "القفز نحو",
    "Sautiller": "تقافز",
    "Sauvegarder": "حفظ",
+   "Scène dans la scène": "مشهد داخل المشهد",
    "Scène précédente": "المشهد السابق",
    "Scène suivante": "المشهد التالي",
    "Scène à rejouer (galerie)": "مشهد للإعادة (المعرض)",
+   "Se déplacer par cases": "التنقل بالمربعات",
    "Secondes": "ثوانٍ",
    "Selon la valeur": "حسب القيمة",
    "Si a déjà joué": "إذا سبق أن لعب",
@@ -10456,9 +11582,11 @@
    "Sur le côté": "من الجانب",
    "Sélectionner": "تحديد",
    "Séquence": "تسلسل",
+   "Tableaux": "الجداول",
    "Tag": "وسم",
    "Tag des points": "وسم النقاط",
    "Tag des étapes": "وسم المراحل",
+   "Tags": "الوسوم",
    "Taille": "الحجم",
    "Taille (%)": "الحجم (%)",
    "Taille de la liste": "حجم القائمة",
@@ -10475,6 +11603,7 @@
    "Terrain sous un objet": "التضاريس تحت عنصر",
    "Texte": "نص",
    "Texte plein écran": "نص بملء الشاشة",
+   "Textes": "نصوص",
    "Tirer": "إطلاق",
    "Tirer au hasard": "اختيار عشوائي",
    "Titre": "عنوان",
@@ -10482,6 +11611,7 @@
    "Tombe dans le vide": "يسقط في الفراغ",
    "Touché par le doigt": "ملموس بالإصبع",
    "Tour de jeu": "دور اللعب",
+   "Tour par tour": "بالأدوار",
    "Tourne autour": "تدور حوله",
    "Tourner": "تدوير",
    "Tous ses pareils": "كل ما يشبهه",
@@ -10500,12 +11630,14 @@
    "Trouver le plus proche": "إيجاد الأقرب",
    "Un cran derrière": "خطوة إلى الخلف",
    "Un cran devant": "خطوة إلى الأمام",
+   "Un objet": "عنصر واحد",
    "Une chance sur 100": "احتمال من 100",
    "Une fois": "مرة واحدة",
    "Valeur": "قيمة",
    "Valeur d'un objet": "قيمة عنصر",
    "Valeur d'un script": "قيمة من سكربت",
    "Valeur de variable": "قيمة متغير",
+   "Valeurs et suite": "القيم والتسلسل",
    "Variable changée": "تم تغيير المتغير",
    "Variable par son nom": "متغير باسمه",
    "Variables": "المتغيرات",
@@ -10517,7 +11649,9 @@
    "Vert": "أخضر",
    "Vibration": "اهتزاز",
    "Vider la liste": "إفراغ القائمة",
+   "Vidéo": "فيديو",
    "Vie": "الحياة",
+   "Vie et combat": "الحياة والقتال",
    "Violet": "بنفسجي",
    "Visible": "ظاهر",
    "Visibles": "ظاهرة",
@@ -10602,6 +11736,8 @@
    "Ajouter un tag": "افزودن برچسب",
    "Ajouter à la liste": "افزودن به فهرست",
    "Ajouter à variable": "افزودن به متغیر",
+   "Aligner 3": "جور کردن 3",
+   "Aller quelque part": "رفتن به جایی",
    "Aller à la case": "رفتن به خانه",
    "Aller à la ligne du dialogue": "رفتن به خط گفتگو",
    "Aller à la scène": "رفتن به صحنه",
@@ -10609,10 +11745,12 @@
    "Aller-retour": "رفت و برگشت",
    "Ambiance": "حال‌وهوا",
    "Ambiance 3D": "حال‌وهوای 3D",
+   "Ambiance et décor": "حال‌وهوا و پس‌زمینه",
    "Amortissement (%)": "میرایی (%)",
    "Angle": "زاویه",
    "Angle (°)": "زاویه (°)",
    "Angle vers": "زاویه به سمت",
+   "Animation": "انیمیشن",
    "Apparaître": "ظاهر شدن",
    "Appareil secoué": "تکان دادن دستگاه",
    "Apparence": "ظاهر",
@@ -10627,6 +11765,7 @@
    "Arrêter le mouvement": "توقف حرکت",
    "Arrêter les passages": "توقف عبورها",
    "Arrêter un script": "توقف اسکریپت",
+   "Attacher deux objets": "وصل کردن دو شیء",
    "Attaque": "حمله",
    "Attaquer": "حمله",
    "Attendre": "صبر",
@@ -10639,8 +11778,10 @@
    "Aucune": "هیچ",
    "Autour du héros (3D)": "دور قهرمان (3D)",
    "Autre...": "دیگر...",
+   "Autres": "موارد دیگر",
    "Avancer": "جلو رفتن",
    "Avancer d'une case": "حرکت یک خانه",
+   "Avancer et sauter": "حرکت و پرش",
    "Avec les centièmes": "با صدم ثانیه",
    "B": "B",
    "Barre": "میله",
@@ -10650,6 +11791,7 @@
    "Blanc": "سفید",
    "Bleu": "آبی",
    "Bonjour !": "سلام!",
+   "Bord de l'écran": "لبه صفحه",
    "Bords assombris": "لبه‌های تیره",
    "Bouger au joystick": "حرکت با جوی‌استیک",
    "Bouger en penchant": "حرکت با کج کردن",
@@ -10657,6 +11799,7 @@
    "Bouton appuyé": "دکمه فشرده شد",
    "Bouton relâché": "دکمه رها شد",
    "Bouton retour": "دکمه بازگشت",
+   "Boutons du jeu": "دکمه‌های بازی",
    "Boîte de dialogue": "کادر گفتگو",
    "Bravo !": "آفرین!",
    "Brouillard": "مه",
@@ -10666,6 +11809,8 @@
    "Cacher les cases": "پنهان کردن خانه‌ها",
    "Cachées": "پنهان",
    "Calcul": "محاسبه",
+   "Caméra": "دوربین",
+   "Caméra 3D": "دوربین 3D",
    "Caméra au doigt": "دوربین با انگشت",
    "Caméra de télé": "دوربین تلویزیونی",
    "Caméra et écran": "دوربین و صفحه",
@@ -10678,12 +11823,17 @@
    "Case du tableau": "خانه جدول",
    "Case touchée": "خانه لمس‌شده",
    "Cases": "خانه‌ها",
+   "Cases accessibles et terrain": "خانه‌های در دسترس و زمین",
+   "Cases et puzzles": "خانه‌ها و معماها",
    "Cases remplies": "خانه‌های پرشده",
    "Casser une liaison (pantin)": "شکستن اتصال (عروسک)",
+   "Ce qui arrive à un objet": "اتفاق‌های یک شیء",
    "Ce qui ne bouge pas": "بخش ثابت",
    "Centrer sur sa case": "وسط خانه خودش",
    "Cet objet seulement": "فقط این شیء",
    "Champ de vision (3D)": "میدان دید (3D)",
+   "Changer": "تغییر",
+   "Changer de scène": "تعویض صحنه",
    "Changer l'image": "تغییر تصویر",
    "Changer la couleur": "تغییر رنگ",
    "Changer la police": "تغییر قلم",
@@ -10695,6 +11845,7 @@
    "Charger": "بارگذاری",
    "Charnière": "لولا",
    "Choisir au hasard par tag": "انتخاب تصادفی با برچسب",
+   "Choisir un pion": "انتخاب مهره",
    "Choix 1": "گزینه 1",
    "Choix 2": "گزینه 2",
    "Choix montré": "گزینه نمایش‌داده‌شده",
@@ -10707,6 +11858,7 @@
    "Combien en plus": "چقدر بیشتر",
    "Combinaison de cartes": "ترکیب کارت‌ها",
    "Combiner deux objets": "ترکیب دو شیء",
+   "Commandé par le joueur": "با کنترل بازیکن",
    "Comme au début": "مثل شروع",
    "Commencer": "شروع",
    "Comparer deux valeurs": "مقایسه دو مقدار",
@@ -10714,6 +11866,7 @@
    "Condition": "شرط",
    "Conditions": "شرط‌ها",
    "Confettis": "کاغذ رنگی",
+   "Contacts entre objets": "برخورد شیءها",
    "Continuer": "ادامه",
    "Conversation de téléphone": "گفتگوی تلفنی",
    "Corde": "طناب",
@@ -10730,6 +11883,7 @@
    "Course avec dépassements (en boucle)": "مسابقه با سبقت (حلقه‌ای)",
    "Coût (pas)": "هزینه (گام)",
    "Coût de la case touchée": "هزینه خانه لمس‌شده",
+   "Créer": "ساختن",
    "Créer une copie à": "ساختن کپی در",
    "Cycle jour et nuit": "چرخه روز و شب",
    "Dans ses yeux": "از چشم او",
@@ -10748,13 +11902,19 @@
    "Disparaître": "ناپدید شدن",
    "Distance en cases": "فاصله به خانه",
    "Distance entre": "فاصله بین",
+   "Distance et vue": "فاصله و دید",
+   "Doigt et boutons": "انگشت و دکمه‌ها",
+   "Doigt sur l'écran": "انگشت روی صفحه",
+   "Doigt sur un objet": "انگشت روی شیء",
    "Donner de la vie": "دادن جان",
    "Donner un tag": "دادن برچسب",
    "Douceur de la caméra": "نرمی دوربین",
    "Droite": "راست",
    "Débloquer un succès": "باز کردن دستاورد",
    "Début de la scène": "شروع صحنه",
+   "Début et fin": "آغاز و پایان",
    "Décor (traversable)": "پس‌زمینه (قابل عبور)",
+   "Décor qui passe": "پس‌زمینه گذرا",
    "Décrocher": "جدا کردن",
    "Défense 0": "دفاع 0",
    "Défense 1": "دفاع 1",
@@ -10765,6 +11925,7 @@
    "Défilement du décor": "حرکت پس‌زمینه",
    "Dégâts": "آسیب",
    "Dégâts autour": "آسیب به اطراف",
+   "Départ et temps": "شروع و زمان",
    "Déplacer de": "جابه‌جایی به اندازه",
    "Désactiver (grisé)": "غیرفعال (خاکستری)",
    "Désélectionner": "لغو انتخاب",
@@ -10778,6 +11939,7 @@
    "Effacer le message": "پاک کردن پیام",
    "Effacer les traits": "پاک کردن خط‌ها",
    "Effet lumineux": "جلوه نوری",
+   "Effets d'écran": "جلوه‌های صفحه",
    "Emplacement": "جایگاه",
    "Emplacement (1 à 6)": "جایگاه (1 تا 6)",
    "En arrière": "به عقب",
@@ -10819,6 +11981,7 @@
    "Force (%)": "شدت (%)",
    "Force de la lampe (3D)": "شدت چراغ (3D)",
    "Force du moteur": "قدرت موتور",
+   "Forces": "نیروها",
    "Forme de la grille": "شکل شبکه",
    "Forte": "قوی",
    "Forêt": "جنگلی",
@@ -10849,10 +12012,14 @@
    "Hauteur de la case touchée": "ارتفاع خانه لمس‌شده",
    "Hauteur sous un objet": "ارتفاع زیر یک شیء",
    "Hexagones": "شش‌ضلعی‌ها",
+   "Histoire et dialogue": "داستان و گفتگو",
    "Historique": "تاریخچه",
    "Hélicoptère": "هلی‌کوپتر",
    "Ici": "اینجا",
+   "Image et taille": "تصویر و اندازه",
    "Inclinaison à zéro": "صفر کردن کجی",
+   "Interface": "رابط کاربری",
+   "Interface, variables, vidéo": "رابط، متغیرها، ویدیو",
    "Isométrique": "ایزومتریک",
    "Jaune": "زرد",
    "Jeu et scènes": "بازی و صحنه‌ها",
@@ -10866,6 +12033,7 @@
    "Joueur en cours": "بازیکن فعلی",
    "Jour": "روز",
    "Joystick": "جوی‌استیک",
+   "L'appareil bouge": "دستگاه تکان می‌خورد",
    "L'autre objet": "شیء دیگر",
    "L'inverse de maintenant": "برعکس حالت فعلی",
    "L'objet concerné": "شیء مربوط",
@@ -10881,8 +12049,10 @@
    "Largeur (m)": "عرض (m)",
    "Le cacher": "پنهان کردن آن",
    "Le contraire de A": "برعکس A",
+   "Le jeu": "بازی",
    "Le plus grand": "بزرگ‌تر",
    "Le plus petit": "کوچک‌تر",
+   "Le temps du jeu": "زمان بازی",
    "Le texte": "متن",
    "Lecture auto": "خواندن خودکار",
    "Les choix": "گزینه‌ها",
@@ -10893,17 +12063,21 @@
    "Limiter variable": "محدود کردن متغیر",
    "Limites de la caméra": "محدوده دوربین",
    "Liste de l'histoire": "فهرست داستان",
+   "Listes": "فهرست‌ها",
    "Lueur": "هاله",
    "Lumière": "نور",
+   "Lumière et ombre": "نور و سایه",
    "Là où elle en était": "از همان‌جا که بود",
    "Légère": "ملایم",
    "Magie": "جادو",
    "Marquer comme ayant joué": "علامت زدن: بازی کرده",
    "Maximum": "بیشینه",
+   "Mes nœuds et scripts": "گره‌های من و اسکریپت‌ها",
    "Mettre": "افزودن",
    "Mettre en pause": "مکث",
    "Mettre la vidéo en pause": "مکث ویدیو",
    "Miroir": "آینه",
+   "Mode Novel": "حالت Novel",
    "Mode SMS": "حالت پیامک",
    "Mode roman": "حالت رمان",
    "Modifier la progression": "تغییر پیشرفت",
@@ -10969,9 +12143,14 @@
    "Ouvrir le HUD": "باز کردن HUD",
    "Ouvrir un lien": "باز کردن پیوند",
    "Paires reliées": "جفت‌های وصل‌شده",
+   "Pantin physique": "عروسک فیزیکی",
+   "Parler": "حرف زدن",
    "Particules": "ذرات",
+   "Particules et effets": "ذرات و جلوه‌ها",
    "Partie auto": "ذخیره خودکار",
    "Partie dans un emplacement": "بازی در یک جایگاه",
+   "Partie et succès": "ذخیره و دستاوردها",
+   "Partie gardée": "بازی ذخیره‌شده",
    "Parties gardées": "بازی‌های ذخیره‌شده",
    "Pas moins que": "نه کمتر از",
    "Pas plus d'une fois toutes les": "حداکثر یک بار در هر",
@@ -10989,6 +12168,7 @@
    "Pendant la durée": "در طول مدت",
    "Personnage de plateforme": "شخصیت سکویی",
    "Personnage vu de dessus": "شخصیت از بالا",
+   "Personnages et décor": "شخصیت‌ها و پس‌زمینه",
    "Petit message": "پیام کوچک",
    "Peut rejouer": "می‌تواند دوباره بازی کند",
    "Phrase d'avant": "جمله قبلی",
@@ -11002,6 +12182,7 @@
    "Plan de cinéma (3D)": "نمای سینمایی (3D)",
    "Plateforme mobile": "سکوی متحرک",
    "Pluie": "باران",
+   "Plusieurs objets": "چند شیء",
    "Poids": "وزن",
    "Points": "امتیاز",
    "Points de vie": "مقدار جان",
@@ -11014,6 +12195,7 @@
    "Pour chaque objet du tag": "برای هر شیء برچسب",
    "Pour chaque objet proche": "برای هر شیء نزدیک",
    "Pour chaque élément": "برای هر مورد",
+   "Pour vérifier": "برای بررسی",
    "Poursuivre": "تعقیب",
    "Pousser (3D)": "هل دادن (3D)",
    "Pousser (angle, force)": "هل دادن (زاویه، نیرو)",
@@ -11053,12 +12235,14 @@
    "Quoi retirer": "چه چیزی برداشته شود",
    "Racine carrée": "جذر",
    "Raideur": "سفتی",
+   "Ranger des objets": "چیدن شیءها",
    "Ranger en ligne": "چیدن در یک ردیف",
    "Rebond (%)": "جهش (%)",
    "Rebond et frottement": "جهش و اصطکاک",
    "Recommencer la scène": "شروع دوباره صحنه",
    "Recommencer le jeu": "شروع دوباره بازی",
    "Relier": "اتصال",
+   "Relier et dessiner": "وصل کردن و کشیدن",
    "Relier les paires": "وصل کردن جفت‌ها",
    "Relier les points": "وصل کردن نقطه‌ها",
    "Remettre au départ": "برگرداندن به شروع",
@@ -11092,9 +12276,11 @@
    "Sauter vers": "پرش به سوی",
    "Sautiller": "جست‌وخیز",
    "Sauvegarder": "ذخیره",
+   "Scène dans la scène": "صحنه در صحنه",
    "Scène précédente": "صحنه قبلی",
    "Scène suivante": "صحنه بعدی",
    "Scène à rejouer (galerie)": "صحنه قابل تکرار (گالری)",
+   "Se déplacer par cases": "حرکت خانه به خانه",
    "Secondes": "ثانیه",
    "Selon la valeur": "بر اساس مقدار",
    "Si a déjà joué": "اگر قبلاً بازی کرده",
@@ -11135,9 +12321,11 @@
    "Sur le côté": "از کنار",
    "Sélectionner": "انتخاب",
    "Séquence": "توالی",
+   "Tableaux": "جدول‌ها",
    "Tag": "برچسب",
    "Tag des points": "برچسب نقطه‌ها",
    "Tag des étapes": "برچسب گام‌ها",
+   "Tags": "برچسب‌ها",
    "Taille": "اندازه",
    "Taille (%)": "اندازه (%)",
    "Taille de la liste": "اندازه فهرست",
@@ -11154,6 +12342,7 @@
    "Terrain sous un objet": "زمین زیر یک شیء",
    "Texte": "متن",
    "Texte plein écran": "متن تمام‌صفحه",
+   "Textes": "متن‌ها",
    "Tirer": "شلیک",
    "Tirer au hasard": "انتخاب تصادفی",
    "Titre": "عنوان",
@@ -11161,6 +12350,7 @@
    "Tombe dans le vide": "در فضای خالی می‌افتد",
    "Touché par le doigt": "لمس‌شده با انگشت",
    "Tour de jeu": "نوبت بازی",
+   "Tour par tour": "نوبتی",
    "Tourne autour": "دور او می‌چرخد",
    "Tourner": "چرخاندن",
    "Tous ses pareils": "همه همانندهایش",
@@ -11179,12 +12369,14 @@
    "Trouver le plus proche": "یافتن نزدیک‌ترین",
    "Un cran derrière": "یک پله پشت",
    "Un cran devant": "یک پله جلو",
+   "Un objet": "یک شیء",
    "Une chance sur 100": "شانس از 100",
    "Une fois": "یک بار",
    "Valeur": "مقدار",
    "Valeur d'un objet": "مقدار یک شیء",
    "Valeur d'un script": "مقدار اسکریپت",
    "Valeur de variable": "مقدار متغیر",
+   "Valeurs et suite": "مقدارها و ترتیب",
    "Variable changée": "متغیر تغییر کرد",
    "Variable par son nom": "متغیر با نامش",
    "Variables": "متغیرها",
@@ -11196,7 +12388,9 @@
    "Vert": "سبز",
    "Vibration": "لرزش",
    "Vider la liste": "خالی کردن فهرست",
+   "Vidéo": "ویدیو",
    "Vie": "جان",
+   "Vie et combat": "جان و نبرد",
    "Violet": "بنفش",
    "Visible": "نمایان",
    "Visibles": "نمایان",
@@ -11281,6 +12475,8 @@
    "Ajouter un tag": "添加标签",
    "Ajouter à la liste": "添加到列表",
    "Ajouter à variable": "增加变量",
+   "Aligner 3": "三消",
+   "Aller quelque part": "去某处",
    "Aller à la case": "前往格子",
    "Aller à la ligne du dialogue": "跳到对话的某一行",
    "Aller à la scène": "前往场景",
@@ -11288,10 +12484,12 @@
    "Aller-retour": "往返",
    "Ambiance": "氛围",
    "Ambiance 3D": "3D 氛围",
+   "Ambiance et décor": "氛围和布景",
    "Amortissement (%)": "阻尼 (%)",
    "Angle": "角度",
    "Angle (°)": "角度 (°)",
    "Angle vers": "朝向角度",
+   "Animation": "动画",
    "Apparaître": "淡入",
    "Appareil secoué": "摇晃设备时",
    "Apparence": "外观",
@@ -11306,6 +12504,7 @@
    "Arrêter le mouvement": "停止运动",
    "Arrêter les passages": "停止经过",
    "Arrêter un script": "停止脚本",
+   "Attacher deux objets": "连接两个物体",
    "Attaque": "攻击",
    "Attaquer": "攻击",
    "Attendre": "等待",
@@ -11318,8 +12517,10 @@
    "Aucune": "无",
    "Autour du héros (3D)": "围绕主角 (3D)",
    "Autre...": "其他...",
+   "Autres": "其他",
    "Avancer": "移动",
    "Avancer d'une case": "前进一格",
+   "Avancer et sauter": "前进和跳跃",
    "Avec les centièmes": "精确到百分之一",
    "B": "B",
    "Barre": "硬杆",
@@ -11329,6 +12530,7 @@
    "Blanc": "白色",
    "Bleu": "蓝色",
    "Bonjour !": "你好！",
+   "Bord de l'écran": "屏幕边缘",
    "Bords assombris": "边缘变暗",
    "Bouger au joystick": "用摇杆移动",
    "Bouger en penchant": "倾斜移动",
@@ -11336,6 +12538,7 @@
    "Bouton appuyé": "按钮按下",
    "Bouton relâché": "按钮松开",
    "Bouton retour": "返回键",
+   "Boutons du jeu": "游戏按钮",
    "Boîte de dialogue": "对话框",
    "Bravo !": "真棒！",
    "Brouillard": "雾",
@@ -11345,6 +12548,8 @@
    "Cacher les cases": "隐藏格子",
    "Cachées": "隐藏",
    "Calcul": "计算",
+   "Caméra": "摄像机",
+   "Caméra 3D": "3D 镜头",
    "Caméra au doigt": "手指移动摄像机",
    "Caméra de télé": "电视摄像机",
    "Caméra et écran": "摄像机和屏幕",
@@ -11357,12 +12562,17 @@
    "Case du tableau": "表格单元格",
    "Case touchée": "点按的格子",
    "Cases": "格子",
+   "Cases accessibles et terrain": "可到达的格子和地形",
+   "Cases et puzzles": "格子和解谜",
    "Cases remplies": "已填满的格子",
    "Casser une liaison (pantin)": "断开连接（人偶）",
+   "Ce qui arrive à un objet": "物体发生的事",
    "Ce qui ne bouge pas": "不动的部分",
    "Centrer sur sa case": "在格子中居中",
    "Cet objet seulement": "仅此对象",
    "Champ de vision (3D)": "视野 (3D)",
+   "Changer": "更换",
+   "Changer de scène": "切换场景",
    "Changer l'image": "更换图片",
    "Changer la couleur": "更改颜色",
    "Changer la police": "更改字体",
@@ -11374,6 +12584,7 @@
    "Charger": "读取",
    "Charnière": "铰链",
    "Choisir au hasard par tag": "按标签随机选择",
+   "Choisir un pion": "选择棋子",
    "Choix 1": "选项 1",
    "Choix 2": "选项 2",
    "Choix montré": "显示的选项",
@@ -11386,6 +12597,7 @@
    "Combien en plus": "增加多少",
    "Combinaison de cartes": "牌型",
    "Combiner deux objets": "组合两个对象",
+   "Commandé par le joueur": "由玩家控制",
    "Comme au début": "恢复最初",
    "Commencer": "开始",
    "Comparer deux valeurs": "比较两个值",
@@ -11393,6 +12605,7 @@
    "Condition": "条件",
    "Conditions": "条件",
    "Confettis": "彩纸",
+   "Contacts entre objets": "物体接触",
    "Continuer": "继续",
    "Conversation de téléphone": "手机聊天",
    "Corde": "绳子",
@@ -11409,6 +12622,7 @@
    "Course avec dépassements (en boucle)": "带超车的赛跑（循环）",
    "Coût (pas)": "消耗（步）",
    "Coût de la case touchée": "点按的格子消耗",
+   "Créer": "创建",
    "Créer une copie à": "创建副本到",
    "Cycle jour et nuit": "昼夜循环",
    "Dans ses yeux": "第一人称",
@@ -11427,13 +12641,19 @@
    "Disparaître": "淡出",
    "Distance en cases": "格子距离",
    "Distance entre": "两者距离",
+   "Distance et vue": "距离和视线",
+   "Doigt et boutons": "手指和按钮",
+   "Doigt sur l'écran": "手指点屏幕",
+   "Doigt sur un objet": "手指点物体",
    "Donner de la vie": "增加生命值",
    "Donner un tag": "设置标签",
    "Douceur de la caméra": "摄像机平滑度",
    "Droite": "右",
    "Débloquer un succès": "解锁成就",
    "Début de la scène": "场景开始",
+   "Début et fin": "开头和结尾",
    "Décor (traversable)": "背景（可穿过）",
+   "Décor qui passe": "经过的布景",
    "Décrocher": "解除挂接",
    "Défense 0": "防御 0",
    "Défense 1": "防御 1",
@@ -11444,6 +12664,7 @@
    "Défilement du décor": "背景滚动",
    "Dégâts": "伤害",
    "Dégâts autour": "范围伤害",
+   "Départ et temps": "开始和时间",
    "Déplacer de": "移动距离",
    "Désactiver (grisé)": "禁用（变灰）",
    "Désélectionner": "取消选中",
@@ -11457,6 +12678,7 @@
    "Effacer le message": "清除消息",
    "Effacer les traits": "擦除线条",
    "Effet lumineux": "发光特效",
+   "Effets d'écran": "屏幕特效",
    "Emplacement": "存档位",
    "Emplacement (1 à 6)": "存档位（1 到 6）",
    "En arrière": "向后",
@@ -11498,6 +12720,7 @@
    "Force (%)": "强度 (%)",
    "Force de la lampe (3D)": "灯光强度 (3D)",
    "Force du moteur": "引擎力量",
+   "Forces": "力",
    "Forme de la grille": "网格形状",
    "Forte": "强",
    "Forêt": "森林绿",
@@ -11528,10 +12751,14 @@
    "Hauteur de la case touchée": "点按的格子高度",
    "Hauteur sous un objet": "对象下方的高度",
    "Hexagones": "六边形",
+   "Histoire et dialogue": "故事和对话",
    "Historique": "历史记录",
    "Hélicoptère": "直升机",
    "Ici": "这里",
+   "Image et taille": "图片和大小",
    "Inclinaison à zéro": "倾斜归零",
+   "Interface": "界面",
+   "Interface, variables, vidéo": "界面、变量、视频",
    "Isométrique": "等距",
    "Jaune": "黄色",
    "Jeu et scènes": "游戏和场景",
@@ -11545,6 +12772,7 @@
    "Joueur en cours": "当前玩家",
    "Jour": "白天",
    "Joystick": "摇杆",
+   "L'appareil bouge": "设备移动",
    "L'autre objet": "另一个对象",
    "L'inverse de maintenant": "与当前相反",
    "L'objet concerné": "相关对象",
@@ -11560,8 +12788,10 @@
    "Largeur (m)": "宽度（米）",
    "Le cacher": "隐藏它",
    "Le contraire de A": "A 的相反",
+   "Le jeu": "游戏",
    "Le plus grand": "较大的",
    "Le plus petit": "较小的",
+   "Le temps du jeu": "游戏的时间",
    "Le texte": "文本内容",
    "Lecture auto": "自动阅读",
    "Les choix": "选项列表",
@@ -11572,17 +12802,21 @@
    "Limiter variable": "限制变量",
    "Limites de la caméra": "摄像机范围",
    "Liste de l'histoire": "故事列表",
+   "Listes": "列表",
    "Lueur": "辉光",
    "Lumière": "光照",
+   "Lumière et ombre": "光和影",
    "Là où elle en était": "从上次的位置",
    "Légère": "轻",
    "Magie": "魔法",
    "Marquer comme ayant joué": "标记为已行动",
    "Maximum": "最大值",
+   "Mes nœuds et scripts": "我的节点和脚本",
    "Mettre": "添加",
    "Mettre en pause": "暂停",
    "Mettre la vidéo en pause": "暂停视频",
    "Miroir": "镜像",
+   "Mode Novel": "Novel 模式",
    "Mode SMS": "短信模式",
    "Mode roman": "小说模式",
    "Modifier la progression": "修改进度",
@@ -11648,9 +12882,14 @@
    "Ouvrir le HUD": "打开 HUD",
    "Ouvrir un lien": "打开链接",
    "Paires reliées": "已连接的配对",
+   "Pantin physique": "物理人偶",
+   "Parler": "说话",
    "Particules": "粒子",
+   "Particules et effets": "粒子和特效",
    "Partie auto": "自动存档",
    "Partie dans un emplacement": "存档位中的进度",
+   "Partie et succès": "存档和成就",
+   "Partie gardée": "存档",
    "Parties gardées": "已保存的进度",
    "Pas moins que": "不小于",
    "Pas plus d'une fois toutes les": "最短间隔",
@@ -11668,6 +12907,7 @@
    "Pendant la durée": "在时长内",
    "Personnage de plateforme": "平台跳跃角色",
    "Personnage vu de dessus": "俯视角色",
+   "Personnages et décor": "角色和背景",
    "Petit message": "小提示",
    "Peut rejouer": "可再次行动",
    "Phrase d'avant": "上一句台词",
@@ -11681,6 +12921,7 @@
    "Plan de cinéma (3D)": "电影镜头（3D）",
    "Plateforme mobile": "移动平台",
    "Pluie": "雨",
+   "Plusieurs objets": "多个物体",
    "Poids": "重量",
    "Points": "点数",
    "Points de vie": "生命值",
@@ -11693,6 +12934,7 @@
    "Pour chaque objet du tag": "对每个带标签的对象",
    "Pour chaque objet proche": "对每个附近的对象",
    "Pour chaque élément": "对每个元素",
+   "Pour vérifier": "用于检查",
    "Poursuivre": "追赶",
    "Pousser (3D)": "推动 (3D)",
    "Pousser (angle, force)": "推动（角度、力）",
@@ -11732,12 +12974,14 @@
    "Quoi retirer": "移除什么",
    "Racine carrée": "平方根",
    "Raideur": "硬度",
+   "Ranger des objets": "排列物体",
    "Ranger en ligne": "排成一行",
    "Rebond (%)": "弹性 (%)",
    "Rebond et frottement": "弹性和摩擦",
    "Recommencer la scène": "重新开始场景",
    "Recommencer le jeu": "重新开始游戏",
    "Relier": "连接",
+   "Relier et dessiner": "连线和画画",
    "Relier les paires": "连接配对",
    "Relier les points": "连点成线",
    "Remettre au départ": "回到起点",
@@ -11771,9 +13015,11 @@
    "Sauter vers": "跳向",
    "Sautiller": "蹦跳",
    "Sauvegarder": "保存",
+   "Scène dans la scène": "场景中的场景",
    "Scène précédente": "上一个场景",
    "Scène suivante": "下一个场景",
    "Scène à rejouer (galerie)": "可重玩的场景（画廊）",
+   "Se déplacer par cases": "按格子移动",
    "Secondes": "秒",
    "Selon la valeur": "根据值",
    "Si a déjà joué": "如果已行动",
@@ -11814,9 +13060,11 @@
    "Sur le côté": "在侧面",
    "Sélectionner": "选中",
    "Séquence": "顺序执行",
+   "Tableaux": "表格",
    "Tag": "标签",
    "Tag des points": "点的标签",
    "Tag des étapes": "路线点的标签",
+   "Tags": "标签",
    "Taille": "大小",
    "Taille (%)": "大小（%）",
    "Taille de la liste": "列表大小",
@@ -11833,6 +13081,7 @@
    "Terrain sous un objet": "对象下方的地形",
    "Texte": "文本",
    "Texte plein écran": "全屏文本",
+   "Textes": "文本",
    "Tirer": "射击",
    "Tirer au hasard": "随机抽取",
    "Titre": "标题",
@@ -11840,6 +13089,7 @@
    "Tombe dans le vide": "掉入虚空",
    "Touché par le doigt": "被手指点按",
    "Tour de jeu": "游戏回合",
+   "Tour par tour": "回合制",
    "Tourne autour": "环绕",
    "Tourner": "旋转",
    "Tous ses pareils": "所有同类对象",
@@ -11858,12 +13108,14 @@
    "Trouver le plus proche": "寻找最近的",
    "Un cran derrière": "后移一层",
    "Un cran devant": "前移一层",
+   "Un objet": "一个物体",
    "Une chance sur 100": "百分之几的概率",
    "Une fois": "一次",
    "Valeur": "值",
    "Valeur d'un objet": "对象的值",
    "Valeur d'un script": "脚本的值",
    "Valeur de variable": "变量的值",
+   "Valeurs et suite": "数值和流程",
    "Variable changée": "变量已改变",
    "Variable par son nom": "按名称取变量",
    "Variables": "变量",
@@ -11875,7 +13127,9 @@
    "Vert": "绿色",
    "Vibration": "振动",
    "Vider la liste": "清空列表",
+   "Vidéo": "视频",
    "Vie": "生命值",
+   "Vie et combat": "生命和战斗",
    "Violet": "紫色",
    "Visible": "可见",
    "Visibles": "可见",
@@ -11960,6 +13214,8 @@
    "Ajouter un tag": "タグを追加",
    "Ajouter à la liste": "リストに追加",
    "Ajouter à variable": "変数に加える",
+   "Aligner 3": "3つそろえる",
+   "Aller quelque part": "どこかへ行く",
    "Aller à la case": "マスへ移動",
    "Aller à la ligne du dialogue": "会話の行へ移動",
    "Aller à la scène": "シーンへ移動",
@@ -11967,10 +13223,12 @@
    "Aller-retour": "往復",
    "Ambiance": "雰囲気",
    "Ambiance 3D": "3Dの雰囲気",
+   "Ambiance et décor": "雰囲気と背景",
    "Amortissement (%)": "減衰 (%)",
    "Angle": "角度",
    "Angle (°)": "角度 (°)",
    "Angle vers": "相手への角度",
+   "Animation": "アニメーション",
    "Apparaître": "現れる",
    "Appareil secoué": "端末を振ったとき",
    "Apparence": "外観",
@@ -11985,6 +13243,7 @@
    "Arrêter le mouvement": "動きを停止",
    "Arrêter les passages": "横切りを停止",
    "Arrêter un script": "スクリプトを停止",
+   "Attacher deux objets": "2つをつなぐ",
    "Attaque": "攻撃",
    "Attaquer": "攻撃",
    "Attendre": "待つ",
@@ -11997,8 +13256,10 @@
    "Aucune": "なし",
    "Autour du héros (3D)": "主人公の周り (3D)",
    "Autre...": "その他...",
+   "Autres": "その他",
    "Avancer": "進む",
    "Avancer d'une case": "1マス進む",
+   "Avancer et sauter": "進む・ジャンプ",
    "Avec les centièmes": "小数第2位まで",
    "B": "B",
    "Barre": "棒",
@@ -12008,6 +13269,7 @@
    "Blanc": "白",
    "Bleu": "青",
    "Bonjour !": "こんにちは！",
+   "Bord de l'écran": "画面の端",
    "Bords assombris": "暗いふち",
    "Bouger au joystick": "ジョイスティックで動かす",
    "Bouger en penchant": "傾けて動かす",
@@ -12015,6 +13277,7 @@
    "Bouton appuyé": "ボタンを押したとき",
    "Bouton relâché": "ボタンを離したとき",
    "Bouton retour": "戻るボタン",
+   "Boutons du jeu": "ゲームのボタン",
    "Boîte de dialogue": "会話ボックス",
    "Bravo !": "やったね！",
    "Brouillard": "霧",
@@ -12024,6 +13287,8 @@
    "Cacher les cases": "マスを非表示",
    "Cachées": "非表示",
    "Calcul": "計算",
+   "Caméra": "カメラ",
+   "Caméra 3D": "3Dカメラ",
    "Caméra au doigt": "指でカメラを動かす",
    "Caméra de télé": "テレビカメラ",
    "Caméra et écran": "カメラと画面",
@@ -12036,12 +13301,17 @@
    "Case du tableau": "データ表のマス",
    "Case touchée": "タッチしたマス",
    "Cases": "マス",
+   "Cases accessibles et terrain": "行けるマスと地形",
+   "Cases et puzzles": "マスとパズル",
    "Cases remplies": "埋まったマス",
    "Casser une liaison (pantin)": "つながりを切る（パペット）",
+   "Ce qui arrive à un objet": "オブジェクトに起きること",
    "Ce qui ne bouge pas": "動かないところ",
    "Centrer sur sa case": "マスの中央に合わせる",
    "Cet objet seulement": "このオブジェクトだけ",
    "Champ de vision (3D)": "視野 (3D)",
+   "Changer": "変更",
+   "Changer de scène": "シーンを変える",
    "Changer l'image": "画像を変更",
    "Changer la couleur": "色を変更",
    "Changer la police": "フォントを変更",
@@ -12053,6 +13323,7 @@
    "Charger": "ロード",
    "Charnière": "ちょうつがい",
    "Choisir au hasard par tag": "タグからランダムに選択",
+   "Choisir un pion": "コマを選ぶ",
    "Choix 1": "選択肢 1",
    "Choix 2": "選択肢 2",
    "Choix montré": "表示する選択肢",
@@ -12065,6 +13336,7 @@
    "Combien en plus": "増やす数",
    "Combinaison de cartes": "カードの役",
    "Combiner deux objets": "2つのオブジェクトを合体",
+   "Commandé par le joueur": "プレイヤーが操作",
    "Comme au début": "最初と同じ",
    "Commencer": "開始",
    "Comparer deux valeurs": "2つの値を比べる",
@@ -12072,6 +13344,7 @@
    "Condition": "条件",
    "Conditions": "条件",
    "Confettis": "紙吹雪",
+   "Contacts entre objets": "オブジェクトの接触",
    "Continuer": "続ける",
    "Conversation de téléphone": "スマホの会話",
    "Corde": "ロープ",
@@ -12088,6 +13361,7 @@
    "Course avec dépassements (en boucle)": "追い越しありのレース（ループ）",
    "Coût (pas)": "コスト（歩）",
    "Coût de la case touchée": "タッチしたマスのコスト",
+   "Créer": "作成",
    "Créer une copie à": "指定位置にコピーを作成",
    "Cycle jour et nuit": "昼と夜のサイクル",
    "Dans ses yeux": "本人の目線",
@@ -12106,13 +13380,19 @@
    "Disparaître": "消える",
    "Distance en cases": "マスの距離",
    "Distance entre": "2つの間の距離",
+   "Distance et vue": "距離と視界",
+   "Doigt et boutons": "指とボタン",
+   "Doigt sur l'écran": "画面に指",
+   "Doigt sur un objet": "オブジェクトに指",
    "Donner de la vie": "HPを増やす",
    "Donner un tag": "タグを付ける",
    "Douceur de la caméra": "カメラのなめらかさ",
    "Droite": "右",
    "Débloquer un succès": "実績を解除",
    "Début de la scène": "シーンの初め",
+   "Début et fin": "はじめと終わり",
    "Décor (traversable)": "背景（通り抜けられる）",
+   "Décor qui passe": "流れる背景",
    "Décrocher": "切り離す",
    "Défense 0": "防御 0",
    "Défense 1": "防御 1",
@@ -12123,6 +13403,7 @@
    "Défilement du décor": "背景のスクロール",
    "Dégâts": "ダメージ",
    "Dégâts autour": "周りにダメージ",
+   "Départ et temps": "開始と時間",
    "Déplacer de": "移動量を指定",
    "Désactiver (grisé)": "無効にする（グレー表示）",
    "Désélectionner": "選択を解除",
@@ -12136,6 +13417,7 @@
    "Effacer le message": "メッセージを消す",
    "Effacer les traits": "線を消す",
    "Effet lumineux": "光るエフェクト",
+   "Effets d'écran": "画面の効果",
    "Emplacement": "スロット",
    "Emplacement (1 à 6)": "スロット（1～6）",
    "En arrière": "後ろへ",
@@ -12177,6 +13459,7 @@
    "Force (%)": "強さ (%)",
    "Force de la lampe (3D)": "ランプの強さ (3D)",
    "Force du moteur": "エンジンの力",
+   "Forces": "力",
    "Forme de la grille": "グリッドの形",
    "Forte": "強い",
    "Forêt": "森",
@@ -12207,10 +13490,14 @@
    "Hauteur de la case touchée": "タッチしたマスの高さ",
    "Hauteur sous un objet": "オブジェクトの下の高さ",
    "Hexagones": "六角形",
+   "Histoire et dialogue": "物語と会話",
    "Historique": "履歴",
    "Hélicoptère": "ヘリコプター",
    "Ici": "ここ",
+   "Image et taille": "画像と大きさ",
    "Inclinaison à zéro": "傾きをリセット",
+   "Interface": "UI",
+   "Interface, variables, vidéo": "UI、変数、動画",
    "Isométrique": "アイソメトリック",
    "Jaune": "黄",
    "Jeu et scènes": "ゲームとシーン",
@@ -12224,6 +13511,7 @@
    "Joueur en cours": "今のプレイヤー",
    "Jour": "昼",
    "Joystick": "ジョイスティック",
+   "L'appareil bouge": "端末が動く",
    "L'autre objet": "相手のオブジェクト",
    "L'inverse de maintenant": "今の反対",
    "L'objet concerné": "対象のオブジェクト",
@@ -12239,8 +13527,10 @@
    "Largeur (m)": "幅（m）",
    "Le cacher": "非表示にする",
    "Le contraire de A": "Aの反対",
+   "Le jeu": "ゲーム",
    "Le plus grand": "大きい方",
    "Le plus petit": "小さい方",
+   "Le temps du jeu": "ゲームの時間",
    "Le texte": "テキスト",
    "Lecture auto": "自動送り",
    "Les choix": "選択肢",
@@ -12251,17 +13541,21 @@
    "Limiter variable": "変数の範囲を決める",
    "Limites de la caméra": "カメラの範囲",
    "Liste de l'histoire": "ストーリーのリスト",
+   "Listes": "リスト",
    "Lueur": "グロー",
    "Lumière": "光",
+   "Lumière et ombre": "光と影",
    "Là où elle en était": "続きから",
    "Légère": "弱い",
    "Magie": "魔法",
    "Marquer comme ayant joué": "行動済みにする",
    "Maximum": "最大",
+   "Mes nœuds et scripts": "マイノードとスクリプト",
    "Mettre": "付ける",
    "Mettre en pause": "一時停止",
    "Mettre la vidéo en pause": "動画を一時停止",
    "Miroir": "反転",
+   "Mode Novel": "Novelモード",
    "Mode SMS": "SMSモード",
    "Mode roman": "小説モード",
    "Modifier la progression": "進み具合を変更",
@@ -12327,9 +13621,14 @@
    "Ouvrir le HUD": "HUDを開く",
    "Ouvrir un lien": "リンクを開く",
    "Paires reliées": "つながったペア",
+   "Pantin physique": "物理人形",
+   "Parler": "話す",
    "Particules": "パーティクル",
+   "Particules et effets": "パーティクルと効果",
    "Partie auto": "自動保存データ",
    "Partie dans un emplacement": "スロットのプレイデータ",
+   "Partie et succès": "セーブと実績",
+   "Partie gardée": "セーブデータ",
    "Parties gardées": "保存したプレイデータ",
    "Pas moins que": "これより小さくしない",
    "Pas plus d'une fois toutes les": "くり返しの最短間隔",
@@ -12347,6 +13646,7 @@
    "Pendant la durée": "決めた時間の間",
    "Personnage de plateforme": "横から見たキャラクター",
    "Personnage vu de dessus": "上から見たキャラクター",
+   "Personnages et décor": "キャラクターと背景",
    "Petit message": "短いメッセージ",
    "Peut rejouer": "もう一度行動できる",
    "Phrase d'avant": "前のセリフ",
@@ -12360,6 +13660,7 @@
    "Plan de cinéma (3D)": "映画のカット（3D）",
    "Plateforme mobile": "動く足場",
    "Pluie": "雨",
+   "Plusieurs objets": "複数のオブジェクト",
    "Poids": "重さ",
    "Points": "ポイント",
    "Points de vie": "HP",
@@ -12372,6 +13673,7 @@
    "Pour chaque objet du tag": "タグのオブジェクトごとに",
    "Pour chaque objet proche": "近くのオブジェクトごとに",
    "Pour chaque élément": "要素ごとに繰り返す",
+   "Pour vérifier": "確認用",
    "Poursuivre": "追いかける",
    "Pousser (3D)": "押す (3D)",
    "Pousser (angle, force)": "押す（角度、力）",
@@ -12411,12 +13713,14 @@
    "Quoi retirer": "外すもの",
    "Racine carrée": "平方根",
    "Raideur": "硬さ",
+   "Ranger des objets": "オブジェクトを並べる",
    "Ranger en ligne": "一列に並べる",
    "Rebond (%)": "はね返り (%)",
    "Rebond et frottement": "はね返りと摩擦",
    "Recommencer la scène": "シーンを最初から",
    "Recommencer le jeu": "ゲームを最初から",
    "Relier": "つなぐ",
+   "Relier et dessiner": "つなぐ・描く",
    "Relier les paires": "ペアをつなぐ",
    "Relier les points": "点をつなぐ",
    "Remettre au départ": "最初の位置に戻す",
@@ -12450,9 +13754,11 @@
    "Sauter vers": "跳び移る",
    "Sautiller": "ぴょんぴょん跳ねる",
    "Sauvegarder": "保存",
+   "Scène dans la scène": "シーンの中のシーン",
    "Scène précédente": "前のシーン",
    "Scène suivante": "次のシーン",
    "Scène à rejouer (galerie)": "もう一度見られるシーン（ギャラリー）",
+   "Se déplacer par cases": "マスで動く",
    "Secondes": "秒",
    "Selon la valeur": "値で分ける",
    "Si a déjà joué": "もし行動済みなら",
@@ -12493,9 +13799,11 @@
    "Sur le côté": "横から",
    "Sélectionner": "選択",
    "Séquence": "順番に実行",
+   "Tableaux": "表",
    "Tag": "タグ",
    "Tag des points": "点のタグ",
    "Tag des étapes": "通過点のタグ",
+   "Tags": "タグ",
    "Taille": "サイズ",
    "Taille (%)": "サイズ（%）",
    "Taille de la liste": "リストのサイズ",
@@ -12512,6 +13820,7 @@
    "Terrain sous un objet": "オブジェクトの下の地形",
    "Texte": "テキスト",
    "Texte plein écran": "全画面テキスト",
+   "Textes": "テキスト",
    "Tirer": "撃つ",
    "Tirer au hasard": "ランダムに選ぶ",
    "Titre": "タイトル",
@@ -12519,6 +13828,7 @@
    "Tombe dans le vide": "穴に落ちたとき",
    "Touché par le doigt": "指でタッチされている",
    "Tour de jeu": "ゲームのターン",
+   "Tour par tour": "ターン制",
    "Tourne autour": "周りを回る",
    "Tourner": "回転する",
    "Tous ses pareils": "同じ種類すべて",
@@ -12537,12 +13847,14 @@
    "Trouver le plus proche": "一番近いものを探す",
    "Un cran derrière": "1つ後ろへ",
    "Un cran devant": "1つ前へ",
+   "Un objet": "1つのオブジェクト",
    "Une chance sur 100": "確率（100回中）",
    "Une fois": "1回",
    "Valeur": "値",
    "Valeur d'un objet": "オブジェクトの値",
    "Valeur d'un script": "スクリプトの値",
    "Valeur de variable": "変数の値",
+   "Valeurs et suite": "値と流れ",
    "Variable changée": "変数が変わったとき",
    "Variable par son nom": "名前で指定した変数",
    "Variables": "変数",
@@ -12554,7 +13866,9 @@
    "Vert": "緑",
    "Vibration": "振動",
    "Vider la liste": "リストを空にする",
+   "Vidéo": "動画",
    "Vie": "HP",
+   "Vie et combat": "体力と戦闘",
    "Violet": "紫",
    "Visible": "表示",
    "Visibles": "表示",

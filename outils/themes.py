@@ -4,9 +4,9 @@ AIDES : l'accueil YopNext et le menu « Aides » de chaque page ('noeuds' = la p
 Hors fr / en : traduits par Claude, PAS RELUS."""
 AIDES = [
     ('🚀', 'debuter', ['accueil', 'bases', 'essentiel', 'langue']),
-    ('🧩', 'noeuds', ['noeuds', 'variables', 'scripts', 'noeud-script']),
-    ('🎮', 'objets', ['objet', 'parents', 'comportement', 'zone', 'voiture', 'prendre', 'prefab', 'interface', 'scene', 'parallaxe', 'lumieres', 'camera-3d', 'bandeau', 'grille']),
-    ('🎨', 'images', ['texte', 'titres', 'retouche', 'animation', 'animation-3d', 'particules', 'bruitages', 'musique']),
+    ('🧩', 'noeuds', ['noeuds', 'variables', 'tableaux', 'scripts', 'noeud-script']),
+    ('🎮', 'objets', ['objet', 'parents', 'comportement', 'zone', 'voiture', 'prendre', 'prefab', 'interface', 'scene', 'parallaxe', 'lumieres', 'camera-3d', 'bandeau', 'grille', 'terrain']),
+    ('🎨', 'images', ['texte', 'titres', 'retouche', 'animation', 'animation-3d', 'particules', 'bruitages', 'musique', 'video']),
     ('📖', 'histoires', ['novel', 'portrait']),
     ('📦', 'partager', ['projet', 'pc']),
 ]
