@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "If it does not work", 'souci'),
  ('ul', [
-  "**I can't see the grid button**: it only exists in a 3D scene.",
+  "**You are in a 2D scene**: the same button opens another window, read [The snap grid (2D)](guide:grille-2d).",
   "**There is a gap between the pieces**: the cells are not the size of the piece. Tap the piece, then **{N:Comme l'objet}**.",
   "**The eraser leaves a piece**: it is locked. Remove the padlock in the list of objects.",
   "**The brush refuses a prefab**: use **{N:Dupliquer à côté}**.",

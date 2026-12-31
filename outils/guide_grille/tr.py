@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Çalışmıyorsa", 'souci'),
  ('ul', [
-  "**Izgara düğmesini görmüyorum**: yalnızca 3D bir sahnede vardır.",
+  "**2D bir sahnedesiniz**: aynı düğme başka bir pencere açar, okuyun: [Mıknatıslı ızgara (2D)](guide:grille-2d).",
   "**Parçalar arasında boşluk kalıyor**: kareler parçanın boyutunda değil. Parçaya, sonra **{N:Comme l'objet}** düğmesine dokunun.",
   "**Silgi bir parçayı bırakıyor**: parçada kilit var. Nesne listesinden kaldırın.",
   "**Fırça prefab kabul etmiyor**: **{N:Dupliquer à côté}** kullanın.",

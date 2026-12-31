@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Si no funciona", 'souci'),
  ('ul', [
-  "**No veo el botón de cuadrícula**: solo existe en una escena 3D.",
+  "**Estás en una escena 2D**: el mismo botón abre otra ventana, lee [La cuadrícula magnética (2D)](guide:grille-2d).",
   "**Queda un hueco entre las piezas**: las casillas no tienen el tamaño de la pieza. Toca la pieza y luego **{N:Comme l'objet}**.",
   "**La goma deja una pieza**: tiene un candado. Quítalo en la lista de objetos.",
   "**El pincel rechaza un prefab**: usa **{N:Dupliquer à côté}**.",

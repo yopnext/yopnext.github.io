@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Wenn es nicht klappt", 'souci'),
  ('ul', [
-  "**Ich sehe den Raster-Knopf nicht**: Es gibt ihn nur in einer 3D-Szene.",
+  "**Du bist in einer 2D-Szene**: Derselbe Knopf öffnet ein anderes Fenster, lies [Das Fangraster (2D)](guide:grille-2d).",
   "**Zwischen den Teilen bleibt eine Lücke**: Die Felder haben nicht die Größe des Teils. Tippe auf das Teil, dann auf **{N:Comme l'objet}**.",
   "**Der Radierer lässt ein Teil stehen**: Es hat ein Schloss. Entferne es in der Objektliste.",
   "**Der Pinsel nimmt kein Prefab**: Nimm **{N:Dupliquer à côté}**.",

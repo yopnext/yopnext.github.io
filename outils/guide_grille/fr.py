@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Si ça ne marche pas", 'souci'),
  ('ul', [
-  "**Je ne vois pas le bouton quadrillage** : il n'existe que dans une scène 3D.",
+  "**Tu es dans une scène 2D** : le même bouton ouvre une autre fenêtre, lis [La grille aimantée (2D)](guide:grille-2d).",
   "**Il reste un trou entre les pièces** : les cases n'ont pas la taille de la pièce. Touche la pièce, puis **{N:Comme l'objet}**.",
   "**La gomme laisse une pièce** : elle a un cadenas. Enlève-le dans la liste des objets.",
   "**Le pinceau refuse un prefab** : utilise **{N:Dupliquer à côté}**.",

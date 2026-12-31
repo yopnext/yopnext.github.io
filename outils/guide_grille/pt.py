@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Se não funcionar", 'souci'),
  ('ul', [
-  "**Não vejo o botão da grade**: ele só existe em uma cena 3D.",
+  "**Você está em uma cena 2D**: o mesmo botão abre outra janela, leia [A grade magnética (2D)](guide:grille-2d).",
   "**Fica um buraco entre as peças**: as casas da grade não têm o tamanho da peça. Toque na peça, depois em **{N:Comme l'objet}**.",
   "**A borracha deixa uma peça**: ela tem um cadeado. Retire-o na lista de objetos.",
   "**O pincel recusa um prefab**: use **{N:Dupliquer à côté}**.",

@@ -2957,6 +2957,54 @@ Set **Controls** to **None**: the car stays parked. To make it drive by itself, 
 
 In **Examples**, open the online project “Car test”: a ramp, a slalom, crates and bumps. Also read Camera of a 3D scene (https://yopnext.github.io/guides/en/camera-3d.html) and Behaviour (https://yopnext.github.io/guides/en/comportement.html).
 
+### YopNext help: The snap grid in 2D in YopNext
+(https://yopnext.github.io/guides/en/grille-2d.html)
+
+Show a grid on your 2D scene in YopNext: platforms, traps and scenery snap to the cells, edge to edge, with no gap. Size, colour and start are adjustable.
+ℹ️ For YopNext, from version 310.
+
+
+#### What it is for
+
+In a 2D scene, the snap grid helps you place objects straight and edge to edge: platforms, floors, traps, crates. It is never shown during the game.
+
+#### Turn on the grid
+
+1. Open a 2D scene and tap the grid button at the top, next to **Move**. It turns blue and the window opens.
+2. Tap an object to select it. The window tells you how many cells it takes.
+3. Drag it: it snaps to the nearest cell.
+Tip: Turning on the grid moves nothing. The cross closes the window, but the grid stays on: tap the grid button to see the window again, and once more to turn it off.
+
+#### Place, duplicate, resize
+
+- **Drag**: the place where the object will land is shown in blue. Its bottom always rests on a line: a small crate really touches the floor.
+- **Duplicate**: the copy goes right next to it, in the first free place.
+- **Pull a handle**: the edge stops on a line, the opposite edge does not move.
+- **Add an object**: it arrives in a cell already.
+
+#### Choose the cell size
+
+- **−** and **+**, or type a number in **Cells (px)**. 100 pixels make 1 metre: the game screen is then 16 × 9 cells.
+- **Like the object**: the cells take the size of the selected object.
+- **Snap the object**: puts the selected object in the nearest cell. Handy for a level you have already started.
+- **Show** and **Snap** are separate: you can see the grid without objects snapping to it.
+
+#### The other settings
+
+- **Square cells**: turn it off to choose the width and the height separately.
+- **Colour**, **Visibility** and **Thickness**: to see the grid clearly on your scenery.
+- **In front of objects** or **Behind objects**: where the grid is drawn.
+- **In the centre**: one cell in the middle of the scene, like the cells of the **Place on the cell** node. **At the object**: the grid starts at the selected object.
+- **The drawing**: the empty space around an image is ignored. **Whole image**: it counts.
+
+#### If it does not work
+
+- **The object sticks out of its cell**: its size is not a whole number of cells. Pull a handle, or tap **Like the object**.
+- **There is a gap between two images**: in **More...**, choose **The drawing**.
+- **Only one side fits when I resize**: the object keeps its proportions. Turn off the chain next to **Width, height**.
+- **The handles do not snap**: the object is rotated at an angle.
+In 3D, the grid also has storeys, a brush and a rectangle: read Building with the grid (3D) (https://yopnext.github.io/guides/en/grille.html).
+
 ### YopNext help: Building with the snap grid in YopNext
 (https://yopnext.github.io/guides/en/grille.html)
 
@@ -3001,7 +3049,7 @@ Tip: Do it again for each kind of piece: floor, door, window. This button also w
 
 #### If it does not work
 
-- **I can't see the grid button**: it only exists in a 3D scene.
+- **You are in a 2D scene**: the same button opens another window, read The snap grid (2D) (https://yopnext.github.io/guides/en/grille-2d.html).
 - **There is a gap between the pieces**: the cells are not the size of the piece. Tap the piece, then **Like the object**.
 - **The eraser leaves a piece**: it is locked. Remove the padlock in the list of objects.
 - **The brush refuses a prefab**: use **Duplicate beside**.
@@ -3402,7 +3450,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 309): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 310): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 

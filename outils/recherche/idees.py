@@ -476,6 +476,10 @@ I('pencher-3d', '3d', '📐', {
     'fr': ("Pencher, tourner, agrandir un objet 3D", "pencher incliner tourner pivoter coucher allonger redresser droit agrandir étirer taille poser au sol bouger bandeau anneau anneaux flèches toboggan pente rampe toit tonneau angle désélectionner pont-levis pont levis trappe bascule balançoire charnière pendant le jeu"),
     'en': ("Tilt, turn or resize a 3D object", "tilt lean slope incline turn rotate lay down straighten upright resize stretch scale put on ground move toolbar ring rings arrows gizmo slide ramp roof barrel angle deselect drawbridge bridge trapdoor hatch seesaw swing hinge during the game")},
   noeuds=['Pencher un objet (3D)'], guides=['bandeau', 'bandeau#angle', 'bandeau#jeu'], projets=['essai_pencher', 'essai_pont'])
+I('grille-2d', 'objets', '📐', {
+    'fr': ("Aligner des plateformes avec une grille en 2D", "grille aimantée quadrillage case cases aligner coller bord à bord plateforme plateformes sol tuile tuiles trou espace droit poser placer niveau décor taille couleur aimant snap 2d"),
+    'en': ("Line up platforms with a grid in 2D", "grid snap snapping cell cells align line up edge to edge platform platforms floor tile tiles gap space straight place level scenery size colour color magnet 2d")},
+  guides=['grille-2d', 'grille-2d#taille', 'grille-2d#reglages'])
 I('grille-3d', '3d', '🧱', {
     'fr': ("Construire une maison, coller des pièces en 3D", "construire bâtiment maison mur murs sol route ville pièce pièces kit coller bord aligner grille aimantée quadrillage case étage pinceau rectangle gomme solide traverser pareils tous"),
     'en': ("Build a house, snap pieces together in 3D", "build building house wall walls floor road city piece pieces kit snap edge align grid cell tile storey brush rectangle eraser solid walk through identical all")},

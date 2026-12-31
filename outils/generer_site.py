@@ -69,6 +69,7 @@ GUIDES = [
     ('camera-3d', 'guide_camera3d'),
     ('bandeau', 'guide_bandeau'),
     ('voiture', 'guide_voiture'),
+    ('grille-2d', 'guide_grille2d'),
     ('grille', 'guide_grille'),
     ('terrain', 'guide_terrain'),
     ('lumieres', 'guide_lumieres'),

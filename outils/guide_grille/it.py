@@ -51,7 +51,7 @@ BLOCS = [
 
  ('h2', "Se non funziona", 'souci'),
  ('ul', [
-  "**Non vedo il pulsante della griglia**: esiste solo in una scena 3D.",
+  "**Sei in una scena 2D**: lo stesso pulsante apre un'altra finestra, leggi [La griglia magnetica (2D)](guide:grille-2d).",
   "**Resta un buco tra i pezzi**: le caselle non hanno la misura del pezzo. Tocca il pezzo, poi **{N:Comme l'objet}**.",
   "**La gomma lascia un pezzo**: ha un lucchetto. Toglilo nell'elenco degli oggetti.",
   "**Il pennello rifiuta un prefab**: usa **{N:Dupliquer à côté}**.",

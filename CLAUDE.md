@@ -42,6 +42,8 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   « Créer un corps » et « Atelier personnage » n'existent plus dans « + Ajouter » (même chose que Pantin) : ne pas les citer.
   31/12/2026, versions 308 et 309 : aide « Créer un parcours » (`parcours`, `outils/guide_parcours/`, 13 langues, hors fr / en PAS RELUES), nœud « Suivre le parcours » mis à jour dans la page des nœuds, idée `parcours` de la recherche.
   5 photos du robot du moteur, en français (`parcours_1` à `_5.jpg` = `parcours_1`, `2`, `3`, `5`, `6.png` du cas `parcours_tablette`). Section `#autre-scene` (Assets › Parcours) = version 309 : à fusionner quand la 309 est dans les Releases.
+  31/12/2026, version 310 : aide « La grille aimantée (2D) » (`grille-2d`, `outils/guide_grille2d/`, 13 langues, hors fr / en PAS RELUES), lien depuis l'aide `grille` (3D), idée `grille-2d` de la recherche. 4 photos en français par `photos.py` du même dossier
+  (petit niveau dessiné par le script, vrais touchers). À fusionner quand la 310 est dans les Releases. À COMPLÉTER quand la 2D aura le pinceau, le rectangle et la gomme.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».
