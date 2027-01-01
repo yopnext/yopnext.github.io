@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "با **{N:Glissé au doigt}** بازیکن شیء را می‌گیرد و با انگشت جابه‌جا می‌کند. وقتی رهایش کند، می‌افتد. برای پازل **{N:Gravité (0 = flotte)}** را 0 بگذار: همان جا که رها شده می‌ماند."),
 
  ('h2', "در 3D", '3d'),
- ('p', "پنجره همان است، با تنظیم‌های کمتر. نام **{N:Personnage de plateforme}** در آنجا **{N:Personnage (joystick, saut)}** است و **{N:Personnage vu de dessus}** وجود ندارد. از نسخهٔ ۲۸۲، **{N:Voiture}** هم هست: [ساختن ماشین](guide:voiture) را بخوان."),
+ ('p', 'پنجره همان است، با تنظیم\u200cهای کمتر. نام **{N:Personnage de plateforme}** در آنجا **{N:Personnage (joystick, saut)}** است و **{N:Personnage vu de dessus}** وجود ندارد. از نسخهٔ ۲۸۲، **{N:Voiture}** هم هست: [ساختن ماشین](guide:voiture) را بخوان. از نسخهٔ 318، **{N:Vaisseau}** هم هست: [ساختن موتور پرنده](guide:vaisseau) را بخوان.'),
 
  ('h2', "وارد خانه شدن در 3D: شکل جامد", 'forme'),
  ('p', "از نسخهٔ 271، تنظیم **{N:Forme solide}** (ستون **{N:Physique}**) تعیین می‌کند چه شکلی جلوی اشیای دیگر را بگیرد. مدلی که از **{N:Décor (traversable)}** به **{N:Solide (ne bouge pas)}** تغییر می‌دهید خودبه‌خود **{N:Exacte}** می‌گیرد. در پروژهٔ قدیمی، خودتان آن را انتخاب کنید."),

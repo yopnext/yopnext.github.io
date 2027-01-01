@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Sürmek", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: ileri gider. **{N:Freiner}**: fren yapar. Parmağını basılı tut: geri gider.",
-  "**<** ve **>**: döner.",
+  '**<** ve **>**: parmağın düğmenin biraz dışına kaysa bile döner (sürüm 318).',
   "Virajda **{N:Frein à main}**: kayar (drift).",
   "PC'de: klavyedeki oklar, el freni için boşluk tuşu.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: küçük sayı = yumuşak, sallanır. Büyük sayı = sert.",
   "**{N:Braquage (°)}**: sayı ne kadar büyükse o kadar keskin döner.",
   "**{N:Se remet sur ses roues}**: ters dönerse 2 saniye sonra kendi kendine doğrulur.",
+  '**{N:Reculer avec}** (sürüm 318): **{N:Frein}** = geri gitmek için parmağını frende tut. **{N:Bouton}** = ayrı bir **{N:Reculer}** düğmesi.',
  ]),
  ('tip', "Önce hazır ayarı seç, sonra sayıları değiştir: yeni bir hazır ayar hepsinin yerine geçer."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Oyuncusuz araba", 'seule'),
  ('p', "**{N:Commandes}** ayarını **{N:Aucune}** yap: araba park hâlinde kalır. Kendi kendine gitmesi için **{N:Au démarrage}** düğümünü **{N:Avancer}** düğümüne bağla: 5 = saniyede 5 metre, yani 18 km/sa."),
+
+ ('h2', 'Turbo, kalkış ve yarış', 'noeuds'),
+ ('p', '**{N:Turbo (véhicule 3D)}** ve **{N:Commander le véhicule (3D)}** düğümleri (sürüm 318) arabayla da çalışır: [Uçan motor yapmak](guide:vaisseau#turbo) yardımını oku. Rakipler, turlar ve bitiş için [Yarış yapmak](guide:course) yardımını oku.'),
 
  ('h2', "Ses, toz ve hız göstergesi", 'bruit'),
  ('ul', [

@@ -52,7 +52,12 @@ BLOCS = [
  ]),
  ('img', 'prendre/{langue}/hud.png', "HUD terbuka bersama permainan"),
  ('p', "Joystick dan tombol YopNext menghilang: milikmu menggantikannya. Node **{N:Bouton appuyé}**, diatur ke **{N:Action}**, menjalankan apa pun yang kamu mau. Contoh: [Mengambil dan melempar objek](guide:prendre)."),
+ ('p', 'Untuk mobil atau pesawat 3D (versi 318), **{N:Ce bouton fait}** juga menawarkan **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}**, dan **{N:Frein à main}**.'),
  ('tip', "Taruh juga skor atau bar nyawa di HUD ini: semuanya tetap di layar."),
+
+ ('h2', 'Tombol di dekat tepi', 'bords'),
+ ('p', 'Di layar yang sangat lebar, tombol HUD jadi terlalu ke tengah. Pilih tombolnya, lalu atur **{N:Collé au bord (HUD)}** ke **{N:À gauche}** atau **{N:À droite}** (versi 318): tombol tetap di bawah ibu jarimu. Berlaku juga untuk teks atau spidometer.'),
+ ('img', 'interface_6.jpg', 'Layar sangat lebar: tombol, peta mini, dan spidometer tetap di sisi layar'),
 
  ('h2', "Penggeser atau bar", 'curseur'),
  ('p', "**{N:Départ, min, max}**: nilai saat game dimulai, yang terkecil, dan yang terbesar."),

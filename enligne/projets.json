@@ -54,6 +54,58 @@
    }
   },
   {
+   "id": "motos_desert",
+   "fichier": "motos_desert-1.zip",
+   "essai_min": 318,
+   "categorie": "jeux",
+   "vignette": "motos_desert-1-hd.png",
+   "nom": {
+    "fr": "Motos du désert",
+    "en": "Desert Bikes",
+    "es": "Motos del desierto",
+    "de": "Wüstenbikes",
+    "it": "Moto del deserto",
+    "pt": "Motos do deserto",
+    "ru": "Мотоциклы пустыни",
+    "id": "Motor Gurun",
+    "tr": "Çöl Motorları",
+    "ar": "دراجات الصحراء",
+    "fa": "موتورهای بیابان",
+    "zh": "沙漠摩托",
+    "ja": "砂漠のバイク"
+   },
+   "theme": {
+    "fr": "Course de motos volantes",
+    "en": "Hover bike race",
+    "es": "Carrera de motos voladoras",
+    "de": "Rennen mit Schwebebikes",
+    "it": "Gara di moto volanti",
+    "pt": "Corrida de motos voadoras",
+    "ru": "Гонка на летающих мотоциклах",
+    "id": "Balapan motor terbang",
+    "tr": "Uçan motor yarışı",
+    "ar": "سباق دراجات طائرة",
+    "fa": "مسابقهٔ موتورهای پرنده",
+    "zh": "悬浮摩托比赛",
+    "ja": "ホバーバイクのレース"
+   },
+   "description": {
+    "fr": "3 tours contre 3 rivales, dans un canyon de sable puis une forêt : bosses, turbos, mini-carte et gros boutons sur les côtés. La course entière est faite avec des nœuds.",
+    "en": "3 laps against 3 rivals, through a sand canyon and then a forest: bumps, boosts, a mini-map and big buttons on the sides. The whole race is made with nodes.",
+    "es": "3 vueltas contra 3 rivales, por un cañón de arena y luego un bosque: baches, turbos, minimapa y botones grandes a los lados. Toda la carrera está hecha con nodos.",
+    "de": "3 Runden gegen 3 Gegner, durch eine Sandschlucht und dann einen Wald: Hügel, Turbos, Minikarte und große Buttons an den Seiten. Das ganze Rennen ist mit Knoten gemacht.",
+    "it": "3 giri contro 3 rivali, in un canyon di sabbia e poi in una foresta: dossi, turbo, minimappa e grandi pulsanti ai lati. Tutta la gara è fatta con i nodi.",
+    "pt": "3 voltas contra 3 rivais, em um cânion de areia e depois em uma floresta: lombadas, turbos, minimapa e botões grandes nos lados. A corrida inteira é feita com nós.",
+    "ru": "3 круга против 3 соперников через песчаный каньон, а затем лес: кочки, турбо, мини-карта и большие кнопки по бокам. Вся гонка сделана из узлов.",
+    "id": "3 putaran melawan 3 lawan, melewati ngarai pasir lalu hutan: gundukan, turbo, peta mini, dan tombol besar di sisi layar. Seluruh balapan dibuat dengan node.",
+    "tr": "3 rakibe karşı 3 tur, bir kum kanyonunda ve sonra ormanda: tümsekler, turbolar, mini harita ve yanlarda büyük düğmeler. Bütün yarış düğümlerle yapıldı.",
+    "ar": "3 لفات ضد 3 منافسين، في وادٍ رملي ثم في غابة: مطبات وتوربو وخريطة مصغرة وأزرار كبيرة على الجانبين. السباق كله مصنوع بالعقد.",
+    "fa": "3 دور در برابر 3 رقیب، در یک درهٔ شنی و سپس یک جنگل: دست‌انداز، توربو، نقشهٔ کوچک و دکمه‌های بزرگ در کناره‌ها. همهٔ مسابقه با گره‌ها ساخته شده است.",
+    "zh": "3 圈对 3 个对手，穿过沙子峡谷，再穿过森林：有起伏、加速冲刺、小地图，两侧有大按钮。整场比赛都用节点制作。",
+    "ja": "砂の峡谷と森を抜けて、3台のライバルと3周。でこぼこ、ターボ、ミニマップ、両側の大きなボタン。レース全体がノードで作られています。"
+   }
+  },
+  {
    "id": "buggy_atelier",
    "fichier": "buggy_atelier-7.zip",
    "essai_min": 305,

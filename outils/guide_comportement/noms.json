@@ -51,6 +51,7 @@
   "Tombe (gravité)": "يسقط (الجاذبية)",
   "Traversable par dessous": "يمكن عبوره من الأسفل",
   "Une échelle": "سلم",
+  "Vaisseau": "مركبة طائرة",
   "Vitesse (m/s)": "السرعة (m/s)",
   "Voiture": "سيارة",
   "▶  Jouer": "▶  تشغيل"
@@ -107,6 +108,7 @@
   "Tombe (gravité)": "Fällt (Schwerkraft)",
   "Traversable par dessous": "Von unten durchlässig",
   "Une échelle": "Eine Leiter",
+  "Vaisseau": "Gleiter",
   "Vitesse (m/s)": "Geschwindigkeit (m/s)",
   "Voiture": "Auto",
   "▶  Jouer": "▶  Spielen"
@@ -163,6 +165,7 @@
   "Tombe (gravité)": "Falls (gravity)",
   "Traversable par dessous": "One-way (pass from below)",
   "Une échelle": "A ladder",
+  "Vaisseau": "Hovercraft",
   "Vitesse (m/s)": "Speed (m/s)",
   "Voiture": "Car",
   "▶  Jouer": "▶  Play"
@@ -219,6 +222,7 @@
   "Tombe (gravité)": "Cae (gravedad)",
   "Traversable par dessous": "Se atraviesa desde abajo",
   "Une échelle": "Una escalera",
+  "Vaisseau": "Nave",
   "Vitesse (m/s)": "Velocidad (m/s)",
   "Voiture": "Coche",
   "▶  Jouer": "▶  Jugar"
@@ -275,6 +279,7 @@
   "Tombe (gravité)": "می‌افتد (گرانش)",
   "Traversable par dessous": "عبور از زیر",
   "Une échelle": "یک نردبان",
+  "Vaisseau": "سفینه",
   "Vitesse (m/s)": "سرعت (m/s)",
   "Voiture": "ماشین",
   "▶  Jouer": "▶  اجرا"
@@ -331,6 +336,7 @@
   "Tombe (gravité)": "Jatuh (gravitasi)",
   "Traversable par dessous": "Bisa ditembus dari bawah",
   "Une échelle": "Sebuah tangga",
+  "Vaisseau": "Pesawat",
   "Vitesse (m/s)": "Kecepatan (m/s)",
   "Voiture": "Mobil",
   "▶  Jouer": "▶  Main"
@@ -387,6 +393,7 @@
   "Tombe (gravité)": "Cade (gravità)",
   "Traversable par dessous": "Attraversabile da sotto",
   "Une échelle": "Una scala",
+  "Vaisseau": "Navetta",
   "Vitesse (m/s)": "Velocità (m/s)",
   "Voiture": "Auto",
   "▶  Jouer": "▶  Gioca"
@@ -443,6 +450,7 @@
   "Tombe (gravité)": "落ちる（重力）",
   "Traversable par dessous": "下から通り抜けられる",
   "Une échelle": "はしご",
+  "Vaisseau": "ホバー機",
   "Vitesse (m/s)": "速度 (m/s)",
   "Voiture": "車",
   "▶  Jouer": "▶  再生"
@@ -499,6 +507,7 @@
   "Tombe (gravité)": "Cai (gravidade)",
   "Traversable par dessous": "Atravessável por baixo",
   "Une échelle": "Uma escada",
+  "Vaisseau": "Nave",
   "Vitesse (m/s)": "Velocidade (m/s)",
   "Voiture": "Carro",
   "▶  Jouer": "▶  Jogar"
@@ -555,6 +564,7 @@
   "Tombe (gravité)": "Падает (гравитация)",
   "Traversable par dessous": "Проходима снизу",
   "Une échelle": "Лестница",
+  "Vaisseau": "Глайдер",
   "Vitesse (m/s)": "Скорость (м/с)",
   "Voiture": "Машина",
   "▶  Jouer": "▶  Играть"
@@ -611,6 +621,7 @@
   "Tombe (gravité)": "Düşer (yer çekimi)",
   "Traversable par dessous": "Alttan geçilebilir",
   "Une échelle": "Bir merdiven",
+  "Vaisseau": "Uçan araç",
   "Vitesse (m/s)": "Hız (m/s)",
   "Voiture": "Araba",
   "▶  Jouer": "▶  Oynat"
@@ -667,6 +678,7 @@
   "Tombe (gravité)": "下落（重力）",
   "Traversable par dessous": "可从下方穿过",
   "Une échelle": "梯子",
+  "Vaisseau": "飞行器",
   "Vitesse (m/s)": "速度 (m/s)",
   "Voiture": "汽车",
   "▶  Jouer": "▶  运行"

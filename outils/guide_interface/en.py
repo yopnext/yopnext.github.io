@@ -52,7 +52,12 @@ BLOCS = [
  ]),
  ('img', 'prendre/{langue}/hud.png', "The HUD opens with the game"),
  ('p', "YopNext's joystick and button disappear: yours replace them. The **{N:Bouton appuyé}** node, set to **{N:Action}**, starts whatever you want. Example: [Pick up and throw an object](guide:prendre)."),
+ ('p', 'For a 3D car or hovercraft (version 318), **{N:Ce bouton fait}** also offers **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}** and **{N:Frein à main}**.'),
  ('tip', "Put the score or the life bar in this HUD too: they will stay on the screen."),
+
+ ('h2', 'Buttons near the edges', 'bords'),
+ ('p', 'On a very wide screen, a HUD button ends up too close to the middle. Choose it, then set **{N:Collé au bord (HUD)}** to **{N:À gauche}** or **{N:À droite}** (version 318): it stays under your thumb. It also works for a text or a speedometer.'),
+ ('img', 'interface_6.jpg', 'A very wide screen: the buttons, the mini-map and the speedometer stay on the sides'),
 
  ('h2', "A slider or a bar", 'curseur'),
  ('p', "**{N:Départ, min, max}**: the value when the game starts, the smallest and the largest."),

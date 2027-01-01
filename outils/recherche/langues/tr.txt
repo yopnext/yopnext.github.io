@@ -128,6 +128,8 @@ lancer | Bir nesneyi kuvvetle fırlatmak veya itmek | fırlatma fırlat fırlatm
 corde | Bir ip, bir köprü, ipi kesmek | ip ipi halat kesme kes kesmek köprü zincir yay bağlama asma sarkaç salıncak menteşe
 pantin-physique | Buggy, vinç, bez bebek (fizikli kukla) | fizikli kukla bağ bağlar buggy vinç bez bebek ragdoll tekerlek süspansiyon amortisör yay halat menteşe kızak makara piston motor top parçalar
 vehicule | Bir araba, giden bir araç | araba arabası araç taşıt sürme sür sürmek tekerlek teker kamyon yarış yarışı motosiklet bisiklet kart gaz fren pedal direksiyon drift kayma süspansiyon hız göstergesi
+vaisseau | Uçan motor, süzülen araç | uçan motor araç gemi uçmak süzülmek havada hover speeder star wars wipeout fütüristik daire halı turbo hızlanma yatmak pilot
+course | Rakipli bir yarış | yarış yarışma pist parkur tur turlar sıra sıralama birinci rakip rakipler yapay zeka bilgisayar sürücü bitiş başlangıç sollama mini harita ralli grand prix
 accrocher | Bir nesneyi başka birine takmak | takma tak takmak bağlama bağla bağlamak yapıştırma tutturma tutma taşıma el eline silah
 aligner | 3 mücevheri yan yana getirmek (match 3) | match 3 üçlü eşleştirme eşleştir mücevher taş şeker candy crush ızgara sıra yan yana değiştirme
 cases | Kare kare ilerlemek | kare kareler hücre ızgara tahta satranç dama piyon altıgen izometrik taktik karo ilerleme

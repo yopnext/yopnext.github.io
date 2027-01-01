@@ -128,6 +128,8 @@ lancer | Lanciare o spingere un oggetto con forza | lanciare lancia lancio tirar
 corde | Una corda, un ponte, tagliare una corda | corda corde fune tagliare taglia ponte catena molla legare appendere pendolo altalena cerniera
 pantin-physique | Un buggy, una gru, una bambola di pezza (burattino fisico) | burattino fisico legame legami buggy gru bambola pezza ragdoll ruota sospensione ammortizzatore molla corda cerniera guida carrucola pistone motore palla pezzi
 vehicule | Un'auto, un veicolo con le ruote | auto macchina automobile veicolo guidare ruota ruote camion gara corsa moto kart accelerare frenare freno pedale sterzo sbandare derapata sospensione tachimetro
+vaisseau | Una moto volante, una navetta che fluttua | moto volante navetta astronave volare fluttuare galleggiare planare speeder star wars wipeout futuristico disco tappeto turbo boost inclinare pilotare
+course | Una gara con avversari | gara corsa circuito pista giro giri posizione classifica primo avversario avversari rivale ia computer pilota traguardo partenza sorpassare minimappa rally grand prix
 accrocher | Agganciare un oggetto a un altro | agganciare attaccare unire fissare legare tenere portare mano arma seguire
 aligner | Allineare 3 gemme (match 3) | allineare abbinare tre 3 gemme caramelle candy crush match griglia fila
 cases | Muoversi casella per casella | casella caselle cella griglia scacchiera tabellone scacchi dama pedina esagono isometrico tattica terreno

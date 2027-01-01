@@ -2207,7 +2207,7 @@ With **Dragged by finger**, the player grabs the object and moves it with a fing
 
 #### In 3D
 
-The window is the same, with fewer settings. **Platformer character** is called **Character (joystick, jump)**, and **Top-down character** does not exist. From version 282, there is also **Car**: read Make a car (https://yopnext.github.io/guides/en/voiture.html).
+The window is the same, with fewer settings. **Platformer character** is called **Character (joystick, jump)**, and **Top-down character** does not exist. From version 282, there is also **Car**: read Make a car (https://yopnext.github.io/guides/en/voiture.html). From version 318, there is also **Hovercraft**: read Make a hover bike (https://yopnext.github.io/guides/en/vaisseau.html).
 
 #### Going into a house in 3D: the solid shape
 
@@ -2980,7 +2980,7 @@ A 3D car that accelerates, brakes, drifts and jumps in YopNext, without a single
 #### Driving
 
 - **Accelerate**: it moves forward. **Brake**: it brakes. Keep your finger on it: it reverses.
-- **<** and **>**: it turns.
+- **<** and **>**: it turns, even if your finger slips a little off the button (version 318).
 - **Handbrake** during a bend: it drifts.
 - On PC: the arrow keys, and the space bar for the handbrake.
 
@@ -2993,6 +2993,7 @@ Choose the car. In **Settings**, section **Behaviour**, tap **Settings...**.
 - **Suspension (%)**: small number = soft, it sways. Big number = stiff.
 - **Steering (°)**: the bigger the number, the tighter it turns.
 - **Gets back on its wheels**: when it is upside down, it gets back up by itself after 2 seconds.
+- **Reverse with** (version 318): **Brake** = keep your finger on the brake to reverse. **Button** = a separate **Reverse** button.
 Tip: Choose the preset first, then change the numbers: a new preset replaces them all.
 
 #### With your own 3D model
@@ -3004,6 +3005,10 @@ The wheels turn if they are separate parts whose name starts with `wheel` or `ro
 #### A car without a player
 
 Set **Controls** to **None**: the car stays parked. To make it drive by itself, connect **On start** to the **Move** node: 5 = 5 metres per second, which is 18 km/h.
+
+#### Boost, start and race
+
+The **Boost (3D vehicle)** and **Control the vehicle (3D)** nodes (version 318) also work with a car: read Make a hover bike (https://yopnext.github.io/guides/en/vaisseau.html#turbo). For opponents, laps and a finish, read Make a race (https://yopnext.github.io/guides/en/course.html).
 
 #### Sound, dust and speedometer
 
@@ -3022,6 +3027,115 @@ Set **Controls** to **None**: the car stays parked. To make it drive by itself, 
 #### Going further
 
 In **Examples**, open the online project “Car test”: a ramp, a slalom, crates and bumps. Also read Camera of a 3D scene (https://yopnext.github.io/guides/en/camera-3d.html) and Behaviour (https://yopnext.github.io/guides/en/comportement.html).
+
+### YopNext help: Make a hover bike you can drive in YopNext
+(https://yopnext.github.io/guides/en/vaisseau.html)
+
+A hover bike or a 3D hovercraft that floats above the ground, follows the slopes and leans in the turns in YopNext: controls, settings, boost and nodes.
+ℹ️ For YopNext, from version 318. The screenshots are in French.
+
+
+#### The ready-made bike
+
+1. In a 3D scene, tap **+ Add...**, then **Hover bike**.
+2. Tap **▶  Play**. It hovers **without a single node**, and the camera follows it.
+
+#### Driving
+
+- **Accelerate**: it moves forward. **Brake**: it slows down, but never reverses.
+- **Reverse**: a separate button, to get unstuck.
+- **<** and **>**: it turns and leans. If your finger slips off the button, it keeps turning until you lift it.
+- On PC: the arrow keys.
+It follows the slopes by itself and never flips over. A cliff that is too steep stops it.
+
+#### The settings
+
+Choose the bike. In **Settings**, section **Behaviour**, tap **Settings...**.
+- **Hover height (m)**: the distance between the ground and the bike.
+- **Lean (°)**: how far it leans in the turns. 0 = it stays flat.
+- **Speed (km/h)**, **Acceleration** and **Brakes**: the bigger the number, the faster it goes, starts or stops.
+- **Grip (%)**: the smaller the number, the more it slides sideways in the turns.
+Tip: The **Controls** are the same as for the car: buttons, joystick, or tilting the device. Read Make a car (https://yopnext.github.io/guides/en/voiture.html#reglages).
+
+#### With your own 3D model
+
+Import your model and place it in the scene. In **Settings**, section **Behaviour**, choose **Hovercraft**. It works for a bike, a spaceship, a flying carpet...
+
+#### The boost
+
+Place an object on the track, an arrow for example, and give it the tag `turbo`. Then add these two nodes:
+The **Boost (3D vehicle)** node also works with a car. Braking cuts the effect.
+
+#### Controlling the bike with nodes
+
+The **Control the vehicle (3D)** node drives instead of the player. Example: the bike waits 3 seconds before it starts.
+- **Stop it**: it brakes and no longer responds. **Let the player drive**: the player takes over again.
+- **Accelerate**, **Brake**, **Reverse**: for a movie scene or a driver of your own.
+- **Turn left**, **Turn right**, **Go straight**: the steering only.
+- **Put back on the track**: it is put back in the middle of the circuit, stopped, facing the right way.
+Warning: An order lasts until **Let the player drive**. If the player can no longer drive, this is the node that is missing.
+
+#### If it does not work
+
+- **Hovercraft is not in the list**: it only exists in a 3D scene.
+- **It goes backwards when I accelerate**: the front of your model is on the wrong side. Turn it around in a 3D program, or use another one.
+- **It goes through a wall**: set the wall to **Solid (does not move)**.
+- **The boost does nothing**: the tag of the object and the tag in the node must be written the same way.
+
+#### Going further
+
+Add opponents: Make a race (https://yopnext.github.io/guides/en/course.html). Draw your own buttons and stick them to the edges of the screen: Buttons and interface (https://yopnext.github.io/guides/en/interface.html#hud). Draw the desert: 3D terrain (https://yopnext.github.io/guides/en/terrain.html).
+
+### YopNext help: Make a 3D race with opponents in YopNext
+(https://yopnext.github.io/guides/en/course.html)
+
+A circuit, opponents that drive by themselves, the position, the laps and the finish: a complete 3D race in YopNext, with just a few nodes.
+ℹ️ For YopNext, from version 318. The screenshots are in French.
+
+You need a vehicle to drive: a car (https://yopnext.github.io/guides/en/voiture.html) or a hover bike (https://yopnext.github.io/guides/en/vaisseau.html). This guide adds the race around it.
+
+#### 1. The circuit
+
+1. Place small objects, **Flat panel** shapes for example, in the middle of the track: one about every 15 metres, and an extra one in the bends.
+2. Give them all the same tag, for example `track`.
+3. Untick **Visible**: the player will not see them, but the circuit still works.
+Warning: Place them **in the order of the race**: what counts is the order of the **Scene objects** list. The first one is the starting line, and you need at least 3.
+
+#### 2. The opponents
+
+Add one more car or bike, then these two nodes:
+- It **really drives**: it brakes before the bends, follows the bumps and returns to the track if it gets stuck.
+- **Speed** is in metres per second: 22 = about 80 km/h. Too strong for the player? Lower this number.
+- Several opponents: one **Follow the route** node for each, with a slightly different speed.
+
+#### 3. The position and the lap
+
+The green node **Race (3D)** knows everything about the race. Here, the variable `position` follows the player's position. Show it with a text: `{position}`.
+- **Its position**: 1 = the player is first.
+- **Its lap**: the current lap, 1 at the start.
+- **Its finished laps**: 0 at the start.
+- **How many racers**: the player is counted.
+- **Distance to the track (m)**: to know if the player has left the track.
+Tip: Cutting across is useless: you have to go through all the steps. In your HUD scene, also add the **Mini-map** and the **Speedometer**.
+
+#### 4. The finish
+
+The **When a lap is done** event fires each time the line is crossed. After 3 laps, the race is over:
+To know if the player has won, look at **Its position** at that moment.
+
+#### 5. The player leaves the track
+
+Every second, we check how far away the player is. Beyond 20 metres, we put the bike back on the circuit:
+
+#### If it does not work
+
+- **The position stays at 0**: you need at least one opponent with **Follow the route**, set to **Race (in a loop)** or **Race with overtaking (in a loop)**.
+- **The opponents go all over the place**: the steps are not in the right order. Check the **Scene objects** list.
+- **An opponent cuts a bend**: add a step in the middle of the bend.
+
+#### Going further
+
+In **Examples**, open “Desert Bikes”: 3 laps against 3 rivals, a countdown, boosts and its own buttons. Everything is made with nodes. Also read Camera of a 3D scene (https://yopnext.github.io/guides/en/camera-3d.html) and Engine, dust and tyre marks (https://yopnext.github.io/guides/en/objet.html#moteur).
 
 ### YopNext help: The snap grid in 2D in YopNext
 (https://yopnext.github.io/guides/en/grille-2d.html)
@@ -3436,7 +3550,12 @@ YopNext shows a joystick and a jump button by itself. To use your own, make a **
 4. Tap **Style...** to change the colours, the pictures and the text.
 5. In the game scene, add these two nodes:
 YopNext's joystick and button disappear: yours replace them. The **Button pressed** node, set to **Action**, starts whatever you want. Example: Pick up and throw an object (https://yopnext.github.io/guides/en/prendre.html).
+For a 3D car or hovercraft (version 318), **This button does** also offers **Accelerate**, **Brake**, **Reverse** and **Handbrake**.
 Tip: Put the score or the life bar in this HUD too: they will stay on the screen.
+
+#### Buttons near the edges
+
+On a very wide screen, a HUD button ends up too close to the middle. Choose it, then set **Stuck to the edge (HUD)** to **Left** or **Right** (version 318): it stays under your thumb. It also works for a text or a speedometer.
 
 #### A slider or a bar
 
@@ -3585,7 +3704,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 315): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 342 nodes of YopNext (version 318): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3632,6 +3751,7 @@ How to read the list:
 - When leaving the screen [Quand sort de l'écran] (#sort_ecran): Fires when the object is completely off the screen. Settings: Object: one object of the scene; Choices: This object only · All of its kind.
 - When an enemy attacks [Quand un ennemi attaque] (#ennemi_attaque): Fires when an enemy set to "Patrol" that chases the hero reaches the hero, then every second while it stays there. "The object involved" is the enemy. Settings: Object: one object of the scene; Choices: This object only · All of its kind.
 - When it reaches the end of the path [Quand arrive au bout du chemin] (#arrive): Fires when the object has finished its trip: "Go to the cell", "Move closer by cells", "Follow the route" or "Jump to". Settings: Object: one object of the scene; Choices: This object only · All of its kind.
+- When a lap is done [Quand un tour est fini] (#tour_course) (3D only): Fires each time this vehicle finishes a lap of the "Follow the route" circuit. Version 318. Settings: Object: one object of the scene; Choices: This object only · All of its kind.
 - When a rope is cut [Quand une corde est coupée] (#corde_coupee) (2D only): Fires when the player cuts a rope. "The object involved" is the one that can fall.
 (Interface, variables, video)
 - When an interface element changes [Quand un élément d'interface change] (#valeur_ui): Fires when the player changes a switch, a checkbox, a slider (when they let go of it), a list… Settings: Object: one object of the scene; Choices: This object only · All of its kind.
@@ -3692,7 +3812,7 @@ How to read the list:
 - Chase [Poursuivre] (#poursuivre): The first object keeps running toward the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Flee [Fuir] (#fuir): The first object keeps running away from the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Back and forth [Aller-retour] (#patrouille): The object goes back and forth by itself over this distance. Settings: Object: one object of the scene; Slider: from 0.5 to 10 m (at first: 3 m).
-- Follow the route [Suivre le parcours] (#parcours): A path drawn with the finger in a 2D scene ("Create a path"): the object starts from its beginning and follows it. Without one, "Steps by tag": the object goes through all the objects with this tag, in the order of the list of objects. "Race (in a loop)": like a car that brakes before the bends. Settings: Object: one object of the scene; Choices: Once · In a loop · Back and forth · Race (in a loop) · Race with overtaking (in a loop); Tag of the steps; Speed: at first: 3.
+- Follow the route [Suivre le parcours] (#parcours): A path drawn with the finger in a 2D scene ("Create a path"): the object starts from its beginning and follows it. Without one, "Steps by tag": the object goes through all the objects with this tag, in the order of the list of objects. "Race (in a loop)": like a car that brakes before the bends. In 3D, a car or a hovercraft really drives. Settings: Object: one object of the scene; Choices: Once · In a loop · Back and forth · Race (in a loop) · Race with overtaking (in a loop); Tag of the steps; Speed: at first: 3.
 - Remember its place [Mémoriser sa place] (#memoriser): Remembers the place where the object is now. Settings: Object: one object of the scene.
 - Go back to its place [Revenir à sa place] (#revenir): The object goes back at once to the place remembered by "Remember its place". Settings: Object: one object of the scene.
 (Controlled by the player)
@@ -3706,11 +3826,14 @@ How to read the list:
 - Turn towards [Orienter vers] (#orienter): The first object turns once toward the second one. Settings: Object: two objects of the scene.
 - Turn towards a point [Orienter vers un point] (#vers_point): The object turns once toward this point. In 3D, the boxes are X and Z (on the ground). Settings: Object: one object of the scene; X; Y.
 - Tilt an object (3D) [Pencher un objet (3D)] (#pencher_objet) (3D only): Tilts the object to this angle, in this time (0 = at once): drawbridge, trapdoor, seesaw. "Straight" puts it upright. "What stays in place" = the hinge. Settings: Object: one object of the scene; Choices: Forward · Backward · Left · Right · Straight; Angle (°): at first: 30; Seconds: at first: 1.
+(Vehicle (3D))
+- Control the vehicle (3D) [Commander le véhicule (3D)] (#vehicule) (3D only): Drives a car or a hovercraft instead of the player. The order lasts until "Let the player drive". "Put back on the track": put back in the middle of the circuit, stopped, facing the right way. Version 318. Settings: Object: one object of the scene; Choices: Stop it · Let the player drive · Accelerate · Brake · Reverse · Turn left · Turn right · Go straight · Put back on the track.
+- Boost (3D vehicle) [Turbo (véhicule 3D)] (#turbo) (3D only): A car or a hovercraft goes beyond its top speed during this time, even without touching the accelerator. Braking cuts the effect. Version 318. Settings: Object: one object of the scene; Extra speed (km/h): at first: 40; Seconds: at first: 1.5.
 (Edge of the screen)
 - Keep on screen [Garder dans l'écran] (#garder_ecran) (2D only): The object can no longer leave the screen. Settings: Object: one object of the scene; Choices: Yes · No.
 - Wrap around the screen [Traverser l'écran] (#traverser) (2D only): When the object leaves one side of the screen, it comes back on the other side. Settings: Object: one object of the scene; Choices: Yes · No.
 (Others)
-- Change behaviour [Changer le comportement] (#comportement): Changes the way the object moves during the game. Its original behavior comes back when the game stops. Settings: Object: one object of the scene; Choices: Scenery (pass through) · Solid (does not move) · Falls (gravity) · Platformer character · Top-down character · Patrol · Moving platform · Dragged by finger · Car (3D).
+- Change behaviour [Changer le comportement] (#comportement): Changes the way the object moves during the game. Its original behavior comes back when the game stops. Settings: Object: one object of the scene; Choices: Scenery (pass through) · Solid (does not move) · Falls (gravity) · Platformer character · Top-down character · Patrol · Moving platform · Dragged by finger · Car (3D) · Hovercraft (3D).
 - Attach to [Accrocher à] (#lier): The first object follows the second one as if glued to it, keeping the same gap. Example: a sword in the hero's hand. Settings: Object: two objects of the scene; Choices: Attach · Detach.
 - Height (3D) [Hauteur (3D)] (#hauteur) (3D only): Puts the object at this height above the ground. Settings: Object: one object of the scene; Slider: from -10 to 50 m (at first: 1 m).
 - Play the movement [Jouer le mouvement] (#jouer_mouvement) (2D only): Plays on the object a movement made with the Animation tool. Settings: Object: one object of the scene; Movement name.
@@ -4042,14 +4165,16 @@ How to read the list:
 - Defence under object [Défense sous un objet] (#v_defense_objet): Gives the defense of the terrain where the object is. Settings: Object: one object of the scene.
 - Object under finger [Objet sous le doigt] (#v_do_sous): Gives the name of the object under the finger (empty if there is none).
 - Object at this place [Objet à cet endroit] (#v_do_ici): Gives the name of the object at this place of the screen (empty if there is none). Settings: X: at first: 0; Y: at first: 0.
+- Race (3D) [Course (3D)] (#v_course) (3D only): Gives the position, the lap, the finished laps, the number of racers or the distance to the track, in a race made with "Follow the route". Version 318. Settings: Object: one object of the scene; Choices: Its position · Its lap · Its finished laps · How many racers · Distance to the track (m).
 
 ### YopNext online projects
 
-73 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+74 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
 - Space 2 (from version 311): Three worlds, three giant bosses and a ship that grows: collect the weapon, the engine, the armor and the escort, each with 3 levels, up to the giant beam. Control and your wingman talk to you over the radio: they are real animated portraits you can find in the Assets. A complete game, made only with nodes.
+- Desert Bikes (from version 318): 3 laps against 3 rivals, through a sand canyon and then a forest: bumps, boosts, a mini-map and big buttons on the sides. The whole race is made with nodes.
 - The buggy workshop (from version 305): Build your buggy: wheels, springs, engine and accessory, then take on 3 tracks. Watch the fuel, the engine heat and the shock absorbers, and get past the spikes, the sand, the saw and the ball swinging on its chain. A complete game, made only with nodes.
 - Night Tower (from version 281): Skeletons are marching towards the village lantern: build towers to stop them! Archers, catapult or ice, 3 levels per tower, 8 waves from day to night, a boss at the end and up to 3 stars. A complete game, made only with nodes, with no script or formula.
 - Chrome ball (from version 231): A chrome ball rolls on its own through a pastel world, then at night under the spotlights: tap the screen to jump. Everything explodes, everything shines, and there isn't a single line of code. Moving lights, portal, meteors, slow motion and a final wall that shatters. A demanding game: for a comfortable device.

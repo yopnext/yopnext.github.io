@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Guidare", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: va avanti. **{N:Freiner}**: frena. Tieni il dito premuto: va in retromarcia.",
-  "**<** e **>**: gira.",
+  "**<** e **>**: gira, anche se il dito scivola un po' fuori dal pulsante (versione 318).",
   "**{N:Frein à main}** in curva: sbanda.",
   "Su PC: le frecce della tastiera, e la barra spaziatrice per il freno a mano.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: numero piccolo = morbida, dondola. Numero grande = rigida.",
   "**{N:Braquage (°)}**: più il numero è grande, più gira stretto.",
   "**{N:Se remet sur ses roues}**: se si ribalta, si raddrizza da sola dopo 2 secondi.",
+  '**{N:Reculer avec}** (versione 318): **{N:Frein}** = tieni il dito sul freno per andare indietro. **{N:Bouton}** = un pulsante **{N:Reculer}** a parte.',
  ]),
  ('tip', "Scegli prima il modello, poi cambia i numeri: un nuovo modello li sostituisce tutti."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Un'auto senza giocatore", 'seule'),
  ('p', "Metti **{N:Commandes}** su **{N:Aucune}**: l'auto resta parcheggiata. Perché vada da sola, collega **{N:Au démarrage}** al nodo **{N:Avancer}**: 5 = 5 metri al secondo, cioè 18 km/h."),
+
+ ('h2', 'Turbo, partenza e gara', 'noeuds'),
+ ('p', "I nodi **{N:Turbo (véhicule 3D)}** e **{N:Commander le véhicule (3D)}** (versione 318) funzionano anche con un'auto: leggi [Creare una moto volante](guide:vaisseau#turbo). Per avversari, giri e un traguardo, leggi [Creare una gara](guide:course)."),
 
  ('h2', "Rumore, polvere e tachimetro", 'bruit'),
  ('ul', [

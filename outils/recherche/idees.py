@@ -401,7 +401,15 @@ I('pantin-physique', 'physique', '🧸', {
 I('vehicule', 'physique', '🚗', {
     'fr': ("Une voiture, un véhicule qui roule", "voiture véhicule rouler roue roues moteur camion conduire course moto kart auto accélérer freiner frein pédale pédales volant tourner déraper dérapage drift suspension tremplin compteur vitesse pencher"),
     'en': ("A car, a rolling vehicle", "car vehicle drive wheel wheels motor truck driving race racing bike kart accelerate brake handbrake pedal pedals steering turn drift suspension ramp speedometer tilt")},
-  noeuds=['Moteur de roue'], aussi=['Relier'], comps=['3d8'], guides=['voiture', 'objet#moteur'], projets=['essai_voiture', 'petit_bolide', 'balade_camion', 'camion_pousse_tout'])
+  noeuds=['Moteur de roue', 'Turbo (véhicule 3D)', 'Commander le véhicule (3D)'], aussi=['Relier'], comps=['3d8'], guides=['voiture', 'course', 'objet#moteur'], projets=['essai_voiture', 'petit_bolide', 'balade_camion', 'camion_pousse_tout'])
+I('vaisseau', 'physique', '🏍️', {
+    'fr': ("Une moto volante, un vaisseau qui flotte", "moto volante vaisseau voler flotter planer speeder star wars wipeout futuriste soucoupe tapis volant hover turbo boost accélération penche conduire piloter"),
+    'en': ("A hover bike, a ship that floats", "hover bike hoverbike hovercraft ship fly flying float glide speeder star wars wipeout futuristic saucer magic carpet turbo boost lean pilot")},
+  noeuds=['Turbo (véhicule 3D)', 'Commander le véhicule (3D)'], comps=['3d9'], guides=['vaisseau', 'vaisseau#turbo', 'vaisseau#commander', 'course'], projets=['motos_desert'])
+I('course', 'physique', '🏁', {
+    'fr': ("Une course avec des adversaires", "course circuit piste tour tours place classement premier adversaire adversaires rival concurrent ia ordinateur pilote arrivée départ doubler dépasser mini-carte rallye grand prix"),
+    'en': ("A race with opponents", "race racing circuit track lap laps position rank first opponent opponents rival racer ai computer driver finish start overtake mini-map rally grand prix")},
+  noeuds=['Suivre le parcours', 'Quand un tour est fini', 'Course (3D)', 'Commander le véhicule (3D)', 'Turbo (véhicule 3D)'], guides=['course', 'course#place', 'course#arrivee', 'vaisseau', 'voiture'], projets=['motos_desert', 'essai_voiture'])
 I('accrocher', 'physique', '📎', {
     'fr': ("Accrocher un objet à un autre", "accrocher attacher coller tenir porter main arme suivre suivi"),
     'en': ("Attach an object to another", "attach stick hold carry hand weapon follow parent")}, noeuds=['Accrocher à'], guides=['prendre#objets'])

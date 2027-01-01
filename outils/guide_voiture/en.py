@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Driving", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: it moves forward. **{N:Freiner}**: it brakes. Keep your finger on it: it reverses.",
-  "**<** and **>**: it turns.",
+  '**<** and **>**: it turns, even if your finger slips a little off the button (version 318).',
   "**{N:Frein à main}** during a bend: it drifts.",
   "On PC: the arrow keys, and the space bar for the handbrake.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: small number = soft, it sways. Big number = stiff.",
   "**{N:Braquage (°)}**: the bigger the number, the tighter it turns.",
   "**{N:Se remet sur ses roues}**: when it is upside down, it gets back up by itself after 2 seconds.",
+  '**{N:Reculer avec}** (version 318): **{N:Frein}** = keep your finger on the brake to reverse. **{N:Bouton}** = a separate **{N:Reculer}** button.',
  ]),
  ('tip', "Choose the preset first, then change the numbers: a new preset replaces them all."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "A car without a player", 'seule'),
  ('p', "Set **{N:Commandes}** to **{N:Aucune}**: the car stays parked. To make it drive by itself, connect **{N:Au démarrage}** to the **{N:Avancer}** node: 5 = 5 metres per second, which is 18 km/h."),
+
+ ('h2', 'Boost, start and race', 'noeuds'),
+ ('p', 'The **{N:Turbo (véhicule 3D)}** and **{N:Commander le véhicule (3D)}** nodes (version 318) also work with a car: read [Make a hover bike](guide:vaisseau#turbo). For opponents, laps and a finish, read [Make a race](guide:course).'),
 
  ('h2', "Sound, dust and speedometer", 'bruit'),
  ('ul', [
