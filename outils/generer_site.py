@@ -391,8 +391,44 @@ def ligne_langues(langue, ici, adresses):
 
 
 def isoler(texte, langue):
-    """Arabe, persan : « C++ » s'afficherait « ++C » au milieu du texte de droite à gauche : on l'isole (U+2066 … U+2069)."""
-    return texte.replace('C++', '\u2066C++\u2069') if langue in RTL else texte
+    """Arabe, persan : « C++ » s'afficherait « ++C » au milieu du texte de droite à gauche : on l'isole, comme « .exe » et « C# » (U+2066 … U+2069)."""
+    return re.sub(r'C\+\+|C#|\.exe', '\u2066\\g<0>\u2069', texte) if langue in RTL else texte
+
+
+# Le style du comparatif, seulement sur les pages d'accueil.
+STYLE_MOTEURS = '''<style>
+table.moteurs { width: 100%; border-collapse: collapse; margin: 1rem 0; font-size: 0.93rem; }
+table.moteurs th, table.moteurs td { text-align: start; vertical-align: top; padding: 0.6rem; border-bottom: 1px solid var(--bordure); }
+table.moteurs th { color: var(--text); }
+table.moteurs .nous { background: var(--card); }
+table.moteurs .nous th { color: var(--teal); }
+.petite-note { font-size: 0.9rem; color: var(--text-dim); }
+@media (max-width: 640px) {
+  table.moteurs thead { display: none; }
+  table.moteurs, table.moteurs tbody, table.moteurs tr, table.moteurs th, table.moteurs td { display: block; }
+  table.moteurs tr { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.8rem; padding: 0.6rem 0.9rem; }
+  table.moteurs tr.nous { border-color: var(--teal); }
+  table.moteurs th, table.moteurs td { border: 0; padding: 0.25rem 0; }
+  table.moteurs tbody th { font-size: 1.1rem; }
+  table.moteurs td::before { content: attr(data-label); display: block; font-size: 0.85em; color: var(--text-dim); }
+}
+</style>'''
+
+
+def comparatif(langue):
+    """« YopNext face aux autres moteurs » (comparatif.py) : un tableau, une carte par moteur sur un téléphone."""
+    from comparatif import COMPARATIF
+    c = COMPARATIF[langue]
+    e = lambda x: html.escape(isoler(x, langue))
+    s = ['<h2 id="comparatif">%s</h2>' % e(c['titre']), '<p>%s</p>' % e(c['intro']),
+         '<table class="moteurs"><thead><tr>%s</tr></thead><tbody>' % ''.join('<th scope="col">%s</th>' % e(x) for x in c['colonnes'])]
+    for ligne in c['lignes']:
+        s.append('<tr%s><th scope="row"><bdi>%s</bdi></th>%s</tr>' % (' class="nous"' if ligne[0] == 'YopNext' else '', e(ligne[0]),
+                 ''.join('<td data-label="%s">%s</td>' % (e(nom), e(x)) for nom, x in zip(c['colonnes'][1:], ligne[1:]))))
+    s += ['</tbody></table>', '<p class="petite-note">%s</p>' % e(c['note'])]
+    for cle in ('choisir', 'limites', 'autres'):
+        s += ['<h3>%s</h3>' % e(c[cle + '_titre']), '<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in c[cle])]
+    return s
 
 
 def faire_accueil(langue, nb_projets):
@@ -419,6 +455,7 @@ def faire_accueil(langue, nb_projets):
                'isBasedOn': {'@type': 'SoftwareApplication', 'name': 'Yop2D', 'url': SITE_YOP2D}}
     for d in (donnees, questions) + ((site,) if langue == 'en' else ()):
         s.insert(s.index('</head>'), '<script type="application/ld+json">%s</script>' % json.dumps(d, ensure_ascii=False).replace('</', '<\\/'))
+    s.insert(s.index('</head>'), STYLE_MOTEURS)
     if langue == 'en':
         s.insert(s.index('</head>'), VERS_SA_LANGUE)
     s += ['<header>', '<img class="logo-yn" src="%s" alt="YopNext" width="840" height="451">' % relatif(ici, 'img/logo.png'),
@@ -463,7 +500,7 @@ def faire_accueil(langue, nb_projets):
     liens = {'noeuds': ''.join(carte_noeuds(langue, ici))}
     for guide, t in textes_guides(langue):
         liens[guide] = ('<a href="%s"><b>%s</b><span>%s</span></a>' % (relatif(ici, page_guide(guide, langue_guides(langue))), html.escape(t.TITRE), html.escape(t.DESCRIPTION)))
-    s += ['<div class="themes">', *menus(langue, AIDES, liens, lambda noms: 'accueil' in noms), '</div>', '<p>%s</p>' % html.escape(a['aides_plus']), '<h2 id="faq">%s</h2>' % html.escape(TITRE_FAQ[langue]),
+    s += ['<div class="themes">', *menus(langue, AIDES, liens, lambda noms: 'accueil' in noms), '</div>', '<p>%s</p>' % html.escape(a['aides_plus']), *comparatif(langue), '<h2 id="faq">%s</h2>' % html.escape(TITRE_FAQ[langue]),
           '<div class="questions">' + ''.join('<details><summary>%s</summary><p>%s</p></details>' % (html.escape(q), html.escape(isoler(r, langue))) for q, r in FAQ[langue]) + '</div>', '</main>', pied(langue, ici, a['pied']), '</body>', '</html>', '']
     return '\n'.join(s)
 
