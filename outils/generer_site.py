@@ -80,6 +80,13 @@ GUIDES = [
     ('pc', 'guide_pc'),
 ]
 
+# PAGES POUR DÉBUTANTS (01/01/2027, référencement) : une page = ce que quelqu'un qui ne connaît pas YopNext tape dans un moteur de recherche. Mêmes textes et mêmes blocs qu'une aide
+# (outils/<dossier>/<langue>.py), mais l'adresse est dans la langue de la page, et une langue absente d'ici n'a pas encore la page.
+DEBUTANTS = [
+    ('premier-jeu', 'page_premier_jeu', {'fr': 'fr/creer-jeu-android-sans-programmer.html'}),
+]
+PAGES_DEBUTANTS = {nom: pages for nom, _, pages in DEBUTANTS}
+
 from accueil import DISCORD, ACCUEIL, VIDEO, NOUVEAU, PORTRAIT, TELECHARGER, PC, CONTINUER, EVOLUE, REMPLACE, RENOMME   # textes de la page d'accueil de YopNext
 from themes import AIDES, FICHES, THEMES, verifier   # menus déroulants par thème
 
@@ -237,6 +244,8 @@ def page_accueil(langue):
 
 
 def page_guide(guide, langue):
+    if guide in PAGES_DEBUTANTS:
+        return PAGES_DEBUTANTS[guide][langue]
     return 'guides/%s/%s.html' % (langue, guide)
 
 
@@ -321,7 +330,7 @@ def debut(langue, ici, titre, description, adresses, haut, actuel):
          '<meta property="og:description" content="%s">' % html.escape(description),
          '<meta property="og:image" content="%simg/logo.png">' % SITE]
     s += ['<link rel="alternate" hreflang="%s" href="%s">' % (l, adresse(adresses[l])) for l in adresses]
-    s += ['<link rel="alternate" hreflang="x-default" href="%s">' % adresse(adresses['en'])]
+    s += ['<link rel="alternate" hreflang="x-default" href="%s">' % adresse(adresses.get('en') or list(adresses.values())[0])]
     s += ['<link rel="alternate" type="text/plain" title="For AI assistants" href="%sllms.txt">' % SITE, '<meta name="twitter:card" content="summary">',
           '<meta property="og:site_name" content="YopNext">']
     s += ['<link rel="icon" href="%s">' % relatif(ici, 'img/icone.png'),
@@ -382,6 +391,13 @@ def carte_recherche(langue, ici):
     from generer_recherche import TEXTES
     t = TEXTES[langue]
     return ['<div class="cartes" style="grid-template-columns:1fr"><a href="%s"><b>🔍 %s</b>%s</a></div>' % (relatif(ici, page_recherche(langue)), html.escape(t['titre']), html.escape(t['sous']))]
+
+
+def carte_debutants(langue, ici):
+    """Les pages pour débutants qui existent dans cette langue, sur l'accueil, avant les aides."""
+    cartes = [(page[langue], charger(dossier, langue)) for _, dossier, page in DEBUTANTS if langue in page]
+    return ['<div class="cartes" style="grid-template-columns:1fr">%s</div>' % ''.join(
+        '<a href="%s"><b>🎮 %s</b>%s</a>' % (relatif(ici, p), html.escape(t.TITRE), html.escape(t.DESCRIPTION)) for p, t in cartes)] if cartes else []
 
 
 def ligne_langues(langue, ici, adresses):
@@ -496,7 +512,7 @@ def faire_accueil(langue, nb_projets):
     s += ['<h2>%s</h2>' % html.escape(a['toujours_titre']),
           '<div class="method"><ul>' + ''.join('<li>%s</li>' % f(x.replace('{n}', str(nb_projets))) for x in a['toujours']) + '</ul></div>',
           '<p class="tip">🧪 %s</p>' % f(a['test']),
-          '<h2 id="aides">%s</h2>' % html.escape(a['aides_titre']), *carte_recherche(langue, ici)]
+          '<h2 id="aides">%s</h2>' % html.escape(a['aides_titre']), *carte_debutants(langue, ici), *carte_recherche(langue, ici)]
     liens = {'noeuds': ''.join(carte_noeuds(langue, ici))}
     for guide, t in textes_guides(langue):
         liens[guide] = ('<a href="%s"><b>%s</b><span>%s</span></a>' % (relatif(ici, page_guide(guide, langue_guides(langue))), html.escape(t.TITRE), html.escape(t.DESCRIPTION)))
@@ -517,12 +533,12 @@ def ordre_de(codes, ordre, langue):
 def faire_guide(guide, dossier, langue, noms, codes):
     t = charger(dossier, langue)
     ici = page_guide(guide, langue)
-    adresses = {l: page_guide(guide, l) for l in LANGUES}
+    adresses = {l: page_guide(guide, l) for l in LANGUES if l in PAGES_DEBUTANTS.get(guide, LANGUES)}
     haut = relatif(ici, '.') + '/'
     f = lambda texte: forme(texte, langue, ici, noms)
     s = debut(langue, ici, '%s | YopNext' % t.TITRE, t.DESCRIPTION, adresses, haut, guide)
     s += ['<header>', '<h1>%s</h1>' % html.escape(t.TITRE), '<p>%s</p>' % html.escape(t.SOUS_TITRE),
-          ligne_langues(langue, ici, adresses), '</header>', '<main>', '<p class="depuis">%s</p>' % f(t.DEPUIS)]
+          ligne_langues(langue, ici, adresses) if len(adresses) > 1 else '', '</header>', '<main>', '<p class="depuis">%s</p>' % f(t.DEPUIS)]
     blocs = t.BLOCS
     if guide == 'bases':   # les mini fiches sont rangées par thème (themes.py), le sommaire est fabriqué ici
         debuts = [i for i, b in enumerate(blocs) if b[0] == 'h2'] + [len(blocs)]
@@ -640,6 +656,10 @@ def main():
                 if manque:
                     sys.exit('%s/%s.py : explications manquantes : %s' % (dossier, langue, ', '.join(manque)))
             ecrire(page_guide(guide, langue), faire_guide(guide, dossier, langue, noms, codes))
+    for page, dossier, adresses in DEBUTANTS:
+        noms = lire_noms(dossier, clone) if len(adresses) > 1 else {}
+        for langue in adresses:
+            ecrire(adresses[langue], faire_guide(page, dossier, langue, noms, None))
     for langue in LANGUES_ACCUEIL:
         ecrire(page_accueil(langue), faire_accueil(langue, nb_projets))
     from generer_noeuds import faire_noeuds   # la page « Tous les nœuds »
@@ -653,7 +673,7 @@ def main():
     ecrire('llms.txt', llms.court())
     ecrire('llms-full.txt', llms.long())
     from generer_noeuds import page as page_noeuds
-    pages = [page_accueil(l) for l in LANGUES] + [p(l) for p in (page_noeuds, page_recherche) for l in LANGUES] + [page_guide(g, l) for g, _ in GUIDES for l in LANGUES] + ['confidentialite.html']
+    pages = [page_accueil(l) for l in LANGUES] + [p(l) for p in (page_noeuds, page_recherche) for l in LANGUES] + [page_guide(g, l) for g, _ in GUIDES for l in LANGUES] + [p for _, _, a in DEBUTANTS for p in a.values()] + ['confidentialite.html']
     ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
            + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (adresse(p), jour) for p, jour in dates_pages(pages)) + '</urlset>\n')
 
