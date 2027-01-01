@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: puts the selected object in the nearest cell. Handy for a level you have already started.",
   "**{N:Voir}** and **{N:Aimanter}** are separate: you can see the grid without objects snapping to it.",
  ]),
+ ('tip', "To fill a whole level with your finger, read [Painting scenery (2D)](guide:pinceau-2d)."),
 
  ('h2', "The other settings", 'reglages'),
  ('img', 'grille2d_4.jpg', "Tap {N:Plus...} to see everything"),

@@ -480,6 +480,10 @@ I('grille-2d', 'objets', '📐', {
     'fr': ("Aligner des plateformes avec une grille en 2D", "grille aimantée quadrillage case cases aligner coller bord à bord plateforme plateformes sol tuile tuiles trou espace droit poser placer niveau décor taille couleur aimant snap 2d"),
     'en': ("Line up platforms with a grid in 2D", "grid snap snapping cell cells align line up edge to edge platform platforms floor tile tiles gap space straight place level scenery size colour color magnet 2d")},
   guides=['grille-2d', 'grille-2d#taille', 'grille-2d#reglages'])
+I('pinceau-2d', 'objets', '🖌️', {
+    'fr': ("Peindre un décor, un sol ou un mur en 2D", "peindre pinceau rectangle gomme effacer remplir décor sol mur solide traverser bloquer tuile tuiles tilemap case carreau niveau vite plusieurs images objets pièces au doigt contour orange violet"),
+    'en': ("Paint scenery, a floor or a wall in 2D", "paint painting brush rectangle eraser erase fill scenery background floor wall solid walk through block tile tiles tilemap cell level fast many images objects coins finger outline orange purple")},
+  noeuds=['Quand se touchent'], guides=['pinceau-2d', 'pinceau-2d#choix', 'pinceau-2d#changer'])
 I('grille-3d', '3d', '🧱', {
     'fr': ("Construire une maison, coller des pièces en 3D", "construire bâtiment maison mur murs sol route ville pièce pièces kit coller bord aligner grille aimantée quadrillage case étage pinceau rectangle gomme solide traverser pareils tous"),
     'en': ("Build a house, snap pieces together in 3D", "build building house wall walls floor road city piece pieces kit snap edge align grid cell tile storey brush rectangle eraser solid walk through identical all")},

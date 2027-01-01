@@ -1,0 +1,65 @@
+"""Guide « Peindre un décor (2D) » (YopNext), langue : de. Mise en forme : voir outils/generer_site.py."""
+TITRE = "Eine Kulisse in 2D malen in YopNext: Pinsel, Rechteck und Radierer"
+MENU = "Eine Kulisse malen (2D)"
+SOUS_TITRE = "Anleitung · mit Screenshots"
+DESCRIPTION = "Male die Kulisse deines 2D-Spiels in YopNext mit dem Finger: Pinsel, Rechteck und Radierer, Feld für Feld. Jedes Bild kann Hintergrund, fester Boden oder ein Objekt zum Einsammeln sein."
+RETOUR = "← Yop2D"
+DEPUIS = "ℹ️ Für YopNext, ab Version 314."
+PIED = "YopNext · Eine Kulisse malen (2D)"
+BLOCS = [
+ ('h2', "Wozu das gut ist", 'but'),
+ ('p', "Statt die Bilder einzeln zu setzen, malst du sie mit dem Finger: ein Boden, eine Mauer oder eine Reihe Münzen in einem Zug. Und du wählst, wodurch der Held gehen kann und wodurch nicht."),
+
+ ('h2', "Den Pinsel öffnen", 'ouvrir'),
+ ('img', 'pinceau2d_1.jpg', "Die Leiste unten: die Werkzeuge, dann deine Bilder"),
+ ('ol', [
+  "Tippe in einer 2D-Szene auf **{N:+ Ajouter...}**, dann auf **{N:Outils}**, **{N:Pinceau de décor}** und **{N:Ajouter}**.",
+  "Das Raster geht an und unten am Bildschirm öffnet sich eine Leiste.",
+  "Tippe auf ein Bild. Um ein neues hinzuzufügen, tippe auf die erste Kachel der Leiste.",
+ ]),
+ ('tip', "Ein anderer Weg: Im Fenster des Rasters gibt es den Knopf **{N:Peindre avec cette grille...}**. Wie du die Größe der Felder wählst, steht in [Das Fangraster (2D)](guide:grille-2d)."),
+
+ ('h2', "Malen, füllen, löschen", 'peindre'),
+ ('img', 'pinceau2d_2.jpg', "Die Steinmauer entsteht während der Bewegung, mit ihrer Größe in Feldern"),
+ ('ul', [
+  "**{N:Pinceau}**: Tippe auf ein Feld, oder ziehe den Finger, um mehrere zu füllen.",
+  "**{N:Rectangle}**: Ziehe von einer Ecke zur anderen, das ganze Innere wird gefüllt.",
+  "**{N:Gomme}**: Ziehe über Gemaltes, um es zu entfernen. Was du auf andere Weise gesetzt hast, bleibt sicher.",
+  "**−** und **+**: Ein großes Bild, zum Beispiel ein Baum, kann mehrere Felder einnehmen.",
+ ]),
+ ('tip', "Ziehe mit zwei Fingern, um die Ansicht zu bewegen, und tippe auf ↶, um den letzten Zug rückgängig zu machen."),
+
+ ('h2', "Hintergrund, fest oder Objekt?", 'choix'),
+ ('p', "Wähle vor dem Malen, was das Bild tun soll:"),
+ ('ul', [
+  "**{N:Décor}**: Der Held geht davor vorbei, nichts hält ihn auf. Für einen Baum, einen Busch, eine Blume.",
+  "**{N:Solide}**: Der Held läuft darauf und stößt dagegen. Für einen Boden oder eine Mauer.",
+  "**{N:Objet}**: Jedes Feld wird ein echtes Objekt, für eine Münze zum Einsammeln oder einen Gegner. Stelle das erste gut ein (sein Tag, sein Verhalten): Die nächsten sind Kopien davon.",
+ ]),
+ ('p', "Solange die Leiste offen ist, hat Festes einen orangen Umriss und Objekte einen violetten. Diese Farben sieht man nie im Spiel. Jedes Bild behält seine Wahl."),
+
+ ('h2', "Schon Gemaltes ändern", 'changer'),
+ ('img', 'pinceau2d_3.jpg', "Der erste Ziegel ist jetzt Hintergrund, die beiden anderen bleiben fest"),
+ ('ol', [
+  "Tippe in der Leiste auf das Bild, dann auf **{N:Décor}**, **{N:Solide}** oder **{N:Objet}**. In der Szene ändert sich noch nichts.",
+  "Fahre mit dem Finger über die Teile, die du ändern willst: Nur diese ändern sich.",
+  "Oder tippe auf **{N:Tout changer (%1)}**: Alle Teile mit diesem Bild ändern sich. Die Zahl sagt, wie viele.",
+ ]),
+ ('tip', "Achte auf den orangen Umriss: Verschwindet er, kann der Held jetzt durch das Teil gehen."),
+
+ ('h2', "Die Leiste wegräumen", 'bandeau'),
+ ('ul', [
+  "**Die zwei Pfeile**: Die Leiste wandert nach oben oder unten.",
+  "**Das Dreieck**: Sie klappt zusammen, damit du die Szene besser siehst.",
+  "**Das Kreuz**: Sie schließt sich. Um später weiterzumalen, tippe in der Szene auf deine **{N:Décor peint}**, dann in den Einstellungen auf **{N:Peindre...}**.",
+ ]),
+
+ ('h2', "Wenn es nicht klappt", 'souci'),
+ ('ul', [
+  "**Der Held fällt durch den Boden**: Der Boden hat keinen orangen Umriss. Wähle sein Bild, tippe auf **{N:Solide}**, dann auf **{N:Tout changer (%1)}**.",
+  "**Der Held stößt gegen einen Baum**: Hier ist es umgekehrt, wähle **{N:Décor}** für diesen Baum.",
+  "**Der Finger bewegt die Ansicht, statt zu malen**: Kein Werkzeug ist an. Tippe auf **{N:Pinceau}**.",
+  "**Ich kann eine Münze nicht einsammeln**: Sie ist als Hintergrund gemalt. Wähle **{N:Objet}** und benutze den Knoten **{N:Quand se touchent}**.",
+ ]),
+ ('p', "In 3D hat das Raster einen eigenen Pinsel: Lies [Bauen mit dem Raster (3D)](guide:grille)."),
+]

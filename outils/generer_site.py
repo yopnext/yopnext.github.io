@@ -70,6 +70,7 @@ GUIDES = [
     ('bandeau', 'guide_bandeau'),
     ('voiture', 'guide_voiture'),
     ('grille-2d', 'guide_grille2d'),
+    ('pinceau-2d', 'guide_pinceau2d'),
     ('grille', 'guide_grille'),
     ('terrain', 'guide_terrain'),
     ('lumieres', 'guide_lumieres'),
@@ -268,8 +269,8 @@ def lire_noms(dossier, clone):
 
 
 def sans_valeur(nom):
-    """« Flou : %1 » (le titre d'un curseur dans YopNext) se montre « Flou »."""
-    return re.sub(r'\s*[:：]\s*%1\s*%?$', '', nom)
+    """« Flou : %1 » (le titre d'un curseur dans YopNext) se montre « Flou » ; « Tout changer (%1) » se montre « Tout changer »."""
+    return re.sub(r'\s*([:：]\s*%1\s*%?|[(（]%1[)）])$', '', nom)
 
 
 def forme(texte, langue, ici, noms=None):

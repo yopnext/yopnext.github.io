@@ -1,0 +1,36 @@
+#!/usr/bin/env python3
+"""Photos de l'aide « Peindre un décor (2D) » : le projet d'essai de la version 312, l'application pour ordinateur, de vrais touchers (xdotool), en français.
+    YOPD_BIN=<dossier bin compilé> python3 outils/guide_pinceau2d/photos.py <exemples_en_ligne/essai_312-1.zip du dépôt du moteur>     -> guides/img/pinceau2d_1..3.jpg"""
+import json, os, shutil, subprocess, sys, time, zipfile
+from PIL import Image
+ICI = os.path.dirname(os.path.abspath(__file__))
+BASE, E = '/tmp/pinceau2d', '78'
+# Places dans la photo (1600 x 900) : le bandeau, puis les vignettes
+PINCEAU, RECTANGLE, DECOR, SOLIDE, BRIQUE, PIERRE = (129, 758), (268, 758), (543, 758), (663, 758), (655, 838), (1125, 838)
+
+
+def main():
+    shutil.rmtree(BASE, ignore_errors=True)
+    m = os.path.join(BASE, 'yop2d/maquette'); ou = os.path.join(m, 'projets/niveau'); os.makedirs(ou)
+    zipfile.ZipFile(sys.argv[1]).extractall(ou)
+    json.dump({'langue': 'fr', 'langue_choisie': True, 'taille': -1, 'projet': 'niveau', 'petite_pc': True}, open(os.path.join(m, 'reglages.json'), 'w'))
+    P = lambda *a: subprocess.run([sys.executable, os.path.join(ICI, '..', 'piloter.py'), E, *map(str, a)], check=True)
+    x = lambda *a: subprocess.run(['xdotool', *map(str, a)], env=dict(os.environ, DISPLAY=':' + E), check=True)
+    P('ouvrir', BASE, 1600, 900, 'direct')
+    try:
+        P('attend', 6, 'clic', 145, 367, 'attend', 1, 'clic', 60, 721, 'attend', 1, 'clic', 475, 691, 'attend', 1, 'clic', 1455, 87, 'attend', 1.5)  # + Ajouter, Outils, Pinceau de décor, Ajouter
+        P('clic', *PINCEAU, 'glisse', 1000, 600, 1000, 450, 'clic', *PINCEAU, 'attend', 1, 'photo', BASE + '/1.png')  # outil rangé : la vue monte, le sol se voit
+        P('clic', *PIERRE, 'clic', *SOLIDE, 'clic', *RECTANGLE, 'attend', .5)
+        x('mousemove', 843, 465, 'mousedown', 1)  # un mur de pierre au-dessus du trou, photographié pendant le geste
+        for k in range(1, 15):
+            x('mousemove', 843 + 11 * k, 465 + 6 * k); time.sleep(.05)
+        P('attend', .5, 'photo', BASE + '/2.png')
+        x('mouseup', 1)
+        P('attend', 1, 'clic', *BRIQUE, 'clic', *DECOR, 'clic', *PINCEAU, 'clic', 595, 380, 'attend', .6, 'photo', BASE + '/3.png')  # une seule brique devient du décor
+    finally:
+        P('fermer')
+    for k in 1, 2, 3:
+        Image.open('%s/%d.png' % (BASE, k)).convert('RGB').save(os.path.join(ICI, '..', '..', 'guides', 'img', 'pinceau2d_%d.jpg' % k), quality=86)
+
+
+main()

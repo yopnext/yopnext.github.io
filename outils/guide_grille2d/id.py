@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: menaruh objek yang dipilih di petak terdekat. Berguna untuk level yang sudah dimulai.",
   "**{N:Voir}** dan **{N:Aimanter}** terpisah: kamu bisa melihat kisi tanpa objek menempel.",
  ]),
+ ('tip', "Untuk mengisi satu level penuh dengan jari, baca [Melukis dekor (2D)](guide:pinceau-2d)."),
 
  ('h2', "Pengaturan lainnya", 'reglages'),
  ('img', 'grille2d_4.jpg', "Ketuk {N:Plus...} untuk melihat semuanya"),

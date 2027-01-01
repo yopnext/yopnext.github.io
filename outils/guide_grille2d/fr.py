@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}** : met l'objet choisi dans la case la plus proche. Pratique pour un niveau déjà commencé.",
   "**{N:Voir}** et **{N:Aimanter}** se règlent à part : tu peux voir la grille sans que les objets s'y collent.",
  ]),
+ ('tip', "Pour remplir tout un niveau au doigt, lis [Peindre un décor (2D)](guide:pinceau-2d)."),
 
  ('h2', "Les autres réglages", 'reglages'),
  ('img', 'grille2d_4.jpg', "Touche {N:Plus...} pour tout voir"),

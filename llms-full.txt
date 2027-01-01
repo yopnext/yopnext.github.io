@@ -3001,6 +3001,7 @@ Tip: Turning on the grid moves nothing. The cross closes the window, but the gri
 - **Like the object**: the cells take the size of the selected object.
 - **Snap the object**: puts the selected object in the nearest cell. Handy for a level you have already started.
 - **Show** and **Snap** are separate: you can see the grid without objects snapping to it.
+Tip: To fill a whole level with your finger, read Painting scenery (2D) (https://yopnext.github.io/guides/en/pinceau-2d.html).
 
 #### The other settings
 
@@ -3017,6 +3018,61 @@ Tip: Turning on the grid moves nothing. The cross closes the window, but the gri
 - **Only one side fits when I resize**: the object keeps its proportions. Turn off the chain next to **Width, height**.
 - **The handles do not snap**: the object is rotated at an angle.
 In 3D, the grid also has storeys, a brush and a rectangle: read Building with the grid (3D) (https://yopnext.github.io/guides/en/grille.html).
+
+### YopNext help: Paint your scenery in 2D in YopNext: brush, rectangle and eraser
+(https://yopnext.github.io/guides/en/pinceau-2d.html)
+
+Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.
+ℹ️ For YopNext, from version 314.
+
+
+#### What it is for
+
+Instead of placing images one by one, you paint them with your finger: a floor, a wall or a row of coins in a single gesture. And you choose what the hero can or cannot walk through.
+
+#### Open the brush
+
+1. In a 2D scene, tap **+ Add...**, then **Tools**, **Decor brush** and **Add**.
+2. The grid turns on and a bar opens at the bottom of the screen.
+3. Tap an image. To add a new one, tap the first tile of the bar.
+Tip: Another way: the grid window has a **Paint with this grid...** button. To choose the cell size, read The snap grid (2D) (https://yopnext.github.io/guides/en/grille-2d.html).
+
+#### Paint, fill, erase
+
+- **Brush**: tap a cell, or drag your finger to fill several.
+- **Rectangle**: drag from one corner to the other, and the whole inside is filled.
+- **Eraser**: drag over what is painted to remove it. Anything you placed another way is safe.
+- **−** and **+**: a large image, such as a tree, can take several cells.
+Tip: Drag with two fingers to move the view, and tap ↶ to undo the last gesture.
+
+#### Background, solid or object?
+
+Before painting, choose what the image will do:
+- **Background**: the hero walks in front of it, nothing blocks. For a tree, a bush, a flower.
+- **Solid**: the hero walks on it and bumps into it. For a floor or a wall.
+- **Object**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.
+While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice.
+
+#### Change what is already painted
+
+1. Tap the image in the bar, then **Background**, **Solid** or **Object**. Nothing changes in the scene yet.
+2. Slide your finger over the pieces to change: only those change.
+3. Or tap **Change all (%1)**: all the pieces of this image change. The number tells you how many.
+Tip: Look at the orange outline: if it disappears, the hero can now walk through that piece.
+
+#### Move the bar out of the way
+
+- **The two arrows**: the bar moves to the top or the bottom of the screen.
+- **The triangle**: it folds up, so you can see the scene better.
+- **The cross**: it closes. To carry on later, tap your **Painted decor** in the scene, then **Paint...** in its settings.
+
+#### If it does not work
+
+- **The hero falls through the floor**: it has no orange outline. Choose its image, tap **Solid**, then **Change all (%1)**.
+- **The hero bumps into a tree**: the opposite case, choose **Background** for that tree.
+- **My finger moves the view instead of painting**: no tool is on. Tap **Brush**.
+- **I cannot collect a coin**: it is painted as background. Choose **Object**, then use the **When they touch** node.
+In 3D, the grid has its own brush: read Building with the grid (3D) (https://yopnext.github.io/guides/en/grille.html).
 
 ### YopNext help: Building with the snap grid in YopNext
 (https://yopnext.github.io/guides/en/grille.html)
@@ -3463,7 +3519,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 311): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 314): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
