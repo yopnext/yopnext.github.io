@@ -82,7 +82,7 @@ N_PLACER: Nesneyi hemen bu yere koyar. 0, 0 = çerçevenin ortası; 2D'de Y yuka
 N_DEPLACER: Nesneyi bulunduğu yerden metre olarak kaydırır. Eksi X = sola. 3D'de kutular X ve Z olur (zemin üzerinde).
 N_GLISSER: Birinci nesne bu sürede yumuşakça ikincinin yanına gider.
 N_GLISSER_POINT: Nesne bu sürede yumuşakça bu noktaya gider. 3D'de kutular X ve Z olur (zemin üzerinde).
-N_POURSUIVRE: Birinci nesne durmadan ikincinin peşinden koşar, {N:Arrêter} gelene kadar.
+N_POURSUIVRE: Birinci nesne durmadan ikincinin peşinden koşar, {N:Arrêter} gelene kadar. 320 sürümünden itibaren 2D'de, seçimine göre duvarların etrafından dolaşır ya da düz gider; her yer kapalıysa yaklaşır ya da bekler.
 N_FUIR: Birinci nesne durmadan ikinciden kaçar, {N:Arrêter} gelene kadar.
 N_ORIENTER: Birinci nesne bir kez ikinciye doğru döner.
 N_ANGLE: Nesneye bu açıyı verir. 0 = düz.

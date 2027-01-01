@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**: cuánto espera antes de volver.",
   "**{N:Demi-tour au bord du vide}**: no se cae de su plataforma.",
   "**{N:Poursuit le héros (m)}**: si el héroe está más cerca que esta distancia, el enemigo corre tras él. 0 = nunca.",
+  "**{N:Devant un mur}**: con **{N:Contourne}**, rodea las paredes para llegar hasta el héroe (versión 320, visto desde arriba). Lee [Enemigos que rodean las paredes](guide:contourner#patrouille).",
  ]),
- ('att', "El enemigo solo persigue a los objetos puestos en **{N:Personnage de plateforme}**, y solo si sus **{N:Commandes}** no están en **{N:Aucune}**."),
+ ('att', "El enemigo solo persigue a los objetos puestos en **{N:Personnage de plateforme}** o **{N:Personnage vu de dessus}**, y solo si sus **{N:Commandes}** no están en **{N:Aucune}**."),
 
  ('h2', "Plataforma móvil", 'mobile'),
  ('p', "Con **{N:Plateforme mobile}**, el objeto va y viene y lleva al personaje que está encima. Para un ascensor, pon **{N:Départ vers}** en **{N:Haut}**."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**El objeto cae fuera de la pantalla**: no hay nada sólido debajo. Pon el suelo en **{N:Solide (ne bouge pas)}**.",
   "**El objeto atraviesa el suelo**: mira si **{N:Capteur (détecte, sans choc)}** está marcado, en él o en el suelo, y desmárcalo.",
   "**El personaje no se mueve**: mira **{N:Commandes}**, quizá está en **{N:Aucune}**, y comprueba que la velocidad no sea 0.",
-  "**El enemigo no persigue a nadie**: **{N:Poursuit le héros (m)}** está a 0, o el héroe no está en **{N:Personnage de plateforme}**.",
+  "**El enemigo no persigue a nadie**: **{N:Poursuit le héros (m)}** está a 0, o el héroe no está en **{N:Personnage de plateforme}** o **{N:Personnage vu de dessus}**.",
   "**El personaje no sube por la escalera**: hacen falta dos casillas, **{N:Grimpe aux échelles}** en él y **{N:Une échelle}** en la escalera.",
  ]),
 

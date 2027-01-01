@@ -71,6 +71,7 @@ GUIDES = [
     ('voiture', 'guide_voiture'),
     ('vaisseau', 'guide_vaisseau'),
     ('monter', 'guide_monter'),
+    ('contourner', 'guide_contourner'),
     ('course', 'guide_course'),
     ('grille-2d', 'guide_grille2d'),
     ('pinceau-2d', 'guide_pinceau2d'),

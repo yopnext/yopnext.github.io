@@ -55,6 +55,7 @@ retourner | Girar un personaje a izquierda o derecha | voltear girar espejo refl
 tirer | Disparar balas | disparar disparo dispara tirar bala balas proyectil pistola arma láser cañón misil nave shooter fuego
 viser | Apuntar o girar hacia algo | apuntar apunta puntería girar rotar hacia mirar dirección ángulo objetivo blanco torreta
 poursuivre | Un enemigo que persigue al héroe (o huye) | perseguir persigue persecución seguir sigue cazar atrapar enemigo monstruo huir huye escapar ia
+contourner | Un enemigo que rodea las paredes (laberinto, mazmorra) | rodear rodea pared paredes muro muros obstáculo laberinto mazmorra pasillo encontrar camino evitar inteligente ia atascado puerta
 ronde | Un guardia o enemigo que patrulla | patrulla patrullar guardia vigilar ida vuelta recorrido ruta camino enemigo
 voir | Un enemigo que ve al héroe o reacciona de cerca | ver ve visión vista detectar cerca cercano distancia alarma sigilo descubrir
 vie | Vida, barra de vida y daño | vida vidas hp salud barra corazón corazones daño herir golpe golpear morir muerte curar poción atacar ataque pelea combate

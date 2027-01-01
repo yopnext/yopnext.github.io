@@ -55,6 +55,7 @@ retourner | Membalik karakter ke kiri atau kanan | balik membalik berbalik kiri 
 tirer | Menembakkan peluru | tembak menembak menembakkan nembak tembakan peluru pistol senjata senapan laser meriam rudal misil panah shooter shoot pesawat
 viser | Membidik atau menghadap ke sesuatu | bidik membidik bidikan aim arah mengarah mengarahkan hadap menghadap target sasaran sudut putar menara
 poursuivre | Musuh yang mengejar tokoh (atau kabur) | kejar mengejar dikejar ikuti mengikuti buru memburu musuh monster zombie kabur melarikan lari menjauh ai
+contourner | Musuh yang memutari dinding (labirin, penjara bawah tanah) | memutar memutari dinding tembok rintangan labirin dungeon lorong mencari jalan menghindar pintar ai tersangkut pintu
 ronde | Penjaga atau musuh yang berpatroli | patroli berpatroli penjaga satpam bolak-balik mondar-mandir keliling jalur rute musuh
 voir | Musuh yang melihat tokoh atau bereaksi dari dekat | lihat melihat terlihat ketahuan pandangan penglihatan deteksi mendeteksi dekat mendekat jarak alarm mengendap stealth musuh
 vie | Nyawa, bar nyawa, dan kerusakan | nyawa darah hp health kesehatan bar damage kerusakan luka terluka serang menyerang serangan bertarung pertarungan berkelahi mati berkurang sembuh menyembuhkan ramuan hati

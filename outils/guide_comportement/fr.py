@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}** : le temps d'attente avant de repartir.",
   "**{N:Demi-tour au bord du vide}** : il ne tombe pas de sa plateforme.",
   "**{N:Poursuit le héros (m)}** : si le héros est plus près que cette distance, l'ennemi court après lui. 0 = jamais.",
+  "**{N:Devant un mur}** : avec **{N:Contourne}**, il fait le tour des murs pour rejoindre le héros (version 320, vu de dessus). Lis [Ennemis qui contournent les murs](guide:contourner#patrouille).",
  ]),
- ('att', "L'ennemi ne poursuit que les objets réglés sur **{N:Personnage de plateforme}**, et seulement si leurs **{N:Commandes}** ne sont pas sur **{N:Aucune}**."),
+ ('att', "L'ennemi ne poursuit que les objets réglés sur **{N:Personnage de plateforme}** ou **{N:Personnage vu de dessus}**, et seulement si leurs **{N:Commandes}** ne sont pas sur **{N:Aucune}**."),
 
  ('h2', "Plateforme mobile", 'mobile'),
  ('p', "Avec **{N:Plateforme mobile}**, l'objet va et vient et emporte le personnage posé dessus. Pour un ascenseur, règle **{N:Départ vers}** sur **{N:Haut}**."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**L'objet tombe hors de l'écran** : il n'y a rien de solide dessous. Règle le sol sur **{N:Solide (ne bouge pas)}**.",
   "**L'objet traverse le sol** : regarde si **{N:Capteur (détecte, sans choc)}** est coché, sur lui ou sur le sol, et décoche-le.",
   "**Le personnage ne bouge pas** : regarde **{N:Commandes}**, il est peut-être sur **{N:Aucune}**, et vérifie que la vitesse n'est pas à 0.",
-  "**L'ennemi ne poursuit personne** : **{N:Poursuit le héros (m)}** est à 0, ou le héros n'est pas réglé sur **{N:Personnage de plateforme}**.",
+  "**L'ennemi ne poursuit personne** : **{N:Poursuit le héros (m)}** est à 0, ou le héros n'est pas réglé sur **{N:Personnage de plateforme}** ou **{N:Personnage vu de dessus}**.",
   "**Le personnage ne monte pas à l'échelle** : il faut deux cases, **{N:Grimpe aux échelles}** sur lui et **{N:Une échelle}** sur l'échelle.",
  ]),
 

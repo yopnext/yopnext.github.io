@@ -55,6 +55,7 @@ retourner | Karakteri sola veya sağa çevirmek | çevirme çevir çevirmek dön
 tirer | Mermi atmak | ateş ateşleme mermi kurşun atma atmak atış silah tabanca lazer top füze roket nişancı uzay gemisi
 viser | Bir şeye nişan almak veya dönmek | nişan nişanlama hedef hedefleme hedefe dönme dön dönmek bakma baksın yön açı taret aim
 poursuivre | Kahramanı kovalayan (veya kaçan) bir düşman | kovalama kovala kovalayan kovalamak takip peşinden yakalama yakala düşman canavar kaçma kaç kaçan yapay zekâ
+contourner | Duvarların etrafından dolaşan bir düşman (labirent, zindan) | dolaşma dolaş dolaşan etrafından duvar duvarlar engel labirent zindan koridor yol bulma akıllı yapay zekâ takılma kapı
 ronde | Devriye gezen bir bekçi veya düşman | devriye gezme gezen bekçi nöbetçi muhafız gidip gelme rota yol düşman
 voir | Kahramanı gören veya yakında tepki veren düşman | görme gör gören görmek görünce görüş fark algılama yakın yaklaşınca mesafe uzaklık alarm gizlenme
 vie | Can, can çubuğu ve hasar | can canı çubuğu sağlık hp hasar vurma darbe kalp ölme iyileşme iksir saldırı dövüş savaş

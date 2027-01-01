@@ -123,7 +123,7 @@ main [id] { scroll-margin-top: 5rem; }
 <details><summary>帮助 ▾</summary><div class="liste">
 <details><summary>🚀 入门</summary><a href="accueil.html">主页</a><a href="bases.html">用节点做基础功能</a><a href="essentiel.html">必备知识</a><a href="langue.html">选择语言</a></details>
 <details><summary>🧩 节点、变量和脚本</summary><a href="../../zh/noeuds.html">🧩 所有节点</a><a href="variables.html">变量</a><a href="tableaux.html">数据表格</a><a href="scripts.html">YopNext 中的脚本</a><a href="noeud-script.html">用脚本创建节点</a></details>
-<details open><summary>🎮 物体和场景</summary><a href="objet.html">对象设置</a><a href="parents.html">父对象和分组</a><a href="comportement.html" class="ici" aria-current="page">行为</a><a href="zone.html">接触区域</a><a href="zone-points.html">多点区域</a><a href="grille-2d.html">吸附网格（2D）</a><a href="pinceau-2d.html">绘制布景（2D）</a><a href="parcours.html">创建路线</a><a href="pantin.html">物理人偶</a><a href="voiture.html">做一辆汽车（3D）</a><a href="vaisseau.html">做一辆悬浮摩托（3D）</a><a href="monter.html">上车和下车（3D）</a><a href="course.html">做一场比赛（3D）</a><a href="prendre.html">拿起和投掷物体</a><a href="prefab.html">Prefab</a><a href="interface.html">按钮和界面</a><a href="scene.html">场景设置</a><a href="parallaxe.html">视差背景</a><a href="lumieres.html">设置灯光</a><a href="camera-3d.html">3D 场景的摄像机</a><a href="bandeau.html">移动、旋转、倾斜（3D）</a><a href="grille.html">用网格搭建（3D）</a><a href="terrain.html">3D 地形</a></details>
+<details open><summary>🎮 物体和场景</summary><a href="objet.html">对象设置</a><a href="parents.html">父对象和分组</a><a href="comportement.html" class="ici" aria-current="page">行为</a><a href="contourner.html">会绕过墙壁的敌人（2D）</a><a href="zone.html">接触区域</a><a href="zone-points.html">多点区域</a><a href="grille-2d.html">吸附网格（2D）</a><a href="pinceau-2d.html">绘制布景（2D）</a><a href="parcours.html">创建路线</a><a href="pantin.html">物理人偶</a><a href="voiture.html">做一辆汽车（3D）</a><a href="vaisseau.html">做一辆悬浮摩托（3D）</a><a href="monter.html">上车和下车（3D）</a><a href="course.html">做一场比赛（3D）</a><a href="prendre.html">拿起和投掷物体</a><a href="prefab.html">Prefab</a><a href="interface.html">按钮和界面</a><a href="scene.html">场景设置</a><a href="parallaxe.html">视差背景</a><a href="lumieres.html">设置灯光</a><a href="camera-3d.html">3D 场景的摄像机</a><a href="bandeau.html">移动、旋转、倾斜（3D）</a><a href="grille.html">用网格搭建（3D）</a><a href="terrain.html">3D 地形</a></details>
 <details><summary>🎨 图片、文字和音乐</summary><a href="texte.html">文本</a><a href="titres.html">标题</a><a href="retouche.html">修图</a><a href="animation.html">动画</a><a href="animation-3d.html">3D 动画</a><a href="particules.html">粒子特效</a><a href="bruitages.html">音效</a><a href="musique.html">音乐</a><a href="video.html">视频</a></details>
 <details><summary>📖 故事和肖像</summary><a href="novel.html">Novel 模式</a><a href="portrait.html">动态头像</a></details>
 <details><summary>📦 分享游戏、电脑版 YopNext</summary><a href="projet.html">项目菜单</a><a href="pc.html">电脑版 YopNext</a></details>
@@ -170,8 +170,8 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="patrouille">巡逻</h2>
 <p>选<strong>巡逻</strong>，对象会自己来回走，碰到墙就转身：敌人、守卫。</p>
 <figure class="capture"><img src="../img/comportement_6.jpg" alt="巡逻方式和它的追赶主角（m）设置" loading="lazy"><figcaption>巡逻方式和它的追赶主角（m）设置</figcaption></figure>
-<div class="method"><ul><li><strong>出发方向</strong>：先朝哪边走。向上或向下时，它会飞。</li><li><strong>距离 (m)</strong>：从你放置的位置出发能走多远。</li><li><strong>到头停顿 (s)</strong>：往回走之前等多久。</li><li><strong>在边缘处掉头</strong>：它不会从平台上掉下去。</li><li><strong>追赶主角（m）</strong>：主角比这个距离更近时，敌人就会追过去。0 = 从不追。</li></ul></div>
-<p class="tip attention">⚠️ 敌人只追设为<strong>平台跳跃角色</strong>的对象，而且它们的<strong>操控</strong>不能是<strong>无</strong>。</p>
+<div class="method"><ul><li><strong>出发方向</strong>：先朝哪边走。向上或向下时，它会飞。</li><li><strong>距离 (m)</strong>：从你放置的位置出发能走多远。</li><li><strong>到头停顿 (s)</strong>：往回走之前等多久。</li><li><strong>在边缘处掉头</strong>：它不会从平台上掉下去。</li><li><strong>追赶主角（m）</strong>：主角比这个距离更近时，敌人就会追过去。0 = 从不追。</li><li><strong>遇到墙时</strong>：选 <strong>绕过去</strong> 时，它会绕过墙壁去找主角（版本 320，俯视）。请读<a href="contourner.html#patrouille">会绕过墙壁的敌人</a>。</li></ul></div>
+<p class="tip attention">⚠️ 敌人只追设为<strong>平台跳跃角色</strong>或<strong>俯视角色</strong>的对象，而且它们的<strong>操控</strong>不能是<strong>无</strong>。</p>
 <h2 id="mobile">移动平台</h2>
 <p>选<strong>移动平台</strong>，对象会来回移动，并带着站在上面的角色。做电梯时，把<strong>出发方向</strong>设为<strong>上</strong>。</p>
 <figure class="capture"><img src="../img/comportement_7.jpg" alt="移动平台方式：速度、方向、距离和停顿" loading="lazy"><figcaption>移动平台方式：速度、方向、距离和停顿</figcaption></figure>
@@ -190,7 +190,7 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="jeu">在游戏中更改</h2>
 <p>节点<strong>更改行为</strong>可以在游戏进行中给对象换一种移动方式：固体箱子开始下落，守卫停下来。停止游戏后，一切恢复原样。</p>
 <h2 id="souci">如果不起作用</h2>
-<div class="method"><ul><li><strong>对象掉出屏幕</strong>：下面没有固体。把地面设为<strong>固体（不会移动）</strong>。</li><li><strong>对象穿过地面</strong>：看看它或地面是否勾选了<strong>感应器（只检测，不碰撞）</strong>，取消勾选。</li><li><strong>角色不动</strong>：看看<strong>操控</strong>，可能设成了<strong>无</strong>；再确认速度不是 0。</li><li><strong>敌人谁也不追</strong>：<strong>追赶主角（m）</strong>是 0，或者主角没有设为<strong>平台跳跃角色</strong>。</li><li><strong>角色不爬梯子</strong>：需要两个勾选，角色勾选<strong>可爬梯子</strong>，梯子勾选<strong>梯子</strong>。</li></ul></div>
+<div class="method"><ul><li><strong>对象掉出屏幕</strong>：下面没有固体。把地面设为<strong>固体（不会移动）</strong>。</li><li><strong>对象穿过地面</strong>：看看它或地面是否勾选了<strong>感应器（只检测，不碰撞）</strong>，取消勾选。</li><li><strong>角色不动</strong>：看看<strong>操控</strong>，可能设成了<strong>无</strong>；再确认速度不是 0。</li><li><strong>敌人谁也不追</strong>：<strong>追赶主角（m）</strong>是 0，或者主角没有设为<strong>平台跳跃角色</strong>或<strong>俯视角色</strong>。</li><li><strong>角色不爬梯子</strong>：需要两个勾选，角色勾选<strong>可爬梯子</strong>，梯子勾选<strong>梯子</strong>。</li></ul></div>
 <h2 id="plus">更进一步</h2>
 <p>用<a href="animation.html">动画工具</a>让主角的腿动起来，或者把调好的敌人存成<a href="prefab.html">Prefab</a>，想放十次都行。</p>
 <p class="tip">🚀 <strong>YopNext 一直在不断改进！</strong> 它可能比这份帮助稍微新一点：也许某个按钮换了位置，或者某个新功能还没有写进来。想试试看，有问题或想法？欢迎来 <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> 找我们，我们很乐意回答。</p>

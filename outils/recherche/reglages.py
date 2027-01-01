@@ -385,12 +385,20 @@ G('c-bord', 'compo', ['Demi-tour au bord du vide'], {
     'fr': ("Coché, l'ennemi fait demi-tour avant de tomber de sa plateforme.", None, "bord vide tomber tombe demi tour ennemi plateforme trou"),
     'en': ("Ticked, the enemy turns back before falling off its platform.", None, "edge fall falls falling turn back enemy platform hole ledge")})
 G('c-chasse', 'compo', ['Poursuit le héros (m)'], {
-    'fr': ("À moins de cette distance, l'ennemi quitte sa ronde et court après le héros. 0 = jamais. Le héros est l'objet réglé sur {N:Personnage de plateforme} (en 3D : "
+    'fr': ("À moins de cette distance, l'ennemi quitte sa ronde et court après le héros. 0 = jamais. Le héros est l'objet réglé sur {N:Personnage de plateforme} ou {N:Personnage vu de dessus} (en 3D : "
            "{N:Personnage (joystick, saut)}) ; il ne doit pas avoir {N:Commandes} sur {N:Aucune}.", None,
            "poursuivre poursuit suivre suit chasser attaquer ennemi héros joueur approcher distance voir monstre"),
-    'en': ("Closer than this distance, the enemy leaves its round and runs after the hero. 0 = never. The hero is the object set to {N:Personnage de plateforme} (in 3D: "
+    'en': ("Closer than this distance, the enemy leaves its round and runs after the hero. 0 = never. The hero is the object set to {N:Personnage de plateforme} or {N:Personnage vu de dessus} (in 3D: "
            "{N:Personnage (joystick, saut)}); its {N:Commandes} must not be {N:Aucune}.", None,
            "chase chases follow follows hunt attack enemy hero player near distance see monster")})
+G('c-mur', 'compo', ['Devant un mur'], {
+    'fr': ("{N:Contourne} : l'ennemi fait le tour des murs pour rejoindre le héros, puis pour rentrer à sa place. {N:Va tout droit} : il s'arrête contre le mur. Ce réglage apparaît avec {N:Départ vers} sur {N:Haut} ou {N:Bas} et une distance dans {N:Poursuit le héros (m)} ; il vaut {N:Contourne} pour une patrouille neuve.", None,
+           "contourner contourne mur murs obstacle obstacles labyrinthe donjon couloir chemin trouver éviter tour bloqué coincé ennemi garde pathfinding"),
+    'en': ("{N:Contourne}: the enemy walks around the walls to reach the hero, then to go back to its place. {N:Va tout droit}: it stops against the wall. This setting appears with {N:Départ vers} on {N:Haut} or {N:Bas} and a distance in {N:Poursuit le héros (m)}; a new patrol starts on {N:Contourne}.", None,
+           "around wall walls obstacle obstacles maze dungeon corridor path find avoid stuck blocked enemy guard pathfinding")})
+G('c-mur_bloque', 'compo', ['Sans passage'], {
+    'fr': ("Quand tout est fermé entre l'ennemi et le héros : {N:S'approche} (il va le plus près possible) ou {N:Attend} (il ne bouge plus jusqu'à ce qu'un passage s'ouvre).", None, "passage fermé porte bloqué enfermé attendre approcher mur ennemi"),
+    'en': ("When everything is closed between the enemy and the hero: {N:S'approche} (it gets as close as it can) or {N:Attend} (it stops until a way opens).", None, "way closed door blocked locked wait closer wall enemy")})
 G('c-retourne', 'compo', ["L'image se retourne"], {
     'fr': ("Coché, une image fixe se tourne du côté où l'objet avance. Dessine-la tournée vers la droite.", None, "retourner retourne regarder regarde côté gauche droite envers sens marche image"),
     'en': ("Ticked, a still image turns to the side the object is moving. Draw it facing right.", None, "flip flips turn face facing side left right backwards walk image")})

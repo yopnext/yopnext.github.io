@@ -84,7 +84,7 @@ N_PLACER: Pose l'objet à cet endroit d'un coup. 0, 0 = le centre du cadre ; en 
 N_DEPLACER: Décale l'objet par rapport à l'endroit où il est, en mètres. X négatif = vers la gauche. En 3D, les cases sont X et Z (au sol).
 N_GLISSER: Le premier objet rejoint le deuxième en douceur, en ce temps.
 N_GLISSER_POINT: L'objet va jusqu'à ce point en douceur, en ce temps. En 3D, les cases sont X et Z (au sol).
-N_POURSUIVRE: Le premier objet court vers le deuxième, sans arrêt, jusqu'à {N:Arrêter}.
+N_POURSUIVRE: Le premier objet court vers le deuxième, sans arrêt, jusqu'à {N:Arrêter}. À partir de la version 320, en 2D, il contourne les murs ou va tout droit, au choix ; si tout est fermé, il s'approche ou il attend.
 N_FUIR: Le premier objet s'éloigne du deuxième, sans arrêt, jusqu'à {N:Arrêter}.
 N_ORIENTER: Le premier objet se tourne une fois vers le deuxième.
 N_ANGLE: Donne cet angle à l'objet. 0 = droit.

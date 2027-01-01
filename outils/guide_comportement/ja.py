@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**：引き返す前に待つ時間。",
   "**{N:Demi-tour au bord du vide}**：足場から落ちません。",
   "**{N:Poursuit le héros (m)}**：主人公がこの距離より近づくと、敵が追いかけます。0 = 追いかけません。",
+  "**{N:Devant un mur}**：**{N:Contourne}** にすると、壁を回り込んで主人公に向かいます（バージョン 320、上から見たゲーム）。[壁を回り込む敵](guide:contourner#patrouille) を読んでください。",
  ]),
- ('att', "敵が追いかけるのは **{N:Personnage de plateforme}** のオブジェクトだけです。その **{N:Commandes}** が **{N:Aucune}** のときは追いかけません。"),
+ ('att', "敵が追いかけるのは **{N:Personnage de plateforme}** か **{N:Personnage vu de dessus}** のオブジェクトだけです。その **{N:Commandes}** が **{N:Aucune}** のときは追いかけません。"),
 
  ('h2', "動く足場", 'mobile'),
  ('p', "**{N:Plateforme mobile}** を選ぶと、行ったり来たりし、上に乗ったキャラクターを運びます。エレベーターにするには、**{N:Départ vers}** を **{N:Haut}** にします。"),
@@ -117,7 +118,7 @@ BLOCS = [
   "**オブジェクトが画面の外へ落ちる**：下に固いものがありません。地面を **{N:Solide (ne bouge pas)}** にします。",
   "**オブジェクトが地面を通り抜ける**：オブジェクトか地面の **{N:Capteur (détecte, sans choc)}** がチェックされていないか見て、外します。",
   "**キャラクターが動かない**：**{N:Commandes}** が **{N:Aucune}** になっていないか、速さが 0 になっていないか確かめます。",
-  "**敵がだれも追いかけない**：**{N:Poursuit le héros (m)}** が 0 か、主人公が **{N:Personnage de plateforme}** になっていません。",
+  "**敵がだれも追いかけない**：**{N:Poursuit le héros (m)}** が 0 か、主人公が **{N:Personnage de plateforme}** か **{N:Personnage vu de dessus}** になっていません。",
   "**キャラクターがはしごを登らない**：チェックが 2 つ必要です。キャラクターに **{N:Grimpe aux échelles}**、はしごに **{N:Une échelle}**。",
  ]),
 

@@ -82,7 +82,7 @@ N_PLACER: Langsung menaruh objek di tempat ini. 0, 0 = tengah bingkai; di 2D, Y 
 N_DEPLACER: Menggeser objek dari tempatnya sekarang, dalam meter. X negatif = ke kiri. Di 3D, kotaknya adalah X dan Z (di tanah).
 N_GLISSER: Objek pertama bergerak halus ke objek kedua, dalam waktu ini.
 N_GLISSER_POINT: Objek bergerak halus ke titik ini, dalam waktu ini. Di 3D, kotaknya adalah X dan Z (di tanah).
-N_POURSUIVRE: Objek pertama terus berlari ke arah objek kedua, sampai {N:Arrêter}.
+N_POURSUIVRE: Objek pertama terus berlari ke arah objek kedua, sampai {N:Arrêter}. Mulai versi 320, di 2D, ia memutari dinding atau berjalan lurus, sesuai pilihanmu; jika semuanya tertutup, ia mendekat atau menunggu.
 N_FUIR: Objek pertama terus menjauh dari objek kedua, sampai {N:Arrêter}.
 N_ORIENTER: Objek pertama berputar satu kali untuk menghadap objek kedua.
 N_ANGLE: Memberi objek sudut ini. 0 = tegak.

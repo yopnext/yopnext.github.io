@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**：往回走之前等多久。",
   "**{N:Demi-tour au bord du vide}**：它不会从平台上掉下去。",
   "**{N:Poursuit le héros (m)}**：主角比这个距离更近时，敌人就会追过去。0 = 从不追。",
+  "**{N:Devant un mur}**：选 **{N:Contourne}** 时，它会绕过墙壁去找主角（版本 320，俯视）。请读[会绕过墙壁的敌人](guide:contourner#patrouille)。",
  ]),
- ('att', "敌人只追设为**{N:Personnage de plateforme}**的对象，而且它们的**{N:Commandes}**不能是**{N:Aucune}**。"),
+ ('att', "敌人只追设为**{N:Personnage de plateforme}**或**{N:Personnage vu de dessus}**的对象，而且它们的**{N:Commandes}**不能是**{N:Aucune}**。"),
 
  ('h2', "移动平台", 'mobile'),
  ('p', "选**{N:Plateforme mobile}**，对象会来回移动，并带着站在上面的角色。做电梯时，把**{N:Départ vers}**设为**{N:Haut}**。"),
@@ -117,7 +118,7 @@ BLOCS = [
   "**对象掉出屏幕**：下面没有固体。把地面设为**{N:Solide (ne bouge pas)}**。",
   "**对象穿过地面**：看看它或地面是否勾选了**{N:Capteur (détecte, sans choc)}**，取消勾选。",
   "**角色不动**：看看**{N:Commandes}**，可能设成了**{N:Aucune}**；再确认速度不是 0。",
-  "**敌人谁也不追**：**{N:Poursuit le héros (m)}**是 0，或者主角没有设为**{N:Personnage de plateforme}**。",
+  "**敌人谁也不追**：**{N:Poursuit le héros (m)}**是 0，或者主角没有设为**{N:Personnage de plateforme}**或**{N:Personnage vu de dessus}**。",
   "**角色不爬梯子**：需要两个勾选，角色勾选**{N:Grimpe aux échelles}**，梯子勾选**{N:Une échelle}**。",
  ]),
 
