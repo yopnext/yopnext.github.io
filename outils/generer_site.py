@@ -18,7 +18,7 @@ Page « Tous les nœuds » : outils/generer_noeuds.py (lancé à la fin aussi).
 Page de recherche « Je veux faire… » : outils/generer_recherche.py (lancé à la fin). Puis sitemap.xml, llms.txt, llms-full.txt et en/index.html.
 Textes de l'accueil de YopNext : outils/accueil.py. Le nombre de projets en ligne est lu dans enligne/projets.json.
 """
-import html, importlib.util, json, os, re, sys
+import datetime, hashlib, html, importlib.util, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -81,6 +81,13 @@ GUIDES = [
     ('projet', 'guide_projet'),
     ('pc', 'guide_pc'),
 ]
+
+# PAGES POUR DÉBUTANTS (01/01/2027, référencement) : une page = ce que quelqu'un qui ne connaît pas YopNext tape dans un moteur de recherche. Mêmes textes et mêmes blocs qu'une aide
+# (outils/<dossier>/<langue>.py), mais l'adresse est dans la langue de la page, et une langue absente d'ici n'a pas encore la page.
+DEBUTANTS = [
+    ('premier-jeu', 'page_premier_jeu', {'fr': 'fr/creer-jeu-android-sans-programmer.html'}),
+]
+PAGES_DEBUTANTS = {nom: pages for nom, _, pages in DEBUTANTS}
 
 from accueil import DISCORD, ACCUEIL, VIDEO, NOUVEAU, PORTRAIT, TELECHARGER, PC, CONTINUER, EVOLUE, REMPLACE, RENOMME   # textes de la page d'accueil de YopNext
 from themes import AIDES, FICHES, THEMES, verifier   # menus déroulants par thème
@@ -239,6 +246,8 @@ def page_accueil(langue):
 
 
 def page_guide(guide, langue):
+    if guide in PAGES_DEBUTANTS:
+        return PAGES_DEBUTANTS[guide][langue]
     return 'guides/%s/%s.html' % (langue, guide)
 
 
@@ -323,7 +332,7 @@ def debut(langue, ici, titre, description, adresses, haut, actuel):
          '<meta property="og:description" content="%s">' % html.escape(description),
          '<meta property="og:image" content="%simg/logo.png">' % SITE]
     s += ['<link rel="alternate" hreflang="%s" href="%s">' % (l, adresse(adresses[l])) for l in adresses]
-    s += ['<link rel="alternate" hreflang="x-default" href="%s">' % adresse(adresses['en'])]
+    s += ['<link rel="alternate" hreflang="x-default" href="%s">' % adresse(adresses.get('en') or list(adresses.values())[0])]
     s += ['<link rel="alternate" type="text/plain" title="For AI assistants" href="%sllms.txt">' % SITE, '<meta name="twitter:card" content="summary">',
           '<meta property="og:site_name" content="YopNext">']
     s += ['<link rel="icon" href="%s">' % relatif(ici, 'img/icone.png'),
@@ -386,6 +395,13 @@ def carte_recherche(langue, ici):
     return ['<div class="cartes" style="grid-template-columns:1fr"><a href="%s"><b>🔍 %s</b>%s</a></div>' % (relatif(ici, page_recherche(langue)), html.escape(t['titre']), html.escape(t['sous']))]
 
 
+def carte_debutants(langue, ici):
+    """Les pages pour débutants qui existent dans cette langue, sur l'accueil, avant les aides."""
+    cartes = [(page[langue], charger(dossier, langue)) for _, dossier, page in DEBUTANTS if langue in page]
+    return ['<div class="cartes" style="grid-template-columns:1fr">%s</div>' % ''.join(
+        '<a href="%s"><b>🎮 %s</b>%s</a>' % (relatif(ici, p), html.escape(t.TITRE), html.escape(t.DESCRIPTION)) for p, t in cartes)] if cartes else []
+
+
 def ligne_langues(langue, ici, adresses):
     return '<p class="langues" dir="ltr">' + ' · '.join(
         '<strong>%s</strong>' % NOMS_LANGUES[l] if l == langue else
@@ -440,8 +456,8 @@ def faire_accueil(langue, nb_projets):
     adresses = {l: page_accueil(l) for l in LANGUES_ACCUEIL}
     haut = relatif(ici, '.') + '/'
     f = lambda texte: forme(texte, langue, ici)
-    # Référencement (22/12/2026) : YopNext est un nom neuf ; le titre, la 1re phrase et les données pour les moteurs de recherche disent
-    # clairement « YopNext = le nouveau moteur de Yop2D ». La description garde la suite de l'ancienne (après « : »).
+    # Référencement (22/12/2026) : YopNext est un nom neuf ; la 1re phrase et les données pour les moteurs de recherche disent
+    # clairement « YopNext = le nouveau moteur de Yop2D » ; le grand titre dit ce qu'on fait avec (01/01/2027). La description garde la suite de l'ancienne (après « : »).
     h1, phrase = (isoler(x, langue) for x in NOUVEAU[langue][:2])
     from faq import FAQ, RECHERCHE, TITRE as TITRE_FAQ
     assert len(FAQ[langue]) == len(FAQ['fr'])
@@ -498,7 +514,7 @@ def faire_accueil(langue, nb_projets):
     s += ['<h2>%s</h2>' % html.escape(a['toujours_titre']),
           '<div class="method"><ul>' + ''.join('<li>%s</li>' % f(x.replace('{n}', str(nb_projets))) for x in a['toujours']) + '</ul></div>',
           '<p class="tip">🧪 %s</p>' % f(a['test']),
-          '<h2 id="aides">%s</h2>' % html.escape(a['aides_titre']), *carte_recherche(langue, ici)]
+          '<h2 id="aides">%s</h2>' % html.escape(a['aides_titre']), *carte_debutants(langue, ici), *carte_recherche(langue, ici)]
     liens = {'noeuds': ''.join(carte_noeuds(langue, ici))}
     for guide, t in textes_guides(langue):
         liens[guide] = ('<a href="%s"><b>%s</b><span>%s</span></a>' % (relatif(ici, page_guide(guide, langue_guides(langue))), html.escape(t.TITRE), html.escape(t.DESCRIPTION)))
@@ -519,12 +535,12 @@ def ordre_de(codes, ordre, langue):
 def faire_guide(guide, dossier, langue, noms, codes):
     t = charger(dossier, langue)
     ici = page_guide(guide, langue)
-    adresses = {l: page_guide(guide, l) for l in LANGUES}
+    adresses = {l: page_guide(guide, l) for l in LANGUES if l in PAGES_DEBUTANTS.get(guide, LANGUES)}
     haut = relatif(ici, '.') + '/'
     f = lambda texte: forme(texte, langue, ici, noms)
     s = debut(langue, ici, '%s | YopNext' % t.TITRE, t.DESCRIPTION, adresses, haut, guide)
     s += ['<header>', '<h1>%s</h1>' % html.escape(t.TITRE), '<p>%s</p>' % html.escape(t.SOUS_TITRE),
-          ligne_langues(langue, ici, adresses), '</header>', '<main>', '<p class="depuis">%s</p>' % f(t.DEPUIS)]
+          ligne_langues(langue, ici, adresses) if len(adresses) > 1 else '', '</header>', '<main>', '<p class="depuis">%s</p>' % f(t.DEPUIS)]
     blocs = t.BLOCS
     if guide == 'bases':   # les mini fiches sont rangées par thème (themes.py), le sommaire est fabriqué ici
         debuts = [i for i, b in enumerate(blocs) if b[0] == 'h2'] + [len(blocs)]
@@ -601,6 +617,26 @@ def ecrire(chemin, texte):
     print(chemin)
 
 
+def empreinte(texte):
+    """Ce que le lecteur voit vraiment sur une page : titre, description, <header> et <main>. Le menu « Aides » (qui change partout à chaque nouvelle aide), le style
+    et les petits programmes ne comptent pas."""
+    texte = re.sub(r'<(script|style)\b.*?</\1>', '', texte, flags=re.S)
+    return hashlib.sha1(''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<header>.*?</header>|<main>.*</main>', texte, flags=re.S)).encode()).hexdigest()[:12]
+
+
+def dates_pages(pages):
+    """La date de dernière modification de chaque page (<lastmod> de sitemap.xml), gardée dans outils/dates_pages.json : elle ne change que si le contenu de la page change
+    (Google ne croit que les dates vraies). Ne pas modifier ce fichier à la main ; conflit de fusion : garder l'une des deux versions et relancer ce script."""
+    fichier = os.path.join(ICI, 'dates_pages.json')
+    avant = json.load(open(fichier, encoding='utf-8')) if os.path.exists(fichier) else {}
+    apres = {}
+    for p in pages:
+        e = empreinte(open(os.path.join(RACINE, p), encoding='utf-8').read())
+        apres[p] = avant[p] if avant.get(p, [''])[0] == e else [e, datetime.date.today().isoformat()]
+    open(fichier, 'w', encoding='utf-8').write('{\n' + ',\n'.join('%s: %s' % (json.dumps(p), json.dumps(v)) for p, v in sorted(apres.items())) + '\n}\n')
+    return [(p, apres[p][1]) for p in pages]
+
+
 def main():
     verifier(AIDES, ['noeuds'] + [g for g, _ in GUIDES], 'AIDES')
     clone = sys.argv[1] if len(sys.argv) > 1 else None
@@ -622,6 +658,10 @@ def main():
                 if manque:
                     sys.exit('%s/%s.py : explications manquantes : %s' % (dossier, langue, ', '.join(manque)))
             ecrire(page_guide(guide, langue), faire_guide(guide, dossier, langue, noms, codes))
+    for page, dossier, adresses in DEBUTANTS:
+        noms = lire_noms(dossier, clone) if len(adresses) > 1 else {}
+        for langue in adresses:
+            ecrire(adresses[langue], faire_guide(page, dossier, langue, noms, None))
     for langue in LANGUES_ACCUEIL:
         ecrire(page_accueil(langue), faire_accueil(langue, nb_projets))
     from generer_noeuds import faire_noeuds   # la page « Tous les nœuds »
@@ -635,9 +675,9 @@ def main():
     ecrire('llms.txt', llms.court())
     ecrire('llms-full.txt', llms.long())
     from generer_noeuds import page as page_noeuds
-    pages = [page_accueil(l) for l in LANGUES] + [p(l) for p in (page_noeuds, page_recherche) for l in LANGUES] + [page_guide(g, l) for g, _ in GUIDES for l in LANGUES] + ['confidentialite.html']
+    pages = [page_accueil(l) for l in LANGUES] + [p(l) for p in (page_noeuds, page_recherche) for l in LANGUES] + [page_guide(g, l) for g, _ in GUIDES for l in LANGUES] + [p for _, _, a in DEBUTANTS for p in a.values()] + ['confidentialite.html']
     ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + ''.join('<url><loc>%s</loc></url>\n' % adresse(p) for p in pages) + '</urlset>\n')
+           + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (adresse(p), jour) for p, jour in dates_pages(pages)) + '</urlset>\n')
 
 
 if __name__ == '__main__':

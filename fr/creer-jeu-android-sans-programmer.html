@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Créer un jeu Android sans programmer : ton premier jeu, étape par étape | YopNext</title>
+<meta name="description" content="Crée un vrai petit jeu Android sans écrire de code, directement sur ta tablette ou ton téléphone : un héros qui court et saute, des pièces, un score, puis ton APK.">
+<link rel="canonical" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<meta property="og:title" content="Créer un jeu Android sans programmer : ton premier jeu, étape par étape | YopNext">
+<meta property="og:description" content="Crée un vrai petit jeu Android sans écrire de code, directement sur ta tablette ou ton téléphone : un héros qui court et saute, des pièces, un score, puis ton APK.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="index.html"><img src="../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Aides ▾</summary><div class="liste">
+<details><summary>🚀 Débuter</summary><a href="../guides/fr/accueil.html">L&#x27;écran d&#x27;accueil</a><a href="../guides/fr/bases.html">Les bases avec les nœuds</a><a href="../guides/fr/essentiel.html">L&#x27;essentiel à savoir</a><a href="../guides/fr/langue.html">Choisir la langue</a></details>
+<details><summary>🧩 Nœuds, variables et scripts</summary><a href="noeuds.html">🧩 Tous les nœuds</a><a href="../guides/fr/variables.html">Variables</a><a href="../guides/fr/tableaux.html">Tableaux de données</a><a href="../guides/fr/scripts.html">Les scripts dans YopNext</a><a href="../guides/fr/noeud-script.html">Créer un nœud avec un script</a></details>
+<details><summary>🎮 Objets et scènes</summary><a href="../guides/fr/objet.html">Réglages d&#x27;un objet</a><a href="../guides/fr/parents.html">Parents et groupes</a><a href="../guides/fr/comportement.html">Comportement</a><a href="../guides/fr/zone.html">Zone de contact</a><a href="../guides/fr/zone-points.html">Zone à plusieurs points</a><a href="../guides/fr/grille-2d.html">La grille aimantée (2D)</a><a href="../guides/fr/pinceau-2d.html">Peindre un décor (2D)</a><a href="../guides/fr/parcours.html">Créer un parcours</a><a href="../guides/fr/pantin.html">Pantin physique</a><a href="../guides/fr/voiture.html">Faire une voiture (3D)</a><a href="../guides/fr/vaisseau.html">Faire une moto volante (3D)</a><a href="../guides/fr/course.html">Faire une course (3D)</a><a href="../guides/fr/prendre.html">Prendre et lancer un objet</a><a href="../guides/fr/prefab.html">Prefab</a><a href="../guides/fr/interface.html">Boutons et interface</a><a href="../guides/fr/scene.html">Réglages de la scène</a><a href="../guides/fr/parallaxe.html">Décor en parallaxe</a><a href="../guides/fr/lumieres.html">Régler les lumières</a><a href="../guides/fr/camera-3d.html">Caméra d&#x27;une scène 3D</a><a href="../guides/fr/bandeau.html">Bouger, tourner, pencher (3D)</a><a href="../guides/fr/grille.html">Construire avec la grille (3D)</a><a href="../guides/fr/terrain.html">Terrain 3D</a></details>
+<details><summary>🎨 Images, textes et musique</summary><a href="../guides/fr/texte.html">Texte</a><a href="../guides/fr/titres.html">Titres</a><a href="../guides/fr/retouche.html">Retouche</a><a href="../guides/fr/animation.html">Animation</a><a href="../guides/fr/animation-3d.html">Animation 3D</a><a href="../guides/fr/particules.html">Effets de particules</a><a href="../guides/fr/bruitages.html">Bruitages</a><a href="../guides/fr/musique.html">Musique</a><a href="../guides/fr/video.html">La vidéo</a></details>
+<details><summary>📖 Histoires et portraits</summary><a href="../guides/fr/novel.html">Le mode Novel</a><a href="../guides/fr/portrait.html">Portrait animé</a></details>
+<details><summary>📦 Partager son jeu, YopNext sur PC</summary><a href="../guides/fr/projet.html">Menu Projet</a><a href="../guides/fr/pc.html">YopNext sur PC</a></details>
+</div></details>
+<a class="chercher" href="recherche.html">🔍 Chercher</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/fr/">← Yop2D</a>
+</nav>
+<header>
+<h1>Créer un jeu Android sans programmer : ton premier jeu, étape par étape</h1>
+<p>Tutoriel pour débutants · rien à savoir avant · gratuit</p>
+
+</header>
+<main>
+<p class="depuis">On utilise <strong>YopNext</strong>, un moteur de jeu gratuit qui s'installe sur Android (version 8 ou plus) ou sur un PC Windows. <a href="index.html#essai">Télécharger YopNext</a></p>
+<figure class="capture"><img src="../guides/img/premier_jeu_0.jpg" alt="Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces" loading="lazy"><figcaption>Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces</figcaption></figure>
+<p>Oui, on peut créer un jeu Android <strong>sans savoir programmer</strong> et même <strong>sans ordinateur</strong>. Dans YopNext, tu poses des objets dans une scène, puis tu relies de petites cartes, les <strong>nœuds</strong>, pour dire ce qui se passe : « quand le lutin touche une pièce, la pièce disparaît ».</p>
+<p>À la fin de cette page, tu auras un petit jeu complet, que tu pourras installer sur ton téléphone et donner à tes amis.</p>
+<h2 id="projet">1. Créer le projet</h2>
+<div class="method"><ol><li>Installe YopNext avec le <a href="index.html#essai">bouton de téléchargement</a>, puis ouvre-le.</li><li>Touche <strong>+ Créer un projet...</strong> et écris le nom de ton jeu.</li><li>Garde <strong>2D</strong> et <strong>Paysage (couché)</strong>, puis touche <strong>Créer</strong>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_1.jpg" alt="Un nouveau projet en 2D" loading="lazy"><figcaption>Un nouveau projet en 2D</figcaption></figure>
+<p>Le <strong>cadre jaune</strong> montre ce que verra le joueur. Ton travail s'enregistre tout seul.</p>
+<h2 id="sol">2. Poser le sol</h2>
+<div class="method"><ol><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Formes de base</strong>, <strong>Carré</strong> et <strong>Ajouter</strong>.</li><li>À droite, dans <strong>Réglages</strong>, touche la petite <strong>chaîne</strong> à côté de <strong>Largeur, hauteur</strong> pour l'éteindre : la largeur et la hauteur se règlent alors séparément.</li><li>Écris ces nombres : X = <code>0</code>, Y = <code>-4</code>, largeur = <code>16</code>, hauteur = <code>1</code>.</li><li>Descends un peu dans <strong>Réglages</strong>, touche <strong>Couleur</strong> et choisis un vert.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_2.jpg" alt="Le sol remplit le bas du cadre jaune" loading="lazy"><figcaption>Le sol remplit le bas du cadre jaune</figcaption></figure>
+<p class="tip">💡 Un carré est déjà réglé sur <strong>Solide (ne bouge pas)</strong> : le héros pourra marcher dessus. Les distances sont en mètres, et le point 0, 0 est au milieu du cadre.</p>
+<h2 id="heros">3. Ajouter le héros</h2>
+<div class="method"><ol><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Formes de base</strong>, <strong>Image</strong> et <strong>Ajouter</strong>. Un bandeau s'ouvre en bas.</li><li>Dans le menu du bandeau, choisis <strong>Images fournies</strong>, touche le <strong>Lutin</strong>, puis ferme le bandeau avec la croix.</li><li>Place-le : X = <code>-5</code>, Y = <code>-2.9</code>.</li><li>Descends dans <strong>Réglages</strong> jusqu'à <strong>Comportement</strong>. Touche <strong>Tombe (gravité)</strong> et choisis <strong>Personnage de plateforme</strong>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_3.jpg" alt="Un seul choix, et le lutin sait courir et sauter" loading="lazy"><figcaption>Un seul choix, et le lutin sait courir et sauter</figcaption></figure>
+<p>Touche <strong>▶  Jouer</strong>, en haut à droite. Les boutons <strong>&lt;</strong>, <strong>&gt;</strong> et <strong>Saut</strong> sont déjà là : ton lutin court et saute ! Touche <strong>Arrêter</strong> pour revenir.</p>
+<p class="tip">💡 Tu as tes propres dessins ? Choisis <strong>Mes images</strong> dans le même menu.</p>
+<h2 id="pieces">4. Ajouter trois pièces</h2>
+<div class="method"><ol><li>Ajoute une <strong>Pièce</strong>, de la même façon que le lutin.</li><li>Dans la case <strong>Tag</strong>, tout en haut de <strong>Réglages</strong>, écris <code>piece</code>. Un tag est une étiquette : il dira au jeu que cet objet est une pièce.</li><li>Mets sa largeur à <code>1</code>, puis place-la : X = <code>-1</code>, Y = <code>-2</code>.</li><li>Touche <strong>Dupliquer</strong> : la copie a déjà le même tag. Place-la : X = <code>2</code>, Y = <code>-1.5</code>. Il faudra sauter pour l'avoir.</li><li>Touche <strong>Dupliquer</strong> encore une fois : X = <code>5</code>, Y = <code>-2</code>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_4.jpg" alt="Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)" loading="lazy"><figcaption>Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)</figcaption></figure>
+<h2 id="score">5. Afficher le score</h2>
+<p>Le score est un nombre que le jeu doit retenir. On le range dans une <strong>variable</strong> : une boîte avec un nom.</p>
+<div class="method"><ol><li>À gauche, touche <strong>Variables...</strong>, puis <strong>+ Variable</strong>.</li><li>Écris le nom <code>score</code>, ne change rien d'autre, et touche <strong>Valider</strong>. Ferme la fenêtre.</li><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Textes</strong>, <strong>Texte</strong> et <strong>Ajouter</strong>. Place-le en haut : X = <code>0</code>, Y = <code>3.5</code>.</li><li>Dans la case <strong>Le texte</strong>, écris <code>Score : {score}</code>.</li></ol></div>
+<p class="tip">💡 Pendant le jeu, <code>{score}</code> est remplacé tout seul par le nombre. Garde bien les accolades { }.</p>
+<h2 id="noeuds">6. Ramasser les pièces avec 3 nœuds</h2>
+<p>C'est ici que d'autres écriraient du code. Toi, tu relies trois cartes. Touche <strong>Nœuds</strong>, en haut.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu_5.jpg" alt="« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »" loading="lazy"><figcaption>« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »</figcaption></figure>
+<div class="method"><ol><li>Touche le gros <strong>+</strong>, puis <strong>Quand touche un tag</strong> dans <strong>Événements</strong>. Sur la carte, choisis <strong>Lutin</strong> ; touche la case <strong>Tag</strong>, puis <strong>piece</strong> dans la liste, et ferme avec la croix.</li><li>Pose le doigt sur la petite flèche à droite de la carte, tire le fil vers la droite et lâche dans le vide. Le menu s'ouvre : choisis <strong>Objets</strong>, puis <strong>Détruire</strong>. Les deux cartes sont déjà reliées !</li><li>Sur <strong>Détruire</strong>, choisis <strong>L'objet concerné</strong> : c'est la pièce qui vient d'être touchée.</li><li>Tire un fil depuis <strong>Détruire</strong> : <strong>Variables</strong>, puis <strong>Ajouter à variable</strong>. Elle ajoute déjà 1 à <strong>score</strong>.</li></ol></div>
+<p>Touche <strong>▶  Jouer</strong> : les pièces disparaissent et le score monte.</p>
+<h2 id="gagne">7. Afficher « Gagné ! »</h2>
+<div class="method"><ol><li>Tire un fil depuis <strong>Ajouter à variable</strong> : <strong>Conditions</strong>, puis <strong>Si variable</strong>.</li><li>Garde <strong>score</strong> et <strong>est au moins</strong>, et remplace <code>0</code> par <code>3</code>.</li><li>Tire un fil depuis la sortie <strong>oui</strong> : <strong>Affichage et sons</strong>, puis <strong>Afficher</strong>. Écris <code>Gagné !</code> dans la case.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_6.jpg" alt="Si le score est au moins 3, afficher « Gagné ! »" loading="lazy"><figcaption>Si le score est au moins 3, afficher « Gagné ! »</figcaption></figure>
+<h2 id="ciel">8. Mettre un ciel bleu</h2>
+<p>Reviens sur <strong>Scène</strong>, puis touche <strong>Réglages de la scène...</strong>, l'onglet <strong>Ambiance</strong>, et <strong>Changer</strong> à côté de <strong>Fond pendant le jeu</strong>. Choisis un bleu.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu_8.jpg" alt="Trois pièces : c&#x27;est gagné !" loading="lazy"><figcaption>Trois pièces : c'est gagné !</figcaption></figure>
+<h2 id="apk">9. Créer l'APK de ton jeu</h2>
+<p>Un <strong>APK</strong> est le fichier qui installe un jeu sur Android. YopNext le fabrique directement sur ta tablette ou ton téléphone, sans ordinateur.</p>
+<div class="method"><ol><li>Touche <strong>Projet</strong>, puis <strong>Publier le jeu (APK, page web)...</strong></li><li>Vérifie le nom du jeu et touche <strong>Exporter le jeu en APK (Android)</strong>. Choisis où ranger le fichier.</li><li>Ouvre le fichier pour installer ton jeu. Android demande une autorisation : c'est normal pour un jeu qui ne vient pas du Play Store.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu_7.jpg" alt="Un APK pour Android, ou une page web qui s&#x27;ouvre partout" loading="lazy"><figcaption>Un APK pour Android, ou une page web qui s'ouvre partout</figcaption></figure>
+<p class="tip">💡 Tu travailles sur PC ? L'APK se fait depuis un appareil Android : <a href="../guides/fr/pc.html#passer">passe ton projet de l'un à l'autre</a>. Le PC, lui, peut créer un jeu Windows (.exe) ou une page web.</p>
+<h2 id="questions">Questions fréquentes</h2>
+<div class="method"><ul><li><strong>Est-ce vraiment gratuit ?</strong> Oui, YopNext se télécharge gratuitement et ne contient aucune publicité.</li><li><strong>Faut-il un ordinateur ?</strong> Non. Tout ce tutoriel se fait au doigt, sur une tablette ou un téléphone.</li><li><strong>Peut-on faire un jeu en 3D ?</strong> Oui, avec les mêmes nœuds : au départ, choisis <strong>3D</strong> au lieu de 2D.</li><li><strong>Comment donner mon jeu à un ami ?</strong> Envoie-lui le fichier APK : il n'a pas besoin de YopNext pour jouer.</li><li><strong>Peut-on publier le jeu sur Google Play ?</strong> Pas directement : Google Play demande un autre format, l'AAB, que YopNext ne fabrique pas encore. Tu peux partager l'APK ou la page web.</li></ul></div>
+<h2 id="suite">Et maintenant ?</h2>
+<div class="method"><ul><li>Ajoute un ennemi, des vies, un deuxième niveau ou de la musique : chaque idée a sa mini fiche dans <a href="../guides/fr/bases.html">Les bases avec les nœuds</a>.</li><li>Peins un vrai décor au doigt : <a href="../guides/fr/pinceau-2d.html">Peindre un décor (2D)</a>.</li><li>Règle la vitesse et le saut du lutin : <a href="../guides/fr/comportement.html">Le comportement d'un objet</a>.</li><li>Ouvre un jeu déjà fait et regarde comment il marche : onglet <strong>Exemples</strong>, sur <a href="../guides/fr/accueil.html">l'écran d'accueil</a>.</li></ul></div>
+<p class="tip">🚀 <strong>YopNext s'améliore régulièrement !</strong> Il peut avoir un peu d'avance sur cette aide : un bouton a peut-être changé de place, ou une nouveauté n'est pas encore expliquée. Envie d'essayer, une question, une idée ? Viens nous voir sur <a href="https://discord.gg/nHqCcqHZNQ">le Discord</a>, on te répondra avec plaisir.</p>
+</main>
+<footer>YopNext · Créer ton premier jeu<br><a href="../confidentialite.html#fr">Confidentialité</a></footer>
+</body>
+</html>
