@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche}, {N:À droite}, {N:Tout droit}, atau {N:Toute seule}.",
  ]),
  ('p', "Misalnya: **{N:Au démarrage}** → **{N:Faire parler (portrait)}** selama 3 detik, sementara sebuah teks ditampilkan."),
+ ('tip', "Contoh untuk dibuka: gim **Space 2** (halaman Contoh di YopNext). Dua tokohnya yang berbicara lewat radio adalah potret: ada di {N:Assets} → {N:Portraits}, dan node **{N:Faire parler (portrait)}** ada di adegan “Menu”."),
 
  ('h2', "Langkah berikutnya", 'plus'),
  ('p', "Potret cocok sekali untuk cerita: baca [Mode Novel](guide:novel) untuk menyusun cerita dalam bentuk kartu."),

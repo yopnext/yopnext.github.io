@@ -2,6 +2,58 @@
  "version": 1,
  "projets": [
   {
+   "id": "space2",
+   "fichier": "space2-1.zip",
+   "essai_min": 311,
+   "categorie": "jeux",
+   "vignette": "space2-1-hd.png",
+   "nom": {
+    "fr": "Space 2",
+    "en": "Space 2",
+    "es": "Space 2",
+    "de": "Space 2",
+    "it": "Space 2",
+    "pt": "Space 2",
+    "ru": "Space 2",
+    "id": "Space 2",
+    "tr": "Space 2",
+    "ar": "Space 2",
+    "fa": "Space 2",
+    "zh": "Space 2",
+    "ja": "Space 2"
+   },
+   "theme": {
+    "fr": "Jeu de tir spatial",
+    "en": "Space shooter",
+    "es": "Juego de disparos espacial",
+    "de": "Weltraum-Shooter",
+    "it": "Sparatutto spaziale",
+    "pt": "Jogo de tiro espacial",
+    "ru": "Космический шутер",
+    "id": "Gim tembak luar angkasa",
+    "tr": "Uzay atış oyunu",
+    "ar": "لعبة إطلاق نار فضائية",
+    "fa": "بازی تیراندازی فضایی",
+    "zh": "太空射击游戏",
+    "ja": "宇宙シューティング"
+   },
+   "description": {
+    "fr": "Trois mondes, trois boss géants et un vaisseau qui grandit : ramasse l'arme, le moteur, le blindage et l'escorte, chacun à 3 niveaux, jusqu'au rayon géant. Contrôle et ton ailier te parlent à la radio : ce sont de vrais « Portraits animés », à retrouver dans les Assets. Un jeu complet, fait seulement avec des nœuds.",
+    "en": "Three worlds, three giant bosses and a ship that grows: collect the weapon, the engine, the armor and the escort, each with 3 levels, up to the giant beam. Control and your wingman talk to you over the radio: they are real animated portraits you can find in the Assets. A complete game, made only with nodes.",
+    "es": "Tres mundos, tres jefes gigantes y una nave que crece: recoge el arma, el motor, el blindaje y la escolta, cada uno con 3 niveles, hasta el rayo gigante. Control y tu escolta te hablan por radio: son auténticos retratos animados que puedes ver en los Assets. Un juego completo, hecho solo con nodos.",
+    "de": "Drei Welten, drei riesige Bosse und ein Schiff, das wächst: Sammle Waffe, Antrieb, Panzerung und Eskorte, jeweils mit 3 Stufen, bis zum Riesenstrahl. Die Zentrale und dein Flügelmann sprechen über Funk mit dir: Es sind echte animierte Porträts, die du in den Assets findest. Ein komplettes Spiel, nur mit Knoten gemacht.",
+    "it": "Tre mondi, tre boss giganti e una nave che cresce: raccogli l'arma, il motore, la corazza e la scorta, ognuno con 3 livelli, fino al raggio gigante. Il Controllo e il tuo gregario ti parlano via radio: sono veri ritratti animati, li trovi negli Assets. Un gioco completo, fatto solo con i nodi.",
+    "pt": "Três mundos, três chefes gigantes e uma nave que cresce: pegue a arma, o motor, a blindagem e a escolta, cada um com 3 níveis, até o raio gigante. O Controle e seu ala falam com você pelo rádio: são retratos animados de verdade, que você encontra nos Assets. Um jogo completo, feito só com nós.",
+    "ru": "Три мира, три огромных босса и корабль, который растёт: собирай оружие, двигатель, броню и эскорт, у каждого 3 уровня, вплоть до гигантского луча. База и ведомый говорят с тобой по радио: это настоящие анимированные портреты, их можно найти в «Ресурсах». Полная игра, сделанная только из узлов.",
+    "id": "Tiga dunia, tiga bos raksasa dan pesawat yang terus membesar: kumpulkan senjata, mesin, pelindung dan pengawal, masing-masing 3 tingkat, hingga sinar raksasa. Kontrol dan wingman berbicara denganmu lewat radio: keduanya potret animasi sungguhan yang bisa kamu temukan di Assets. Gim lengkap, dibuat hanya dengan node.",
+    "tr": "Üç dünya, üç dev boss ve büyüyen bir gemi: her biri 3 seviyeli silahı, motoru, zırhı ve eskortu topla, dev ışına kadar ulaş. Kontrol ve kanat arkadaşın seninle telsizden konuşuyor: bunlar Assets içinde bulabileceğin gerçek animasyonlu portreler. Yalnızca düğümlerle yapılmış eksiksiz bir oyun.",
+    "ar": "ثلاثة عوالم وثلاثة زعماء عمالقة وسفينة تكبر: اجمع السلاح والمحرك والدرع والمرافقة، ولكل منها 3 مستويات، وصولاً إلى الشعاع العملاق. القيادة والجناح يتحدثان إليك عبر اللاسلكي: إنهما صورتان شخصيتان متحركتان حقيقيتان تجدهما في Assets. لعبة كاملة مصنوعة بالعقد فقط.",
+    "fa": "سه دنیا، سه رئیس غول‌پیکر و سفینه‌ای که بزرگ می‌شود: سلاح، موتور، زره و اسکورت را جمع کن، هر کدام با ۳ سطح، تا پرتو غول‌آسا. مرکز و همراهت از بی‌سیم با تو حرف می‌زنند: آن‌ها پرتره‌های متحرک واقعی هستند که در Assets پیدا می‌کنی. یک بازی کامل که فقط با گره‌ها ساخته شده است.",
+    "zh": "三个世界、三个巨大的Boss，还有一艘会成长的飞船：收集武器、引擎、装甲和护航，每种3个等级，直到获得巨型光束。指挥部和僚机会通过无线电和你说话：它们是真正的动态头像，可以在Assets里找到。一个完整的游戏，只用节点制作。",
+    "ja": "3つの世界、3体の巨大ボス、そして成長する機体。武器・エンジン・装甲・護衛をそれぞれ3段階まで集めて、巨大ビームを手に入れよう。管制と僚機が無線で話しかけてくる：Assetsで見られる本物の「動く顔絵」だ。ノードだけで作られた完全なゲーム。"
+   }
+  },
+  {
    "id": "buggy_atelier",
    "fichier": "buggy_atelier-7.zip",
    "essai_min": 305,

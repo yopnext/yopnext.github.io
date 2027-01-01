@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche} أو {N:À droite} أو {N:Tout droit} أو {N:Toute seule}.",
  ]),
  ('p', "مثلًا: **{N:Au démarrage}** ← **{N:Faire parler (portrait)}** لمدة 3 ثوانٍ، بينما يظهر نص."),
+ ('tip', "مثال يمكنك فتحه: لعبة **Space 2** (صفحة الأمثلة في YopNext). الشخصيتان اللتان تتكلمان عبر اللاسلكي هما صورتان شخصيتان: تجدهما في {N:Assets} ← {N:Portraits}، والعقدة **{N:Faire parler (portrait)}** موجودة في المشهد «Menu»."),
 
  ('h2', "للمزيد", 'plus'),
  ('p', "الصورة الشخصية مثالية للقصص: اقرأ [وضع Novel](guide:novel) لتبني قصة من بطاقات."),
