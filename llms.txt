@@ -27,12 +27,12 @@ What YopNext brings:
 - A C++ core built for speed: The engine, the editor and your nodes run as code compiled for the device, as close as possible to its graphics chip, with no virtual machine in between. In 3D, that means many more frames per second: smoother games, even on modest tablets and phones.
 - Visual novels you build like a comic book: The Novel mode has been completely redesigned. The whole story fits on one map: each panel is a scene, and arrows link them. You see the entire story at a glance, and change it with a fingertip.
 - Portraits that come to life: A single picture of a character seen from the front is enough: outline the head, the eyes and the mouth with your finger, and it blinks, breathes, tilts its head and talks. Perfect for stories and dialogues.
-- Also: optional Lua scripts (a script can become a node), tools to make particle effects, music, animations, titles and image retouching, prefabs, 74 projects to open from the "Online" tab, and an interface in 13 languages (French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese, Japanese).
+- Also: optional Lua scripts (a script can become a node), tools to make particle effects, music, animations, titles and image retouching, prefabs, 75 projects to open from the "Online" tab, and an interface in 13 languages (French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese, Japanese).
 
 YopNext pages:
 
 - [YopNext presentation](https://yopnext.github.io/): what YopNext is and what it changes
-- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 342 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
+- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 345 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
 - ["I want to make…" search](https://yopnext.github.io/en/recherche.html): type what you want to do, get the matching help pages, example projects and nodes (direct link: add ?q=your+words)
 - [Video](https://www.youtube.com/watch?v=6Cgr1sDDxPI): On video: a 3D car race, made entirely with YopNext.
 
@@ -71,6 +71,7 @@ YopNext help pages (step by step, with screenshots):
 - [Move, turn and tilt a 3D object in YopNext](https://yopnext.github.io/guides/en/bandeau.html): The small toolbar for 3D objects in YopNext: move, turn, tilt, resize, put on the ground. Make a slide, a roof or a barrel lying down.
 - [Make a car you can drive in YopNext](https://yopnext.github.io/guides/en/voiture.html): A 3D car that accelerates, brakes, drifts and jumps in YopNext, without a single node: the controls, the 5 presets, the settings, your own 3D model.
 - [Make a hover bike you can drive in YopNext](https://yopnext.github.io/guides/en/vaisseau.html): A hover bike or a 3D hovercraft that floats above the ground, follows the slopes and leans in the turns in YopNext: controls, settings, boost and nodes.
+- [Get in and out of a vehicle in YopNext](https://yopnext.github.io/guides/en/monter.html): Your character walks, gets into a car or onto a hover bike, drives, then gets out again in YopNext: the box to tick, the visible driver, the buttons and the nodes.
 - [Make a 3D race with opponents in YopNext](https://yopnext.github.io/guides/en/course.html): A circuit, opponents that drive by themselves, the position, the laps and the finish: a complete 3D race in YopNext, with just a few nodes.
 - [The snap grid in 2D in YopNext](https://yopnext.github.io/guides/en/grille-2d.html): Show a grid on your 2D scene in YopNext: platforms, traps and scenery snap to the cells, edge to edge, with no gap. Size, colour and start are adjustable.
 - [Paint your scenery in 2D in YopNext: brush, rectangle and eraser](https://yopnext.github.io/guides/en/pinceau-2d.html): Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.

@@ -3122,6 +3122,58 @@
    "vignette": "essai_parallaxe-1-hd.png"
   },
   {
+   "id": "essai_monter",
+   "fichier": "essai_monter-2.zip",
+   "essai_min": 319,
+   "categorie": "demo",
+   "vignette": "essai_monter-1-hd.png",
+   "nom": {
+    "fr": "Monter dans un véhicule",
+    "en": "Getting into a vehicle",
+    "es": "Subir a un vehículo",
+    "de": "In ein Fahrzeug einsteigen",
+    "it": "Salire su un veicolo",
+    "pt": "Entrar em um veículo",
+    "ru": "Сесть в транспорт",
+    "id": "Naik ke kendaraan",
+    "tr": "Bir araca binmek",
+    "ar": "ركوب مركبة",
+    "fa": "سوار شدن به وسیلهٔ نقلیه",
+    "zh": "上车和下车",
+    "ja": "乗り物に乗る"
+   },
+   "theme": {
+    "fr": "Construire en 3D",
+    "en": "Building in 3D",
+    "es": "Construir en 3D",
+    "de": "Bauen in 3D",
+    "it": "Costruire in 3D",
+    "pt": "Construir em 3D",
+    "ru": "Строительство в 3D",
+    "id": "Membangun dalam 3D",
+    "tr": "3D inşa etmek",
+    "zh": "3D 搭建",
+    "ja": "3Dで建てる",
+    "ar": "البناء ثلاثي الأبعاد",
+    "fa": "ساختن سه‌بعدی"
+   },
+   "description": {
+    "fr": "Un chevalier à pied, un camion et une moto volante. Approche-toi, monte, conduis, redescends : il n'y a rien à relier.",
+    "en": "A knight on foot, a truck and a hover bike. Walk up, get in, drive, get out: nothing to connect.",
+    "es": "Un caballero a pie, un camión y una moto voladora. Acércate, sube, conduce y baja: no hay nada que conectar.",
+    "de": "Ein Ritter zu Fuß, ein Laster und ein Schwebebike. Hingehen, einsteigen, fahren, aussteigen: Es gibt nichts zu verbinden.",
+    "it": "Un cavaliere a piedi, un camion e una moto volante. Avvicinati, sali, guida, scendi: non c'è niente da collegare.",
+    "pt": "Um cavaleiro a pé, um caminhão e uma moto voadora. Chegue perto, entre, dirija e saia: não há nada para ligar.",
+    "ru": "Рыцарь пешком, грузовик и летающий мотоцикл. Подойдите, сядьте, поезжайте, выйдите: ничего соединять не нужно.",
+    "id": "Ksatria berjalan kaki, truk, dan motor terbang. Dekati, naik, kemudikan, lalu turun: tidak ada yang perlu disambungkan.",
+    "tr": "Yaya bir şövalye, bir kamyon ve bir uçan motor. Yaklaş, bin, sür, in: bağlanacak hiçbir şey yok.",
+    "ar": "فارس يمشي وشاحنة ودراجة طائرة. اقترب واركب وقُد ثم انزل: لا شيء لتوصيله.",
+    "fa": "یک شوالیهٔ پیاده، یک کامیون و یک موتور پرنده. نزدیک شو، سوار شو، بران، پیاده شو: چیزی برای وصل کردن نیست.",
+    "zh": "一个步行的骑士、一辆卡车和一辆悬浮摩托。走近、上车、驾驶、下车：不用连接任何东西。",
+    "ja": "歩く騎士、トラック、ホバーバイク。近づいて、乗って、運転して、降りる。つなぐものは何もありません。"
+   }
+  },
+  {
    "id": "essai_voiture",
    "fichier": "essai_voiture-2.zip",
    "essai_min": 282,

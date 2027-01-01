@@ -52,6 +52,7 @@ BLOCS = [
   '**{N:Remettre sur la piste}**: Es wird in die Mitte der Strecke zurückgesetzt, stehend und in der richtigen Richtung.',
  ]),
  ('att', 'Ein Befehl gilt bis **{N:Laisser conduire}**. Kann der Spieler nicht mehr fahren, fehlt dieser Knoten.'),
+ ('p', 'Deine Figur kann auch auf das Bike auf- und absteigen (Version 319): Lies [In ein Fahrzeug einsteigen](guide:monter).'),
 
  ('h2', 'Wenn es nicht klappt', 'souci'),
  ('ul', [

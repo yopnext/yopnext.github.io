@@ -446,6 +446,18 @@ G('c-vaisseau_hauteur', 'compo', ['Hauteur de vol (m)'], {
 G('c-vaisseau_penche', 'compo', ['Penche (°)'], {
     'fr': ("De combien le vaisseau se couche dans les virages. 0 = il reste à plat.", None, "vaisseau moto volante pencher penche incliner virage"),
     'en': ("How far the hovercraft leans in the turns. 0 = it stays flat.", None, "hovercraft hover bike lean tilt bank turn")})
+G('c-monter', 'compo', ['On peut monter dedans'], {
+    'fr': ("Le véhicule attend, garé, et le personnage du joueur peut y monter et en descendre. Un bouton apparaît quand il est à côté.", None, "monter descendre embarquer entrer sortir véhicule voiture moto vaisseau conducteur personnage à pied garée"),
+    'en': ("The vehicle waits, parked, and the player's character can get in and out. A button appears when they are next to it.", None, "get in out enter exit board vehicle car bike hovercraft driver character on foot parked")})
+G('c-conducteur', 'compo', ['Conducteur'], {
+    'fr': ("Ce qu'on voit quand quelqu'un conduit. {N:Caché} : le personnage disparaît dans le véhicule. {N:Visible} : il est assis dessus.", None, "conducteur pilote visible caché assis asseoir siège selle moto kart véhicule"),
+    'en': ("What you see when someone drives. {N:Caché}: the character disappears into the vehicle. {N:Visible}: they sit on it.", None, "driver rider visible hidden sit sitting seat saddle bike kart vehicle")})
+G('c-siege', 'compo', ['Hauteur siège (m)'], {
+    'fr': ("Monte ou descend le conducteur visible sur son siège.", None, "siège selle hauteur assis conducteur trop haut trop bas enfoncé"),
+    'en': ("Moves the visible driver up or down on the seat.", None, "seat saddle height sitting driver too high too low sunk")})
+G('c-siege_avant', 'compo', ['Siège avant (m)'], {
+    'fr': ("Avance le conducteur visible. Un nombre négatif le recule.", None, "siège selle avancer reculer avant arrière conducteur assis place"),
+    'en': ("Moves the visible driver forward. A negative number moves them back.", None, "seat saddle forward backward front rear driver sitting place")})
 G('c-gravite', 'compo', ['Gravité (0 = flotte)'], {
     'fr': ("1 = l'objet tombe normalement, 2 = plus fort, 0 = il flotte, un nombre négatif = il monte. Pour changer la gravité de toute la scène : {N:Réglages de la scène...}.", None,
            "gravité tomber tombe flotter flotte espace lune monter vite chute"),

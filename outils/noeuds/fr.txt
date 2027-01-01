@@ -94,6 +94,9 @@ N_LAMPE: Change la force d'une lampe, d'une torche ou d'un projecteur : 0 = éte
 N_TURBO: Une voiture ou un vaisseau dépasse sa vitesse maximum pendant ce temps, même sans toucher l'accélérateur. Freiner coupe l'effet. Version 318.
 N_VEHICULE: Conduit une voiture ou un vaisseau à la place du joueur. L'ordre dure jusqu'à {N:Laisser conduire}. {N:Remettre sur la piste} : reposé au milieu du circuit, à l'arrêt, dans le bon sens. Version 318.
 N_TOUR_COURSE: Part chaque fois que ce véhicule finit un tour du circuit de {N:Suivre le parcours}. Version 318.
+N_MONTER: Fait monter ce personnage dans ce véhicule, ou l'en fait descendre. {N:Monter (si à côté)} : rien ne se passe s'il est trop loin. {N:L'un ou l'autre} : il descend s'il est dedans, sinon il monte. Version 319.
+N_MONTE: Part au moment où un personnage monte dans ce véhicule, ou en descend. {N:L'objet concerné} est le personnage, {N:L'autre objet} le véhicule. Version 319.
+N_SI_DANS: Oui si ce personnage est dans un véhicule. Dans la suite de « oui », l'objet concerné est le véhicule. Version 319.
 N_V_COURSE: Donne la place, le tour, les tours finis, le nombre de concurrents ou la distance à la piste, dans une course faite avec {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Pantin physique : casse les liaisons qui tiennent cette pièce (son nom), elle tombe. Vide = toutes les liaisons. Version 300.
 N_PF_MOTEUR: Pantin physique : règle le moteur qui tient cette pièce (vide = tous). Tours par seconde ; un nombre négatif tourne dans l'autre sens. Pour une charnière qui vise un angle : cet angle en degrés. Version 300.

@@ -173,3 +173,4 @@ zone-contact | Die Kontaktzone eines Bildes einstellen | kontaktzone kollision k
 terrain-3d | Eine Landschaft machen: Berge, Wälder, Flüsse (3D) | gelände landschaft relief berg hügel tal insel düne klippe gras boden malen pflanzen baum bäume wald fels wasser see fluss meer lava formen graben karte offene welt
 zone-points | Eine unsichtbare Mauer oder den Levelrand zeichnen | unsichtbare mauer wand rand grenze level see klippe zaun arena umriss zeichnen zone punkte polygon verboten betreten verlassen blockiert steckt fest durchgehen
 parcours | Den Weg zeichnen, dem die Gegner folgen | weg pfad strecke route schiene zug patrouille wache gegner welle tower defense folgen zeichnen punkte kreuzung weiche kurve etappen
+monter-vehicule | In ein Auto ein- und aussteigen | einsteigen aussteigen steigen auto wagen fahrzeug motorrad schiff laster fahrer lenkrad sitzen zu fuß gta klauen wechseln

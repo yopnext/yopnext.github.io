@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}**: aggiungilo alla tua scena HUD. Mostra la velocità dell'oggetto seguito dalla telecamera.",
  ]),
  ('img', 'voiture_4.jpg', "Salta dalla rampa"),
+ ('p', "Il tuo personaggio può anche salire sull'auto e scendere (versione 319): leggi [Salire su un veicolo](guide:monter)."),
 
  ('h2', "Se non funziona", 'souci'),
  ('ul', [

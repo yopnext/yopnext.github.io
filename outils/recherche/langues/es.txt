@@ -173,3 +173,4 @@ zone-contact | Ajustar la zona de contacto de una imagen | zona contacto colisi�
 terrain-3d | Hacer un paisaje: montañas, bosques, ríos (3D) | terreno paisaje relieve montaña colina valle isla duna acantilado hierba suelo pintar plantar árbol árboles bosque roca agua lago río mar lava esculpir cavar subir mapa mundo abierto
 zone-points | Dibujar un muro invisible o el borde del nivel | muro invisible borde límite nivel lago acantilado cercado arena contorno dibujar zona puntos polígono prohibido entrar salir bloquea bloqueado atascado atraviesa
 parcours | Dibujar el camino que siguen los enemigos | camino recorrido ruta trayecto vía tren ronda guardia enemigos oleada tower defense seguir dibujar puntos cruce desvío curva etapas
+monter-vehicule | Subir a un coche y bajar | subir bajar entrar salir coche vehículo moto nave camión conductor piloto volante sentado a pie gta robar cambiar

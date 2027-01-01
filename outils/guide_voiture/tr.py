@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}**: HUD sahnene ekle. Kameranın izlediği nesnenin hızını gösterir.",
  ]),
  ('img', 'voiture_4.jpg', "Rampadan zıplıyor"),
+ ('p', 'Karakterin arabaya binip inebilir de (sürüm 319): [Bir araca binmek](guide:monter) rehberini oku.'),
 
  ('h2', "Çalışmıyorsa", 'souci'),
  ('ul', [

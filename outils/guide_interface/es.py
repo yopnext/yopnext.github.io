@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "El HUD se abre con el juego"),
  ('p', "El joystick y el botón de YopNext desaparecen: los tuyos los sustituyen. El nodo **{N:Bouton appuyé}**, puesto en **{N:Action}**, lanza lo que quieras. Ejemplo: [Coger y lanzar un objeto](guide:prendre)."),
  ('p', 'Para un coche o una nave en 3D (versión 318), **{N:Ce bouton fait}** ofrece también **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}** y **{N:Frein à main}**.'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}** (versión 319) hace subir al personaje a un vehículo: lee [Subir a un vehículo](guide:monter#bouton).'),
  ('tip', "Pon también en este HUD la puntuación o la barra de vida: se quedarán en la pantalla."),
 
  ('h2', 'Botones cerca de los bordes', 'bords'),

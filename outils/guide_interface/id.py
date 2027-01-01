@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "HUD terbuka bersama permainan"),
  ('p', "Joystick dan tombol YopNext menghilang: milikmu menggantikannya. Node **{N:Bouton appuyé}**, diatur ke **{N:Action}**, menjalankan apa pun yang kamu mau. Contoh: [Mengambil dan melempar objek](guide:prendre)."),
  ('p', 'Untuk mobil atau pesawat 3D (versi 318), **{N:Ce bouton fait}** juga menawarkan **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}**, dan **{N:Frein à main}**.'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}** (versi 319) membuat karakter naik ke kendaraan: baca [Naik ke kendaraan](guide:monter#bouton).'),
  ('tip', "Taruh juga skor atau bar nyawa di HUD ini: semuanya tetap di layar."),
 
  ('h2', 'Tombol di dekat tepi', 'bords'),

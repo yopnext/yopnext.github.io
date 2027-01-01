@@ -92,6 +92,9 @@ N_LAMPE: Mengubah kekuatan lampu, obor, atau lampu sorot: 0 = mati, 100 = normal
 N_TURBO: Mobil atau pesawat melampaui kecepatan maksimumnya selama waktu ini, walaupun gas tidak ditekan. Mengerem menghentikan efeknya. Versi 318.
 N_VEHICULE: Mengemudikan mobil atau pesawat menggantikan pemain. Perintah berlaku sampai {N:Laisser conduire}. {N:Remettre sur la piste}: dikembalikan ke tengah sirkuit, diam, menghadap arah yang benar. Versi 318.
 N_TOUR_COURSE: Berjalan setiap kali kendaraan ini menyelesaikan satu putaran sirkuit {N:Suivre le parcours}. Versi 318.
+N_MONTER: Membuat karakter ini naik ke kendaraan ini, atau turun darinya. {N:Monter (si à côté)}: tidak terjadi apa-apa jika ia terlalu jauh. {N:L'un ou l'autre}: ia turun jika sedang di dalam, jika tidak ia naik. Versi 319.
+N_MONTE: Berjalan saat sebuah karakter naik ke kendaraan ini atau turun darinya. {N:L'objet concerné} adalah karakternya, {N:L'autre objet} kendaraannya. Versi 319.
+N_SI_DANS: Ya jika karakter ini sedang di dalam kendaraan. Setelah “ya”, objek yang terlibat adalah kendaraannya. Versi 319.
 N_V_COURSE: Memberi posisi, putaran, putaran selesai, jumlah peserta, atau jarak ke lintasan, dalam balapan yang dibuat dengan {N:Suivre le parcours}. Versi 318.
 N_PF_CASSER: Boneka fisika: memutus sambungan yang menahan bagian ini (namanya), lalu bagian itu jatuh. Kosong = semua sambungan. Versi 300.
 N_PF_MOTEUR: Boneka fisika: mengatur motor yang menahan bagian ini (kosong = semua). Putaran per detik; angka negatif berputar ke arah lain. Untuk engsel yang menuju sudut: sudut itu dalam derajat. Versi 300.

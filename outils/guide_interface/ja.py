@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "HUD はゲームと一緒に開きます"),
  ('p', "YopNext のジョイスティックとボタンは消え、自分のものに替わります。**{N:Bouton appuyé}**ノードを**{N:Action}**にすると、好きなことを始められます。例：[物を拾って投げる](guide:prendre)。"),
  ('p', '3Dの車やホバー機では（バージョン318）、**{N:Ce bouton fait}** で **{N:Accélérer}**、**{N:Freiner}**、**{N:Reculer}**、**{N:Frein à main}** も選べます。'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}**（バージョン 319）は、キャラクターを乗り物に乗せます。[乗り物に乗る](guide:monter#bouton) を読んでください。'),
  ('tip', "スコアや体力バーもこの HUD に入れましょう。画面に残ります。"),
 
  ('h2', '画面の端に近いボタン', 'bords'),

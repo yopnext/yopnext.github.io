@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}**: add it to your HUD scene. It shows the speed of the object the camera follows.",
  ]),
  ('img', 'voiture_4.jpg', "It jumps off the ramp"),
+ ('p', 'Your character can also get in and out of the car (version 319): read [Get in and out of a vehicle](guide:monter).'),
 
  ('h2', "If it does not work", 'souci'),
  ('ul', [

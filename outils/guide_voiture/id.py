@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}**: tambahkan ke adegan HUD-mu. Ini menampilkan kecepatan objek yang diikuti kamera.",
  ]),
  ('img', 'voiture_4.jpg', "Mobil melompat dari tanjakan"),
+ ('p', 'Karaktermu juga bisa naik dan turun dari mobil (versi 319): baca [Naik ke kendaraan](guide:monter).'),
 
  ('h2', "Kalau tidak berhasil", 'souci'),
  ('ul', [

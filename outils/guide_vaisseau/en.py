@@ -52,6 +52,7 @@ BLOCS = [
   '**{N:Remettre sur la piste}**: it is put back in the middle of the circuit, stopped, facing the right way.',
  ]),
  ('att', 'An order lasts until **{N:Laisser conduire}**. If the player can no longer drive, this is the node that is missing.'),
+ ('p', 'Your character can also get on and off the bike (version 319): read [Get in and out of a vehicle](guide:monter).'),
 
  ('h2', 'If it does not work', 'souci'),
  ('ul', [

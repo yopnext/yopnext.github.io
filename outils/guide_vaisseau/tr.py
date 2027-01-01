@@ -52,6 +52,7 @@ BLOCS = [
   '**{N:Remettre sur la piste}**: pistin ortasına, duruyor ve doğru yöne bakar halde geri konur.',
  ]),
  ('att', 'Bir emir **{N:Laisser conduire}** seçilene kadar sürer. Oyuncu artık süremiyorsa eksik olan bu düğümdür.'),
+ ('p', 'Karakterin motora binip inebilir de (sürüm 319): [Bir araca binmek](guide:monter) rehberini oku.'),
 
  ('h2', 'Çalışmıyorsa', 'souci'),
  ('ul', [

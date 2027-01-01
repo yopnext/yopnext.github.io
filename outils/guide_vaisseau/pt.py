@@ -52,6 +52,7 @@ BLOCS = [
   '**{N:Remettre sur la piste}**: ela volta ao meio do circuito, parada, no sentido certo.',
  ]),
  ('att', 'Uma ordem dura até **{N:Laisser conduire}**. Se o jogador não consegue mais dirigir, é esse nó que falta.'),
+ ('p', 'Seu personagem também pode subir na moto e descer (versão 319): leia [Entrar em um veículo](guide:monter).'),
 
  ('h2', 'Se não funcionar', 'souci'),
  ('ul', [

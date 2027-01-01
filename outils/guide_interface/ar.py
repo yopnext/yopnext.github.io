@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "يُفتح HUD مع اللعبة"),
  ('p', "تختفي عصا التحكم وزر YopNext ويحل ما صنعته مكانهما. عقدة **{N:Bouton appuyé}** المضبوطة على **{N:Action}** تشغّل ما تريد. مثال: [التقاط شيء ورميه](guide:prendre)."),
  ('p', 'لسيارة أو مركبة طائرة ثلاثية الأبعاد (النسخة 318)، يوفر **{N:Ce bouton fait}** أيضًا **{N:Accélérer}** و**{N:Freiner}** و**{N:Reculer}** و**{N:Frein à main}**.'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}** (النسخة 319) يجعل الشخصية تركب مركبة: اقرأ [ركوب مركبة](guide:monter#bouton).'),
  ('tip', "ضع في هذا HUD أيضًا النقاط أو شريط الحياة: ستبقى على الشاشة."),
 
  ('h2', 'أزرار قرب الحواف', 'bords'),
