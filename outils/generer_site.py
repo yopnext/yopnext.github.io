@@ -18,7 +18,7 @@ Page « Tous les nœuds » : outils/generer_noeuds.py (lancé à la fin aussi).
 Page de recherche « Je veux faire… » : outils/generer_recherche.py (lancé à la fin). Puis sitemap.xml, llms.txt, llms-full.txt et en/index.html.
 Textes de l'accueil de YopNext : outils/accueil.py. Le nombre de projets en ligne est lu dans enligne/projets.json.
 """
-import html, importlib.util, json, os, re, sys
+import datetime, hashlib, html, importlib.util, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
@@ -438,8 +438,8 @@ def faire_accueil(langue, nb_projets):
     adresses = {l: page_accueil(l) for l in LANGUES_ACCUEIL}
     haut = relatif(ici, '.') + '/'
     f = lambda texte: forme(texte, langue, ici)
-    # Référencement (22/12/2026) : YopNext est un nom neuf ; le titre, la 1re phrase et les données pour les moteurs de recherche disent
-    # clairement « YopNext = le nouveau moteur de Yop2D ». La description garde la suite de l'ancienne (après « : »).
+    # Référencement (22/12/2026) : YopNext est un nom neuf ; la 1re phrase et les données pour les moteurs de recherche disent
+    # clairement « YopNext = le nouveau moteur de Yop2D » ; le grand titre dit ce qu'on fait avec (01/01/2027). La description garde la suite de l'ancienne (après « : »).
     h1, phrase = (isoler(x, langue) for x in NOUVEAU[langue][:2])
     from faq import FAQ, RECHERCHE, TITRE as TITRE_FAQ
     assert len(FAQ[langue]) == len(FAQ['fr'])
@@ -599,6 +599,26 @@ def ecrire(chemin, texte):
     print(chemin)
 
 
+def empreinte(texte):
+    """Ce que le lecteur voit vraiment sur une page : titre, description, <header> et <main>. Le menu « Aides » (qui change partout à chaque nouvelle aide), le style
+    et les petits programmes ne comptent pas."""
+    texte = re.sub(r'<(script|style)\b.*?</\1>', '', texte, flags=re.S)
+    return hashlib.sha1(''.join(re.findall(r'<title>.*?</title>|<meta name="description"[^>]*>|<header>.*?</header>|<main>.*</main>', texte, flags=re.S)).encode()).hexdigest()[:12]
+
+
+def dates_pages(pages):
+    """La date de dernière modification de chaque page (<lastmod> de sitemap.xml), gardée dans outils/dates_pages.json : elle ne change que si le contenu de la page change
+    (Google ne croit que les dates vraies). Ne pas modifier ce fichier à la main ; conflit de fusion : garder l'une des deux versions et relancer ce script."""
+    fichier = os.path.join(ICI, 'dates_pages.json')
+    avant = json.load(open(fichier, encoding='utf-8')) if os.path.exists(fichier) else {}
+    apres = {}
+    for p in pages:
+        e = empreinte(open(os.path.join(RACINE, p), encoding='utf-8').read())
+        apres[p] = avant[p] if avant.get(p, [''])[0] == e else [e, datetime.date.today().isoformat()]
+    open(fichier, 'w', encoding='utf-8').write('{\n' + ',\n'.join('%s: %s' % (json.dumps(p), json.dumps(v)) for p, v in sorted(apres.items())) + '\n}\n')
+    return [(p, apres[p][1]) for p in pages]
+
+
 def main():
     verifier(AIDES, ['noeuds'] + [g for g, _ in GUIDES], 'AIDES')
     clone = sys.argv[1] if len(sys.argv) > 1 else None
@@ -635,7 +655,7 @@ def main():
     from generer_noeuds import page as page_noeuds
     pages = [page_accueil(l) for l in LANGUES] + [p(l) for p in (page_noeuds, page_recherche) for l in LANGUES] + [page_guide(g, l) for g, _ in GUIDES for l in LANGUES] + ['confidentialite.html']
     ecrire('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-           + ''.join('<url><loc>%s</loc></url>\n' % adresse(p) for p in pages) + '</urlset>\n')
+           + ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (adresse(p), jour) for p, jour in dates_pages(pages)) + '</urlset>\n')
 
 
 if __name__ == '__main__':
