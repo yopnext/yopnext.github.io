@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche}, {N:À droite}, {N:Tout droit} oder {N:Toute seule}.",
  ]),
  ('p', "Zum Beispiel: **{N:Au démarrage}** → **{N:Faire parler (portrait)}** für 3 Sekunden, während ein Text erscheint."),
+ ('tip', "Ein Beispiel zum Öffnen: das Spiel **Space 2** (Seite „Beispiele“ von YopNext). Die zwei Figuren, die über Funk sprechen, sind Porträts: Du findest sie in {N:Assets} → {N:Portraits}, und der Knoten **{N:Faire parler (portrait)}** ist in der Szene „Menu“."),
 
  ('h2', "Wie geht es weiter?", 'plus'),
  ('p', "Ein Porträt ist perfekt für Geschichten: Lies [Der Novel-Modus](guide:novel), um eine Geschichte aus Kärtchen zu bauen."),

@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche}، {N:À droite}، {N:Tout droit} یا {N:Toute seule}.",
  ]),
  ('p', "مثلاً: **{N:Au démarrage}** ← **{N:Faire parler (portrait)}** به مدت 3 ثانیه، در حالی که متنی نمایش داده می‌شود."),
+ ('tip', "نمونه‌ای برای باز کردن: بازی **Space 2** (صفحه‌ی نمونه‌های YopNext). دو شخصیتی که از بی‌سیم حرف می‌زنند پرتره هستند: آن‌ها را در {N:Assets} ← {N:Portraits} پیدا می‌کنی و گره **{N:Faire parler (portrait)}** در صحنه‌ی «Menu» است."),
 
  ('h2', "برای ادامه", 'plus'),
  ('p', "پرتره برای داستان‌ها عالی است: [حالت Novel](guide:novel) را بخوانید تا داستانی از کارت‌ها بسازید."),

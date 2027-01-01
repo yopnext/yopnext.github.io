@@ -1191,6 +1191,7 @@ Without doing anything, the portrait blinks, breathes and tilts its head from ti
 - **Make talk (portrait)**: the mouth moves for the chosen number of seconds (0 = it stops talking).
 - **Tilt head (portrait)**: Left, Right, Straight or By itself.
 For example: **On start** → **Make talk (portrait)** for 3 seconds, while a text shows.
+Tip: An example to open: the game **Space 2** (Examples page of YopNext). Its two characters who talk over the radio are portraits: you can find them in Assets → Portraits, and the node **Make talk (portrait)** is in the “Menu” scene.
 
 #### To go further
 
@@ -3978,10 +3979,11 @@ How to read the list:
 
 ### YopNext online projects
 
-72 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+73 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
+- Space 2 (from test build 311): Three worlds, three giant bosses and a ship that grows: collect the weapon, the engine, the armor and the escort, each with 3 levels, up to the giant beam. Control and your wingman talk to you over the radio: they are real animated portraits you can find in the Assets. A complete game, made only with nodes.
 - The buggy workshop (from test build 305): Build your buggy: wheels, springs, engine and accessory, then take on 3 tracks. Watch the fuel, the engine heat and the shock absorbers, and get past the spikes, the sand, the saw and the ball swinging on its chain. A complete game, made only with nodes.
 - Night Tower (from test build 281): Skeletons are marching towards the village lantern: build towers to stop them! Archers, catapult or ice, 3 levels per tower, 8 waves from day to night, a boss at the end and up to 3 stars. A complete game, made only with nodes, with no script or formula.
 - Chrome ball (from test build 231): A chrome ball rolls on its own through a pastel world, then at night under the spotlights: tap the screen to jump. Everything explodes, everything shines, and there isn't a single line of code. Moving lights, portal, meteors, slow motion and a final wall that shatters. A demanding game: for a comfortable device.

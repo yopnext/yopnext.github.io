@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche}, {N:À droite}, {N:Tout droit} ya da {N:Toute seule}.",
  ]),
  ('p', "Örneğin: bir metin görünürken 3 saniyeliğine **{N:Au démarrage}** → **{N:Faire parler (portrait)}**."),
+ ('tip', "Açabileceğin bir örnek: **Space 2** oyunu (YopNext'in Örnekler sayfası). Telsizden konuşan iki karakteri birer portre: {N:Assets} → {N:Portraits} içinde bulursun, **{N:Faire parler (portrait)}** düğümü de “Menu” sahnesinde."),
 
  ('h2', "Daha fazlası", 'plus'),
  ('p', "Portreler hikâyeler için birebirdir: kartlardan oluşan bir hikâye kurmak için [Novel modu](guide:novel) kılavuzunu okuyun."),

@@ -20,6 +20,8 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 
 ## Règles
 - NOUVEAU PROJET EN LIGNE : zip + vignette 640 x 360 + entrée dans `enligne/projets.json` (nom, thème, description en 13 langues, `categorie`, `essai_min`), puis `generer_site.py`.
+  01/01/2027 : jeu « Space 2 » (`space2`, essai_min 311, 1er de la liste ; fabriqué par `outils_essai/space2/` du dépôt du moteur, qui écrit lui-même son `textes.json` : NE PAS le passer dans `traduire_exemples.py` ; 12 langues PAS RELUES) ;
+  astuce qui renvoie vers lui dans l'aide `portrait` (13 langues, hors fr / en PAS RELUES). Un zip trop lourd ne s'ouvre pas chez tout le monde : l'application abandonne un téléchargement au bout de 60 secondes (Space 2 : 13 Mo).
 - NOUVELLE AIDE : `outils/guide_<nom>/` (13 langues + codes.py), GUIDES de generer_site.py, un thème de themes.py ; contrôle `outils/verifier_guides.py <langue> <clone>`.
 - NOUVEAU NŒUD DU MOTEUR : une ligne dans les 13 fichiers `outils/noeuds/<langue>.txt`. NOUVEAU RÉGLAGE : `outils/generer_reglages.py <clone>`.
   (Avant generer_site.py : `python3 outils/generer_noeuds.py <clone>`, sinon le nouveau nœud est dit « n'existe plus ».) 29/12/2026, version 293 : « Ouvrir un lien » (nœud, mini fiche `bases#ouvrir-lien`, idée `ouvrir-lien`), couleurs des cartes, « Style » du Novel.

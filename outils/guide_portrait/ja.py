@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**：{N:À gauche}、{N:À droite}、{N:Tout droit}、{N:Toute seule}から選びます。",
  ]),
  ('p', "たとえば：**{N:Au démarrage}** → **{N:Faire parler (portrait)}**を3秒間にして、そのあいだにテキストを表示します。"),
+ ('tip', "開いてみられる例：ゲーム **Space 2**（YopNextの「例」のページ）。無線で話す2人のキャラクターは顔絵です。{N:Assets} → {N:Portraits} にあり、ノード **{N:Faire parler (portrait)}** は「Menu」シーンにあります。"),
 
  ('h2', "もっと知りたい人へ", 'plus'),
  ('p', "顔絵はストーリーにぴったりです。[Novelモード](guide:novel)を読んで、カードをつないだストーリーを作ってみてください。"),
