@@ -52,6 +52,19 @@ G('zone-contact', 'comportement', ['Zone de contact...'], {
     'fr': ("Ouvre l'outil qui règle la partie de l'image qui touche les autres objets : rectangle, rond, contour automatique ou points à la main.", "en 2D.", "zone contact collision toucher hitbox contour transparent vide"),
     'en': ("Opens the tool that sets which part of the image touches the other objects: rectangle, circle, automatic outline or points placed by hand.", "in 2D.", "contact zone collision hitbox touch outline transparent empty")})
 
+G('bord', 'apparence', ['Collé au bord (HUD)'], {
+    'fr': ("Sur un écran plus large que le jeu, l'élément du HUD garde sa distance au bord gauche ou droit, au lieu de rester vers le milieu.", "en 2D, pour un texte ou un élément d'interface.", "bord côté coller hud bouton pouce écran large téléphone milieu gauche droite"),
+    'en': ("On a screen wider than the game, the HUD element keeps its distance to the left or right edge, instead of staying near the middle.", "in 2D, for a text or an interface element.", "edge side stick hud button thumb wide screen phone middle left right")})
+G('parcours-modifier', 'comportement', ['Modifier le parcours...'], {
+    'fr': ("Rouvre le dessin du parcours : déplacer, ajouter ou enlever des points.", "pour un parcours dessiné.", "parcours chemin modifier point points virage carrefour"),
+    'en': ("Opens the drawing of the path again: move, add or remove points.", "for a drawn path.", "path route edit point points bend crossroads")})
+G('zone-modifier', 'comportement', ['Modifier les points...'], {
+    'fr': ("Rouvre le dessin de la zone : déplacer, ajouter ou enlever des points.", "pour une zone à plusieurs points.", "zone points modifier forme contour"),
+    'en': ("Opens the drawing of the zone again: move, add or remove points.", "for a zone with several points.", "zone points edit shape outline")})
+G('peindre', 'comportement', ['Peindre...'], {
+    'fr': ("Ouvre le pinceau : peindre, gommer ou changer les images de ce décor.", "pour un décor peint.", "peindre pinceau gomme décor tuile tuiles"),
+    'en': ("Opens the brush: paint, erase or change the images of this scenery.", "for a painted scenery.", "paint brush eraser scenery tile tiles")})
+
 # ---------- En haut de l'Inspecteur
 G('renommer', 'haut', [], {
     'fr': ("Touche le crayon, sous le nom de l'objet. Les nœuds qui utilisent cet objet suivent le nouveau nom.", None,
@@ -424,6 +437,15 @@ G('c-voiture_suspension', 'compo', ['Suspension (%)'], {
 G('c-voiture_remet', 'compo', ['Se remet sur ses roues'], {
     'fr': ("Coché : si la voiture est retournée, elle se redresse toute seule après 2 secondes.", None, "voiture retournée renversée toit redresser remettre roues bloquée tonneau"),
     'en': ("Ticked: if the car is upside down, it gets back up by itself after 2 seconds.", None, "car upside down flipped roof upright wheels stuck roll over")})
+G('c-voiture_recul', 'compo', ['Reculer avec'], {
+    'fr': ("{N:Frein} : garder le doigt sur le frein fait reculer la voiture. {N:Bouton} : un bouton {N:Reculer} à part, et le frein ne fait plus reculer.", None, "voiture reculer recule marche arrière bouton frein"),
+    'en': ("{N:Frein}: keeping a finger on the brake makes the car reverse. {N:Bouton}: a separate {N:Reculer} button, and the brake no longer reverses.", None, "car reverse backwards back button brake")})
+G('c-vaisseau_hauteur', 'compo', ['Hauteur de vol (m)'], {
+    'fr': ("La distance entre le sol et la moto volante ou le vaisseau.", None, "vaisseau moto volante hauteur voler flotter altitude sol"),
+    'en': ("The distance between the ground and the hover bike or hovercraft.", None, "hovercraft hover bike height fly float altitude ground")})
+G('c-vaisseau_penche', 'compo', ['Penche (°)'], {
+    'fr': ("De combien le vaisseau se couche dans les virages. 0 = il reste à plat.", None, "vaisseau moto volante pencher penche incliner virage"),
+    'en': ("How far the hovercraft leans in the turns. 0 = it stays flat.", None, "hovercraft hover bike lean tilt bank turn")})
 G('c-gravite', 'compo', ['Gravité (0 = flotte)'], {
     'fr': ("1 = l'objet tombe normalement, 2 = plus fort, 0 = il flotte, un nombre négatif = il monte. Pour changer la gravité de toute la scène : {N:Réglages de la scène...}.", None,
            "gravité tomber tombe flotter flotte espace lune monter vite chute"),

@@ -89,6 +89,10 @@ N_ANGLE: Dà questo angolo all'oggetto. 0 = dritto.
 N_PENCHER_OBJET: Inclina l'oggetto fino a questo angolo, in questo tempo (0 = di colpo): ponte levatoio, botola, altalena. {N:Tout droit} lo raddrizza. {N:Ce qui ne bouge pas} = la cerniera.
 N_LIEN: Apre una pagina web nel browser del giocatore. Solo un indirizzo https, e solo subito dopo un tocco. Versione 293.
 N_LAMPE: Cambia la forza di una lampada, una torcia o un proiettore: 0 = spenta, 100 = normale, 300 = tre volte più forte. Secondi: 0 = subito, altrimenti dolcemente. Versione 304.
+N_TURBO: Un'auto o una navetta supera la sua velocità massima per questo tempo, anche senza toccare l'acceleratore. Frenare interrompe l'effetto. Versione 318.
+N_VEHICULE: Guida un'auto o una navetta al posto del giocatore. L'ordine dura fino a {N:Laisser conduire}. {N:Remettre sur la piste}: di nuovo al centro del circuito, ferma, nel verso giusto. Versione 318.
+N_TOUR_COURSE: Parte ogni volta che questo veicolo finisce un giro del circuito di {N:Suivre le parcours}. Versione 318.
+N_V_COURSE: Dà la posizione, il giro, i giri finiti, il numero di concorrenti o la distanza dalla pista, in una gara fatta con {N:Suivre le parcours}. Versione 318.
 N_PF_CASSER: Burattino fisico: rompe i giunti che tengono questo pezzo (il suo nome), che cade. Vuoto = tutti i giunti. Versione 300.
 N_PF_MOTEUR: Burattino fisico: regola il motore che tiene questo pezzo (vuoto = tutti). Giri al secondo; un numero negativo gira al contrario. Per una cerniera che punta a un angolo: quell'angolo in gradi. Versione 300.
 N_PF_PIECE: Burattino fisico: mostra, nasconde, ingrandisce o appesantisce un pezzo durante il gioco, o ne regola il rimbalzo e l'attrito. Un pezzo nascosto non tocca più nulla. Versione 302.
@@ -194,7 +198,7 @@ N_EFFET_LUMINEUX: La luce dell'immagine si aggiunge a quello che c'è dietro: pe
 N_CAMERA_TOURNE: La telecamera gira da sola intorno alla scena. 0 = si ferma.
 N_SI_VOIT: Sì, se il secondo oggetto è davanti al primo, a questa distanza o più vicino. I muri non coprono la vista.
 N_GRILLE_REMPLIR: Riempie una griglia con copie dell'oggetto, una per casella, verso destra e verso il basso.
-N_PARCOURS: Un percorso disegnato con il dito in una scena 2D ({N:Créer un parcours}): l'oggetto parte dall'inizio e lo segue. Senza, {N:Étapes par tag}: l'oggetto passa da tutti gli oggetti con questo tag, nell'ordine della lista degli oggetti. {N:Course (en boucle)}: come un'auto che frena prima delle curve.
+N_PARCOURS: Un percorso disegnato con il dito in una scena 2D ({N:Créer un parcours}): l'oggetto parte dall'inizio e lo segue. Senza, {N:Étapes par tag}: l'oggetto passa da tutti gli oggetti con questo tag, nell'ordine della lista degli oggetti. {N:Course (en boucle)}: come un'auto che frena prima delle curve. In 3D, un'auto o una navetta guida davvero.
 N_CASE_APPROCHER: L'oggetto si avvicina all'oggetto più vicino con il tag, avanzando al massimo di questo numero di caselle. Serve a far giocare il computer.
 N_JOYSTICK_BOUGE: Il joystick guida l'oggetto a questa velocità. Appare da solo sullo schermo. 0 = non lo guida più.
 N_JOURNAL: Scrive una riga per te, nella finestra «Variabili» durante il gioco. Comodo per cercare un errore. Restano le ultime 8 righe.

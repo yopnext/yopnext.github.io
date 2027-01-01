@@ -91,6 +91,10 @@ N_ANGLE: Donne cet angle à l'objet. 0 = droit.
 N_PENCHER_OBJET: Penche l'objet jusqu'à cet angle, en ce temps (0 = d'un coup) : pont-levis, trappe, bascule. {N:Tout droit} le redresse. {N:Ce qui ne bouge pas} = la charnière.
 N_LIEN: Ouvre une page internet dans le navigateur du joueur. Seulement une adresse https, et seulement juste après un toucher. Version 293.
 N_LAMPE: Change la force d'une lampe, d'une torche ou d'un projecteur : 0 = éteinte, 100 = normale, 300 = trois fois plus fort. Secondes : 0 = tout de suite, sinon en douceur. Version 304.
+N_TURBO: Une voiture ou un vaisseau dépasse sa vitesse maximum pendant ce temps, même sans toucher l'accélérateur. Freiner coupe l'effet. Version 318.
+N_VEHICULE: Conduit une voiture ou un vaisseau à la place du joueur. L'ordre dure jusqu'à {N:Laisser conduire}. {N:Remettre sur la piste} : reposé au milieu du circuit, à l'arrêt, dans le bon sens. Version 318.
+N_TOUR_COURSE: Part chaque fois que ce véhicule finit un tour du circuit de {N:Suivre le parcours}. Version 318.
+N_V_COURSE: Donne la place, le tour, les tours finis, le nombre de concurrents ou la distance à la piste, dans une course faite avec {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Pantin physique : casse les liaisons qui tiennent cette pièce (son nom), elle tombe. Vide = toutes les liaisons. Version 300.
 N_PF_MOTEUR: Pantin physique : règle le moteur qui tient cette pièce (vide = tous). Tours par seconde ; un nombre négatif tourne dans l'autre sens. Pour une charnière qui vise un angle : cet angle en degrés. Version 300.
 N_PF_PIECE: Pantin physique : montre, cache, agrandit ou alourdit une pièce pendant le jeu, ou règle son rebond et son frottement. Une pièce cachée ne touche plus rien. Version 302.
@@ -196,7 +200,7 @@ N_EFFET_LUMINEUX: L'image s'ajoute à ce qu'il y a derrière : parfait pour un f
 N_CAMERA_TOURNE: La caméra tourne toute seule autour de la scène. 0 = elle s'arrête.
 N_SI_VOIT: Oui si le deuxième objet est devant le premier, à cette distance ou plus près. Les murs n'arrêtent pas le regard.
 N_GRILLE_REMPLIR: Remplit une grille avec des copies de l'objet, une par case, vers la droite et vers le bas.
-N_PARCOURS: Un parcours dessiné au doigt dans une scène 2D ({N:Créer un parcours}) : l'objet part de son départ et le suit. Sans lui, {N:Étapes par tag} : l'objet passe par tous les objets de ce tag, dans l'ordre de la liste des objets. {N:Course (en boucle)} : comme une voiture, qui freine avant les virages.
+N_PARCOURS: Un parcours dessiné au doigt dans une scène 2D ({N:Créer un parcours}) : l'objet part de son départ et le suit. Sans lui, {N:Étapes par tag} : l'objet passe par tous les objets de ce tag, dans l'ordre de la liste des objets. {N:Course (en boucle)} : comme une voiture, qui freine avant les virages. En 3D, une voiture ou un vaisseau conduit vraiment.
 N_CASE_APPROCHER: L'objet s'approche de l'objet du tag le plus proche, d'autant de cases au plus. Sert à faire jouer l'ordinateur.
 N_JOYSTICK_BOUGE: Le joystick dirige l'objet à cette vitesse. Il apparaît tout seul à l'écran. 0 = il ne le dirige plus.
 N_JOURNAL: Écrit une ligne pour toi, dans la fenêtre « Variables » pendant le jeu. Pratique pour chercher une erreur. Les 8 dernières lignes restent.

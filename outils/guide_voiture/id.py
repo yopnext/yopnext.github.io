@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Mengemudi", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: mobil maju. **{N:Freiner}**: mobil mengerem. Tahan jarimu: mobil mundur.",
-  "**<** dan **>**: mobil berbelok.",
+  '**<** dan **>**: mobil berbelok, walaupun jarimu sedikit tergelincir dari tombol (versi 318).',
   "**{N:Frein à main}** saat menikung: mobil drift.",
   "Di PC: tombol panah keyboard, dan bilah spasi untuk rem tangan.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: angka kecil = empuk, mobil berayun. Angka besar = keras.",
   "**{N:Braquage (°)}**: makin besar angkanya, makin tajam beloknya.",
   "**{N:Se remet sur ses roues}**: kalau terbalik, mobil tegak lagi sendiri setelah 2 detik.",
+  '**{N:Reculer avec}** (versi 318): **{N:Frein}** = tahan jari di rem untuk mundur. **{N:Bouton}** = tombol **{N:Reculer}** terpisah.',
  ]),
  ('tip', "Pilih presetnya dulu, baru ubah angkanya: preset baru mengganti semuanya."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Mobil tanpa pemain", 'seule'),
  ('p', "Atur **{N:Commandes}** ke **{N:Aucune}**: mobil tetap terparkir. Supaya melaju sendiri, sambungkan **{N:Au démarrage}** ke node **{N:Avancer}**: 5 = 5 meter per detik, yaitu 18 km/jam."),
+
+ ('h2', 'Turbo, start, dan balapan', 'noeuds'),
+ ('p', 'Node **{N:Turbo (véhicule 3D)}** dan **{N:Commander le véhicule (3D)}** (versi 318) juga berfungsi untuk mobil: baca [Membuat motor terbang](guide:vaisseau#turbo). Untuk lawan, putaran, dan garis finis, baca [Membuat balapan](guide:course).'),
 
  ('h2', "Suara, debu, dan spidometer", 'bruit'),
  ('ul', [

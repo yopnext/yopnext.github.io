@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Fahren", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: Es fährt vorwärts. **{N:Freiner}**: Es bremst. Lass den Finger darauf: Es fährt rückwärts.",
-  "**<** und **>**: Es lenkt.",
+  '**<** und **>**: Es lenkt, auch wenn dein Finger etwas neben den Button rutscht (Version 318).',
   "**{N:Frein à main}** in einer Kurve: Es driftet.",
   "Am PC: die Pfeiltasten und die Leertaste für die Handbremse.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: kleine Zahl = weich, es schaukelt. Große Zahl = hart.",
   "**{N:Braquage (°)}**: Je größer die Zahl, desto enger lenkt es.",
   "**{N:Se remet sur ses roues}**: Liegt es auf dem Dach, richtet es sich nach 2 Sekunden von selbst auf.",
+  '**{N:Reculer avec}** (Version 318): **{N:Frein}** = Finger auf der Bremse lassen, um rückwärtszufahren. **{N:Bouton}** = ein eigener Button **{N:Reculer}**.',
  ]),
  ('tip', "Wähle zuerst die Vorlage und ändere dann die Zahlen: Eine neue Vorlage ersetzt sie alle."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Ein Auto ohne Spieler", 'seule'),
  ('p', "Stelle **{N:Commandes}** auf **{N:Aucune}**: Das Auto bleibt geparkt. Damit es von selbst fährt, verbinde **{N:Au démarrage}** mit dem Knoten **{N:Avancer}**: 5 = 5 Meter pro Sekunde, also 18 km/h."),
+
+ ('h2', 'Turbo, Start und Rennen', 'noeuds'),
+ ('p', 'Die Knoten **{N:Turbo (véhicule 3D)}** und **{N:Commander le véhicule (3D)}** (Version 318) funktionieren auch mit einem Auto: Lies [Ein Schwebebike bauen](guide:vaisseau#turbo). Für Gegner, Runden und ein Ziel lies [Ein Rennen bauen](guide:course).'),
 
  ('h2', "Geräusch, Staub und Tacho", 'bruit'),
  ('ul', [

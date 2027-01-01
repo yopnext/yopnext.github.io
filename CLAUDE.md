@@ -52,6 +52,10 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   À fusionner quand la 315 est dans les Releases.
   `{N:Tout changer (%1)}` montre « Tout changer ».
   31/12/2026, version 311 : aide « scripts », section 7 : plusieurs doigts (`finger_x(2)`, `finger_y(2)`, `finger_down(2)`, `touch_count`, `self.finger`), exemple `doigts` de codes.py et 3 lignes du tableau des ordres (13 langues, hors fr / en PAS RELUES). À fusionner quand la 311 est dans les Releases.
+  01/01/2027, version 318 : 2 AIDES NEUVES, 13 langues (hors fr / en PAS RELUES) : `vaisseau` (Faire une moto volante (3D) : conduire, réglages, turbo, « Commander le véhicule ») et `course` (Faire une course (3D) : circuit, adversaires, place, tours, arrivée, hors piste).
+  Images des deux par `outils/guide_course/photos.py` (robot du moteur ; nœuds par langue). Aides complétées : `voiture` (« Reculer avec », `#noeuds`), `interface` (`#bords` : « Collé au bord »), `comportement` ; 4 nœuds des véhicules, 7 fiches de réglages, idées `vaisseau` et `course`.
+  Jeu en ligne « Motos du désert » (`motos_desert`, essai_min 318, fabriqué par `outils_essai/motos/creer_motos.py` du dépôt du moteur, qui met lui-même son `textes.json` : NE PAS le passer dans `traduire_exemples.py`).
+  À COMPLÉTER quand le moteur saura monter dans un véhicule et en descendre.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».

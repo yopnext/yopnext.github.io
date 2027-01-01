@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "Com **{N:Glissé au doigt}**, o jogador pega o objeto e o move com o dedo. Quando solta, ele cai. Para um quebra-cabeça, coloque **{N:Gravité (0 = flotte)}** em 0: ele fica onde foi solto."),
 
  ('h2', "Em 3D", '3d'),
- ('p', "A janela é a mesma, com menos ajustes. **{N:Personnage de plateforme}** se chama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** não existe. A partir da versão 282, há também **{N:Voiture}**: leia [Fazer um carro](guide:voiture)."),
+ ('p', 'A janela é a mesma, com menos ajustes. **{N:Personnage de plateforme}** se chama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** não existe. A partir da versão 282, há também **{N:Voiture}**: leia [Fazer um carro](guide:voiture). A partir da versão 318, há também **{N:Vaisseau}**: leia [Fazer uma moto voadora](guide:vaisseau).'),
 
  ('h2', "Entrar em uma casa em 3D: a forma sólida", 'forme'),
  ('p', "A partir da versão 271, o ajuste **{N:Forme solide}** (coluna **{N:Physique}**) diz qual forma bloqueia os outros objetos. Um modelo 3D que você muda de **{N:Décor (traversable)}** para **{N:Solide (ne bouge pas)}** recebe **{N:Exacte}** sozinho. Em um projeto antigo, escolha você mesmo."),

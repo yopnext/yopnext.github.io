@@ -89,6 +89,10 @@ N_ANGLE: Nesneye bu açıyı verir. 0 = düz.
 N_PENCHER_OBJET: Nesneyi bu sürede bu açıya kadar eğer (0 = bir anda): asma köprü, kapak, tahterevalli. {N:Tout droit} onu dikleştirir. {N:Ce qui ne bouge pas} = menteşe.
 N_LIEN: Oyuncunun tarayıcısında bir web sayfası açar. Yalnızca https adresi ve yalnızca bir dokunuştan hemen sonra. Sürüm 293.
 N_LAMPE: Bir lambanın, meşalenin ya da projektörün gücünü değiştirir: 0 = kapalı, 100 = normal, 300 = üç kat güçlü. Saniye: 0 = hemen, yoksa yumuşakça. Sürüm 304.
+N_TURBO: Araba ya da uçan araç bu süre boyunca, gaza basılmasa bile en yüksek hızını aşar. Fren yapmak etkiyi keser. Sürüm 318.
+N_VEHICULE: Arabayı ya da uçan aracı oyuncunun yerine sürer. Emir {N:Laisser conduire} seçilene kadar sürer. {N:Remettre sur la piste}: pistin ortasına, duruyor ve doğru yöne bakar halde geri konur. Sürüm 318.
+N_TOUR_COURSE: Bu araç {N:Suivre le parcours} pistinde bir turu her bitirdiğinde çalışır. Sürüm 318.
+N_V_COURSE: {N:Suivre le parcours} ile yapılan bir yarışta sırayı, turu, biten turları, yarışçı sayısını ya da piste uzaklığı verir. Sürüm 318.
 N_PF_CASSER: Fizikli kukla: bu parçayı (adı) tutan bağlantıları koparır, parça düşer. Boş = tüm bağlantılar. Sürüm 300.
 N_PF_MOTEUR: Fizikli kukla: bu parçayı tutan motoru ayarlar (boş = hepsi). Saniyede tur; negatif sayı ters yöne döndürür. Bir açıya yönelen menteşe için: derece olarak o açı. Sürüm 300.
 N_PF_PIECE: Fizikli kukla: oyun sırasında bir parçayı gösterir, gizler, büyütür ya da ağırlaştırır; sekmesini ve sürtünmesini ayarlar. Gizli parça hiçbir şeye değmez. Sürüm 302.
@@ -194,7 +198,7 @@ N_EFFET_LUMINEUX: Resim, arkasındakinin üstüne ışık gibi eklenir: ateş, l
 N_CAMERA_TOURNE: Kamera kendiliğinden sahnenin çevresinde döner. 0 = durur.
 N_SI_VOIT: İkinci nesne birincinin önünde ve en fazla bu uzaklıktaysa evet. Duvarlar görüşü engellemez.
 N_GRILLE_REMPLIR: Bir ızgarayı nesnenin kopyalarıyla doldurur: her kareye bir kopya, sağa ve aşağıya doğru.
-N_PARCOURS: 2D sahnede parmakla çizilen bir güzergâh ({N:Créer un parcours}): nesne başlangıcından yola çıkar ve onu izler. Yoksa, {N:Étapes par tag}: nesne, bu etiketi taşıyan bütün nesnelerden nesne listesindeki sırayla geçer. {N:Course (en boucle)}: virajlardan önce fren yapan bir araba gibi.
+N_PARCOURS: 2D sahnede parmakla çizilen bir güzergâh ({N:Créer un parcours}): nesne başlangıcından yola çıkar ve onu izler. Yoksa, {N:Étapes par tag}: nesne, bu etiketi taşıyan bütün nesnelerden nesne listesindeki sırayla geçer. {N:Course (en boucle)}: virajlardan önce fren yapan bir araba gibi. 3D'de araba ya da uçan araç gerçekten sürer.
 N_CASE_APPROCHER: Nesne, bu etiketi taşıyan en yakın nesneye en fazla bu kadar kare yaklaşır. Bilgisayarı oynatmaya yarar.
 N_JOYSTICK_BOUGE: Joystick nesneyi bu hızla yönetir. Ekranda kendiliğinden görünür. 0 = artık onu yönetmez.
 N_JOURNAL: Oyun sırasında “Değişkenler” penceresine senin için bir satır yazar. Hata ararken kullanışlıdır. Son 8 satır kalır.

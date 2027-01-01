@@ -89,6 +89,10 @@ N_ANGLE: Gibt dem Objekt diesen Winkel. 0 = gerade.
 N_PENCHER_OBJET: Neigt das Objekt in dieser Zeit bis zu diesem Winkel (0 = sofort): Zugbrücke, Falltür, Wippe. {N:Tout droit} richtet es auf. {N:Ce qui ne bouge pas} = das Scharnier.
 N_LIEN: Öffnet eine Webseite im Browser des Spielers. Nur eine https-Adresse und nur direkt nach einer Berührung. Version 293.
 N_LAMPE: Ändert die Stärke einer Lampe, Fackel oder eines Scheinwerfers: 0 = aus, 100 = normal, 300 = dreimal so stark. Sekunden: 0 = sofort, sonst sanft. Version 304.
+N_TURBO: Ein Auto oder ein Gleiter fährt in dieser Zeit schneller als sein Höchsttempo, auch ohne Gas zu geben. Bremsen beendet die Wirkung. Version 318.
+N_VEHICULE: Fährt ein Auto oder einen Gleiter anstelle des Spielers. Der Befehl gilt bis {N:Laisser conduire}. {N:Remettre sur la piste}: zurück in die Mitte der Strecke, stehend und in der richtigen Richtung. Version 318.
+N_TOUR_COURSE: Startet jedes Mal, wenn dieses Fahrzeug eine Runde der Strecke von {N:Suivre le parcours} beendet. Version 318.
+N_V_COURSE: Gibt den Platz, die Runde, die fertigen Runden, die Zahl der Teilnehmer oder den Abstand zur Strecke, in einem Rennen mit {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Physik-Hampelmann: bricht die Verbindungen, die dieses Teil (sein Name) halten; es fällt ab. Leer = alle Verbindungen. Version 300.
 N_PF_MOTEUR: Physik-Hampelmann: stellt den Motor ein, der dieses Teil hält (leer = alle). Umdrehungen pro Sekunde; eine negative Zahl dreht andersherum. Bei einem Scharnier mit Zielwinkel: dieser Winkel in Grad. Version 300.
 N_PF_PIECE: Physik-Hampelmann: zeigt, versteckt, vergrößert oder beschwert ein Teil im Spiel, oder stellt sein Abprallen und seine Reibung ein. Ein verstecktes Teil berührt nichts mehr. Version 302.
@@ -194,7 +198,7 @@ N_EFFET_LUMINEUX: Das Bild mischt sich hell mit dem, was dahinter ist: perfekt f
 N_CAMERA_TOURNE: Die Kamera kreist von selbst um die Szene. 0 = sie hält an.
 N_SI_VOIT: Ja, wenn das zweite Objekt vor dem ersten ist, höchstens so weit entfernt. Wände versperren die Sicht nicht.
 N_GRILLE_REMPLIR: Füllt ein Raster mit Kopien des Objekts, eine pro Feld, nach rechts und nach unten.
-N_PARCOURS: Ein mit dem Finger gezeichneter Weg in einer 2D-Szene ({N:Créer un parcours}): Das Objekt beginnt am Start und folgt ihm. Ohne ihn, {N:Étapes par tag}: Das Objekt läuft alle Objekte mit diesem Tag ab, in der Reihenfolge der Objektliste. {N:Course (en boucle)}: wie ein Auto, das vor den Kurven bremst.
+N_PARCOURS: Ein mit dem Finger gezeichneter Weg in einer 2D-Szene ({N:Créer un parcours}): Das Objekt beginnt am Start und folgt ihm. Ohne ihn, {N:Étapes par tag}: Das Objekt läuft alle Objekte mit diesem Tag ab, in der Reihenfolge der Objektliste. {N:Course (en boucle)}: wie ein Auto, das vor den Kurven bremst. In 3D fährt ein Auto oder ein Gleiter wirklich.
 N_CASE_APPROCHER: Das Objekt nähert sich dem nächsten Objekt mit dem Tag, höchstens um so viele Felder. Damit lässt du den Computer spielen.
 N_JOYSTICK_BOUGE: Der Joystick lenkt das Objekt mit diesem Tempo. Er erscheint von selbst auf dem Bildschirm. 0 = er lenkt es nicht mehr.
 N_JOURNAL: Schreibt eine Zeile für dich, im Fenster „Variablen“ während des Spiels. Praktisch, um einen Fehler zu suchen. Die letzten 8 Zeilen bleiben stehen.

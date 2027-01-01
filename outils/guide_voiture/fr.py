@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Conduire", 'conduire'),
  ('ul', [
   "**{N:Accélérer}** : elle avance. **{N:Freiner}** : elle freine. Garde le doigt dessus : elle recule.",
-  "**<** et **>** : elle tourne.",
+  '**<** et **>** : elle tourne, même si ton doigt glisse un peu à côté du bouton (version 318).',
   "**{N:Frein à main}** pendant un virage : elle dérape.",
   "Sur PC : les flèches du clavier, et la barre d'espace pour le frein à main.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}** : petit nombre = molle, elle se balance. Grand nombre = dure.",
   "**{N:Braquage (°)}** : plus le nombre est grand, plus elle tourne court.",
   "**{N:Se remet sur ses roues}** : retournée, elle se redresse toute seule après 2 secondes.",
+  '**{N:Reculer avec}** (version 318) : **{N:Frein}** = garde le doigt sur le frein pour reculer. **{N:Bouton}** = un bouton **{N:Reculer}** à part.',
  ]),
  ('tip', "Choisis d'abord le modèle, puis change les nombres : un nouveau modèle les remplace tous."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Une voiture sans joueur", 'seule'),
  ('p', "Mets **{N:Commandes}** sur **{N:Aucune}** : la voiture reste garée. Pour qu'elle roule toute seule, relie **{N:Au démarrage}** au nœud **{N:Avancer}** : 5 = 5 mètres par seconde, soit 18 km/h."),
+
+ ('h2', 'Turbo, départ et course', 'noeuds'),
+ ('p', 'Les nœuds **{N:Turbo (véhicule 3D)}** et **{N:Commander le véhicule (3D)}** (version 318) marchent aussi avec une voiture : lis [Faire une moto volante](guide:vaisseau#turbo). Pour des adversaires, des tours et une arrivée, lis [Faire une course](guide:course).'),
 
  ('h2', "Bruit, poussière et compteur", 'bruit'),
  ('ul', [

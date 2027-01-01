@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Dirigir", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: ele avança. **{N:Freiner}**: ele freia. Mantenha o dedo: ele dá ré.",
-  "**<** e **>**: ele vira.",
+  '**<** e **>**: ele vira, mesmo se o dedo escorregar um pouco para fora do botão (versão 318).',
   "**{N:Frein à main}** em uma curva: ele derrapa.",
   "No PC: as setas do teclado, e a barra de espaço para o freio de mão.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: número pequeno = macia, ele balança. Número grande = dura.",
   "**{N:Braquage (°)}**: quanto maior o número, mais fechada é a curva.",
   "**{N:Se remet sur ses roues}**: se capotar, ele se endireita sozinho depois de 2 segundos.",
+  '**{N:Reculer avec}** (versão 318): **{N:Frein}** = mantenha o dedo no freio para ir para trás. **{N:Bouton}** = um botão **{N:Reculer}** separado.',
  ]),
  ('tip', "Escolha primeiro o modelo e depois mude os números: um novo modelo troca todos eles."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Um carro sem jogador", 'seule'),
  ('p', "Coloque **{N:Commandes}** em **{N:Aucune}**: o carro fica estacionado. Para ele andar sozinho, ligue **{N:Au démarrage}** ao nó **{N:Avancer}**: 5 = 5 metros por segundo, ou seja, 18 km/h."),
+
+ ('h2', 'Turbo, largada e corrida', 'noeuds'),
+ ('p', 'Os nós **{N:Turbo (véhicule 3D)}** e **{N:Commander le véhicule (3D)}** (versão 318) também funcionam com um carro: leia [Fazer uma moto voadora](guide:vaisseau#turbo). Para adversários, voltas e uma chegada, leia [Fazer uma corrida](guide:course).'),
 
  ('h2', "Barulho, poeira e velocímetro", 'bruit'),
  ('ul', [
