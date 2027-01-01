@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**: how long it waits before going back.",
   "**{N:Demi-tour au bord du vide}**: it does not fall off its platform.",
   "**{N:Poursuit le héros (m)}**: if the hero is closer than this distance, the enemy runs after it. 0 = never.",
+  "**{N:Devant un mur}**: with **{N:Contourne}**, it walks around the walls to reach the hero (version 320, seen from above). Read [Enemies that go around walls](guide:contourner#patrouille).",
  ]),
- ('att', "The enemy only chases objects set to **{N:Personnage de plateforme}**, and only if their **{N:Commandes}** are not set to **{N:Aucune}**."),
+ ('att', "The enemy only chases objects set to **{N:Personnage de plateforme}** or **{N:Personnage vu de dessus}**, and only if their **{N:Commandes}** are not set to **{N:Aucune}**."),
 
  ('h2', "Moving platform", 'mobile'),
  ('p', "With **{N:Plateforme mobile}**, the object goes back and forth and carries the character standing on it. For a lift, set **{N:Départ vers}** to **{N:Haut}**."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**The object falls off the screen**: there is nothing solid below. Set the floor to **{N:Solide (ne bouge pas)}**.",
   "**The object goes through the floor**: check whether **{N:Capteur (détecte, sans choc)}** is ticked, on the object or on the floor, and untick it.",
   "**The character does not move**: check **{N:Commandes}**, it may be set to **{N:Aucune}**, and make sure the speed is not 0.",
-  "**The enemy chases no one**: **{N:Poursuit le héros (m)}** is 0, or the hero is not set to **{N:Personnage de plateforme}**.",
+  "**The enemy chases no one**: **{N:Poursuit le héros (m)}** is 0, or the hero is not set to **{N:Personnage de plateforme}** or **{N:Personnage vu de dessus}**.",
   "**The character does not climb the ladder**: two boxes are needed, **{N:Grimpe aux échelles}** on the character and **{N:Une échelle}** on the ladder.",
  ]),
 

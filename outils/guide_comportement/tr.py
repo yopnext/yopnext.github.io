@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**: geri dönmeden önce ne kadar beklediği.",
   "**{N:Demi-tour au bord du vide}**: platformundan düşmez.",
   "**{N:Poursuit le héros (m)}**: kahraman bu mesafeden daha yakınsa düşman peşinden koşar. 0 = hiçbir zaman.",
+  "**{N:Devant un mur}**: **{N:Contourne}** ile kahramana ulaşmak için duvarların etrafından dolaşır (sürüm 320, yukarıdan görünüm). Oku: [Duvarları dolaşan düşmanlar](guide:contourner#patrouille).",
  ]),
- ('att', "Düşman yalnızca **{N:Personnage de plateforme}** olarak ayarlanmış nesneleri kovalar, o da **{N:Commandes}** ayarları **{N:Aucune}** değilse."),
+ ('att', "Düşman yalnızca **{N:Personnage de plateforme}** ya da **{N:Personnage vu de dessus}** olarak ayarlanmış nesneleri kovalar, o da **{N:Commandes}** ayarları **{N:Aucune}** değilse."),
 
  ('h2', "Hareketli platform", 'mobile'),
  ('p', "**{N:Plateforme mobile}** ile nesne gidip gelir ve üstündeki karakteri taşır. Asansör için **{N:Départ vers}** ayarını **{N:Haut}** yap."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**Nesne ekranın dışına düşüyor**: altında katı bir şey yok. Zemini **{N:Solide (ne bouge pas)}** yap.",
   "**Nesne zeminin içinden geçiyor**: nesnede ya da zeminde **{N:Capteur (détecte, sans choc)}** işaretli mi bak, işaretliyse kaldır.",
   "**Karakter hareket etmiyor**: **{N:Commandes}** ayarına bak, **{N:Aucune}** olabilir; hızın 0 olmadığını da kontrol et.",
-  "**Düşman kimseyi kovalamıyor**: **{N:Poursuit le héros (m)}** 0'dır ya da kahraman **{N:Personnage de plateforme}** olarak ayarlanmamıştır.",
+  "**Düşman kimseyi kovalamıyor**: **{N:Poursuit le héros (m)}** 0'dır ya da kahraman **{N:Personnage de plateforme}** ya da **{N:Personnage vu de dessus}** olarak ayarlanmamıştır.",
   "**Karakter merdivene tırmanmıyor**: iki kutu gerekir, karakterde **{N:Grimpe aux échelles}** ve merdivende **{N:Une échelle}**.",
  ]),
 

@@ -2194,7 +2194,8 @@ With **Patrol**, the object goes back and forth by itself and turns around at a 
 - **Pause at the end (s)**: how long it waits before going back.
 - **Turns around at an edge**: it does not fall off its platform.
 - **Chases the hero (m)**: if the hero is closer than this distance, the enemy runs after it. 0 = never.
-Warning: The enemy only chases objects set to **Platformer character**, and only if their **Controls** are not set to **None**.
+- **At a wall**: with **Goes around**, it walks around the walls to reach the hero (version 320, seen from above). Read Enemies that go around walls (https://yopnext.github.io/guides/en/contourner.html#patrouille).
+Warning: The enemy only chases objects set to **Platformer character** or **Top-down character**, and only if their **Controls** are not set to **None**.
 
 #### Moving platform
 
@@ -2228,7 +2229,7 @@ The **Change behaviour** node gives an object another way of moving during the g
 - **The object falls off the screen**: there is nothing solid below. Set the floor to **Solid (does not move)**.
 - **The object goes through the floor**: check whether **Sensor (detects, no collision)** is ticked, on the object or on the floor, and untick it.
 - **The character does not move**: check **Controls**, it may be set to **None**, and make sure the speed is not 0.
-- **The enemy chases no one**: **Chases the hero (m)** is 0, or the hero is not set to **Platformer character**.
+- **The enemy chases no one**: **Chases the hero (m)** is 0, or the hero is not set to **Platformer character** or **Top-down character**.
 - **The character does not climb the ladder**: two boxes are needed, **Climbs ladders** on the character and **A ladder** on the ladder.
 
 #### Going further
@@ -3135,6 +3136,53 @@ With **Get in (from afar)**, the character gets in even from the other end of th
 
 In **Examples**, open “Getting into a vehicle”: a knight, a truck and a hover bike. Also read Make a car (https://yopnext.github.io/guides/en/voiture.html) and Make a hover bike (https://yopnext.github.io/guides/en/vaisseau.html).
 
+### YopNext help: Enemies that go around walls in YopNext
+(https://yopnext.github.io/guides/en/contourner.html)
+
+In YopNext, an enemy finds its own way to the hero: it goes around walls and through open doors. With a single node, or with no node using a patrol.
+ℹ️ For YopNext, from version 320. The screenshots are in French.
+
+In a dungeon or a maze seen from above, the enemy finds its way by itself. There are no cells or points to place: it looks at your walls.
+
+#### With a node
+
+1. Add your hero and set it to **Top-down character**. Set your walls to **Solid (does not move)**.
+2. Add the enemy and set it to **Top-down character** too, with **Controls** on **None**.
+3. In the nodes, connect **On start** to **Chase**: the enemy first, then the hero.
+4. Tap **▶  Play** and hide behind a wall: it walks around it.
+- **Goes around walls** or **Goes straight**: a new node goes around. Nothing changes in your older projects: it goes straight until you choose the other one.
+- **No way: gets closer**: if everything is closed, it gets as close to the hero as it can.
+- **No way: waits**: if everything is closed, it stops. It starts again as soon as a way opens.
+
+#### A guard on patrol, with no node
+
+1. Set the guard to **Patrol**, then tap **Settings...**.
+2. Set **Starts towards** to **Up** or **Down**: it can then move in every direction.
+3. Type a distance in **Chases the hero (m)**, for example `5`.
+4. Two settings appear: **At a wall** (choose **Goes around**) and **No way through** (Gets closer or Waits).
+When the hero is too far away, the guard goes back to its place, around the walls, and starts its patrol again.
+
+#### What counts as a wall
+
+- Objects set to **Solid (does not move)**, solid scenery painted with the brush, and zones with several points (https://yopnext.github.io/guides/en/zone-points.html) that block.
+- Not a wall: **Scenery (pass through)**, and an object where **Sensor (detects, no collision)** is ticked.
+- A crate set to **Falls (gravity)** is not a wall either: the enemy pushes it.
+- The enemy takes its own size into account: a big monster does not fit through a small gap.
+Tip: A door that opens or closes during the game changes its route: it looks for a new one by itself.
+
+#### If it does not work
+
+- **It stays stuck against the wall**: check that the node is on **Goes around walls**.
+- **It does not move**: the way may be too narrow for it. Make the enemy smaller or the corridor wider.
+- **It walks through walls**: your walls are on **Scenery (pass through)**. Set them to **Solid (does not move)**.
+- **I cannot see At a wall**: you need **Starts towards** on **Up** or **Down**, and a distance in **Chases the hero (m)**.
+- **My game is seen from the side, or in 3D**: there, the enemy always goes straight.
+- **My enemies walk over each other**: they go around walls, but they do not avoid each other.
+
+#### Going further
+
+In **Examples**, open “The dungeon guards” and close the door to see them change their route. Also read Behaviour (https://yopnext.github.io/guides/en/comportement.html#patrouille) and Painting scenery (https://yopnext.github.io/guides/en/pinceau-2d.html).
+
 ### YopNext help: Make a 3D race with opponents in YopNext
 (https://yopnext.github.io/guides/en/course.html)
 
@@ -3754,7 +3802,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 345 nodes of YopNext (version 319): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 345 nodes of YopNext (version 320): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3861,7 +3909,7 @@ How to read the list:
 - Place at [Placer à] (#placer): Puts the object at this place at once. 0, 0 = the center of the frame; in 2D, Y goes up. In 3D, the boxes are X and Z (on the ground). Settings: Object: one object of the scene; X; Y.
 - Glide to an object [Glisser vers un objet] (#glisser): The first object smoothly joins the second one, in this time. Settings: Object: two objects of the scene; Slider: from 0.25 to 10 s (at first: 1 s).
 - Glide to a point [Glisser vers un point] (#glisser_point): The object smoothly goes to this point, in this time. In 3D, the boxes are X and Z (on the ground). Settings: Object: one object of the scene; Choices: 0.25 s · 0.5 s · 1 s · 2 s · 4 s; X; Y.
-- Chase [Poursuivre] (#poursuivre): The first object keeps running toward the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
+- Chase [Poursuivre] (#poursuivre): The first object keeps running toward the second one, until "Stop". From version 320, in 2D, it goes around walls or straight ahead, as you choose; if everything is closed, it gets closer or waits. Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Flee [Fuir] (#fuir): The first object keeps running away from the second one, until "Stop". Settings: Object: two objects of the scene; Slider: from 0.5 to 15 m/s (at first: 2 m/s).
 - Back and forth [Aller-retour] (#patrouille): The object goes back and forth by itself over this distance. Settings: Object: one object of the scene; Slider: from 0.5 to 10 m (at first: 3 m).
 - Follow the route [Suivre le parcours] (#parcours): A path drawn with the finger in a 2D scene ("Create a path"): the object starts from its beginning and follows it. Without one, "Steps by tag": the object goes through all the objects with this tag, in the order of the list of objects. "Race (in a loop)": like a car that brakes before the bends. In 3D, a car or a hovercraft really drives. Settings: Object: one object of the scene; Choices: Once · In a loop · Back and forth · Race (in a loop) · Race with overtaking (in a loop); Tag of the steps; Speed: at first: 3.
@@ -4222,7 +4270,7 @@ How to read the list:
 
 ### YopNext online projects
 
-75 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+76 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
@@ -4298,6 +4346,7 @@ Demos and tests:
 - Flower rain (scripts) (from version 202): Catch 15 flowers with the basket! The whole game fits in two small scripts explained line by line: open the Scripts folder of the Assets to read and change them.
 - Animation test (from version 245): A penguin walks, jumps and turns around with a single animation made of keys and image blocks. Tap the star: the “Play named animation” node makes it spin. In the Assets, a sprite sheet to cut up yourself.
 - Parallax test (from version 303): A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.
+- The dungeon guards (from version 320): Walk around the dungeon: two guards go around the walls to catch you, the third goes straight and gets stuck. Close the door: they look for another way.
 - Getting into a vehicle (from version 319): A knight on foot, a truck and a hover bike. Walk up, get in, drive, get out: nothing to connect.
 - Car test (from version 282): Drive a small truck: a ramp, a slalom, crates to knock over and bumps. It drives without a single node.
 - Tilt test (from version 280): A slide, a plank to tilt and a roof to finish. Tap the plank, then “Rotate”, and drag the red ring. Start the game: the ball rolls.

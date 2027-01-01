@@ -80,6 +80,10 @@ I('poursuivre', 'ennemis', '🐕', {
     'fr': ("Un ennemi qui poursuit le héros (ou qui fuit)", "poursuivre suivre chasser attraper ennemi monstre fuir s'enfuir intelligence ia"),
     'en': ("An enemy that chases the hero (or runs away)", "chase follow hunt catch enemy monster flee escape run away ai")},
   noeuds=['Poursuivre', 'Fuir', "S'approcher par les cases"], aussi=['Si plus près que', 'Distance entre'], guides=['bases#poursuivre', 'comportement#patrouille'], projets=['chat_souris'])
+I('contourner', 'ennemis', '🧱', {
+    'fr': ("Un ennemi qui contourne les murs (labyrinthe, donjon)", "contourner contourne mur murs obstacle obstacles labyrinthe donjon couloir trouver chemin éviter intelligent intelligence ia pathfinding coincé bloqué porte"),
+    'en': ("An enemy that goes around walls (maze, dungeon)", "around wall walls obstacle obstacles maze dungeon corridor find path way avoid smart ai pathfinding stuck blocked door")},
+  noeuds=['Poursuivre'], aussi=['Aller à la case'], guides=['contourner', 'contourner#patrouille', 'contourner#murs'], projets=['essai_contourner'])
 I('ronde', 'ennemis', '💂', {
     'fr': ("Un garde ou un ennemi qui fait sa ronde", "patrouille ronde garde aller-retour va-et-vient parcours chemin route suivre ennemi trajet"),
     'en': ("A guard or enemy on patrol", "patrol guard back and forth route path follow enemy waypoint")},

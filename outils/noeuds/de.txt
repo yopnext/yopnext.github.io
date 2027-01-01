@@ -82,7 +82,7 @@ N_PLACER: Setzt das Objekt sofort an diese Stelle. 0, 0 = die Mitte des Rahmens;
 N_DEPLACER: Verschiebt das Objekt von seinem jetzigen Platz aus, in Metern. X negativ = nach links. In 3D sind die Felder X und Z (auf dem Boden).
 N_GLISSER: Das erste Objekt gleitet in dieser Zeit sanft zum zweiten.
 N_GLISSER_POINT: Das Objekt gleitet in dieser Zeit sanft zu diesem Punkt. In 3D sind die Felder X und Z (auf dem Boden).
-N_POURSUIVRE: Das erste Objekt läuft dem zweiten ständig hinterher, bis {N:Arrêter} kommt.
+N_POURSUIVRE: Das erste Objekt läuft dem zweiten ständig hinterher, bis {N:Arrêter} kommt. Ab Version 320 geht es in 2D um Wände herum oder geradeaus, je nach Wahl; ist alles zu, geht es näher heran oder wartet.
 N_FUIR: Das erste Objekt läuft ständig vor dem zweiten weg, bis {N:Arrêter} kommt.
 N_ORIENTER: Das erste Objekt dreht sich einmal zum zweiten hin.
 N_ANGLE: Gibt dem Objekt diesen Winkel. 0 = gerade.

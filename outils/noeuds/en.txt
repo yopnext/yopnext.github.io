@@ -83,7 +83,7 @@ N_PLACER: Puts the object at this place at once. 0, 0 = the center of the frame;
 N_DEPLACER: Shifts the object from where it is, in meters. Negative X = to the left. In 3D, the boxes are X and Z (on the ground).
 N_GLISSER: The first object smoothly joins the second one, in this time.
 N_GLISSER_POINT: The object smoothly goes to this point, in this time. In 3D, the boxes are X and Z (on the ground).
-N_POURSUIVRE: The first object keeps running toward the second one, until {N:Arrêter}.
+N_POURSUIVRE: The first object keeps running toward the second one, until {N:Arrêter}. From version 320, in 2D, it goes around walls or straight ahead, as you choose; if everything is closed, it gets closer or waits.
 N_FUIR: The first object keeps running away from the second one, until {N:Arrêter}.
 N_ORIENTER: The first object turns once toward the second one.
 N_ANGLE: Gives the object this angle. 0 = straight.

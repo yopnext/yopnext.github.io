@@ -57,6 +57,8 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   Jeu en ligne « Motos du désert » (`motos_desert`, essai_min 318, fabriqué par `outils_essai/motos/creer_motos.py` du dépôt du moteur, qui met lui-même son `textes.json` : NE PAS le passer dans `traduire_exemples.py`).
   01/01/2027, version 319 : aide « Monter dans un véhicule (3D) » (`monter`, `outils/guide_monter/`, 13 langues, hors fr / en PAS RELUES ; images par `photos.py` du même dossier, robot du moteur), liens depuis `voiture`, `vaisseau` et `interface`, 3 nœuds,
   4 fiches de réglages, idée `monter-vehicule`, projet en ligne `essai_monter` (essai_min 319, `outils_essai/monter/` du dépôt du moteur puis `traduire_exemples.py`). À fusionner quand la 319 est dans les Releases.
+  01/01/2027, version 320 : aide « Ennemis qui contournent les murs (2D) » (`contourner`, `outils/guide_contourner/`, 13 langues, hors fr / en PAS RELUES ; images par `photos.py` du même dossier), aide `comportement` complétée (patrouille), nœud « Poursuivre », 2 fiches de
+  réglages, idée `contourner`, projet en ligne `essai_contourner` (essai_min 320 ; c'est `essai_320-1.zip` du dépôt du moteur avec un autre nom, puis `traduire_exemples.py`). À fusionner quand la 320 est dans les Releases. À COMPLÉTER quand les ennemis contourneront aussi en 3D.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».

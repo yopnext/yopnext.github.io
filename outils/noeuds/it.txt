@@ -82,7 +82,7 @@ N_PLACER: Mette di colpo l'oggetto in questo punto. 0, 0 = il centro del riquadr
 N_DEPLACER: Sposta l'oggetto da dove si trova, in metri. X negativa = verso sinistra. In 3D, le caselle sono X e Z (a terra).
 N_GLISSER: Il primo oggetto raggiunge dolcemente il secondo, in questo tempo.
 N_GLISSER_POINT: L'oggetto va dolcemente fino a questo punto, in questo tempo. In 3D, le caselle sono X e Z (a terra).
-N_POURSUIVRE: Il primo oggetto corre senza sosta verso il secondo, fino a {N:Arrêter}.
+N_POURSUIVRE: Il primo oggetto corre senza sosta verso il secondo, fino a {N:Arrêter}. Dalla versione 320, in 2D, aggira i muri o va dritto, a scelta; se è tutto chiuso, si avvicina o aspetta.
 N_FUIR: Il primo oggetto scappa senza sosta dal secondo, fino a {N:Arrêter}.
 N_ORIENTER: Il primo oggetto si gira una volta verso il secondo.
 N_ANGLE: Dà questo angolo all'oggetto. 0 = dritto.

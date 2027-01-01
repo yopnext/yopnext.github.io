@@ -55,6 +55,7 @@ retourner | Eine Figur nach links oder rechts drehen | umdrehen spiegeln drehen 
 tirer | Kugeln schießen | schießen schiessen schießt schuss feuern ballern kugel geschoss projektil waffe pistole laser kanone rakete raumschiff shooter
 viser | Auf etwas zielen oder sich dorthin drehen | zielen anvisieren drehen ausrichten richtung winkel blicken schauen zeigen aim zielscheibe geschützturm
 poursuivre | Ein Gegner, der den Helden verfolgt (oder flieht) | verfolgen verfolgt verfolgung jagen folgen fangen gegner feind monster fliehen flüchten flucht weglaufen ki
+contourner | Ein Gegner, der um Wände herumgeht (Labyrinth, Verlies) | herum herumgehen umgehen wand wände mauer hindernis labyrinth verlies dungeon gang weg finden wegfindung ausweichen schlau ki hängen tür
 ronde | Eine Wache oder ein Gegner auf Patrouille | patrouille patrouillieren wache wächter hin her route strecke pfad weg gegner feind wegpunkt
 voir | Ein Gegner, der den Helden sieht oder in der Nähe reagiert | sehen sieht sicht sichtfeld entdecken bemerken erkennen nähe nah abstand entfernung alarm schleichen stealth
 vie | Leben, Lebensbalken und Schaden | leben lebenspunkte hp lebensbalken gesundheit schaden verletzen herz sterben tod heilen heiltrank angriff angreifen kampf kämpfen

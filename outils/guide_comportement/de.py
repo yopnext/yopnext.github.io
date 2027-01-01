@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**: wie lange es wartet, bevor es zurückgeht.",
   "**{N:Demi-tour au bord du vide}**: Es fällt nicht von seiner Plattform.",
   "**{N:Poursuit le héros (m)}**: Ist der Held näher als diese Entfernung, rennt der Gegner ihm nach. 0 = nie.",
+  "**{N:Devant un mur}**: Mit **{N:Contourne}** geht er um die Wände herum zum Helden (Version 320, von oben gesehen). Lies [Gegner, die um Wände herumgehen](guide:contourner#patrouille).",
  ]),
- ('att', "Der Gegner verfolgt nur Objekte, die auf **{N:Personnage de plateforme}** stehen, und nur, wenn bei ihnen **{N:Commandes}** nicht auf **{N:Aucune}** steht."),
+ ('att', "Der Gegner verfolgt nur Objekte, die auf **{N:Personnage de plateforme}** oder **{N:Personnage vu de dessus}** stehen, und nur, wenn bei ihnen **{N:Commandes}** nicht auf **{N:Aucune}** steht."),
 
  ('h2', "Bewegliche Plattform", 'mobile'),
  ('p', "Mit **{N:Plateforme mobile}** fährt das Objekt hin und her und nimmt die Figur mit, die darauf steht. Für einen Aufzug stelle **{N:Départ vers}** auf **{N:Haut}**."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**Das Objekt fällt aus dem Bild**: Darunter ist nichts Festes. Stelle den Boden auf **{N:Solide (ne bouge pas)}**.",
   "**Das Objekt fällt durch den Boden**: Schau, ob **{N:Capteur (détecte, sans choc)}** angekreuzt ist, beim Objekt oder beim Boden, und nimm das Häkchen weg.",
   "**Die Figur bewegt sich nicht**: Schau bei **{N:Commandes}** nach, vielleicht steht es auf **{N:Aucune}**, und prüfe, dass die Geschwindigkeit nicht 0 ist.",
-  "**Der Gegner verfolgt niemanden**: **{N:Poursuit le héros (m)}** steht auf 0, oder der Held steht nicht auf **{N:Personnage de plateforme}**.",
+  "**Der Gegner verfolgt niemanden**: **{N:Poursuit le héros (m)}** steht auf 0, oder der Held steht nicht auf **{N:Personnage de plateforme}** oder **{N:Personnage vu de dessus}**.",
   "**Die Figur klettert nicht auf die Leiter**: Es braucht zwei Kästchen, **{N:Grimpe aux échelles}** bei der Figur und **{N:Une échelle}** bei der Leiter.",
  ]),
 

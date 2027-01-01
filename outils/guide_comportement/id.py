@@ -83,8 +83,9 @@ BLOCS = [
   "**{N:Pause au bout (s)}**: berapa lama ia menunggu sebelum kembali.",
   "**{N:Demi-tour au bord du vide}**: ia tidak jatuh dari platformnya.",
   "**{N:Poursuit le héros (m)}**: jika pahlawan lebih dekat dari jarak ini, musuh mengejarnya. 0 = tidak pernah.",
+  "**{N:Devant un mur}**: dengan **{N:Contourne}**, ia memutari dinding untuk mencapai pahlawan (versi 320, dilihat dari atas). Baca [Musuh yang memutari dinding](guide:contourner#patrouille).",
  ]),
- ('att', "Musuh hanya mengejar objek yang diatur ke **{N:Personnage de plateforme}**, dan hanya jika **{N:Commandes}** objek itu tidak diatur ke **{N:Aucune}**."),
+ ('att', "Musuh hanya mengejar objek yang diatur ke **{N:Personnage de plateforme}** atau **{N:Personnage vu de dessus}**, dan hanya jika **{N:Commandes}** objek itu tidak diatur ke **{N:Aucune}**."),
 
  ('h2', "Platform bergerak", 'mobile'),
  ('p', "Dengan **{N:Plateforme mobile}**, objek bolak-balik dan membawa karakter yang berdiri di atasnya. Untuk lift, atur **{N:Départ vers}** ke **{N:Haut}**."),
@@ -117,7 +118,7 @@ BLOCS = [
   "**Objek jatuh ke luar layar**: tidak ada yang padat di bawahnya. Atur lantai ke **{N:Solide (ne bouge pas)}**.",
   "**Objek menembus lantai**: lihat apakah **{N:Capteur (détecte, sans choc)}** dicentang, pada objek atau pada lantai, lalu hapus centangnya.",
   "**Karakter tidak bergerak**: lihat **{N:Commandes}**, mungkin diatur ke **{N:Aucune}**, dan pastikan kecepatannya bukan 0.",
-  "**Musuh tidak mengejar siapa pun**: **{N:Poursuit le héros (m)}** bernilai 0, atau pahlawan tidak diatur ke **{N:Personnage de plateforme}**.",
+  "**Musuh tidak mengejar siapa pun**: **{N:Poursuit le héros (m)}** bernilai 0, atau pahlawan tidak diatur ke **{N:Personnage de plateforme}** atau **{N:Personnage vu de dessus}**.",
   "**Karakter tidak memanjat tangga**: perlu dua centang, **{N:Grimpe aux échelles}** pada karakter dan **{N:Une échelle}** pada tangga.",
  ]),
 
