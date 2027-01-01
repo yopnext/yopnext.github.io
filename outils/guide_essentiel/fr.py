@@ -1,10 +1,10 @@
-"""Fiche « L'essentiel à savoir » (YopNext), en français. Mise en forme : voir outils/generer_site.py. Faits contrôlés dans le code de l'essai 259."""
+"""Fiche « L'essentiel à savoir » (YopNext), en français. Mise en forme : voir outils/generer_site.py. Faits contrôlés dans le code de la version 259."""
 TITRE = "L'essentiel à savoir sur YopNext : fichiers, unités, repères"
 MENU = "L'essentiel à savoir"
 SOUS_TITRE = "Fiche à garder sous la main"
 DESCRIPTION = "Les fichiers que YopNext sait lire (images, sons, musiques, 3D, vidéos, polices), les unités (mètres, secondes, degrés), le centre de la scène et des objets, les limites."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 264."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 264."
 PIED = "YopNext · L'essentiel à savoir"
 BLOCS = [
  ('h2', "En 10 lignes", 'resume'),

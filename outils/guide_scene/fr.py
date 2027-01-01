@@ -4,7 +4,7 @@ MENU = "Réglages de la scène"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "La fenêtre « Réglages de la scène » de YopNext : images par seconde, caméra qui suit le héros, fond, ciel, gravité, musique et style de l'image, sans aucun nœud."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 254. Les captures sont en anglais."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 254. Les captures sont en anglais."
 PIED = "YopNext · Réglages de la scène"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),

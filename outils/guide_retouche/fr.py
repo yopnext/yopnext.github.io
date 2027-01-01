@@ -4,7 +4,7 @@ MENU = "Retouche"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Dans YopNext, l'outil Retouche corrige les petits défauts d'une image sans quitter le moteur : gommer un trait en trop, rendre un fond transparent, repeindre un détail, rogner, retourner, éclaircir. On y dessine aussi en pixel art, image par image."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 279. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 279. Les captures sont en français."
 PIED = "YopNext · l'outil Retouche"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),

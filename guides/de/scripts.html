@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <strong>Deutsch</strong> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Für YopNext ab Testversion 202. Skripte sind freiwillig: Du kannst ganz YopNext benutzen, ohne eine einzige Zeile zu schreiben.</p>
+<p class="depuis">ℹ️ Für YopNext ab Version 202. Skripte sind freiwillig: Du kannst ganz YopNext benutzen, ohne eine einzige Zeile zu schreiben.</p>
 <h2 id="quoi">Was ist ein Skript?</h2>
 <p>Ein Skript ist ein kurzer Text, der YopNext Zeile für Zeile Befehle gibt. Es macht dieselbe Arbeit wie Knoten, aber mit ein paar Zeilen statt vielen Karten. Die Befehle schreibt man in allen Sprachen <strong>auf Englisch</strong>, genau so, wie sie sind.</p>
 <p>Skripte und Knoten arbeiten <strong>zusammen</strong>: Ein Knoten startet ein Skript, das Skript liest und ändert dieselben Variablen wie die Knoten, und ein Skript kann sogar selbst zu einem Knoten werden, den jeder platzieren kann, ohne den Text zu sehen.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>Wenn du in der Liste auf ein Skript tippst, liest YopNext es noch einmal: Es sagt dir, dass das Skript richtig geschrieben ist, oder zeigt den Fehler und die Nummer der Zeile.</p>
 <h2 id="debout">Im Hochformat schreiben, auf dem Handy</h2>
-<p>Das Schreibfenster hat oben 3 Tasten: <strong>↶</strong> macht die letzte Eingabe rückgängig, <strong>↷</strong> stellt sie wieder her, und <strong>↻</strong> dreht den Bildschirm, damit du <strong>im Hochformat</strong> schreiben kannst (ab Testversion 219). Im Hochformat ist der Bildschirm höher: Du siehst mehr Zeilen und die Tastatur stört weniger, das ist auf dem Handy viel bequemer. Wenn du das Fenster schließt, dreht sich der Bildschirm von selbst zurück ins Querformat.</p>
+<p>Das Schreibfenster hat oben 3 Tasten: <strong>↶</strong> macht die letzte Eingabe rückgängig, <strong>↷</strong> stellt sie wieder her, und <strong>↻</strong> dreht den Bildschirm, damit du <strong>im Hochformat</strong> schreiben kannst (ab Version 219). Im Hochformat ist der Bildschirm höher: Du siehst mehr Zeilen und die Tastatur stört weniger, das ist auf dem Handy viel bequemer. Wenn du das Fenster schließt, dreht sich der Bildschirm von selbst zurück ins Querformat.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="Das Video: mit der Taste ↻ ein Skript im Hochformat schreiben" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>Das Video: mit der Taste ↻ ein Skript im Hochformat schreiben</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="Das Schreibfenster im Querformat, mit ↶ ↷ ↻ oben (Bildschirmfoto auf Französisch)" loading="lazy"><figcaption>Das Schreibfenster im Querformat, mit ↶ ↷ ↻ oben (Bildschirmfoto auf Französisch)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="Dasselbe Skript nach ↻: Der Bildschirm ist im Hochformat" loading="lazy"><figcaption>Dasselbe Skript nach ↻: Der Bildschirm ist im Hochformat</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 Der Joystick und die Tasten erscheinen von selbst auf dem Bildschirm, sobald ein Skript sie benutzt.</p>
-<p>Ab Testversion 219 weiß ein Skript auch, <strong>welches Objekt unter dem Finger ist</strong>: <code>self.touched</code> sagt, ob der Finger auf dem Objekt ist, <code>touched_object</code> liefert das berührte Objekt (oder <code>nil</code>, wenn es keins gibt) und <code>object_at(x, y)</code> das Objekt an einer Stelle. Dieselben Wörter funktionieren in Formeln, und es gibt die Knoten <strong>Wenn Finger auf Objekt</strong> und <strong>Objekt unter dem Finger</strong>. Ab Testversion 220 kann ein Skript, das auf einem Objekt läuft, auch eine Funktion <code>on_tap()</code> haben: Sie läuft einmal, in dem Moment, in dem der Finger dieses Objekt berührt.</p>
+<p>Ab Version 219 weiß ein Skript auch, <strong>welches Objekt unter dem Finger ist</strong>: <code>self.touched</code> sagt, ob der Finger auf dem Objekt ist, <code>touched_object</code> liefert das berührte Objekt (oder <code>nil</code>, wenn es keins gibt) und <code>object_at(x, y)</code> das Objekt an einer Stelle. Dieselben Wörter funktionieren in Formeln, und es gibt die Knoten <strong>Wenn Finger auf Objekt</strong> und <strong>Objekt unter dem Finger</strong>. Ab Version 220 kann ein Skript, das auf einem Objekt läuft, auch eine Funktion <code>on_tap()</code> haben: Sie läuft einmal, in dem Moment, in dem der Finger dieses Objekt berührt.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>: der Name des Knotens (hier „heilen“).</li><li><code>-- input: amount = 10</code>: ein <strong>Feld</strong> auf der Karte, mit seinem Startwert. Im Skript ist es eine Variable mit diesem Namen. Höchstens vier Felder (zwei vor Testversion 220).</li><li><code>-- outputs: healed, already_full</code>: zwei benannte <strong>Ausgänge</strong>. Das Skript wählt mit <code>return "healed"</code>. Höchstens zwei Ausgänge, dazu „danach“.</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>: der Name des Knotens (hier „heilen“).</li><li><code>-- input: amount = 10</code>: ein <strong>Feld</strong> auf der Karte, mit seinem Startwert. Im Skript ist es eine Variable mit diesem Namen. Höchstens vier Felder (zwei vor Version 220).</li><li><code>-- outputs: healed, already_full</code>: zwei benannte <strong>Ausgänge</strong>. Das Skript wählt mit <code>return "healed"</code>. Höchstens zwei Ausgänge, dazu „danach“.</li></ul></div>
 <p class="tip">💡 Die Namen bestimmst du selbst, in jeder Sprache: Nur die Befehle (<code>return</code>, <code>wait</code>, <code>show</code>…) bleiben, wie sie sind. Schreibe denselben Namen überall gleich; am einfachsten ohne Leerzeichen und ohne Umlaute.</p>
 <p>Ein Skript kann auch einem grünen Knoten <strong>einen Wert liefern</strong>. Platziere den grünen Knoten <strong>Wert eines Skripts</strong> und wähle das Skript: Sein Wert ist das, was das Skript mit <code>return</code> zurückgibt.</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>Wenn… sonst</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>10-mal wiederholen</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>In jedem Bild</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>Wenn das Objekt angetippt wird (Testversion 220)</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>Wenn das Objekt angetippt wird (Version 220)</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>1,5 Sekunden warten, dann weiter</td></tr>
 <tr><td><code>stop()</code></td><td>Dieses Skript stoppen</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>Eine Zufallszahl von 1 bis 6</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Wo der Finger ist; berührt er den Bildschirm?</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Wo Finger 2 ist</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>Liegt Finger 2 auf? ; wie viele Finger aufliegen (Version 311)</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Das Objekt unter dem Finger; das Objekt an dieser Stelle (Testversion 219)</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Das Objekt unter dem Finger; das Objekt an dieser Stelle (Version 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Das geneigte Gerät</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Ist diese Spieltaste gedrückt?</td></tr>
 <tr class="titre"><td colspan="2">Das Spiel</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>Sein Leben; eine Variable des Objekts</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Seine Geschwindigkeit</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Berühren sich diese beiden Objekte?</td></tr>
-<tr><td><code>self.touched</code></td><td>Ist der Finger darauf? (Testversion 219)</td></tr>
+<tr><td><code>self.touched</code></td><td>Ist der Finger darauf? (Version 219)</td></tr>
 <tr><td><code>self.finger</code></td><td>Die Nummer des Fingers, der es hält, 0 wenn keiner (Version 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Schieben (Winkel, Kraft); springen</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Es zerstören; gibt es das Objekt noch?</td></tr>

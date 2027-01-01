@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <strong>Español</strong> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Para YopNext, a partir de la versión de prueba 202. Los scripts son opcionales: todo YopNext se puede usar sin escribir ni una línea.</p>
+<p class="depuis">ℹ️ Para YopNext, a partir de la versión 202. Los scripts son opcionales: todo YopNext se puede usar sin escribir ni una línea.</p>
 <h2 id="quoi">¿Qué es un script?</h2>
 <p>Un script es un texto corto que da órdenes a YopNext, línea tras línea. Hace el mismo trabajo que los nodos, pero en unas pocas líneas en vez de muchas tarjetas. Las órdenes se escriben <strong>en inglés</strong>, tal cual, en todos los idiomas.</p>
 <p>Los scripts y los nodos trabajan <strong>juntos</strong>: un nodo lanza un script, el script lee y cambia las mismas variables que los nodos, y un script puede incluso convertirse en un nodo que cualquiera puede poner sin ver el texto.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>Cuando tocas un script en la lista, YopNext lo vuelve a leer: responde «Script bien escrito», o te muestra el error y el número de su línea.</p>
 <h2 id="debout">Escribir en vertical, en un móvil</h2>
-<p>La ventana de escritura tiene 3 teclas arriba: <strong>↶</strong> deshace lo último que escribiste, <strong>↷</strong> lo rehace, y <strong>↻</strong> gira la pantalla para escribir <strong>en vertical</strong> (a partir de la versión de prueba 219). En vertical, la pantalla es más alta: ves más líneas y el teclado estorba menos, así que es mucho más cómodo en un móvil. Al cerrar la ventana, la pantalla vuelve sola a la posición horizontal.</p>
+<p>La ventana de escritura tiene 3 teclas arriba: <strong>↶</strong> deshace lo último que escribiste, <strong>↷</strong> lo rehace, y <strong>↻</strong> gira la pantalla para escribir <strong>en vertical</strong> (a partir de la versión 219). En vertical, la pantalla es más alta: ves más líneas y el teclado estorba menos, así que es mucho más cómodo en un móvil. Al cerrar la ventana, la pantalla vuelve sola a la posición horizontal.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="El vídeo: la tecla ↻ para escribir un script en vertical" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>El vídeo: la tecla ↻ para escribir un script en vertical</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="La ventana de escritura en horizontal, con ↶ ↷ ↻ arriba (captura en francés)" loading="lazy"><figcaption>La ventana de escritura en horizontal, con ↶ ↷ ↻ arriba (captura en francés)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="El mismo script después de ↻: la pantalla está en vertical" loading="lazy"><figcaption>El mismo script después de ↻: la pantalla está en vertical</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 El joystick y los botones aparecen solos en la pantalla en cuanto un script los usa.</p>
-<p>A partir de la versión de prueba 219, un script también sabe <strong>qué objeto está bajo el dedo</strong>: <code>self.touched</code> dice si el dedo está en el objeto, <code>touched_object</code> da el objeto tocado (o <code>nil</code> si no hay ninguno) y <code>object_at(x, y)</code> da el objeto que se encuentra en un sitio. Las mismas palabras funcionan en las fórmulas, y existen los nodos <strong>Si el dedo está en el objeto</strong> y <strong>Objeto bajo el dedo</strong>. A partir de la versión de prueba 220, un script lanzado sobre un objeto también puede tener una función <code>on_tap()</code>: se ejecuta una vez, en el momento en que el dedo se posa en ese objeto.</p>
+<p>A partir de la versión 219, un script también sabe <strong>qué objeto está bajo el dedo</strong>: <code>self.touched</code> dice si el dedo está en el objeto, <code>touched_object</code> da el objeto tocado (o <code>nil</code> si no hay ninguno) y <code>object_at(x, y)</code> da el objeto que se encuentra en un sitio. Las mismas palabras funcionan en las fórmulas, y existen los nodos <strong>Si el dedo está en el objeto</strong> y <strong>Objeto bajo el dedo</strong>. A partir de la versión 220, un script lanzado sobre un objeto también puede tener una función <code>on_tap()</code>: se ejecuta una vez, en el momento en que el dedo se posa en ese objeto.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>: el nombre del nodo.</li><li><code>-- input: amount = 10</code>: un <strong>campo</strong> en la tarjeta, con su valor inicial. En el script es una variable con ese nombre. Cuatro campos como máximo (dos antes de la versión de prueba 220).</li><li><code>-- outputs: healed, already_full</code>: dos <strong>salidas</strong> con nombre. El script elige con <code>return "healed"</code>. Dos salidas como máximo, además de «después».</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>: el nombre del nodo.</li><li><code>-- input: amount = 10</code>: un <strong>campo</strong> en la tarjeta, con su valor inicial. En el script es una variable con ese nombre. Cuatro campos como máximo (dos antes de la versión 220).</li><li><code>-- outputs: healed, already_full</code>: dos <strong>salidas</strong> con nombre. El script elige con <code>return "healed"</code>. Dos salidas como máximo, además de «después».</li></ul></div>
 <p class="tip">💡 Los nombres los eliges tú, en cualquier idioma: solo las órdenes (<code>return</code>, <code>wait</code>, <code>show</code>…) se quedan como están. Usa el mismo nombre en todas partes; lo más fácil es sin espacios ni acentos.</p>
 <p>Un script también puede <strong>dar un valor</strong> a un nodo verde. Pon el nodo verde <strong>Valor de un script</strong> y elige el script: su valor es lo que el script devuelve con <code>return</code>.</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>Si… si no</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>Repetir 10 veces</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>En cada fotograma</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>Al tocar el objeto (versión de prueba 220)</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>Al tocar el objeto (versión 220)</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>Esperar 1,5 segundos y seguir</td></tr>
 <tr><td><code>stop()</code></td><td>Detener este script</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>Un número al azar del 1 al 6</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Dónde está el dedo; ¿está tocando?</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Dónde está el dedo 2</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>¿Está apoyado el dedo 2?; cuántos dedos hay apoyados (versión 311)</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>El objeto bajo el dedo; el objeto en ese sitio (versión de prueba 219)</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>El objeto bajo el dedo; el objeto en ese sitio (versión 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>El aparato inclinado</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>¿Está pulsado este botón del juego?</td></tr>
 <tr class="titre"><td colspan="2">El juego</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>Su vida; una variable del objeto</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Su velocidad</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>¿Se tocan estos dos objetos?</td></tr>
-<tr><td><code>self.touched</code></td><td>¿Está el dedo encima? (versión de prueba 219)</td></tr>
+<tr><td><code>self.touched</code></td><td>¿Está el dedo encima? (versión 219)</td></tr>
 <tr><td><code>self.finger</code></td><td>El número del dedo que lo sujeta, 0 si ninguno (versión 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Empujar (ángulo, fuerza); saltar</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Destruirlo; ¿existe todavía?</td></tr>

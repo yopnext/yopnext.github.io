@@ -4,7 +4,7 @@ MENU = "Caméra d'une scène 3D"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Choisir la vue d'un jeu 3D dans YopNext : derrière le héros, dans ses yeux, de dessus ou comme dans l'éditeur, sans aucun nœud."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 254. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 254. Les captures sont en français."
 PIED = "YopNext · Caméra d'une scène 3D"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),
@@ -47,7 +47,7 @@ BLOCS = [
  ('p', "Le nœud **{N:Vue de la caméra (3D)}** change la vue quand tu veux, par exemple quand on touche un bouton. Il a les mêmes choix ; **{N:Vue normale}** remet la caméra comme dans l'éditeur."),
 
  ('h2', "Tourner la caméra au doigt", 'doigt'),
- ('p', "À partir de l'essai 278 : un pouce fait marcher le héros, l'autre fait tourner la caméra autour de lui."),
+ ('p', "À partir de la version 278 : un pouce fait marcher le héros, l'autre fait tourner la caméra autour de lui."),
  ('ol', [
   "Dans l'onglet **{N:Caméra}**, coche **{N:Tourner la caméra au doigt}**.",
   "Lance le jeu : un pouce sur le joystick, l'autre glisse n'importe où ailleurs sur l'écran.",

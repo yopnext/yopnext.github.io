@@ -4,7 +4,7 @@ MENU = "Bauen mit dem Raster (3D)"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Baue in YopNext ein Haus oder eine Straße in 3D: Das Raster setzt die Teile Kante an Kante, mit Pinsel, Rechteck und Radierer, und die Wände sind fest."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 276. Die Screenshots sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 276. Die Screenshots sind auf Französisch."
 PIED = "YopNext · Bauen mit dem Raster (3D)"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),

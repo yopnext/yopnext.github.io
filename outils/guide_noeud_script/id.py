@@ -4,7 +4,7 @@ MENU = "Membuat node dengan skrip"
 SOUS_TITRE = "Panduan · langkah demi langkah, dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, ubah skrip Lua kecil menjadi node: menulisnya, memeriksanya, menemukannya di menu “+”, dan menghubungkannya ke node lain."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 199. Tangkapan layarnya dalam bahasa Prancis. Di sana, node-nya bernama “Soigner” (Heal hero)."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 199. Tangkapan layarnya dalam bahasa Prancis. Di sana, node-nya bernama “Soigner” (Heal hero)."
 PIED = "YopNext · membuat node dengan skrip"
 BLOCS = [
  ('h2', "Yang akan kita buat", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Menulis skrip", 'ecrire'),
  ('ol', [
-  "Sentuh **{N:Créer}**, tulis nama skripnya, lalu konfirmasi: skrip muncul di daftar. (Sebelum versi uji 219, namanya otomatis “Script”.)",
+  "Sentuh **{N:Créer}**, tulis nama skripnya, lalu konfirmasi: skrip muncul di daftar. (Sebelum versi 219, namanya otomatis “Script”.)",
   "Sentuh **{N:Modifier}**: jendela penulisan terbuka, lengkap dengan keyboard.",
   "Hapus semuanya, lalu tulis (atau tempel) skrip di bawah ini.",
   "Sentuh **{N:Enregistrer}**.",
  ]),
- ('tip', "Di jendela penulisan, tombol ↶ dan ↷ membatalkan dan mengulangi ketikan terakhir, dan ↻ memutar layar supaya kamu bisa menulis dengan layar tegak (mulai versi uji 219)."),
+ ('tip', "Di jendela penulisan, tombol ↶ dan ↷ membatalkan dan mengulangi ketikan terakhir, dan ↻ memutar layar supaya kamu bisa menulis dengan layar tegak (mulai versi 219)."),
  ('code', 'soigner'),
  ('p', "Tiga baris pertama adalah **kepala skrip**. Inilah yang mengubah skrip menjadi node:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Ubah kolom **amount** di kartu (misalnya menjadi 60): kesehatan naik sampai paling banyak 100, dan kali berikutnya keluaran **already_full** yang berjalan."),
 
  ('h2', "6. Kolom dengan menu", 'cases'),
- ('tip', "Mulai versi uji 219."),
+ ('tip', "Mulai versi 219."),
  ('p', "Kolom tidak harus berupa angka yang diketik. Yang kamu tulis setelah `=` menentukan apa yang ditampilkan kartu:"),
  ('ul', [
   "`-- input: target = object`: **menu objek** yang ada di adegan. Skrip menerima objeknya langsung: `target.x`, `target.visible = false`… (atau `nil` kalau tidak ada yang dipilih).",
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Aturan yang perlu diingat", 'regles'),
  ('ul', [
-  "**Maksimal 4 kolom** (empat baris `-- input:`; 2 sebelum versi uji 220). Kolom bisa diisi angka atau rumus; dua kolom pertama juga menerima node hijau.",
+  "**Maksimal 4 kolom** (empat baris `-- input:`; 2 sebelum versi 220). Kolom bisa diisi angka atau rumus; dua kolom pertama juga menerima node hijau.",
   "**Maksimal 2 keluaran**, selain “{N:ensuite}”.",
   "Tanpa baris `-- outputs:`, node hanya punya satu keluaran, seperti aksi biasa.",
   "Kalau skrip tidak mengembalikan apa pun (tanpa `return`), hanya “{N:ensuite}” yang berjalan.",
-  "Kalau kamu mengubah kepala skrip belakangan, kartu yang sudah dipasang diperbarui sendiri (mulai versi uji 219; sebelumnya, kartu harus dihapus lalu dipasang lagi).",
+  "Kalau kamu mengubah kepala skrip belakangan, kartu yang sudah dipasang diperbarui sendiri (mulai versi 219; sebelumnya, kartu harus dihapus lalu dipasang lagi).",
   "Kalau skrip memakai variabel yang tidak ada (di sini `health`), pesan singkat memberi tahu baris mana yang bermasalah, dan game berlanjut.",
  ]),
 

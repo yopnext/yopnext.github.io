@@ -4,7 +4,7 @@ MENU = "Musik"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, alat Musik membuat musik untuk game-mu tanpa perlu belajar teori musik sama sekali: kamu menaruh blok siap pakai, memilih dari 34 instrumen, atau membiarkan YopNext mengarang musiknya."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 243. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 243. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · alat Musik"
 BLOCS = [
  ('h2', "Yang akan kita buat", 'but'),
@@ -22,7 +22,7 @@ BLOCS = [
   "**Di kiri**, ada **{N:Instruments}**: satu baris untuk tiap instrumen. **{N:Muet}** membuatnya diam, **{N:Seul}** membuat semua yang lain diam, **penggeser hijau** mengatur volumenya.",
   "**Di kanan**, ada kisi: kolom-kolom bernomor adalah **birama** (waktu yang berjalan). Persegi panjang berwarna adalah sebuah **blok**.",
   "**Di atas**: **nama** musik, **{N:▶ Écouter}**, **{N:Vitesse}**, jumlah birama (tombol **–** dan **+**), dan **{N:Boucle}** (musik mulai lagi tanpa jeda).",
-  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi uji 259).",
+  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi 259).",
  ]),
  ('tip', "Dengan **dua jari** di kisi, kamu bisa bergeser dan memperbesar. Satu jari yang digeser di kolom instrumen akan menggulirnya."),
 

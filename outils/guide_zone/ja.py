@@ -4,7 +4,7 @@ MENU = "当たり判定"
 SOUS_TITRE = "ガイド · 画面の写真つき"
 DESCRIPTION = "YopNextの「当たり判定」ツールでは、画像のどこがほかのものに当たるかを決められます。四角、円、自動の輪郭、手動の点から選べます。絵のまわりの空白で当たることはもうありません。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNextのテスト版286以降が対象です。"
+DEPUIS = "ℹ️ YopNextのバージョン286以降が対象です。"
 PIED = "YopNext · 当たり判定"
 BLOCS = [
 

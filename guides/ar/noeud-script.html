@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <strong>العربية</strong> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ لتطبيق YopNext، ابتداءً من النسخة التجريبية 199. الصور من الواجهة الفرنسية. اسم العقدة فيها «Soigner» (أي Heal hero).</p>
+<p class="depuis">ℹ️ لتطبيق YopNext، ابتداءً من النسخة 199. الصور من الواجهة الفرنسية. اسم العقدة فيها «Soigner» (أي Heal hero).</p>
 <h2 id="but">ماذا سنفعل؟</h2>
 <p>سنكتب سكربتًا صغيرًا يعالج البطل، ثم نستخدمه مثل أي عقدة أخرى: عقدة <strong>Heal hero</strong> (علاج)، لها خانة واحدة ومخرجان. وبعد كتابتها، يستطيع أي شخص أن يضعها دون أن يرى السكربت أبدًا.</p>
 <p class="tip">💡 قبل أن تبدأ: أنشئ متغيرًا للعبة اسمه <code>health</code> (الصحة)، قيمته 50 في البداية (صفحة العقد، زر المتغيرات، ثم + متغير). السكربت يستخدمه.</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>تُفتح نافذة Assets على مجلد السكربتات. يبقى المجلد فارغًا ما دمت لم تكتب أي سكربت.</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="مجلد السكربتات، وصف الأزرار في الأعلى" loading="lazy"><figcaption>مجلد السكربتات، وصف الأزرار في الأعلى</figcaption></figure>
 <h2 id="ecrire">2. اكتب السكربت</h2>
-<div class="method"><ol><li>المس <strong>إنشاء</strong>، واكتب اسم السكربت ثم أكّد: يظهر في القائمة. (قبل النسخة التجريبية 219، كان اسمه «Script» فقط.)</li><li>المس <strong>تعديل</strong>: تُفتح نافذة الكتابة مع لوحة المفاتيح.</li><li>امسح كل شيء، ثم اكتب (أو الصق) السكربت أدناه.</li><li>المس <strong>حفظ</strong>.</li></ol></div>
-<p class="tip">💡 في نافذة الكتابة، الزران ↶ و ↷ يتراجعان عن آخر كتابة ويعيدانها، والزر ↻ يدير الشاشة لتكتب بالوضع العمودي (ابتداءً من النسخة التجريبية 219).</p>
+<div class="method"><ol><li>المس <strong>إنشاء</strong>، واكتب اسم السكربت ثم أكّد: يظهر في القائمة. (قبل النسخة 219، كان اسمه «Script» فقط.)</li><li>المس <strong>تعديل</strong>: تُفتح نافذة الكتابة مع لوحة المفاتيح.</li><li>امسح كل شيء، ثم اكتب (أو الصق) السكربت أدناه.</li><li>المس <strong>حفظ</strong>.</li></ol></div>
+<p class="tip">💡 في نافذة الكتابة، الزران ↶ و ↷ يتراجعان عن آخر كتابة ويعيدانها، والزر ↻ يدير الشاشة لتكتب بالوضع العمودي (ابتداءً من النسخة 219).</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li>ضع عقدة <strong>عند البدء</strong> وصِلها بعقدة <strong>Heal hero</strong>.</li><li>صِل المخرج <strong>healed</strong> بعقدة <strong>عرض نص</strong> تكتب: «تم العلاج! الصحة: {health}».</li><li>صِل المخرج <strong>already_full</strong> بعقدة <strong>عرض نص</strong> أخرى تكتب: «أنت بكامل صحتك».</li><li>المس <strong>▶  تشغيل</strong>: ترتفع الصحة من 50 إلى 60، والرسالة تقول ذلك.</li></ol></div>
 <p class="tip">💡 غيّر خانة <strong>amount</strong> على البطاقة (إلى 60 مثلًا): ترتفع الصحة إلى 100 كحد أقصى، وفي المرة التالية ينطلق المخرج <strong>already_full</strong>.</p>
 <h2 id="cases">6. خانات فيها قائمة</h2>
-<p class="tip">💡 ابتداءً من النسخة التجريبية 219.</p>
+<p class="tip">💡 ابتداءً من النسخة 219.</p>
 <p>ليس من الضروري أن تكون الخانة رقمًا تكتبه. فما تضعه بعد <code>=</code> يحدد ما تعرضه البطاقة:</p>
 <div class="method"><ul><li><code>-- input: target = object</code>: <strong>قائمة عناصر</strong> المشهد. يستلم السكربت العنصر نفسه: <code>target.x</code> و <code>target.visible = false</code>… (أو <code>nil</code> إذا لم تختر شيئًا).</li><li><code>-- input: active = yes</code> (أو <code>no</code>): قائمة <strong>نعم / لا</strong>. يستلم السكربت <code>true</code> أو <code>false</code>.</li><li><code>-- input: mode = slow | fast</code>: <strong>قائمة خيارات</strong> (هنا: بطيء أو سريع). يستلم السكربت النص المختار.</li><li><code>-- input: counter = variable</code>: <strong>قائمة المتغيرات</strong>. يستلم السكربت اسم المتغير: <code>get(counter)</code> و <code>set(counter, 5)</code>.</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 إذا وُصلت عقدة خضراء بالخانة، فلها الأولوية دائمًا على القائمة.</p>
 <h2 id="regles">قواعد يجب تذكّرها</h2>
-<div class="method"><ul><li><strong>4 خانات كحد أقصى</strong> (أربعة أسطر <code>-- input:</code>؛ واثنتان قبل النسخة التجريبية 220). تقبل الخانة رقمًا أو صيغة، وتقبل الأولى والثانية أيضًا عقدة خضراء.</li><li><strong>مخرجان كحد أقصى</strong>، بالإضافة إلى «ثم».</li><li>بدون السطر <code>-- outputs:</code> يكون للعقدة مخرج واحد، مثل أي فعل عادي.</li><li>إذا لم يُعِد السكربت شيئًا (بلا <code>return</code>)، ينطلق «ثم» فقط.</li><li>إذا غيّرت الترويسة لاحقًا، تتحدث البطاقات الموضوعة من قبل وحدها (ابتداءً من النسخة التجريبية 219؛ وقبلها، احذف البطاقة وضعها من جديد).</li><li>إذا استخدم السكربت متغيرًا غير موجود (هنا <code>health</code>)، يخبرك شريط رسالة بالسطر الذي فيه المشكلة، وتستمر اللعبة.</li></ul></div>
+<div class="method"><ul><li><strong>4 خانات كحد أقصى</strong> (أربعة أسطر <code>-- input:</code>؛ واثنتان قبل النسخة 220). تقبل الخانة رقمًا أو صيغة، وتقبل الأولى والثانية أيضًا عقدة خضراء.</li><li><strong>مخرجان كحد أقصى</strong>، بالإضافة إلى «ثم».</li><li>بدون السطر <code>-- outputs:</code> يكون للعقدة مخرج واحد، مثل أي فعل عادي.</li><li>إذا لم يُعِد السكربت شيئًا (بلا <code>return</code>)، ينطلق «ثم» فقط.</li><li>إذا غيّرت الترويسة لاحقًا، تتحدث البطاقات الموضوعة من قبل وحدها (ابتداءً من النسخة 219؛ وقبلها، احذف البطاقة وضعها من جديد).</li><li>إذا استخدم السكربت متغيرًا غير موجود (هنا <code>health</code>)، يخبرك شريط رسالة بالسطر الذي فيه المشكلة، وتستمر اللعبة.</li></ul></div>
 <h2 id="plus">للمزيد</h2>
 <p>يمكن للسكربت أيضًا أن <strong>يعطي قيمة</strong> دون ترويسة عقدة: ضع العقدة الخضراء <strong>قيمة من سكربت</strong> واختر السكربت؛ قيمتها هي ما يعيده السكربت بـ <code>return</code>.</p>
 <pre><code>-- input: n = 4

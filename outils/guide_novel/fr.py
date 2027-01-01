@@ -6,7 +6,7 @@ MENU = "Le mode Novel"
 SOUS_TITRE = "Présentation · avec des captures"
 DESCRIPTION = "Dans YopNext, créer un visual novel comme une bande dessinée : chaque carte est une vraie scène, on relie les cartes, on choisit quand passer à la suivante, et on ajoute des nœuds seulement si on le veut."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext. Les captures viennent de l'essai 206, en français. Cette page sera complétée petit à petit."
+DEPUIS = "ℹ️ Pour YopNext. Les captures viennent de la version 206, en français. Cette page sera complétée petit à petit."
 PIED = "YopNext · le mode Novel"
 BLOCS = [
  ('h2', "Une histoire qui se construit comme une bande dessinée", 'idee'),

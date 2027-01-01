@@ -4,7 +4,7 @@ MENU = "Das Wichtigste"
 SOUS_TITRE = "Ein Merkblatt zum Griffbereithalten"
 DESCRIPTION = "Die Dateien, die YopNext lesen kann (Bilder, Töne, Musik, 3D, Videos, Schriften), die Einheiten (Meter, Sekunden, Grad), die Mitte der Szene und der Objekte, die Grenzen."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 264."
+DEPUIS = "ℹ️ Für YopNext, ab Version 264."
 PIED = "YopNext · Das Wichtigste"
 BLOCS = [
  ('h2', "In 10 Zeilen", 'resume'),

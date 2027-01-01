@@ -4,7 +4,7 @@ MENU = "Mode Novel"
 SOUS_TITRE = "Perkenalan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, buat visual novel seperti membuat komik: setiap kartu adalah adegan sungguhan, kamu menghubungkan kartu-kartunya, menentukan kapan pindah ke kartu berikutnya, dan menambahkan node hanya kalau kamu mau."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext. Tangkapan layar berasal dari versi uji 206, dalam bahasa Prancis. Halaman ini akan dilengkapi sedikit demi sedikit."
+DEPUIS = "ℹ️ Untuk YopNext. Tangkapan layar berasal dari versi 206, dalam bahasa Prancis. Halaman ini akan dilengkapi sedikit demi sedikit."
 PIED = "YopNext · mode Novel"
 BLOCS = [
  ('h2', "Cerita yang disusun seperti komik", 'idee'),

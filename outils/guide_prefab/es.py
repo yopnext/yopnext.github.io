@@ -4,7 +4,7 @@ MENU = "Prefab"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "En YopNext, un prefab es una escena convertida en un solo objeto: un personaje con su nombre, un enemigo, un botón... Se crea una vez y se coloca donde quieras, con sus nodos."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254. Las capturas están en francés."
 PIED = "YopNext · los prefabs"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -59,7 +59,7 @@ BLOCS = [
 
  ('h2', "Si no funciona", 'souci'),
  ('ul', [
-  "**Los objetos se mueven por separado**: este prefab se colocó antes de la versión de prueba 254. Elimina sus objetos y colócalo de nuevo.",
+  "**Los objetos se mueven por separado**: este prefab se colocó antes de la versión 254. Elimina sus objetos y colócalo de nuevo.",
   "**El prefab está gris en la banda**: un prefab 2D va en una escena 2D y un prefab 3D en una escena 3D.",
  ]),
 

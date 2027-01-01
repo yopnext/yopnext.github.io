@@ -4,7 +4,7 @@ MENU = "Retus"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, alat Retus memperbaiki cacat kecil pada gambar tanpa keluar dari engine: menghapus garis yang berlebih, membuat latar jadi transparan, mengecat ulang detail, memotong, membalik, mencerahkan. Di sini kamu juga bisa menggambar pixel art, gambar demi gambar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 279. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 279. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · alat Retus"
 BLOCS = [
  ('h2', "Apa gunanya", 'but'),

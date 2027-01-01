@@ -4,7 +4,7 @@ MENU = "Contact area"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, the Contact area tool says where an image really touches the others: rectangle, circle, automatic outline or points placed by hand. No more contacts in the empty space around the drawing."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 286."
+DEPUIS = "ℹ️ For YopNext, from version 286."
 PIED = "YopNext · Contact area"
 BLOCS = [
 

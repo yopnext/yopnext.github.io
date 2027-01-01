@@ -4,7 +4,7 @@ MENU = "Move, turn, tilt (3D)"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "The small toolbar for 3D objects in YopNext: move, turn, tilt, resize, put on the ground. Make a slide, a roof or a barrel lying down."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 280. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 280. The screenshots are in French."
 PIED = "YopNext · Move, turn, tilt (3D)"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "A roof: one side tilted by 35, the other by -35"),
 
  ('h2', "Tilt during the game", 'jeu'),
- ('p', "The **{N:Pencher un objet (3D)}** node tilts an object while the game is running: a drawbridge, a trapdoor, a seesaw. You need YopNext test 281 or later."),
+ ('p', "The **{N:Pencher un objet (3D)}** node tilts an object while the game is running: a drawbridge, a trapdoor, a seesaw. You need YopNext version 281 or later."),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}**: the direction. **{N:Tout droit}** puts the object upright again.",
   "**{N:Angle (°)}**: the same number as in **{N:Réglages}**. **{N:Secondes}**: how long the move takes; 0 = at once.",

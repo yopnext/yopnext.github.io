@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <strong>فارسی</strong></p>
 </header>
 <main>
-<p class="depuis">ℹ️ برای YopNext، از نسخه آزمایشی 199 به بعد. تصویرها به زبان فرانسوی هستند. در آن‌ها نام گره «Soigner» (همان Heal hero) است.</p>
+<p class="depuis">ℹ️ برای YopNext، از نسخهٔ 199 به بعد. تصویرها به زبان فرانسوی هستند. در آن‌ها نام گره «Soigner» (همان Heal hero) است.</p>
 <h2 id="but">چه کار می‌کنیم؟</h2>
 <p>اسکریپت کوچکی می‌نویسیم که قهرمان را درمان می‌کند، بعد مثل یک گره معمولی از آن استفاده می‌کنیم: گره <strong>Heal hero</strong> (درمان)، با یک خانه و دو خروجی. وقتی نوشته شد، هر کسی می‌تواند آن را بگذارد، بدون آنکه هرگز اسکریپت را ببیند.</p>
 <p class="tip">💡 پیش از شروع: یک متغیر بازی به نام <code>health</code> (سلامتی) با مقدار شروع 50 بسازید (صفحه گره‌ها، دکمه متغیرها، سپس + متغیر). اسکریپت از آن استفاده می‌کند.</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>پنجره Assets روی پوشه اسکریپت‌ها باز می‌شود. تا وقتی اسکریپتی ننوشته‌اید، این پوشه خالی است.</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="پوشه اسکریپت‌ها، با ردیف دکمه‌ها در بالا" loading="lazy"><figcaption>پوشه اسکریپت‌ها، با ردیف دکمه‌ها در بالا</figcaption></figure>
 <h2 id="ecrire">2. نوشتن اسکریپت</h2>
-<div class="method"><ol><li><strong>ساختن</strong> را لمس کنید، نام اسکریپت را بنویسید و تأیید کنید: در فهرست ظاهر می‌شود. (پیش از نسخه آزمایشی 219، خودش «Script» نام می‌گیرد.)</li><li><strong>ویرایش</strong> را لمس کنید: پنجره نوشتن همراه با صفحه‌کلید باز می‌شود.</li><li>همه چیز را پاک کنید، بعد اسکریپت زیر را بنویسید (یا بچسبانید).</li><li><strong>ذخیره</strong> را لمس کنید.</li></ol></div>
-<p class="tip">💡 در پنجره نوشتن، کلیدهای ↶ و ↷ آخرین نوشته را لغو می‌کنند و برمی‌گردانند، و ↻ صفحه را می‌چرخاند تا ایستاده بنویسید (از نسخه آزمایشی 219 به بعد).</p>
+<div class="method"><ol><li><strong>ساختن</strong> را لمس کنید، نام اسکریپت را بنویسید و تأیید کنید: در فهرست ظاهر می‌شود. (پیش از نسخهٔ 219، خودش «Script» نام می‌گیرد.)</li><li><strong>ویرایش</strong> را لمس کنید: پنجره نوشتن همراه با صفحه‌کلید باز می‌شود.</li><li>همه چیز را پاک کنید، بعد اسکریپت زیر را بنویسید (یا بچسبانید).</li><li><strong>ذخیره</strong> را لمس کنید.</li></ol></div>
+<p class="tip">💡 در پنجره نوشتن، کلیدهای ↶ و ↷ آخرین نوشته را لغو می‌کنند و برمی‌گردانند، و ↻ صفحه را می‌چرخاند تا ایستاده بنویسید (از نسخهٔ 219 به بعد).</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li>گره <strong>هنگام شروع</strong> را بگذارید و آن را به <strong>Heal hero</strong> وصل کنید.</li><li>خروجی <strong>healed</strong> را به یک گره <strong>نمایش متن</strong> وصل کنید که می‌نویسد: «درمان شد! سلامتی: {health}».</li><li>خروجی <strong>already_full</strong> را به یک <strong>نمایش متن</strong> دیگر وصل کنید که می‌نویسد: «حالش از قبل عالی است».</li><li><strong>▶  اجرا</strong> را لمس کنید: سلامتی از 50 به 60 می‌رسد و پیام هم همین را می‌گوید.</li></ol></div>
 <p class="tip">💡 خانه <strong>amount</strong> را روی کارت تغییر دهید (مثلاً 60): سلامتی حداکثر تا 100 بالا می‌رود و دفعه بعد خروجی <strong>already_full</strong> اجرا می‌شود.</p>
 <h2 id="cases">6. خانه‌های منودار</h2>
-<p class="tip">💡 از نسخه آزمایشی 219 به بعد.</p>
+<p class="tip">💡 از نسخهٔ 219 به بعد.</p>
 <p>خانه همیشه جای نوشتن یک عدد نیست. چیزی که بعد از <code>=</code> می‌گذارید تعیین می‌کند کارت چه نشان دهد:</p>
 <div class="method"><ul><li><code>-- input: target = object</code>: <strong>منوی اشیای</strong> صحنه. اسکریپت خود شیء را می‌گیرد: <code>target.x</code>، <code>target.visible = false</code>… (یا <code>nil</code> اگر چیزی انتخاب نشده باشد).</li><li><code>-- input: active = yes</code> (یا <code>no</code>): منوی <strong>بله / نه</strong>. اسکریپت <code>true</code> یا <code>false</code> می‌گیرد.</li><li><code>-- input: mode = slow | fast</code>: <strong>فهرستی از گزینه‌ها</strong> (اینجا: کند یا تند). اسکریپت متن انتخاب‌شده را می‌گیرد.</li><li><code>-- input: counter = variable</code>: <strong>منوی متغیرها</strong>. اسکریپت نام متغیر را می‌گیرد: <code>get(counter)</code>، <code>set(counter, 5)</code>.</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 گره سبزی که به خانه وصل شده باشد، همیشه بر منو مقدم است.</p>
 <h2 id="regles">قانون‌هایی که باید به یاد داشت</h2>
-<div class="method"><ul><li><strong>حداکثر 4 خانه</strong> (چهار خط <code>-- input:</code>؛ پیش از نسخه آزمایشی 220، دو خط). هر خانه یک عدد یا فرمول می‌پذیرد؛ دو خانه اول گره سبز هم می‌پذیرند.</li><li><strong>حداکثر 2 خروجی</strong>، علاوه بر «سپس».</li><li>بدون خط <code>-- outputs:</code>، گره مثل یک عمل معمولی فقط یک خروجی دارد.</li><li>اگر اسکریپت چیزی برنگرداند (بدون <code>return</code>)، فقط «سپس» اجرا می‌شود.</li><li>اگر بعداً سربرگ را تغییر دهید، کارت‌هایی که از قبل گذاشته‌اید خودشان به‌روز می‌شوند (از نسخه آزمایشی 219 به بعد؛ پیش از آن باید کارت را حذف کنید و دوباره بگذارید).</li><li>اگر اسکریپت از متغیری استفاده کند که وجود ندارد (اینجا <code>health</code>)، یک نوار پیام می‌گوید مشکل در کدام خط است و بازی ادامه پیدا می‌کند.</li></ul></div>
+<div class="method"><ul><li><strong>حداکثر 4 خانه</strong> (چهار خط <code>-- input:</code>؛ پیش از نسخهٔ 220، دو خط). هر خانه یک عدد یا فرمول می‌پذیرد؛ دو خانه اول گره سبز هم می‌پذیرند.</li><li><strong>حداکثر 2 خروجی</strong>، علاوه بر «سپس».</li><li>بدون خط <code>-- outputs:</code>، گره مثل یک عمل معمولی فقط یک خروجی دارد.</li><li>اگر اسکریپت چیزی برنگرداند (بدون <code>return</code>)، فقط «سپس» اجرا می‌شود.</li><li>اگر بعداً سربرگ را تغییر دهید، کارت‌هایی که از قبل گذاشته‌اید خودشان به‌روز می‌شوند (از نسخهٔ 219 به بعد؛ پیش از آن باید کارت را حذف کنید و دوباره بگذارید).</li><li>اگر اسکریپت از متغیری استفاده کند که وجود ندارد (اینجا <code>health</code>)، یک نوار پیام می‌گوید مشکل در کدام خط است و بازی ادامه پیدا می‌کند.</li></ul></div>
 <h2 id="plus">برای ادامه</h2>
 <p>اسکریپت بدون سربرگ گره هم می‌تواند <strong>مقدار بدهد</strong>: گره سبز <strong>مقدار اسکریپت</strong> را بگذارید و اسکریپت را انتخاب کنید؛ مقدار آن همان چیزی است که اسکریپت با <code>return</code> برمی‌گرداند.</p>
 <pre><code>-- input: n = 4

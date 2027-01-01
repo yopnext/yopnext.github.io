@@ -3,12 +3,12 @@ TITRE = "YopNext di PC (Windows): memasang dan mengekspor ke .exe"
 MENU = "YopNext di PC"
 SOUS_TITRE = "Panduan · versi Windows"
 DESCRIPTION = "YopNext juga ada untuk PC dengan Windows 10 dan 11: pasang versi PC, pindahkan proyek dari tablet ke PC, dan ekspor game-mu ke .exe."
-DEPUIS = "ℹ️ Untuk YopNext di Windows, mulai dari versi uji coba Windows 11."
+DEPUIS = "ℹ️ Untuk YopNext di Windows, mulai dari versi Windows 11."
 PIED = "YopNext · YopNext di PC"
 BLOCS = [
  ('h2', "Kegunaannya", 'but'),
  ('p', "Ini YopNext yang sama seperti di Android, dengan mouse dan layar besar. Kamu bisa memulai game di tablet dan melanjutkannya di PC. Versi PC juga bisa membuat game untuk Windows, dalam satu file **.exe**."),
- ('tip', "Versi PC menjadi lebih baik di setiap versi uji coba. Jangan lupa menyimpan salinan proyekmu."),
+ ('tip', "Versi PC menjadi lebih baik di setiap versi. Jangan lupa menyimpan salinan proyekmu."),
 
  ('h2', "Memasang YopNext", 'installer'),
  ('ol', [
@@ -66,7 +66,7 @@ BLOCS = [
 
  ('h2', "Jika tidak berhasil", 'souci'),
  ('ul', [
-  "**“Windows protected your PC”**: versi uji coba tidak ditandatangani. Jika file itu benar-benar dari situs atau Discord kami, pilih “More info”, lalu “Run anyway”.",
+  "**“Windows protected your PC”**: versi tidak ditandatangani. Jika file itu benar-benar dari situs atau Discord kami, pilih “More info”, lalu “Run anyway”.",
   "**YopNext tidak mau mulai**: pastikan zip sudah diekstrak dan `YopNext.pak` ada di sebelah `YopNext.exe`.",
   "**Lambat, atau ada masalah**: kirimkan file `DIAGNOSTIC.txt`, di sebelah `YopNext.exe`, di [Discord](https://discord.gg/nHqCcqHZNQ). Tidak ada data pribadi di dalamnya.",
  ]),

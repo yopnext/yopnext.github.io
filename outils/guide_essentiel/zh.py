@@ -4,7 +4,7 @@ MENU = "必备知识"
 SOUS_TITRE = "放在手边随时查看的速查卡"
 DESCRIPTION = "YopNext 能读取的文件（图片、声音、音乐、3D、视频、字体），使用的单位（米、秒、度），场景和对象的中心，以及各种上限。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 264 起。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 264 起。"
 PIED = "YopNext · 必备知识"
 BLOCS = [
  ('h2', "10 行看懂", 'resume'),

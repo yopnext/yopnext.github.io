@@ -4,7 +4,7 @@ MENU = "行为"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 中，行为让对象不用任何节点就能行走、跳跃、下落或巡逻。8 种移动方式和全部设置，附截图。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为英语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为英语界面。"
 PIED = "YopNext · 行为"
 BLOCS = [
  ('h2', "有什么用", 'but'),
@@ -95,10 +95,10 @@ BLOCS = [
  ('p', "选**{N:Glissé au doigt}**，玩家可以用手指抓住对象并移动它。松开后对象会下落。做拼图时把**{N:Gravité (0 = flotte)}**设为 0：它会停在松手的地方。"),
 
  ('h2', "在 3D 中", '3d'),
- ('p', "窗口一样，设置少一些。**{N:Personnage de plateforme}**叫做**{N:Personnage (joystick, saut)}**，没有**{N:Personnage vu de dessus}**。从测试版 282 起，还有**{N:Voiture}**：请看[做一辆汽车](guide:voiture)。"),
+ ('p', "窗口一样，设置少一些。**{N:Personnage de plateforme}**叫做**{N:Personnage (joystick, saut)}**，没有**{N:Personnage vu de dessus}**。从版本 282 起，还有**{N:Voiture}**：请看[做一辆汽车](guide:voiture)。"),
 
  ('h2', "在 3D 中走进房子：碰撞形状", 'forme'),
- ('p', "从测试版 271 开始，**{N:Forme solide}**设置（**{N:Physique}**一栏）决定用什么形状挡住其他对象。把 3D 模型从**{N:Décor (traversable)}**改为**{N:Solide (ne bouge pas)}**时，会自动选用**{N:Exacte}**。旧项目请自己选择。"),
+ ('p', "从版本 271 开始，**{N:Forme solide}**设置（**{N:Physique}**一栏）决定用什么形状挡住其他对象。把 3D 模型从**{N:Décor (traversable)}**改为**{N:Solide (ne bouge pas)}**时，会自动选用**{N:Exacte}**。旧项目请自己选择。"),
  ('ul', [
   "**{N:Boîte}**：模型外面一个看不见的方盒。简单快速，但不能走进去。",
   "**{N:Exacte}**：模型的真实形状，包括空洞：可以从门进去，可以从拱门下走过。",
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "门开着：骑士从两座房子之间走过"),
  ('tip', "使用**{N:Exacte}**时，会动的部件在你看到它的位置挡住：门关着就过不去，门开着就能通过。如果门打开时推开了你的角色，把对象旋转 180°。"),
  ('att', "设为**{N:Tombe (gravité)}**的对象永远没有空洞，即使选了**{N:Exacte}**：弹珠不会留在正在下落的碗里。"),
- ('tip', "小技巧：想让所有相同的物体得到相同的设置，点窗口上方的 **{N:Appliquer aux pareils}**（测试版 276）。参见 [用网格搭建（3D）](guide:grille)。"),
+ ('tip', "小技巧：想让所有相同的物体得到相同的设置，点窗口上方的 **{N:Appliquer aux pareils}**（版本 276）。参见 [用网格搭建（3D）](guide:grille)。"),
 
  ('h2', "在游戏中更改", 'jeu'),
  ('p', "节点**{N:Changer le comportement}**可以在游戏进行中给对象换一种移动方式：固体箱子开始下落，守卫停下来。停止游戏后，一切恢复原样。"),

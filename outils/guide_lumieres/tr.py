@@ -4,7 +4,7 @@ MENU = "Işıkları ayarlama"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te geceyi yapma, lamba koyma ve gücünü değiştirme: 2D ve 3D, düzenleyicide veya düğümlerle, resimlerle."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 276 numaralı deneme sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 276 numaralı sürümden itibaren."
 PIED = "YopNext · Işıkları ayarlama"
 BLOCS = [
  ('h2', "2D'de: gece ve ışık veren nesneler", '2d'),

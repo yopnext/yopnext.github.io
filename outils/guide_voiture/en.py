@@ -3,7 +3,7 @@ MENU = "Make a car (3D)"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "A 3D car that accelerates, brakes, drifts and jumps in YopNext, without a single node: the controls, the 5 presets, the settings, your own 3D model."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 282. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 282. The screenshots are in French."
 PIED = "YopNext · Make a car (3D)"
 BLOCS = [
 

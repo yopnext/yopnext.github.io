@@ -4,7 +4,7 @@ MENU = "Animasi"
 SOUS_TITRE = "Panduan · gambar berurutan ala kartun, lembar gambar, objek yang bergerak"
 DESCRIPTION = "Dengan alat Animasi di YopNext, kamu membuat karakter berjalan dari beberapa gambar atau dari sebuah lembar gambar, dan kamu menggerakkan objek apa pun di adegan dengan menyeretnya memakai jari. Tanpa menulis apa pun, dengan pratinjau di adegan yang sebenarnya."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 248. Alat Animasi bekerja di adegan 2D. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 248. Alat Animasi bekerja di adegan 2D. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · membuat animasi"
 BLOCS = [
  ('h2', "Dua jenis animasi", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: kuncinya hilang. Kunci pertama selalu tetap ada.",
  ]),
  ('tip', "Kalau layarnya kecil, **geser menu kanan ke atas**: tombol **{N:Changer l'objet...}** ada di paling bawah. Dan **{N:Voir la scène} : {N:non}** menyembunyikan latar kalau mengganggumu."),
- ('p', "Di kiri, **{N:En boucle}** mengulang gerakan tanpa henti, **{N:Durée}** mengatur lamanya, dan **↶** kembali ke langkah sebelumnya kalau kamu salah. **↷** mengulangi yang dibatalkan (mulai versi uji 259)."),
+ ('p', "Di kiri, **{N:En boucle}** mengulang gerakan tanpa henti, **{N:Durée}** mengatur lamanya, dan **↶** kembali ke langkah sebelumnya kalau kamu salah. **↷** mengulangi yang dibatalkan (mulai versi 259)."),
 
  ('h2', "5. Berjalan sambil maju: blok gambar", 'blocs'),
  ('p', "Karakter yang meluncur tanpa menggerakkan kakinya terlihat aneh. Jadi, tambahkan animasinya **di dalam** gerakan:"),

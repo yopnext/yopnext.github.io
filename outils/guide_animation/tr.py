@@ -4,7 +4,7 @@ MENU = "Animasyon"
 SOUS_TITRE = "Kılavuz · çizgi film gibi resimler, resim sayfaları, hareket eden nesneler"
 DESCRIPTION = "YopNext'in Animasyon aracıyla birkaç resimden ya da bir resim sayfasından bir karakteri yürütürsün, sahnedeki her nesneyi de parmağınla sürükleyerek hareket ettirirsin. Hiçbir şey yazmadan, gerçek sahnenin içinde önizlemeyle."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 248 numaralı deneme sürümünden itibaren. Animasyon aracı 2D sahnelerde çalışır. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 248 numaralı sürümden itibaren. Animasyon aracı 2D sahnelerde çalışır. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · bir animasyon yap"
 BLOCS = [
  ('h2', "İki tür animasyon", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: anahtar kaybolur. Yalnızca ilk anahtar hep kalır.",
  ]),
  ('tip', "Ekran küçükse **sağdaki menüyü yukarı kaydır**: **{N:Changer l'objet...}** düğmesi en alttadır. **{N:Voir la scène} : {N:non}** düğmesi de sahnenin geri kalanı seni rahatsız edince onu gizler."),
- ('p', "Solda **{N:En boucle}** ayarı hareketi hiç bitmeden tekrarlar, **{N:Durée}** ayarı uzunluğunu belirler, **↶** düğmesi de yanlış yaptığında bir adım geri döner. **↷** geri alınanı yeniden yapar (259 numaralı deneme sürümünden itibaren)."),
+ ('p', "Solda **{N:En boucle}** ayarı hareketi hiç bitmeden tekrarlar, **{N:Durée}** ayarı uzunluğunu belirler, **↶** düğmesi de yanlış yaptığında bir adım geri döner. **↷** geri alınanı yeniden yapar (259 numaralı sürümden itibaren)."),
 
  ('h2', "5. İlerlerken yürümek: resim blokları", 'blocs'),
  ('p', "Ayaklarını oynatmadan kayan bir karakter tuhaf görünür. Bu yüzden animasyonunu hareketin **içine** eklersin:"),

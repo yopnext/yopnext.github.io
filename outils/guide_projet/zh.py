@@ -4,7 +4,7 @@ MENU = "项目菜单"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 中，“项目”菜单可以设置游戏屏幕，把项目保存成 zip 文件，还能把游戏制作成 Android APK 或网页。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为英语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为英语界面。"
 PIED = "YopNext · 项目菜单"
 BLOCS = [
  ('h2', "有什么用", 'but'),

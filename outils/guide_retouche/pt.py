@@ -4,7 +4,7 @@ MENU = "Retoque"
 SOUS_TITRE = "Guia · com capturas de tela"
 DESCRIPTION = "No YopNext, a ferramenta Retoque corrige os pequenos defeitos de uma imagem sem sair do motor: apagar um traço sobrando, deixar um fundo transparente, repintar um detalhe, recortar, virar, clarear. Também dá para desenhar em pixel art, imagem por imagem."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 279. As capturas estão em francês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 279. As capturas estão em francês."
 PIED = "YopNext · a ferramenta Retoque"
 BLOCS = [
  ('h2', "Para que serve", 'but'),

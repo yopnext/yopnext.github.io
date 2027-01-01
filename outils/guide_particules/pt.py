@@ -4,7 +4,7 @@ MENU = "Efeitos de partículas"
 SOUS_TITRE = "Guia · fogo, neve, faíscas, magia… em 2D e em 3D"
 DESCRIPTION = "Com a ferramenta Partículas do YopNext, você cria seus próprios efeitos sem escrever nada: comece por um modelo (fogo, fumaça, neve, explosão…), ajuste com controles deslizantes vendo o resultado na hora, depois coloque o efeito na cena ou dispare-o com um nó. Em 2D e em 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 247 (a ferramenta existe desde a versão de teste 235, o 3D desde a versão de teste 243). As capturas de tela estão em francês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 247 (a ferramenta existe desde a versão 235, o 3D desde a versão 243). As capturas de tela estão em francês."
 PIED = "YopNext · crie seus próprios efeitos de partículas"
 BLOCS = [
  ('h2', "O que são partículas?", 'quoi'),
@@ -109,7 +109,7 @@ BLOCS = [
   "**Um bom fogo**: {N:Lumineux} ligado, amarelo no começo, vermelho no fim, grande no começo, pequeno no fim.",
   "**Uma boa fumaça**: {N:Lumineux} desligado, cinza, pequena no começo, grande no fim, pouca opacidade.",
   "**Chuva e neve**: uma {N:Zone de départ} grande, direção para baixo, e coloque o efeito acima da tela.",
-  "**↶** e **↷** desfazem ou refazem, quantas vezes você precisar (a partir do teste 259).",
+  "**↶** e **↷** desfazem ou refazem, quantas vezes você precisar (a partir da versão 259).",
  ]),
 
  ('h2', "Para ir mais longe", 'plus'),

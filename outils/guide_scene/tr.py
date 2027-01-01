@@ -4,7 +4,7 @@ MENU = "Sahne ayarları"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'in sahne ayarları penceresi: saniyedeki kare sayısı, kahramanı izleyen kamera, arka plan, gökyüzü, yerçekimi, müzik ve görüntü stili; tek bir düğüm olmadan."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri İngilizcedir."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri İngilizcedir."
 PIED = "YopNext · Sahne ayarları"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

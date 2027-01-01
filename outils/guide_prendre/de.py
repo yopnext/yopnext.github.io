@@ -4,7 +4,7 @@ MENU = "Ein Objekt aufheben und werfen"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Ein Objekt aufheben, in der Hand halten und im Bogen werfen in YopNext, in 2D, in 3D und in der Ich-Perspektive, mit Bildern der Knoten."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 280."
+DEPUIS = "ℹ️ Für YopNext, ab Version 280."
 PIED = "YopNext · Ein Objekt aufheben und werfen"
 BLOCS = [
  ('p', "Der Held berührt einen Ball: Er hebt ihn auf. Der Spieler tippt auf einen Button: Der Ball fliegt los. In 2D und in 3D geht es gleich."),

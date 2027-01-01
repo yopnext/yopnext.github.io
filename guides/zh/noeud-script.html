@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <strong>中文</strong> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ 适用于 YopNext 测试版 199 及以后。截图为法语界面。截图里的节点叫“Soigner”（即 Heal hero）。</p>
+<p class="depuis">ℹ️ 适用于 YopNext 版本 199 及以后。截图为法语界面。截图里的节点叫“Soigner”（即 Heal hero）。</p>
 <h2 id="but">我们要做什么</h2>
 <p>我们来写一小段给主角治疗的脚本，然后像普通节点一样使用它：这个节点叫 <strong>Heal hero</strong>（法语，意思是“治疗”），有一个参数和两个出口。写好以后，任何人都可以放置它，完全不用看脚本。</p>
 <p class="tip">💡 开始之前：创建一个名为 <code>health</code>（生命值）的游戏变量，初始值为 50（节点页面，变量按钮，然后点按+ 变量）。脚本会用到它。</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>Assets 窗口会打开，并显示脚本文件夹。还没有写脚本时，它是空的。</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="脚本文件夹，上方是一排按钮" loading="lazy"><figcaption>脚本文件夹，上方是一排按钮</figcaption></figure>
 <h2 id="ecrire">2. 编写脚本</h2>
-<div class="method"><ol><li>点按<strong>创建</strong>，输入脚本的名称并确认：它会出现在列表里。（在测试版 219 之前，它会自动命名为“Script”。）</li><li>点按<strong>修改</strong>：编写窗口会打开，并显示键盘。</li><li>删除全部内容，然后输入（或粘贴）下面的脚本。</li><li>点按<strong>保存</strong>。</li></ol></div>
-<p class="tip">💡 在编写窗口里，↶ 和 ↷ 键可以撤销和重做上一次输入，↻ 键可以旋转屏幕，方便竖着写（从测试版 219 起）。</p>
+<div class="method"><ol><li>点按<strong>创建</strong>，输入脚本的名称并确认：它会出现在列表里。（在版本 219 之前，它会自动命名为“Script”。）</li><li>点按<strong>修改</strong>：编写窗口会打开，并显示键盘。</li><li>删除全部内容，然后输入（或粘贴）下面的脚本。</li><li>点按<strong>保存</strong>。</li></ol></div>
+<p class="tip">💡 在编写窗口里，↶ 和 ↷ 键可以撤销和重做上一次输入，↻ 键可以旋转屏幕，方便竖着写（从版本 219 起）。</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li>放置节点<strong>启动时</strong>，把它连接到 <strong>Heal hero</strong>。</li><li>把出口 <strong>healed</strong> 连接到一个<strong>显示文本</strong>节点，内容写：“治疗好了！生命值：{health}”。</li><li>把出口 <strong>already_full</strong> 连接到另一个<strong>显示文本</strong>节点，内容写：“已经很健康了”。</li><li>点按<strong>▶  运行</strong>：生命值从 50 变成 60，屏幕上会显示这条消息。</li></ol></div>
 <p class="tip">💡 修改卡片上的参数 <strong>amount</strong>（例如改成 60）：生命值最多升到 100，下一次就会从出口 <strong>already_full</strong> 继续。</p>
 <h2 id="cases">6. 带菜单的参数</h2>
-<p class="tip">💡 从测试版 219 起。</p>
+<p class="tip">💡 从版本 219 起。</p>
 <p>参数不一定是要输入的数字。<code>=</code> 后面写的内容决定卡片上显示什么：</p>
 <div class="method"><ul><li><code>-- input: target = object</code>：场景的<strong>对象菜单</strong>。脚本会得到对象本身：<code>target.x</code>、<code>target.visible = false</code>……（如果什么都没选，就是 <code>nil</code>）。</li><li><code>-- input: active = yes</code>（或 <code>no</code>）：<strong>是 / 否</strong>菜单。脚本会得到 <code>true</code> 或 <code>false</code>。</li><li><code>-- input: mode = slow | fast</code>：<strong>选项列表</strong>。脚本会得到所选的文本。</li><li><code>-- input: counter = variable</code>：<strong>变量菜单</strong>。脚本会得到变量的名称：<code>get(counter)</code>、<code>set(counter, 5)</code>。</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 如果参数上接了绿色节点，总是以绿色节点为准，而不是菜单。</p>
 <h2 id="regles">要记住的规则</h2>
-<div class="method"><ul><li><strong>最多 4 个参数</strong>（四行 <code>-- input:</code>；测试版 220 之前是 2 个）。参数可以填数字或公式；前两个还可以接绿色节点。</li><li>除了“然后”之外，<strong>最多 2 个出口</strong>。</li><li>如果没有 <code>-- outputs:</code> 这一行，节点就只有一个出口，和普通动作一样。</li><li>如果脚本什么都不返回（没有 <code>return</code>），就只从“然后”继续。</li><li>如果之后修改了开头说明，已经放好的卡片会自动更新（从测试版 219 起；之前的版本需要删除卡片再重新放置）。</li><li>如果脚本用了不存在的变量（这里是 <code>health</code>），会有横幅提示哪一行有问题，游戏会继续运行。</li></ul></div>
+<div class="method"><ul><li><strong>最多 4 个参数</strong>（四行 <code>-- input:</code>；版本 220 之前是 2 个）。参数可以填数字或公式；前两个还可以接绿色节点。</li><li>除了“然后”之外，<strong>最多 2 个出口</strong>。</li><li>如果没有 <code>-- outputs:</code> 这一行，节点就只有一个出口，和普通动作一样。</li><li>如果脚本什么都不返回（没有 <code>return</code>），就只从“然后”继续。</li><li>如果之后修改了开头说明，已经放好的卡片会自动更新（从版本 219 起；之前的版本需要删除卡片再重新放置）。</li><li>如果脚本用了不存在的变量（这里是 <code>health</code>），会有横幅提示哪一行有问题，游戏会继续运行。</li></ul></div>
 <h2 id="plus">更进一步</h2>
 <p>没有节点开头说明的脚本，也可以<strong>给出一个值</strong>：放置绿色节点<strong>脚本的值</strong>并选择脚本；它的值就是脚本用 <code>return</code> 返回的内容。</p>
 <pre><code>-- input: n = 4

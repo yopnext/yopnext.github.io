@@ -4,7 +4,7 @@ MENU = "Dili seçmek"
 SOUS_TITRE = "Kılavuz · 13 dil, ekran görüntüleriyle"
 DESCRIPTION = "YopNext 13 dil konuşuyor: Fransızca, İngilizce, İspanyolca, Almanca, İtalyanca, Portekizce, Rusça, Endonezce, Türkçe, Arapça, Farsça, Çince ve Japonca. İlk açılışta dilinizi nasıl seçeceğinizi ve sonradan nasıl değiştireceğinizi burada bulabilirsiniz."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 228 numaralı deneme sürümünden itibaren (13 dil; 216 numaralı deneme sürümünden beri 9 dil vardı)."
+DEPUIS = "ℹ️ YopNext için, 228 numaralı sürümden itibaren (13 dil; 216 numaralı sürümden beri 9 dil vardı)."
 PIED = "YopNext · dili seçmek"
 BLOCS = [
  ('h2', "YopNext'in 13 dili", 'langues'),

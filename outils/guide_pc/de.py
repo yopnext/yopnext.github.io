@@ -3,12 +3,12 @@ TITRE = "YopNext auf dem PC (Windows): installieren und als .exe exportieren"
 MENU = "YopNext auf dem PC"
 SOUS_TITRE = "Anleitung · Windows-Version"
 DESCRIPTION = "YopNext gibt es auch für PCs mit Windows 10 und 11: die PC-Version installieren, ein Projekt vom Tablet auf den PC bringen und das Spiel als .exe exportieren."
-DEPUIS = "ℹ️ Für YopNext unter Windows, ab Windows-Testversion 11."
+DEPUIS = "ℹ️ Für YopNext unter Windows, ab Windows-Version 11."
 PIED = "YopNext · YopNext auf dem PC"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
  ('p', "Es ist dasselbe YopNext wie auf Android, mit Maus und großem Bildschirm. Du kannst ein Spiel auf dem Tablet beginnen und am PC weitermachen. Die PC-Version kann auch ein Spiel für Windows erstellen, in einer einzigen **.exe**-Datei."),
- ('tip', "Die PC-Version wird mit jeder Testversion besser. Denk daran, eine Kopie deiner Projekte zu behalten."),
+ ('tip', "Die PC-Version wird mit jeder Version besser. Denk daran, eine Kopie deiner Projekte zu behalten."),
 
  ('h2', "YopNext installieren", 'installer'),
  ('ol', [
@@ -66,7 +66,7 @@ BLOCS = [
 
  ('h2', "Wenn es nicht klappt", 'souci'),
  ('ul', [
-  "**„Der Computer wurde durch Windows geschützt“**: Die Testversion ist nicht signiert. Wenn deine Datei wirklich von unserer Website oder unserem Discord stammt, wähle „Weitere Informationen“ und dann „Trotzdem ausführen“.",
+  "**„Der Computer wurde durch Windows geschützt“**: Die Version ist nicht signiert. Wenn deine Datei wirklich von unserer Website oder unserem Discord stammt, wähle „Weitere Informationen“ und dann „Trotzdem ausführen“.",
   "**YopNext startet nicht**: Prüfe, ob die Zip-Datei entpackt ist und `YopNext.pak` neben `YopNext.exe` liegt.",
   "**Es ist langsam oder etwas stimmt nicht**: Schick uns die Datei `DIAGNOSTIC.txt`, die neben `YopNext.exe` liegt, auf [Discord](https://discord.gg/nHqCcqHZNQ). Sie enthält nichts Persönliches.",
  ]),

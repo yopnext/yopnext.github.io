@@ -4,7 +4,7 @@ MENU = "标题"
 SOUS_TITRE = "指南 · 附截图"
 DESCRIPTION = "在 YopNext 中，标题工具能把文字变成游戏标志：12 种模板、成套的颜色、立体感、字里的图片和动画，一个节点都不用。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext 测试版 252 及以后。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext 版本 252 及以后。截图为法语界面。"
 PIED = "YopNext · 标题工具"
 BLOCS = [
  ('h2', "我们要做什么", 'but'),

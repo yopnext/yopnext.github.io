@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/comportement.html" hreflang="fr">Français</a> · <strong>English</strong> · <a href="../es/comportement.html" hreflang="es">Español</a> · <a href="../de/comportement.html" hreflang="de">Deutsch</a> · <a href="../it/comportement.html" hreflang="it">Italiano</a> · <a href="../pt/comportement.html" hreflang="pt">Português</a> · <a href="../ru/comportement.html" hreflang="ru">Русский</a> · <a href="../id/comportement.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/comportement.html" hreflang="tr">Türkçe</a> · <a href="../zh/comportement.html" hreflang="zh">中文</a> · <a href="../ja/comportement.html" hreflang="ja">日本語</a> · <a href="../ar/comportement.html" hreflang="ar">العربية</a> · <a href="../fa/comportement.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ For YopNext, from test build 254. The screenshots are in English.</p>
+<p class="depuis">ℹ️ For YopNext, from version 254. The screenshots are in English.</p>
 <h2 id="but">What it is for</h2>
 <p>The <strong>behaviour</strong> says how an object moves during the game: it blocks, it falls, it runs and jumps, it goes on patrol... You pick from a list, set a few numbers, and it works <strong>without a single node</strong>.</p>
 <p>Nodes then take care of the rest: counting coins, losing a life, opening a door.</p>
@@ -179,14 +179,14 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="glisse">Dragged by finger</h2>
 <p>With <strong>Dragged by finger</strong>, the player grabs the object and moves it with a finger. When released, it falls. For a puzzle, set <strong>Gravity (0 = floats)</strong> to 0: it stays where it is dropped.</p>
 <h2 id="3d">In 3D</h2>
-<p>The window is the same, with fewer settings. <strong>Platformer character</strong> is called <strong>Character (joystick, jump)</strong>, and <strong>Top-down character</strong> does not exist. From test build 282, there is also <strong>Car</strong>: read <a href="voiture.html">Make a car</a>.</p>
+<p>The window is the same, with fewer settings. <strong>Platformer character</strong> is called <strong>Character (joystick, jump)</strong>, and <strong>Top-down character</strong> does not exist. From version 282, there is also <strong>Car</strong>: read <a href="voiture.html">Make a car</a>.</p>
 <h2 id="forme">Going into a house in 3D: the solid shape</h2>
 <p>From trial 271 on, the <strong>Solid shape</strong> setting (<strong>Physics</strong> column) says which shape blocks the other objects. A 3D model you switch from <strong>Scenery (pass through)</strong> to <strong>Solid (does not move)</strong> gets <strong>Exact</strong> by itself. In an older project, pick it yourself.</p>
 <div class="method"><ul><li><strong>Box</strong>: an invisible box around the model. Simple and fast, but you cannot go inside.</li><li><strong>Exact</strong>: the real shape of the model, hollows included: you go in through the door, you walk under the arch.</li><li><strong>Simplified</strong>: a wrapping without hollows, lighter: good for a rock.</li></ul></div>
 <figure class="capture"><img src="../img/comportement_8.jpg" alt="The door is open: the knight walks through, between the two houses" loading="lazy"><figcaption>The door is open: the knight walks through, between the two houses</figcaption></figure>
 <p class="tip">💡 With <strong>Exact</strong>, an animated part blocks where you see it: door closed, you are stopped; door open, you go through. If the door pushes your character as it opens, turn the object by 180°.</p>
 <p class="tip attention">⚠️ An object set to <strong>Falls (gravity)</strong> never has hollows, even with <strong>Exact</strong>: a marble does not stay in a falling bowl.</p>
-<p class="tip">💡 Tip: to give the same settings to all identical objects, tap <strong>Apply to identical ones</strong> at the top of the window (test build 276). See <a href="grille.html">Building with the grid (3D)</a>.</p>
+<p class="tip">💡 Tip: to give the same settings to all identical objects, tap <strong>Apply to identical ones</strong> at the top of the window (version 276). See <a href="grille.html">Building with the grid (3D)</a>.</p>
 <h2 id="jeu">Change it during the game</h2>
 <p>The <strong>Change behaviour</strong> node gives an object another way of moving during the game: a solid crate that starts to fall, a guard that stops. Everything goes back to how it was when you stop the game.</p>
 <h2 id="souci">If it does not work</h2>

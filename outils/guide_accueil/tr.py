@@ -4,7 +4,7 @@ MENU = "Açılış ekranı"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'in ilk ekranı: projelerini bulmak, oyun oluşturmak, örnek açmak, modül kurmak, dili ya da düğmelerin boyutunu ayarlamak."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri İngilizcedir."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri İngilizcedir."
 PIED = "YopNext · Açılış ekranı"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

@@ -4,7 +4,7 @@ MENU = "Behaviour"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, an object's behaviour makes it walk, jump, fall or patrol without a single node. The 8 ways of moving and all their settings, with screenshots."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 254. The screenshots are in English."
+DEPUIS = "ℹ️ For YopNext, from version 254. The screenshots are in English."
 PIED = "YopNext · Behaviour"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "With **{N:Glissé au doigt}**, the player grabs the object and moves it with a finger. When released, it falls. For a puzzle, set **{N:Gravité (0 = flotte)}** to 0: it stays where it is dropped."),
 
  ('h2', "In 3D", '3d'),
- ('p', "The window is the same, with fewer settings. **{N:Personnage de plateforme}** is called **{N:Personnage (joystick, saut)}**, and **{N:Personnage vu de dessus}** does not exist. From test build 282, there is also **{N:Voiture}**: read [Make a car](guide:voiture)."),
+ ('p', "The window is the same, with fewer settings. **{N:Personnage de plateforme}** is called **{N:Personnage (joystick, saut)}**, and **{N:Personnage vu de dessus}** does not exist. From version 282, there is also **{N:Voiture}**: read [Make a car](guide:voiture)."),
 
  ('h2', "Going into a house in 3D: the solid shape", 'forme'),
  ('p', "From trial 271 on, the **{N:Forme solide}** setting (**{N:Physique}** column) says which shape blocks the other objects. A 3D model you switch from **{N:Décor (traversable)}** to **{N:Solide (ne bouge pas)}** gets **{N:Exacte}** by itself. In an older project, pick it yourself."),
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "The door is open: the knight walks through, between the two houses"),
  ('tip', "With **{N:Exacte}**, an animated part blocks where you see it: door closed, you are stopped; door open, you go through. If the door pushes your character as it opens, turn the object by 180°."),
  ('att', "An object set to **{N:Tombe (gravité)}** never has hollows, even with **{N:Exacte}**: a marble does not stay in a falling bowl."),
- ('tip', "Tip: to give the same settings to all identical objects, tap **{N:Appliquer aux pareils}** at the top of the window (test build 276). See [Building with the grid (3D)](guide:grille)."),
+ ('tip', "Tip: to give the same settings to all identical objects, tap **{N:Appliquer aux pareils}** at the top of the window (version 276). See [Building with the grid (3D)](guide:grille)."),
 
  ('h2', "Change it during the game", 'jeu'),
  ('p', "The **{N:Changer le comportement}** node gives an object another way of moving during the game: a solid crate that starts to fall, a guard that stops. Everything goes back to how it was when you stop the game."),

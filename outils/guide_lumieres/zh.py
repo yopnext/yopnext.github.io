@@ -4,7 +4,7 @@ MENU = "设置灯光"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 里制作夜晚、放置灯并改变亮度：2D 和 3D，在编辑器里或用节点，配有图片。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 276 起。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 276 起。"
 PIED = "YopNext · 设置灯光"
 BLOCS = [
  ('h2', "2D：夜晚和会发光的物体", '2d'),

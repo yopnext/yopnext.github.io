@@ -4,7 +4,7 @@ MENU = "Particle effects"
 SOUS_TITRE = "Guide · fire, snow, sparks, magic… in 2D and in 3D"
 DESCRIPTION = "With YopNext's Particles tool you make your own effects without writing anything: start from a template (fire, smoke, snow, explosion…), adjust it with sliders while watching the result live, then place it in the scene or launch it with a node. In 2D and in 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 247 (the tool exists since test build 235, 3D since test build 243). The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 247 (the tool exists since version 235, 3D since version 243). The screenshots are in French."
 PIED = "YopNext · create your own particle effects"
 BLOCS = [
  ('h2', "What are particles?", 'quoi'),
@@ -109,7 +109,7 @@ BLOCS = [
   "**A good fire**: {N:Lumineux} on, yellow at the start, red at the end, big at the start, small at the end.",
   "**Good smoke**: {N:Lumineux} off, gray, small at the start, big at the end, low opacity.",
   "**Rain and snow**: a large {N:Zone de départ}, a downward direction, and place the effect above the screen.",
-  "**↶** and **↷** undo or redo, as many times as you need (from test build 259).",
+  "**↶** and **↷** undo or redo, as many times as you need (from version 259).",
  ]),
 
  ('h2', "Going further", 'plus'),

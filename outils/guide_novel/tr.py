@@ -4,7 +4,7 @@ MENU = "Novel modu"
 SOUS_TITRE = "Tanıtım · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te çizgi roman kurar gibi görsel roman yapın: her kart gerçek bir sahnedir, kartları birbirine bağlar, sonrakine ne zaman geçileceğini seçer, düğümleri ise yalnızca isterseniz eklersiniz."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için. Ekran görüntüleri 206 numaralı deneme sürümünden alınmıştır ve Fransızcadır. Bu sayfa yavaş yavaş genişleyecek."
+DEPUIS = "ℹ️ YopNext için. Ekran görüntüleri 206 numaralı sürümden alınmıştır ve Fransızcadır. Bu sayfa yavaş yavaş genişleyecek."
 PIED = "YopNext · Novel modu"
 BLOCS = [
  ('h2', "Çizgi roman gibi kurulan bir hikâye", 'idee'),

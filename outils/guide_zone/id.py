@@ -4,7 +4,7 @@ MENU = "Area kontak"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, alat Area kontak menentukan bagian gambar yang benar-benar menyentuh gambar lain: persegi, lingkaran, garis tepi otomatis, atau titik manual. Tidak ada lagi sentuhan di ruang kosong sekitar gambar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 286."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 286."
 PIED = "YopNext · Area kontak"
 BLOCS = [
 

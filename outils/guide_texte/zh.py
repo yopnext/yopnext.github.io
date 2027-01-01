@@ -4,7 +4,7 @@ MENU = "文本"
 SOUS_TITRE = "指南 · 附截图"
 DESCRIPTION = "在 YopNext 中，文本窗口用来写分数、提示或消息，用手指在真实的场景上摆放它，并选择它的字体、颜色和描边。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext 测试版 252 及以后。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext 版本 252 及以后。截图为法语界面。"
 PIED = "YopNext · 文本窗口"
 BLOCS = [
  ('h2', "我们要做什么", 'but'),

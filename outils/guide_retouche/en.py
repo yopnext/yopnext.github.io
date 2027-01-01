@@ -4,7 +4,7 @@ MENU = "Retouch"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, the Retouch tool fixes small flaws in an image without leaving the engine: erase a stray line, make a background transparent, repaint a detail, crop, flip, brighten. You can also draw pixel art in it, frame by frame."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 279. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 279. The screenshots are in French."
 PIED = "YopNext · the Retouch tool"
 BLOCS = [
  ('h2', "What it is for", 'but'),

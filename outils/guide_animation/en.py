@@ -4,7 +4,7 @@ MENU = "Animation"
 SOUS_TITRE = "Guide · cartoon-style frames, sprite sheets, moving objects"
 DESCRIPTION = "With YopNext's Animation tool, you make a character walk from several images or a sprite sheet, and you move any object of the scene by dragging it with your finger. Nothing to write, with a preview inside the real scene."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test version 248. The Animation tool works in 2D scenes. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 248. The Animation tool works in 2D scenes. The screenshots are in French."
 PIED = "YopNext · create an animation"
 BLOCS = [
  ('h2', "Two kinds of animation", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: the key disappears. The first one always stays.",
  ]),
  ('tip', "If the screen is small, **slide the right-hand menu upwards**: the **{N:Changer l'objet...}** button is at the very bottom. And **{N:Voir la scène} : {N:non}** hides the scenery when it gets in your way."),
- ('p', "On the left, **{N:En boucle}** repeats the movement endlessly, **{N:Durée}** sets its length, and **↶** goes back if you made a mistake. **↷** redoes what was undone (from test build 259)."),
+ ('p', "On the left, **{N:En boucle}** repeats the movement endlessly, **{N:Durée}** sets its length, and **↶** goes back if you made a mistake. **↷** redoes what was undone (from version 259)."),
 
  ('h2', "5. Walk while moving forward: image blocks", 'blocs'),
  ('p', "A character that slides without moving its feet looks odd. So you add its animation **inside** the movement:"),

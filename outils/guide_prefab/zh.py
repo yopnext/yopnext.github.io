@@ -4,7 +4,7 @@ MENU = "Prefab"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 中，Prefab 就是变成一个对象的场景：带名字的角色、敌人、按钮……做一次，就能连同节点放到任何地方。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为法语界面。"
 PIED = "YopNext · Prefab"
 BLOCS = [
  ('h2', "有什么用", 'but'),
@@ -59,7 +59,7 @@ BLOCS = [
 
  ('h2', "如果不起作用", 'souci'),
  ('ul', [
-  "**对象各自移动**：这个 Prefab 是在测试版 254 之前放的。删掉它的对象，重新放一次。",
+  "**对象各自移动**：这个 Prefab 是在版本 254 之前放的。删掉它的对象，重新放一次。",
   "**Prefab 在栏里是灰色的**：2D Prefab 要放进 2D 场景，3D Prefab 要放进 3D 场景。",
  ]),
 

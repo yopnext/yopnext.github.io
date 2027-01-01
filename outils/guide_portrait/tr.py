@@ -4,7 +4,7 @@ MENU = "Canlı portre"
 SOUS_TITRE = "Kılavuz · video ve ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te, önden görünen bir karakterin tek bir resmi canlı bir portreye dönüşür: göz kırpar, nefes alır, başını eğer ve konuşur. Başı, gözleri ve ağzı parmağınızla çevrelersiniz."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 210 numaralı deneme sürümünden itibaren. Video ve ekran görüntüleri 211 numaralı deneme sürümünden alınmıştır ve Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 210 numaralı sürümden itibaren. Video ve ekran görüntüleri 211 numaralı sürümden alınmıştır ve Fransızcadır."
 PIED = "YopNext · canlı portre"
 BLOCS = [
  ('h2', "Ne yapacağız?", 'but'),
@@ -43,7 +43,7 @@ BLOCS = [
   "**{N:Main}**: hiçbir şey çizmeden resmi kaydırın.",
   "**{N:Bouger}**: bir parçanın tamamını birden kaydırın (örneğin yanlış yerdeki bir gözü).",
   "**{N:Enlever}**: parmağınızı kaydırmadan bir noktaya dokunun, nokta beyaz olur; {N:Enlever} onu siler.",
-  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı deneme sürümünden itibaren). **{N:Tout voir}**: resmin tamamını gösterir.",
+  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı sürümden itibaren). **{N:Tout voir}**: resmin tamamını gösterir.",
  ]),
  ('tip', "**Yakınlaştırmak** için, hangi araç seçili olursa olsun, resmin üzerinde iki parmağınızı açın. Yakınlaştırırken hiçbir şey çizilmez."),
  ('img', 'portrait_4.jpg', "Sol gözün noktalardan oluşan çevresi: beyaz nokta seçili, {N:Enlever} hazır"),

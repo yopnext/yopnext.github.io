@@ -4,7 +4,7 @@ MENU = "Düğmeler ve arayüz"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te arayüz öğelerini yerleştirmek ve ayarlamak: metinli düğme, kaydırıcı, anahtar, ilerleme çubuğu, renkleri ve stilleri, ekran görüntüleriyle."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren."
 PIED = "YopNext · Düğmeler ve arayüz"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),
@@ -37,7 +37,7 @@ BLOCS = [
   "**{N:Image}**: düğmenin içinde bir resim, metnin yanında, üstünde ya da tek başına.",
  ]),
  ('p', "**{N:Style de départ}** her şeyi baştaki hâline getirir."),
- ('tip', "Joystick ve eylem düğmesinde de **{N:Style...}** var (260 numaralı deneme sürümünden itibaren): renkler, taban ve top resmi, düğmenin metni ve resmi."),
+ ('tip', "Joystick ve eylem düğmesinde de **{N:Style...}** var (260 numaralı sürümden itibaren): renkler, taban ve top resmi, düğmenin metni ve resmi."),
  ('tip', "Yazısı dahil tamamen çizilmiş bir düğme için (sürüm 304): çizimini **{N:Image}** içinden seç, sonra **{N:Place de l'image}** → **{N:Remplit le bouton}**. Yalnızca resim görünür, hiç esnemez ve parmağın altında koyulaşır."),
 
  ('h2', "Oyuncunun joystick'ini ve düğmelerini değiştirmek", 'hud'),

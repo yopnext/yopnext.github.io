@@ -4,7 +4,7 @@ MENU = "ライトを調整する"
 SOUS_TITRE = "ガイド · スクリーンショット付き"
 DESCRIPTION = "YopNextで夜にする、ランプを置く、明るさを変える方法。2Dと3D、エディターでもノードでも。画像つき。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 276 以降。"
+DEPUIS = "ℹ️ YopNext バージョン 276 以降。"
 PIED = "YopNext · ライトを調整する"
 BLOCS = [
  ('h2', "2D：夜と、まわりを照らすオブジェクト", '2d'),

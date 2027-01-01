@@ -4,7 +4,7 @@ MENU = "Değişkenler"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te skor ya da can saymak veya bir adı hatırlamak için değişken oluştur: oyunun, sahnenin ya da bir nesnenin değişkeni, ekran görüntüleriyle."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri İngilizcedir."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri İngilizcedir."
 PIED = "YopNext · Değişkenler"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

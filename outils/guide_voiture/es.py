@@ -3,7 +3,7 @@ MENU = "Hacer un coche (3D)"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Un coche 3D que acelera, frena, derrapa y salta en YopNext, sin ningún nodo: los controles, los 5 modelos, los ajustes, tu propio modelo 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 282. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 282. Las capturas están en francés."
 PIED = "YopNext · Hacer un coche (3D)"
 BLOCS = [
 

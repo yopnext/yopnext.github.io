@@ -4,7 +4,7 @@ MENU = "Başlıklar"
 SOUS_TITRE = "Kılavuz · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Başlıklar aracı bir metni oyun logosuna dönüştürür: 12 şablon, renk paletleri, kabartma, harflerin içinde resimler ve animasyonlar, tek bir düğüm bile gerekmeden."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 252 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 252 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Başlıklar aracı"
 BLOCS = [
  ('h2', "Ne yapacağız?", 'but'),

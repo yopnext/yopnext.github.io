@@ -4,7 +4,7 @@ MENU = "接触区域"
 SOUS_TITRE = "指南 · 附截图"
 DESCRIPTION = "在 YopNext 中，接触区域工具决定图像真正碰到其他物体的部分：矩形、圆形、自动轮廓或手动放点。图案周围的空白不再产生接触。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext 测试版 286 及以后。"
+DEPUIS = "ℹ️ 适用于 YopNext 版本 286 及以后。"
 PIED = "YopNext · 接触区域"
 BLOCS = [
 

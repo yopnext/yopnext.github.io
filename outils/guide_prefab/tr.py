@@ -4,7 +4,7 @@ MENU = "Prefab"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te prefab, tek bir nesneye dönüştürülmüş bir sahnedir: adıyla birlikte bir karakter, bir düşman, bir düğme... Bir kez yapılır, düğümleriyle birlikte her yere konur."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · prefab'lar"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),
@@ -59,7 +59,7 @@ BLOCS = [
 
  ('h2', "Çalışmazsa", 'souci'),
  ('ul', [
-  "**Nesneler ayrı ayrı hareket ediyor**: bu prefab 254 numaralı deneme sürümünden önce konmuş. Nesnelerini sil ve onu yeniden koy.",
+  "**Nesneler ayrı ayrı hareket ediyor**: bu prefab 254 numaralı sürümden önce konmuş. Nesnelerini sil ve onu yeniden koy.",
   "**Prefab şeritte gri görünüyor**: 2B prefab 2B sahneye, 3B prefab 3B sahneye konur.",
  ]),
 

@@ -4,7 +4,7 @@ MENU = "Variables"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Créer une variable dans YopNext pour compter un score, des vies ou retenir un prénom : variable du jeu, de la scène ou d'un objet, avec des captures."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 254. Les captures sont en anglais."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 254. Les captures sont en anglais."
 PIED = "YopNext · Variables"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),

@@ -4,7 +4,7 @@ MENU = "Creare un nodo con uno script"
 SOUS_TITRE = "Guida · passo dopo passo, con schermate"
 DESCRIPTION = "In YopNext, trasforma un piccolo script Lua in un nodo: scrivilo, controllalo, ritrovalo nel menu «+» e collegalo ad altri nodi."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione di prova 199. Le schermate sono in francese. Lì il nodo si chiama «Soigner» (Heal hero)."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 199. Le schermate sono in francese. Lì il nodo si chiama «Soigner» (Heal hero)."
 PIED = "YopNext · creare un nodo con uno script"
 BLOCS = [
  ('h2', "Che cosa faremo", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Scrivere lo script", 'ecrire'),
  ('ol', [
-  "Tocca **{N:Créer}**, scrivi il nome dello script e conferma: appare nell'elenco. (Prima della versione di prova 219 si chiama semplicemente «Script».)",
+  "Tocca **{N:Créer}**, scrivi il nome dello script e conferma: appare nell'elenco. (Prima della versione 219 si chiama semplicemente «Script».)",
   "Tocca **{N:Modifier}**: si apre la finestra di scrittura, con la tastiera.",
   "Cancella tutto, poi scrivi (o incolla) lo script qui sotto.",
   "Tocca **{N:Enregistrer}**.",
  ]),
- ('tip', "Nella finestra di scrittura, i tasti ↶ e ↷ annullano e ripristinano ciò che hai appena scritto, e ↻ ruota lo schermo per scrivere in verticale (dalla versione di prova 219)."),
+ ('tip', "Nella finestra di scrittura, i tasti ↶ e ↷ annullano e ripristinano ciò che hai appena scritto, e ↻ ruota lo schermo per scrivere in verticale (dalla versione 219)."),
  ('code', 'soigner'),
  ('p', "Le prime tre righe sono l'**intestazione**. È lei che trasforma lo script in un nodo:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Cambia il campo **amount** sulla scheda (per esempio 60): la salute sale al massimo a 100, e la volta dopo parte l'uscita **already_full**."),
 
  ('h2', "6. Campi con un menu", 'cases'),
- ('tip', "Dalla versione di prova 219."),
+ ('tip', "Dalla versione 219."),
  ('p', "Un campo non è per forza un numero da scrivere. Quello che metti dopo il segno `=` decide che cosa mostra la scheda:"),
  ('ul', [
   "`-- input: target = object`: un **menu degli oggetti** della scena. Lo script riceve l'oggetto stesso: `target.x`, `target.visible = false`… (o `nil` se non è stato scelto nulla).",
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Regole da ricordare", 'regles'),
  ('ul', [
-  "**4 campi al massimo** (quattro righe `-- input:`; 2 prima della versione di prova 220). Un campo accetta un numero o una formula; i primi due accettano anche un nodo verde.",
+  "**4 campi al massimo** (quattro righe `-- input:`; 2 prima della versione 220). Un campo accetta un numero o una formula; i primi due accettano anche un nodo verde.",
   "**2 uscite al massimo**, più «{N:ensuite}».",
   "Senza la riga `-- outputs:`, il nodo ha una sola uscita, come un'azione normale.",
   "Se lo script non restituisce nulla (nessun `return`), parte solo «{N:ensuite}».",
-  "Se in seguito cambi l'intestazione, le schede già messe si aggiornano da sole (dalla versione di prova 219; prima bisogna eliminare la scheda e rimetterla).",
+  "Se in seguito cambi l'intestazione, le schede già messe si aggiornano da sole (dalla versione 219; prima bisogna eliminare la scheda e rimetterla).",
   "Se lo script usa una variabile che non esiste (qui `health`), un avviso sullo schermo dice quale riga dà problemi, e il gioco continua.",
  ]),
 

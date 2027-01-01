@@ -4,7 +4,7 @@ MENU = "Music"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, the Music tool makes the music of your game with no music theory at all: you place ready-made blocks, choose among 34 instruments, or let YopNext invent a tune."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 243. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 243. The screenshots are in French."
 PIED = "YopNext · the Music tool"
 BLOCS = [
  ('h2', "What we are going to do", 'but'),
@@ -22,7 +22,7 @@ BLOCS = [
   "**On the left**, the **{N:Instruments}**: one row per instrument. **{N:Muet}** silences it, **{N:Seul}** silences all the others, the **green slider** sets its volume.",
   "**On the right**, the grid: the numbered columns are the **bars** (time passing). A coloured rectangle is a **block**.",
   "**At the top**: the **name** of the tune, **{N:▶ Écouter}**, the **{N:Vitesse}**, the number of bars (**–** and **+** buttons) and **{N:Boucle}** (the music starts again with no gap).",
-  "**↶** and **↷** undo or redo, as many times as you need (from test build 259).",
+  "**↶** and **↷** undo or redo, as many times as you need (from version 259).",
  ]),
  ('tip', "With **two fingers** on the grid, you move around and zoom. One finger sliding on the instrument column scrolls it."),
 

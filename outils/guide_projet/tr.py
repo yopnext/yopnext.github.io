@@ -4,7 +4,7 @@ MENU = "Proje menüsü"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Proje menüsü oyun ekranını ayarlar, projeyi zip dosyasına kaydeder ve oyununu Android APK'sı ya da web sayfası olarak hazırlar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri İngilizcedir."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri İngilizcedir."
 PIED = "YopNext · Proje menüsü"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

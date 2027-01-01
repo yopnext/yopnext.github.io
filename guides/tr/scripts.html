@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <strong>Türkçe</strong> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNext için, 202 numaralı deneme sürümünden itibaren. Betikler isteğe bağlıdır: YopNext'in tamamı tek satır yazmadan kullanılabilir.</p>
+<p class="depuis">ℹ️ YopNext için, 202 numaralı sürümden itibaren. Betikler isteğe bağlıdır: YopNext'in tamamı tek satır yazmadan kullanılabilir.</p>
 <h2 id="quoi">Betik nedir?</h2>
 <p>Betik, YopNext'e satır satır komut veren kısa bir metindir. Düğümlerle aynı işi yapar, ama bir sürü kart yerine birkaç satırla. Komutlar her dilde olduğu gibi, <strong>İngilizce</strong> yazılır.</p>
 <p>Betikler ve düğümler <strong>birlikte</strong> çalışır: düğüm bir betiği çalıştırır, betik düğümlerle aynı değişkenleri okur ve değiştirir. Hatta bir betik, herkesin metni görmeden yerleştirebileceği bir düğüme dönüşebilir.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>Listede bir betiğe dokunduğunuzda YopNext onu yeniden okur: ya doğru yazıldığını söyler ya da hatayı ve satır numarasını gösterir.</p>
 <h2 id="debout">Telefonda dik yazmak</h2>
-<p>Yazma penceresinin üstünde 3 tuş vardır: <strong>↶</strong> son yazdığınızı geri alır, <strong>↷</strong> yineler, <strong>↻</strong> ise <strong>dik</strong> yazabilmeniz için ekranı döndürür (219 numaralı deneme sürümünden itibaren). Dik ekran daha uzundur: daha çok satır görürsünüz ve klavye daha az yer kaplar; telefonda bu çok daha rahattır. Pencereyi kapatınca ekran kendiliğinden yeniden yatay olur.</p>
+<p>Yazma penceresinin üstünde 3 tuş vardır: <strong>↶</strong> son yazdığınızı geri alır, <strong>↷</strong> yineler, <strong>↻</strong> ise <strong>dik</strong> yazabilmeniz için ekranı döndürür (219 numaralı sürümden itibaren). Dik ekran daha uzundur: daha çok satır görürsünüz ve klavye daha az yer kaplar; telefonda bu çok daha rahattır. Pencereyi kapatınca ekran kendiliğinden yeniden yatay olur.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="Video: betiği dik yazmak için ↻ tuşu" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>Video: betiği dik yazmak için ↻ tuşu</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="Yatay yazma penceresi, üstte ↶ ↷ ↻ (ekran görüntüsü Fransızcadır)" loading="lazy"><figcaption>Yatay yazma penceresi, üstte ↶ ↷ ↻ (ekran görüntüsü Fransızcadır)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="↻ tuşundan sonra aynı betik: ekran dik" loading="lazy"><figcaption>↻ tuşundan sonra aynı betik: ekran dik</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 Bir betik kullanır kullanmaz joystick ve düğmeler ekranda kendiliğinden görünür.</p>
-<p>219 numaralı deneme sürümünden itibaren betik, <strong>parmağın altında hangi nesnenin olduğunu</strong> da bilir: <code>self.touched</code> parmağın nesnenin üzerinde olup olmadığını söyler, <code>touched_object</code> dokunulan nesneyi verir (yoksa <code>nil</code>), <code>object_at(x, y)</code> ise bir yerde bulunan nesneyi verir. Aynı sözcükler formüllerde de çalışır; ayrıca <strong>Parmak nesnedeyse</strong> ve <strong>Parmağın altındaki nesne</strong> düğümleri vardır. 220 numaralı deneme sürümünden itibaren, bir nesne üzerinde çalışan betikte <code>on_tap()</code> fonksiyonu da olabilir: parmak o nesneye değdiği anda bir kez çalışır.</p>
+<p>219 numaralı sürümden itibaren betik, <strong>parmağın altında hangi nesnenin olduğunu</strong> da bilir: <code>self.touched</code> parmağın nesnenin üzerinde olup olmadığını söyler, <code>touched_object</code> dokunulan nesneyi verir (yoksa <code>nil</code>), <code>object_at(x, y)</code> ise bir yerde bulunan nesneyi verir. Aynı sözcükler formüllerde de çalışır; ayrıca <strong>Parmak nesnedeyse</strong> ve <strong>Parmağın altındaki nesne</strong> düğümleri vardır. 220 numaralı sürümden itibaren, bir nesne üzerinde çalışan betikte <code>on_tap()</code> fonksiyonu da olabilir: parmak o nesneye değdiği anda bir kez çalışır.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>: düğümün adı (Heal hero = iyileştir).</li><li><code>-- input: amount = 10</code>: kartta, başlangıç değeriyle bir <strong>kutu</strong>. Betikte bu adı taşıyan bir değişkendir. En çok dört kutu olur (220 numaralı deneme sürümünden önce iki).</li><li><code>-- outputs: healed, already_full</code>: adı olan iki <strong>çıkış</strong>. Betik <code>return "healed"</code> ile seçer. “sonra” dışında en çok iki çıkış olur.</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>: düğümün adı (Heal hero = iyileştir).</li><li><code>-- input: amount = 10</code>: kartta, başlangıç değeriyle bir <strong>kutu</strong>. Betikte bu adı taşıyan bir değişkendir. En çok dört kutu olur (220 numaralı sürümden önce iki).</li><li><code>-- outputs: healed, already_full</code>: adı olan iki <strong>çıkış</strong>. Betik <code>return "healed"</code> ile seçer. “sonra” dışında en çok iki çıkış olur.</li></ul></div>
 <p class="tip">💡 Adları siz seçersiniz, hangi dilde isterseniz: yalnızca komutlar (<code>return</code>, <code>wait</code>, <code>show</code>…) olduğu gibi kalır. Aynı adı her yerde aynı yazın; en kolayı boşluksuz ve ç, ş, ğ gibi harfler olmadan yazmaktır.</p>
 <p>Betik, yeşil bir düğüme <strong>değer de verebilir</strong>. Yeşil <strong>Betik değeri</strong> düğümünü yerleştirin ve betiği seçin: değeri, betiğin <code>return</code> ile döndürdüğü şeydir.</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>Eğer… değilse</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>10 kez tekrarla</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>Her karede</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>Nesneye dokunulunca (deneme 220)</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>Nesneye dokunulunca (sürüm 220)</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>1,5 saniye bekle, sonra devam et</td></tr>
 <tr><td><code>stop()</code></td><td>Bu betiği durdur</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>1 ile 6 arasında rastgele bir sayı</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Parmak nerede; ekrana değiyor mu?</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2 numaralı parmak nerede</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>2 numaralı parmak ekranda mı? ; ekranda kaç parmak var (sürüm 311)</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Parmağın altındaki nesne; bu yerdeki nesne (deneme 219)</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Parmağın altındaki nesne; bu yerdeki nesne (sürüm 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Cihazın eğimi</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Bu oyun düğmesi basılı mı?</td></tr>
 <tr class="titre"><td colspan="2">Oyun</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>Canı; nesnenin bir değişkeni</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Hızı</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Bu iki nesne birbirine değiyor mu?</td></tr>
-<tr><td><code>self.touched</code></td><td>Parmak üzerinde mi? (deneme 219)</td></tr>
+<tr><td><code>self.touched</code></td><td>Parmak üzerinde mi? (sürüm 219)</td></tr>
 <tr><td><code>self.finger</code></td><td>Onu tutan parmağın numarası, yoksa 0 (sürüm 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>İt (açı, kuvvet); zıpla</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Yok et; hâlâ var mı?</td></tr>

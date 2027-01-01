@@ -4,7 +4,7 @@ MENU = "Betikle düğüm oluşturmak"
 SOUS_TITRE = "Kılavuz · adım adım, ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te küçük bir Lua betiğini düğüme dönüştürün: betiği yazın, denetleyin, “+” menüsünde bulun ve öteki düğümlere bağlayın."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 199 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır. Orada düğümün adı “Soigner” (Heal hero)."
+DEPUIS = "ℹ️ YopNext için, 199 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır. Orada düğümün adı “Soigner” (Heal hero)."
 PIED = "YopNext · betikle düğüm oluşturmak"
 BLOCS = [
  ('h2', "Ne yapacağız?", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Betiği yazın", 'ecrire'),
  ('ol', [
-  "**{N:Créer}** düğmesine dokunun, betiğin adını yazıp onaylayın: betik listede görünür. (219 numaralı deneme sürümünden önce adı yalnızca “Script” olur.)",
+  "**{N:Créer}** düğmesine dokunun, betiğin adını yazıp onaylayın: betik listede görünür. (219 numaralı sürümden önce adı yalnızca “Script” olur.)",
   "**{N:Modifier}** düğmesine dokunun: yazma penceresi klavyeyle birlikte açılır.",
   "Her şeyi silin, sonra aşağıdaki betiği yazın (ya da yapıştırın).",
   "**{N:Enregistrer}** düğmesine dokunun.",
  ]),
- ('tip', "Yazma penceresinde ↶ ve ↷ tuşları son yazdığınızı geri alır ve yineler, ↻ ise dik yazabilmeniz için ekranı döndürür (219 numaralı deneme sürümünden itibaren)."),
+ ('tip', "Yazma penceresinde ↶ ve ↷ tuşları son yazdığınızı geri alır ve yineler, ↻ ise dik yazabilmeniz için ekranı döndürür (219 numaralı sürümden itibaren)."),
  ('code', 'soigner'),
  ('p', "İlk üç satır **başlıktır**. Betiği düğüme dönüştüren şey budur:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Karttaki **amount** kutusunu değiştirin (örneğin 60): sağlık en çok 100'e çıkar ve bir sonraki sefer **already_full** çıkışı çalışır."),
 
  ('h2', "6. Menülü kutular", 'cases'),
- ('tip', "219 numaralı deneme sürümünden itibaren."),
+ ('tip', "219 numaralı sürümden itibaren."),
  ('p', "Bir kutuya illa sayı yazılması gerekmez. Kartın ne göstereceğini `=` işaretinden sonra yazdığınız şey belirler:"),
  ('ul', [
   "`-- input: target = object`: sahnedeki **nesnelerin menüsü**. Betik nesnenin kendisini alır: `target.x`, `target.visible = false`… (hiçbir şey seçilmediyse `nil`).",
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Akılda tutulacak kurallar", 'regles'),
  ('ul', [
-  "**En çok 4 kutu** (dört `-- input:` satırı; 220 numaralı deneme sürümünden önce 2). Bir kutuya sayı ya da formül yazılabilir; ilk ikisine yeşil bir düğüm de bağlanabilir.",
+  "**En çok 4 kutu** (dört `-- input:` satırı; 220 numaralı sürümden önce 2). Bir kutuya sayı ya da formül yazılabilir; ilk ikisine yeşil bir düğüm de bağlanabilir.",
   "**En çok 2 çıkış**, ayrıca “{N:ensuite}”.",
   "`-- outputs:` satırı yoksa düğümün, sıradan bir eylem gibi, tek çıkışı olur.",
   "Betik hiçbir şey döndürmezse (`return` yoksa) yalnızca “{N:ensuite}” çalışır.",
-  "Başlığı sonradan değiştirirseniz, yerleştirilmiş kartlar kendiliğinden güncellenir (219 numaralı deneme sürümünden itibaren; daha önce kartı silip yeniden yerleştirmek gerekir).",
+  "Başlığı sonradan değiştirirseniz, yerleştirilmiş kartlar kendiliğinden güncellenir (219 numaralı sürümden itibaren; daha önce kartı silip yeniden yerleştirmek gerekir).",
   "Betik var olmayan bir değişken kullanırsa (burada `health`), bir şerit sorunun hangi satırda olduğunu söyler ve oyun devam eder.",
  ]),
 

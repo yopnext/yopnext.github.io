@@ -4,7 +4,7 @@ MENU = "Spostare, ruotare, inclinare (3D)"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "La piccola barra degli oggetti 3D di YopNext: spostare, ruotare, inclinare, ingrandire, mettere a terra. Per fare uno scivolo, un tetto o un barile sdraiato."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 280. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 280. Le schermate sono in francese."
 PIED = "YopNext · Spostare, ruotare, inclinare (3D)"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "Un tetto: un lato inclinato di 35, l'altro di -35"),
 
  ('h2', "Inclinare durante il gioco", 'jeu'),
- ('p', "Il nodo **{N:Pencher un objet (3D)}** inclina un oggetto mentre il gioco è in corso: un ponte levatoio, una botola, un'altalena. Serve YopNext dalla prova 281 in poi."),
+ ('p', "Il nodo **{N:Pencher un objet (3D)}** inclina un oggetto mentre il gioco è in corso: un ponte levatoio, una botola, un'altalena. Serve YopNext dalla versione 281 in poi."),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}**: il verso. **{N:Tout droit}** rimette l'oggetto dritto.",
   "**{N:Angle (°)}**: lo stesso numero che c'è in **{N:Réglages}**. **{N:Secondes}**: la durata del movimento; 0 = di colpo.",

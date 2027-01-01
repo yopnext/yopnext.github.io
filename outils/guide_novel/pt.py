@@ -4,7 +4,7 @@ MENU = "O modo Novel"
 SOUS_TITRE = "Apresentação · com capturas de tela"
 DESCRIPTION = "No YopNext, crie uma visual novel como uma história em quadrinhos: cada cartão é uma cena de verdade, você liga os cartões, escolhe quando passar para o próximo e só adiciona nós se quiser."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext. As capturas vêm da versão de teste 206, em francês. Esta página vai crescer aos poucos."
+DEPUIS = "ℹ️ Para o YopNext. As capturas vêm da versão 206, em francês. Esta página vai crescer aos poucos."
 PIED = "YopNext · o modo Novel"
 BLOCS = [
  ('h2', "Uma história que se monta como uma história em quadrinhos", 'idee'),

@@ -4,7 +4,7 @@ MENU = "Judul"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, alat Judul mengubah teks menjadi logo game: 12 contoh siap pakai, palet warna, efek timbul, gambar di dalam huruf, dan animasi, tanpa satu node pun."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 252. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 252. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · alat Judul"
 BLOCS = [
  ('h2', "Yang akan kita buat", 'but'),

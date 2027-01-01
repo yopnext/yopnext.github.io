@@ -4,7 +4,7 @@ MENU = "プロジェクトメニュー"
 SOUS_TITRE = "ガイド · スクリーンショット付き"
 DESCRIPTION = "YopNext の「プロジェクト」メニューでは、ゲーム画面の設定、zip ファイルへの保存、Android の APK やウェブページとしての書き出しができます。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 254 以降。スクリーンショットは英語です。"
+DEPUIS = "ℹ️ YopNext バージョン 254 以降。スクリーンショットは英語です。"
 PIED = "YopNext · プロジェクトメニュー"
 BLOCS = [
  ('h2', "何に使うの？", 'but'),

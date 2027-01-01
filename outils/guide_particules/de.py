@@ -4,7 +4,7 @@ MENU = "Partikeleffekte"
 SOUS_TITRE = "Anleitung · Feuer, Schnee, Funken, Magie … in 2D und in 3D"
 DESCRIPTION = "Mit dem Partikel-Werkzeug von YopNext machst du deine eigenen Effekte, ohne etwas zu schreiben: Du startest mit einer Vorlage (Feuer, Rauch, Schnee, Explosion …), stellst sie mit Schiebereglern ein und siehst das Ergebnis sofort. Dann setzt du den Effekt in die Szene oder startest ihn mit einem Knoten. In 2D und in 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 247 (das Werkzeug gibt es seit Testversion 235, 3D seit Testversion 243). Die Bildschirmfotos sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 247 (das Werkzeug gibt es seit Version 235, 3D seit Version 243). Die Bildschirmfotos sind auf Französisch."
 PIED = "YopNext · eigene Partikeleffekte erstellen"
 BLOCS = [
  ('h2', "Was sind Partikel?", 'quoi'),
@@ -109,7 +109,7 @@ BLOCS = [
   "**Ein schönes Feuer**: {N:Lumineux} an, Gelb am Anfang, Rot am Ende, groß am Anfang, klein am Ende.",
   "**Ein schöner Rauch**: {N:Lumineux} aus, grau, klein am Anfang, groß am Ende, wenig Deckkraft.",
   "**Regen und Schnee**: eine große {N:Zone de départ}, eine Richtung nach unten, und setze den Effekt über den Bildschirm.",
-  "**↶** und **↷** machen einen Schritt rückgängig oder stellen ihn wieder her, so oft du willst (ab Testversion 259).",
+  "**↶** und **↷** machen einen Schritt rückgängig oder stellen ihn wieder her, so oft du willst (ab Version 259).",
  ]),
 
  ('h2', "Noch mehr entdecken", 'plus'),

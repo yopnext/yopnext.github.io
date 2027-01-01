@@ -4,7 +4,7 @@ MENU = "Retusche"
 SOUS_TITRE = "Anleitung · mit Bildschirmfotos"
 DESCRIPTION = "In YopNext behebt das Werkzeug Retusche kleine Fehler in einem Bild, ohne die Engine zu verlassen: einen überflüssigen Strich wegradieren, einen Hintergrund durchsichtig machen, ein Detail übermalen, zuschneiden, spiegeln, aufhellen. Du kannst darin auch Pixel-Art zeichnen, Bild für Bild."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 279. Die Bildschirmfotos sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 279. Die Bildschirmfotos sind auf Französisch."
 PIED = "YopNext · das Werkzeug Retusche"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),

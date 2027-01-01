@@ -4,7 +4,7 @@ MENU = "Objekteinstellungen"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Das Fenster „Einstellungen“ von YopNext, in 2D und 3D: Platz, Größe, Bild, Farbe und Deckkraft eines Objekts ändern, sein Material, und ihm einen Motorsound geben."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 254. Die Screenshots sind auf Englisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 254. Die Screenshots sind auf Englisch."
 PIED = "YopNext · Objekteinstellungen"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Die anderen Einstellungen dieses Teils stehen in der Anleitung [Verhalten](guide:comportement)."),
 
  ('h2', "Einen Fehler rückgängig machen", 'annuler'),
- ('p', "Oben am Bildschirm, neben den Reitern, gibt es zwei Pfeile: **↶** macht den letzten Schritt rückgängig, **↷** stellt ihn wieder her (ab Testversion 259). Sie funktionieren auf den Seiten **{N:Scène}** und **{N:Nœuds}**, bei Variablen und bei Geschichten, bis zu 60 Mal hintereinander."),
+ ('p', "Oben am Bildschirm, neben den Reitern, gibt es zwei Pfeile: **↶** macht den letzten Schritt rückgängig, **↷** stellt ihn wieder her (ab Version 259). Sie funktionieren auf den Seiten **{N:Scène}** und **{N:Nœuds}**, bei Variablen und bei Geschichten, bis zu 60 Mal hintereinander."),
  ('p', "Jedes Werkzeug (Musik, Animation, Partikel…) hat seine eigenen Pfeile. Eine gelöschte Datei (Bild, Ton…) kommt nicht zurück."),
 
  ('h2', "Wenn es nicht klappt", 'souci'),

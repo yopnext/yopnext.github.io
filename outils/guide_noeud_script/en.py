@@ -4,7 +4,7 @@ MENU = "Create a node with a script"
 SOUS_TITRE = "Guide · step by step, with screenshots"
 DESCRIPTION = "In YopNext, turn a small Lua script into a node: write it, check it, find it in the “+” menu and connect it to other nodes."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 199. The screenshots are in French. In them, the node is called “Soigner” (Heal hero)."
+DEPUIS = "ℹ️ For YopNext, from version 199. The screenshots are in French. In them, the node is called “Soigner” (Heal hero)."
 PIED = "YopNext · create a node with a script"
 BLOCS = [
  ('h2', "What we are going to do", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Write the script", 'ecrire'),
  ('ol', [
-  "Tap **{N:Créer}**, type the name of the script and confirm: it appears in the list. (Before test build 219, it is simply named “Script”.)",
+  "Tap **{N:Créer}**, type the name of the script and confirm: it appears in the list. (Before version 219, it is simply named “Script”.)",
   "Tap **{N:Modifier}**: the writing window opens, with the keyboard.",
   "Erase everything, then type (or paste) the script below.",
   "Tap **{N:Enregistrer}**.",
  ]),
- ('tip', 'In the writing window, the ↶ and ↷ keys undo and redo the last typing, and ↻ rotates the screen so you can write upright (from test build 219).'),
+ ('tip', 'In the writing window, the ↶ and ↷ keys undo and redo the last typing, and ↻ rotates the screen so you can write upright (from version 219).'),
  ('code', 'soigner'),
  ('p', "The first three lines are the **header**. This is what turns the script into a node:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Change the **amount** box on the card (for example 60): health goes up to 100 at most, and the next time it is the **already_full** output that fires."),
 
  ('h2', '6. Boxes with a menu', 'cases'),
- ('tip', 'From test build 219.'),
+ ('tip', 'From version 219.'),
  ('p', 'A box does not have to be a number you type. What you put after the `=` decides what the card shows:'),
  ('ul', [
   '`-- input: target = object`: a **menu of the objects** of the scene. The script receives the object itself: `target.x`, `target.visible = false`… (or `nil` if nothing is chosen).',
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Rules to remember", 'regles'),
  ('ul', [
-  "**4 boxes at most** (four `-- input:` lines; 2 before test build 220). A box accepts a number or a formula; the first two also accept a green node.",
+  "**4 boxes at most** (four `-- input:` lines; 2 before version 220). A box accepts a number or a formula; the first two also accept a green node.",
   "**2 outputs at most**, plus “{N:ensuite}”.",
   "Without the `-- outputs:` line, the node has a single output, like an ordinary action.",
   "If the script returns nothing (no `return`), only “{N:ensuite}” fires.",
-  "If you change the header later, cards already placed update by themselves (from test build 219; before that, delete the card and place it again).",
+  "If you change the header later, cards already placed update by themselves (from version 219; before that, delete the card and place it again).",
   "If the script uses a variable that does not exist (here `health`), a banner says which line is the problem, and the game keeps running.",
  ]),
 

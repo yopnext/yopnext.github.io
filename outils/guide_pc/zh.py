@@ -3,12 +3,12 @@ TITRE = "电脑版 YopNext（Windows）：安装与导出 .exe"
 MENU = "电脑版 YopNext"
 SOUS_TITRE = "教程 · Windows 版"
 DESCRIPTION = "YopNext 也有适用于 Windows 10 和 11 的电脑版：安装电脑版，把项目从平板转到电脑，并把游戏导出为 .exe。"
-DEPUIS = "ℹ️ 适用于 Windows 上的 YopNext，从 Windows 测试版 11 开始。"
+DEPUIS = "ℹ️ 适用于 Windows 上的 YopNext，从 Windows 版本 11 开始。"
 PIED = "YopNext · 电脑版 YopNext"
 BLOCS = [
  ('h2', "有什么用", 'but'),
  ('p', "它和 Android 上的 YopNext 一样，只是可以用鼠标和大屏幕。你可以在平板上开始做游戏，再到电脑上继续。电脑版还能制作 Windows 游戏，只有一个 **.exe** 文件。"),
- ('tip', "电脑版在每个测试版中都会变得更好。记得保留项目的副本。"),
+ ('tip', "电脑版在每个版本中都会变得更好。记得保留项目的副本。"),
 
  ('h2', "安装 YopNext", 'installer'),
  ('ol', [
@@ -66,7 +66,7 @@ BLOCS = [
 
  ('h2', "如果不能用", 'souci'),
  ('ul', [
-  "**“Windows 已保护你的电脑”**：测试版没有签名。如果文件确实来自我们的网站或 Discord，请选择“更多信息”，然后选择“仍要运行”。",
+  "**“Windows 已保护你的电脑”**：版本没有签名。如果文件确实来自我们的网站或 Discord，请选择“更多信息”，然后选择“仍要运行”。",
   "**YopNext 无法启动**：检查 zip 是否已解压，以及 `YopNext.pak` 是否在 `YopNext.exe` 旁边。",
   "**运行很慢，或者有问题**：把 `YopNext.exe` 旁边的 `DIAGNOSTIC.txt` 文件通过 [Discord](https://discord.gg/nHqCcqHZNQ) 发给我们。里面没有任何个人信息。",
  ]),

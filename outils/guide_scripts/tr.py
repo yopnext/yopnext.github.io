@@ -3,7 +3,7 @@ TITRE = "YopNext'te betikler"
 SOUS_TITRE = "Kılavuz · düğümlerden daha ileri"
 DESCRIPTION = "YopNext'te küçük betikler yazmak: betik oluşturmak, onu bir düğümden çalıştırmak, değişkenler, nesneler, joystick, kamera ve bir betiği düğüme dönüştürmek."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 202 numaralı deneme sürümünden itibaren. Betikler isteğe bağlıdır: YopNext'in tamamı tek satır yazmadan kullanılabilir."
+DEPUIS = "ℹ️ YopNext için, 202 numaralı sürümden itibaren. Betikler isteğe bağlıdır: YopNext'in tamamı tek satır yazmadan kullanılabilir."
 TABLE = ("Yazdığınız", "Ne yapar?")
 PIED = "YopNext · betik kılavuzu"
 BLOCS = [
@@ -22,7 +22,7 @@ BLOCS = [
  ('code', 'premier'),
  ('p', "Listede bir betiğe dokunduğunuzda YopNext onu yeniden okur: ya doğru yazıldığını söyler ya da hatayı ve satır numarasını gösterir."),
  ('h2', "Telefonda dik yazmak", 'debout'),
- ('p', "Yazma penceresinin üstünde 3 tuş vardır: **↶** son yazdığınızı geri alır, **↷** yineler, **↻** ise **dik** yazabilmeniz için ekranı döndürür (219 numaralı deneme sürümünden itibaren). Dik ekran daha uzundur: daha çok satır görürsünüz ve klavye daha az yer kaplar; telefonda bu çok daha rahattır. Pencereyi kapatınca ekran kendiliğinden yeniden yatay olur."),
+ ('p', "Yazma penceresinin üstünde 3 tuş vardır: **↶** son yazdığınızı geri alır, **↷** yineler, **↻** ise **dik** yazabilmeniz için ekranı döndürür (219 numaralı sürümden itibaren). Dik ekran daha uzundur: daha çok satır görürsünüz ve klavye daha az yer kaplar; telefonda bu çok daha rahattır. Pencereyi kapatınca ekran kendiliğinden yeniden yatay olur."),
  ('video', 'uVZj8gs9XNE', "Video: betiği dik yazmak için ↻ tuşu"),
  ('img', 'scripts_ecrire_couche.jpg', "Yatay yazma penceresi, üstte ↶ ↷ ↻ (ekran görüntüsü Fransızcadır)"),
  ('img', 'scripts_ecrire_debout.jpg', "↻ tuşundan sonra aynı betik: ekran dik"),
@@ -62,7 +62,7 @@ BLOCS = [
  ('code', 'manette'),
  ('tip', "Bir betik kullanır kullanmaz joystick ve düğmeler ekranda kendiliğinden görünür."),
 
- ('p', "219 numaralı deneme sürümünden itibaren betik, **parmağın altında hangi nesnenin olduğunu** da bilir: `self.touched` parmağın nesnenin üzerinde olup olmadığını söyler, `touched_object` dokunulan nesneyi verir (yoksa `nil`), `object_at(x, y)` ise bir yerde bulunan nesneyi verir. Aynı sözcükler formüllerde de çalışır; ayrıca **{N:Si le doigt est sur l'objet}** ve **{N:Objet sous le doigt}** düğümleri vardır. 220 numaralı deneme sürümünden itibaren, bir nesne üzerinde çalışan betikte `on_tap()` fonksiyonu da olabilir: parmak o nesneye değdiği anda bir kez çalışır."),
+ ('p', "219 numaralı sürümden itibaren betik, **parmağın altında hangi nesnenin olduğunu** da bilir: `self.touched` parmağın nesnenin üzerinde olup olmadığını söyler, `touched_object` dokunulan nesneyi verir (yoksa `nil`), `object_at(x, y)` ise bir yerde bulunan nesneyi verir. Aynı sözcükler formüllerde de çalışır; ayrıca **{N:Si le doigt est sur l'objet}** ve **{N:Objet sous le doigt}** düğümleri vardır. 220 numaralı sürümden itibaren, bir nesne üzerinde çalışan betikte `on_tap()` fonksiyonu da olabilir: parmak o nesneye değdiği anda bir kez çalışır."),
  ('code', 'doigt'),
  ('p', "311 sürümünden itibaren **birden çok parmak** aynı anda sayılır: her nesne kendisine dokunan parmağa tepki verir. Her parmağın bir numarası vardır (1, 2, 3…) ve kalkana kadar onu korur. `finger_x(2)` ve `finger_y(2)` 2 numaralı parmağın yerini verir, `finger_down(2)` ekranda olup olmadığını söyler, `touch_count` ekrandaki parmakları sayar. `self.finger` nesneyi tutan parmağın numarasını verir (yoksa 0). Joystick veya eylem düğmesi üzerindeki parmak sayılmaz. Aynı sözcükler formüllerde de çalışır. Örnek: her nesne kendisini tutan parmağı izler."),
  ('code', 'doigts'),
@@ -76,7 +76,7 @@ BLOCS = [
  ('code', 'noeud'),
  ('ul', [
   "`-- node: Heal hero`: düğümün adı (Heal hero = iyileştir).",
-  "`-- input: amount = 10`: kartta, başlangıç değeriyle bir **kutu**. Betikte bu adı taşıyan bir değişkendir. En çok dört kutu olur (220 numaralı deneme sürümünden önce iki).",
+  "`-- input: amount = 10`: kartta, başlangıç değeriyle bir **kutu**. Betikte bu adı taşıyan bir değişkendir. En çok dört kutu olur (220 numaralı sürümden önce iki).",
   "`-- outputs: healed, already_full`: adı olan iki **çıkış**. Betik `return \"healed\"` ile seçer. “{N:ensuite}” dışında en çok iki çıkış olur.",
  ]),
  ('tip', "Adları siz seçersiniz, hangi dilde isterseniz: yalnızca komutlar (`return`, `wait`, `show`…) olduğu gibi kalır. Aynı adı her yerde aynı yazın; en kolayı boşluksuz ve ç, ş, ğ gibi harfler olmadan yazmaktır."),
@@ -102,9 +102,9 @@ BLOCS = [
 ORDRES = {
  'bases': "Temeller", 'jeu': "Oyun", 'objets': "Nesneler", 'camera': "Kamera",
  'o_note': "Kendinize bir not: YopNext onu okumaz", 'o_local': "Yalnızca betiğe ait bir değişken", 'o_var': "Oyun ya da sahne değişkeni",
- 'o_get': "Aynısı, adıyla (boşluk, özel harfler)", 'o_if': "Eğer… değilse", 'o_for': "10 kez tekrarla", 'o_tap': "Nesneye dokunulunca (deneme 220)", 'o_update': "Her karede",
+ 'o_get': "Aynısı, adıyla (boşluk, özel harfler)", 'o_if': "Eğer… değilse", 'o_for': "10 kez tekrarla", 'o_tap': "Nesneye dokunulunca (sürüm 220)", 'o_update': "Her karede",
  'o_wait': "1,5 saniye bekle, sonra devam et", 'o_stop': "Bu betiği durdur", 'o_random': "1 ile 6 arasında rastgele bir sayı",
- 'o_time': "Oyunun başından beri geçen saniye", 'o_calc': "Bir YopNext formülü", 'o_joy': "Joystick, −1 ile 1 arası", 'o_touch': "Parmak nerede; ekrana değiyor mu?", 'o_finger': "2 numaralı parmak nerede", 'o_finger_down': "2 numaralı parmak ekranda mı? ; ekranda kaç parmak var (sürüm 311)", 'o_self_finger': "Onu tutan parmağın numarası, yoksa 0 (sürüm 311)", 'o_touched_object': "Parmağın altındaki nesne; bu yerdeki nesne (deneme 219)",
+ 'o_time': "Oyunun başından beri geçen saniye", 'o_calc': "Bir YopNext formülü", 'o_joy': "Joystick, −1 ile 1 arası", 'o_touch': "Parmak nerede; ekrana değiyor mu?", 'o_finger': "2 numaralı parmak nerede", 'o_finger_down': "2 numaralı parmak ekranda mı? ; ekranda kaç parmak var (sürüm 311)", 'o_self_finger': "Onu tutan parmağın numarası, yoksa 0 (sürüm 311)", 'o_touched_object': "Parmağın altındaki nesne; bu yerdeki nesne (sürüm 219)",
  'o_tilt': "Cihazın eğimi", 'o_button': "Bu oyun düğmesi basılı mı?",
  'o_message': "2 saniyelik bir şerit", 'o_show': "Büyük bir metin; onu sil", 'o_print': "Günlüğe yaz",
  'o_sound': "Ses çal (adı ya da 1 ile 4 arası)", 'o_music': "Müzik çal; durdur", 'o_scene': "Bir sahneye git",
@@ -113,6 +113,6 @@ ORDRES = {
  'o_objects': "Bu etiketteki bütün nesneler; bütün nesneler", 'o_create': "Nesnenin bir kopyası", 'o_pos': "Konumu",
  'o_taille': "Genişliği, yüksekliği", 'o_size': "Ölçeği (1 = normal), açısı", 'o_opacity': "Opaklığı (0 ile 100 arası); görünür mü, değil mi",
  'o_text': "Metni, etiketi, adı", 'o_life': "Canı; nesnenin bir değişkeni", 'o_speed': "Hızı",
- 'o_touches': "Bu iki nesne birbirine değiyor mu?", 'o_touched': "Parmak üzerinde mi? (deneme 219)", 'o_push': "İt (açı, kuvvet); zıpla", 'o_destroy': "Yok et; hâlâ var mı?",
+ 'o_touches': "Bu iki nesne birbirine değiyor mu?", 'o_touched': "Parmak üzerinde mi? (sürüm 219)", 'o_push': "İt (açı, kuvvet); zıpla", 'o_destroy': "Yok et; hâlâ var mı?",
  'o_camera': "Kamera nesneyi takip eder; bir yere konur; sabit kalır", 'o_camxy': "Kameranın bulunduğu yer", 'o_zoom': "Yakınlaştır; salla (saniye)",
 }

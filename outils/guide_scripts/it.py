@@ -3,7 +3,7 @@ TITRE = "Gli script in YopNext"
 SOUS_TITRE = "Guida · per andare oltre i nodi"
 DESCRIPTION = "Scrivere piccoli script in YopNext: creare uno script, avviarlo con un nodo, variabili, oggetti, joystick, telecamera, e trasformare uno script in un nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione di prova 202. Gli script sono facoltativi: tutto YopNext si usa senza scrivere una sola riga."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 202. Gli script sono facoltativi: tutto YopNext si usa senza scrivere una sola riga."
 TABLE = ("Che cosa scrivi", "Che cosa fa")
 PIED = "YopNext · guida agli script"
 BLOCS = [
@@ -22,7 +22,7 @@ BLOCS = [
  ('code', 'premier'),
  ('p', "Quando tocchi uno script nell'elenco, YopNext lo rilegge: ti dice che lo script è scritto bene, oppure mostra l'errore e il numero della riga."),
  ('h2', "Scrivere in verticale, su un telefono", 'debout'),
- ('p', "La finestra di scrittura ha 3 tasti in alto: **↶** annulla ciò che hai appena scritto, **↷** lo ripristina, e **↻** ruota lo schermo per scrivere **in verticale** (dalla versione di prova 219). In verticale lo schermo è più alto: vedi più righe e la tastiera dà meno fastidio, ed è molto più comodo su un telefono. Quando chiudi la finestra, lo schermo torna da solo in orizzontale."),
+ ('p', "La finestra di scrittura ha 3 tasti in alto: **↶** annulla ciò che hai appena scritto, **↷** lo ripristina, e **↻** ruota lo schermo per scrivere **in verticale** (dalla versione 219). In verticale lo schermo è più alto: vedi più righe e la tastiera dà meno fastidio, ed è molto più comodo su un telefono. Quando chiudi la finestra, lo schermo torna da solo in orizzontale."),
  ('video', 'uVZj8gs9XNE', "Il video: il tasto ↻ per scrivere uno script in verticale"),
  ('img', 'scripts_ecrire_couche.jpg', "La finestra di scrittura in orizzontale, con ↶ ↷ ↻ in alto (schermata in francese)"),
  ('img', 'scripts_ecrire_debout.jpg', "Lo stesso script dopo ↻: lo schermo è in verticale"),
@@ -62,7 +62,7 @@ BLOCS = [
  ('code', 'manette'),
  ('tip', "Il joystick e i pulsanti appaiono da soli sullo schermo appena uno script li usa."),
 
- ('p', "Dalla versione di prova 219, uno script sa anche **quale oggetto è sotto il dito**: `self.touched` dice se il dito è sull'oggetto, `touched_object` dà l'oggetto toccato (o `nil` se non ce n'è nessuno) e `object_at(x, y)` dà l'oggetto che si trova in un certo punto. Le stesse parole funzionano nelle formule, e ci sono i nodi **{N:Si le doigt est sur l'objet}** e **{N:Objet sous le doigt}**. Dalla versione di prova 220, uno script avviato su un oggetto può avere anche una funzione `on_tap()`: viene eseguita una sola volta, nel momento in cui il dito si posa su quell'oggetto."),
+ ('p', "Dalla versione 219, uno script sa anche **quale oggetto è sotto il dito**: `self.touched` dice se il dito è sull'oggetto, `touched_object` dà l'oggetto toccato (o `nil` se non ce n'è nessuno) e `object_at(x, y)` dà l'oggetto che si trova in un certo punto. Le stesse parole funzionano nelle formule, e ci sono i nodi **{N:Si le doigt est sur l'objet}** e **{N:Objet sous le doigt}**. Dalla versione 220, uno script avviato su un oggetto può avere anche una funzione `on_tap()`: viene eseguita una sola volta, nel momento in cui il dito si posa su quell'oggetto."),
  ('code', 'doigt'),
  ('p', "Dalla versione 311 contano **più dita** insieme: ogni oggetto reagisce al dito che lo tocca. Ogni dito ha un numero (1, 2, 3…), che conserva finché non si alza. `finger_x(2)` e `finger_y(2)` danno la posizione del dito 2, `finger_down(2)` dice se è appoggiato, `touch_count` conta le dita appoggiate. `self.finger` dà il numero del dito che tiene l'oggetto (0 se nessuno). Un dito sul joystick o su un pulsante d'azione non conta. Le stesse parole funzionano nelle formule. Esempio: ogni oggetto segue il dito che lo tiene."),
  ('code', 'doigts'),
@@ -76,7 +76,7 @@ BLOCS = [
  ('code', 'noeud'),
  ('ul', [
   "`-- node: Heal hero`: il nome del nodo.",
-  "`-- input: amount = 10`: un **campo** sulla scheda, con il suo valore iniziale. Nello script è una variabile con quel nome. Quattro campi al massimo (due prima della versione di prova 220).",
+  "`-- input: amount = 10`: un **campo** sulla scheda, con il suo valore iniziale. Nello script è una variabile con quel nome. Quattro campi al massimo (due prima della versione 220).",
   "`-- outputs: healed, already_full`: due **uscite** con un nome. Lo script sceglie con `return \"healed\"`. Due uscite al massimo, oltre a «{N:ensuite}».",
  ]),
  ('tip', "I nomi li scegli tu, in qualsiasi lingua: solo i comandi (`return`, `wait`, `show`…) restano come sono. Usa lo stesso nome dappertutto; il più semplice è senza spazi né accenti."),
@@ -102,9 +102,9 @@ BLOCS = [
 ORDRES = {
  'bases': "Le basi", 'jeu': "Il gioco", 'objets': "Gli oggetti", 'camera': "La telecamera",
  'o_note': "Una nota per te: YopNext non la legge", 'o_local': "Una variabile solo dello script", 'o_var': "Una variabile del gioco o della scena",
- 'o_get': "Lo stesso, con il suo nome (spazi, accenti)", 'o_if': "Se… altrimenti", 'o_for': "Ripeti 10 volte", 'o_tap': "Quando si tocca l'oggetto (versione di prova 220)", 'o_update': "A ogni fotogramma",
+ 'o_get': "Lo stesso, con il suo nome (spazi, accenti)", 'o_if': "Se… altrimenti", 'o_for': "Ripeti 10 volte", 'o_tap': "Quando si tocca l'oggetto (versione 220)", 'o_update': "A ogni fotogramma",
  'o_wait': "Aspetta 1,5 secondi, poi continua", 'o_stop': "Ferma questo script", 'o_random': "Un numero a caso da 1 a 6",
- 'o_time': "Secondi di gioco", 'o_calc': "Una formula di YopNext", 'o_joy': "Il joystick, da −1 a 1", 'o_touch': "Dov'è il dito; è appoggiato?", 'o_finger': "Dov'è il dito 2", 'o_finger_down': "Il dito 2 è appoggiato? ; quante dita sono appoggiate (versione 311)", 'o_self_finger': "Il numero del dito che lo tiene, 0 se nessuno (versione 311)", 'o_touched_object': "L'oggetto sotto il dito; l'oggetto in questo punto (versione di prova 219)",
+ 'o_time': "Secondi di gioco", 'o_calc': "Una formula di YopNext", 'o_joy': "Il joystick, da −1 a 1", 'o_touch': "Dov'è il dito; è appoggiato?", 'o_finger': "Dov'è il dito 2", 'o_finger_down': "Il dito 2 è appoggiato? ; quante dita sono appoggiate (versione 311)", 'o_self_finger': "Il numero del dito che lo tiene, 0 se nessuno (versione 311)", 'o_touched_object': "L'oggetto sotto il dito; l'oggetto in questo punto (versione 219)",
  'o_tilt': "Il dispositivo inclinato", 'o_button': "Questo pulsante del gioco è premuto?",
  'o_message': "Un avviso per 2 secondi", 'o_show': "Un testo grande; cancellarlo", 'o_print': "Scrivi nel registro",
  'o_sound': "Riproduci un suono (il suo nome, o da 1 a 4)", 'o_music': "Riproduci una musica; fermala", 'o_scene': "Vai a una scena",
@@ -113,6 +113,6 @@ ORDRES = {
  'o_objects': "Tutti gli oggetti di un tag; tutti gli oggetti", 'o_create': "Una copia dell'oggetto", 'o_pos': "La sua posizione",
  'o_taille': "La sua larghezza, la sua altezza", 'o_size': "La sua scala (1 = normale), il suo angolo", 'o_opacity': "La sua opacità (da 0 a 100); visibile o no",
  'o_text': "Il suo testo, il suo tag, il suo nome", 'o_life': "La sua vita; una variabile dell'oggetto", 'o_speed': "La sua velocità",
- 'o_touches': "Questi due oggetti si toccano?", 'o_touched': "Il dito è sopra? (versione di prova 219)", 'o_push': "Spingi (angolo, forza); salta", 'o_destroy': "Distruggilo; esiste ancora?",
+ 'o_touches': "Questi due oggetti si toccano?", 'o_touched': "Il dito è sopra? (versione 219)", 'o_push': "Spingi (angolo, forza); salta", 'o_destroy': "Distruggilo; esiste ancora?",
  'o_camera': "La telecamera segue l'oggetto; si mette in un punto; resta ferma", 'o_camxy': "Dov'è la telecamera", 'o_zoom': "Zoom; tremolio (secondi)",
 }

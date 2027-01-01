@@ -4,7 +4,7 @@ MENU = "主页"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "YopNext 的第一个画面：找到你的项目、创建游戏、打开示例、安装模块，以及设置语言或按钮大小。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为英语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为英语界面。"
 PIED = "YopNext · 主页"
 BLOCS = [
  ('h2', "有什么用", 'but'),

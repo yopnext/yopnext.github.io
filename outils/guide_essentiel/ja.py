@@ -4,7 +4,7 @@ MENU = "基本知識"
 SOUS_TITRE = "手元に置いておきたい早見表"
 DESCRIPTION = "YopNext で読み込めるファイル（画像、音、音楽、3D、動画、フォント）、単位（メートル、秒、度）、シーンとオブジェクトの中心、上限をまとめました。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 264 以降。"
+DEPUIS = "ℹ️ YopNext バージョン 264 以降。"
 PIED = "YopNext · 基本知識"
 BLOCS = [
  ('h2', "10 行でわかる", 'resume'),

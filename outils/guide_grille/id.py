@@ -4,7 +4,7 @@ MENU = "Membangun dengan kisi (3D)"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Bangun rumah atau jalan 3D di YopNext: kisi menempelkan bagian tepi ke tepi, dengan kuas, persegi panjang, dan penghapus, dan dindingnya padat."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 276. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 276. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · Membangun dengan kisi (3D)"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

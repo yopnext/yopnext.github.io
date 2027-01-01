@@ -4,7 +4,7 @@ MENU = "Comportamento"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "In YopNext, il comportamento di un oggetto lo fa camminare, saltare, cadere o pattugliare senza nessun nodo. Gli 8 modi di muoversi e tutte le loro impostazioni, con schermate."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254. Le schermate sono in inglese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254. Le schermate sono in inglese."
 PIED = "YopNext · Comportamento"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
@@ -95,10 +95,10 @@ BLOCS = [
  ('p', "Con **{N:Glissé au doigt}**, il giocatore prende l'oggetto e lo sposta con il dito. Quando lo lascia, cade. Per un puzzle, metti **{N:Gravité (0 = flotte)}** a 0: resta dove lo si lascia."),
 
  ('h2', "In 3D", '3d'),
- ('p', "La finestra è la stessa, con meno impostazioni. **{N:Personnage de plateforme}** si chiama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** non esiste. Dalla prova 282 c'è anche **{N:Voiture}**: leggi [Creare un'auto](guide:voiture)."),
+ ('p', "La finestra è la stessa, con meno impostazioni. **{N:Personnage de plateforme}** si chiama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** non esiste. Dalla versione 282 c'è anche **{N:Voiture}**: leggi [Creare un'auto](guide:voiture)."),
 
  ('h2', "Entrare in una casa in 3D: la forma solida", 'forme'),
- ('p', "Dalla prova 271, l'impostazione **{N:Forme solide}** (colonna **{N:Physique}**) dice quale forma blocca gli altri oggetti. Un modello 3D che passi da **{N:Décor (traversable)}** a **{N:Solide (ne bouge pas)}** riceve **{N:Exacte}** da solo. In un vecchio progetto, sceglila tu."),
+ ('p', "Dalla versione 271, l'impostazione **{N:Forme solide}** (colonna **{N:Physique}**) dice quale forma blocca gli altri oggetti. Un modello 3D che passi da **{N:Décor (traversable)}** a **{N:Solide (ne bouge pas)}** riceve **{N:Exacte}** da solo. In un vecchio progetto, sceglila tu."),
  ('ul', [
   "**{N:Boîte}**: una scatola invisibile attorno al modello. Semplice e veloce, ma non si può entrare.",
   "**{N:Exacte}**: la vera forma del modello, con i suoi vuoti: si entra dalla porta, si passa sotto l'arco.",
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "La porta è aperta: il cavaliere passa tra le due case"),
  ('tip', "Con **{N:Exacte}**, un pezzo animato blocca dove lo vedi: porta chiusa, ti ferma; porta aperta, passi. Se la porta spinge il tuo personaggio aprendosi, gira l'oggetto di 180°."),
  ('att', "Un oggetto su **{N:Tombe (gravité)}** non ha mai vuoti, nemmeno con **{N:Exacte}**: una biglia non resta in una ciotola che cade."),
- ('tip', "Trucco: per dare le stesse impostazioni a tutti gli oggetti uguali, tocca **{N:Appliquer aux pareils}** in alto nella finestra (versione di prova 276). Vedi [Costruire con la griglia (3D)](guide:grille)."),
+ ('tip', "Trucco: per dare le stesse impostazioni a tutti gli oggetti uguali, tocca **{N:Appliquer aux pareils}** in alto nella finestra (versione 276). Vedi [Costruire con la griglia (3D)](guide:grille)."),
 
  ('h2', "Cambiarlo durante il gioco", 'jeu'),
  ('p', "Il nodo **{N:Changer le comportement}** dà a un oggetto un altro modo di muoversi durante la partita: una cassa solida che comincia a cadere, una guardia che si ferma. Tutto torna come prima quando fermi il gioco."),

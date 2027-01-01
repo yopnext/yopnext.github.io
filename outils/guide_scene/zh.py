@@ -4,7 +4,7 @@ MENU = "场景设置"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "YopNext 的场景设置窗口：每秒帧数、跟随主角的摄像机、背景、天空、重力、音乐和画面风格，不用任何节点。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为英语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为英语界面。"
 PIED = "YopNext · 场景设置"
 BLOCS = [
  ('h2', "有什么用", 'but'),

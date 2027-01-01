@@ -4,7 +4,7 @@ MENU = "Pulsanti e interfaccia"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Posare e regolare gli elementi di interfaccia di YopNext: pulsante con testo, cursore, interruttore, barra di avanzamento, il loro colore e il loro stile, con immagini."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254."
 PIED = "YopNext · Pulsanti e interfaccia"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
@@ -37,7 +37,7 @@ BLOCS = [
   "**{N:Image}**: un'immagine nel pulsante, accanto al testo, sopra o da sola.",
  ]),
  ('p', "**{N:Style de départ}** rimette tutto come all'inizio."),
- ('tip', "Anche il joystick e il pulsante d'azione hanno **{N:Style...}** (dalla versione di prova 260): colori, immagine della base e della pallina, testo e immagine del pulsante."),
+ ('tip', "Anche il joystick e il pulsante d'azione hanno **{N:Style...}** (dalla versione 260): colori, immagine della base e della pallina, testo e immagine del pulsante."),
  ('tip', "Per un pulsante tutto disegnato, testo compreso (versione 304): scegli il disegno in **{N:Image}**, poi **{N:Place de l'image}** → **{N:Remplit le bouton}**. Si vede solo l'immagine, mai deformata, e si scurisce sotto il dito."),
 
  ('h2', "Cambiare il joystick e i pulsanti del giocatore", 'hud'),

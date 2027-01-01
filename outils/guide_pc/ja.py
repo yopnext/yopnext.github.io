@@ -3,12 +3,12 @@ TITRE = "パソコン版 YopNext（Windows）：インストールと .exe の�
 MENU = "パソコン版 YopNext"
 SOUS_TITRE = "ガイド · Windows 版"
 DESCRIPTION = "YopNext には Windows 10 / 11 のパソコン版もあります。インストール、タブレットからパソコンへのプロジェクトの移動、ゲームの .exe 書き出しを説明します。"
-DEPUIS = "ℹ️ Windows 版 YopNext、Windows テスト版 11 以降が対象です。"
+DEPUIS = "ℹ️ Windows 版 YopNext、Windows バージョン 11 以降が対象です。"
 PIED = "YopNext · パソコン版 YopNext"
 BLOCS = [
  ('h2', "できること", 'but'),
  ('p', "Android 版と同じ YopNext を、マウスと大きな画面で使えます。タブレットで作り始めたゲームを、パソコンで続けられます。パソコン版では、Windows 用のゲームを 1 つの **.exe** ファイルとして作ることもできます。"),
- ('tip', "パソコン版はテスト版のたびに良くなっています。プロジェクトのコピーも残しておきましょう。"),
+ ('tip', "パソコン版はバージョンのたびに良くなっています。プロジェクトのコピーも残しておきましょう。"),
 
  ('h2', "YopNext をインストールする", 'installer'),
  ('ol', [
@@ -66,7 +66,7 @@ BLOCS = [
 
  ('h2', "うまくいかないとき", 'souci'),
  ('ul', [
-  "**「Windows によって PC が保護されました」**：テスト版には署名がありません。確かに私たちのサイトか Discord から入手したファイルなら、「詳細情報」、「実行」の順に選びます。",
+  "**「Windows によって PC が保護されました」**：バージョンには署名がありません。確かに私たちのサイトか Discord から入手したファイルなら、「詳細情報」、「実行」の順に選びます。",
   "**YopNext が起動しない**：zip を展開したか、`YopNext.pak` が `YopNext.exe` と同じ場所にあるかを確認してください。",
   "**遅い、または不具合がある**：`YopNext.exe` と同じ場所にある `DIAGNOSTIC.txt` を [Discord](https://discord.gg/nHqCcqHZNQ) で送ってください。個人的な情報は入っていません。",
  ]),

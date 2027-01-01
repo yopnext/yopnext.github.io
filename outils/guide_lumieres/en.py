@@ -4,7 +4,7 @@ MENU = "Setting up lights"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Make it night, place a lamp and change its strength in YopNext, in 2D and 3D, in the editor or with nodes, with pictures."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 276."
+DEPUIS = "ℹ️ For YopNext, from version 276."
 PIED = "YopNext · Setting up lights"
 BLOCS = [
  ('h2', "In 2D: night and objects that give light", '2d'),

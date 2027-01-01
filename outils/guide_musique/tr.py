@@ -4,7 +4,7 @@ MENU = "Müzik"
 SOUS_TITRE = "Kılavuz · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Müzik aracı, hiç nota bilgisi gerekmeden oyununun müziğini yapar: hazır blokları yerleştirirsin, 34 çalgı arasından seçersin ya da YopNext'in bir müzik uydurmasına izin verirsin."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 243 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 243 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Müzik aracı"
 BLOCS = [
  ('h2', "Ne yapacağız?", 'but'),
@@ -22,7 +22,7 @@ BLOCS = [
   "**Solda** **{N:Instruments}** var: her çalgı için bir satır. **{N:Muet}** onu susturur, **{N:Seul}** diğerlerinin hepsini susturur, **yeşil kaydırıcı** sesinin yüksekliğini ayarlar.",
   "**Sağda** ızgara var: numaralı sütunlar **ölçülerdir** (geçen zaman). Renkli bir dikdörtgen bir **bloktur**.",
   "**Üstte**: müziğin **adı**, **{N:▶ Écouter}**, **{N:Vitesse}**, ölçü sayısı (**–** ve **+** düğmeleri) ve **{N:Boucle}** (müzik hiç ara vermeden baştan başlar).",
-  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı deneme sürümünden itibaren).",
+  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı sürümden itibaren).",
  ]),
  ('tip', "Izgarada **iki parmakla** gezinir ve yakınlaştırırsın. Tek parmağını çalgı sütununda kaydırırsan sütun kayar."),
 

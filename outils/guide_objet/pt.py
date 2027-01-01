@@ -4,7 +4,7 @@ MENU = "Ajustes de um objeto"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "A janela “Ajustes” do YopNext, em 2D e em 3D: mudar o lugar, o tamanho, a imagem, a cor e a opacidade de um objeto, seu material, e dar a ele um som de motor."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 254. As capturas estão em inglês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 254. As capturas estão em inglês."
 PIED = "YopNext · Ajustes de um objeto"
 BLOCS = [
  ('h2', "Para que serve", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Os outros ajustes desta parte estão no guia [Comportamento](guide:comportement)."),
 
  ('h2', "Desfazer um erro", 'annuler'),
- ('p', "No topo da tela, ao lado das abas, há duas setas: **↶** desfaz o que acabou de ser feito, **↷** refaz (a partir do teste 259). Elas funcionam nas páginas **{N:Scène}** e **{N:Nœuds}**, com as variáveis e com as histórias, até 60 vezes seguidas."),
+ ('p', "No topo da tela, ao lado das abas, há duas setas: **↶** desfaz o que acabou de ser feito, **↷** refaz (a partir da versão 259). Elas funcionam nas páginas **{N:Scène}** e **{N:Nœuds}**, com as variáveis e com as histórias, até 60 vezes seguidas."),
  ('p', "Cada ferramenta (música, animação, partículas…) tem as suas próprias setas. Um arquivo apagado (imagem, som…) não volta."),
 
  ('h2', "Se não funcionar", 'souci'),

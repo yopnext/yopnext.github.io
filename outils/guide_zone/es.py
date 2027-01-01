@@ -4,7 +4,7 @@ MENU = "Zona de contacto"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "En YopNext, la herramienta Zona de contacto indica dónde una imagen toca de verdad a las demás: rectángulo, círculo, contorno automático o puntos a mano. Se acabaron los contactos en el vacío alrededor del dibujo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 286."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 286."
 PIED = "YopNext · Zona de contacto"
 BLOCS = [
 

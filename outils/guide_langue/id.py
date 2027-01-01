@@ -4,7 +4,7 @@ MENU = "Memilih bahasa"
 SOUS_TITRE = "Panduan · 13 bahasa, dengan tangkapan layar"
 DESCRIPTION = "YopNext tersedia dalam 13 bahasa: Prancis, Inggris, Spanyol, Jerman, Italia, Portugis, Rusia, Indonesia, Turki, Arab, Persia, Tionghoa, dan Jepang. Begini cara memilih bahasamu saat pertama kali membuka YopNext, dan cara menggantinya nanti."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 228 (13 bahasa; 9 bahasa sejak versi uji 216)."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 228 (13 bahasa; 9 bahasa sejak versi 216)."
 PIED = "YopNext · memilih bahasa"
 BLOCS = [
  ('h2', "13 bahasa di YopNext", 'langues'),

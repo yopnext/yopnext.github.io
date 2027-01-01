@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNextのテスト版199以降が対象です。画面の写真はフランス語です。写真では、ノードの名前は「Soigner」（Heal hero）です。</p>
+<p class="depuis">ℹ️ YopNextのバージョン199以降が対象です。画面の写真はフランス語です。写真では、ノードの名前は「Soigner」（Heal hero）です。</p>
 <h2 id="but">これから作るもの</h2>
 <p>主人公を回復する短いスクリプトを書き、それをふつうのノードと同じように使います。できあがるのは、項目が1つ、出力が2つある<strong>Heal hero</strong>（回復する）というノードです。一度書いてしまえば、だれでもスクリプトを見ずに置けます。</p>
 <p class="tip">💡 始める前に、<code>health</code>（HPのこと）という名前のゲームの変数を作り、最初の値を50にしてください（ノードのページ、変数ボタン、次に+ 変数）。スクリプトがこの変数を使います。</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>Assetsのウィンドウがスクリプトフォルダーで開きます。スクリプトを書くまでは空です。</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="スクリプトフォルダー。上にボタンが並んでいます" loading="lazy"><figcaption>スクリプトフォルダー。上にボタンが並んでいます</figcaption></figure>
 <h2 id="ecrire">2. スクリプトを書く</h2>
-<div class="method"><ol><li><strong>作成</strong>をタッチし、スクリプトの名前を書いて決定すると、一覧に現れます。（テスト版219より前は、自動で「Script」という名前になります。）</li><li><strong>編集</strong>をタッチすると、書くためのウィンドウがキーボードといっしょに開きます。</li><li>中身を全部消して、下のスクリプトを書きます（貼り付けてもかまいません）。</li><li><strong>保存</strong>をタッチします。</li></ol></div>
-<p class="tip">💡 書くためのウィンドウでは、↶ と ↷ のキーで最後の入力を元に戻したりやり直したりでき、↻ で画面を回して縦向きで書けます（テスト版219から）。</p>
+<div class="method"><ol><li><strong>作成</strong>をタッチし、スクリプトの名前を書いて決定すると、一覧に現れます。（バージョン219より前は、自動で「Script」という名前になります。）</li><li><strong>編集</strong>をタッチすると、書くためのウィンドウがキーボードといっしょに開きます。</li><li>中身を全部消して、下のスクリプトを書きます（貼り付けてもかまいません）。</li><li><strong>保存</strong>をタッチします。</li></ol></div>
+<p class="tip">💡 書くためのウィンドウでは、↶ と ↷ のキーで最後の入力を元に戻したりやり直したりでき、↻ で画面を回して縦向きで書けます（バージョン219から）。</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li><strong>開始時</strong>のノードを置いて、<strong>Heal hero</strong>につなぎます。</li><li>出力<strong>healed</strong>を<strong>テキストを表示</strong>のノードにつなぎ、「回復した！HP：{health}」と書きます。</li><li>出力<strong>already_full</strong>を別の<strong>テキストを表示</strong>につなぎ、「もう元気いっぱい」と書きます。</li><li><strong>▶  再生</strong>をタッチします。HPが50から60になり、メッセージにもそう出ます。</li></ol></div>
 <p class="tip">💡 カードの項目<strong>amount</strong>を変えてみてください（たとえば60）。HPは100までしか増えません。その次は、出力<strong>already_full</strong>のほうに進みます。</p>
 <h2 id="cases">6. メニューつきの項目</h2>
-<p class="tip">💡 テスト版219から使えます。</p>
+<p class="tip">💡 バージョン219から使えます。</p>
 <p>項目は、数字を書くものだけではありません。<code>=</code> のあとに書くもので、カードに何が出るかが決まります：</p>
 <div class="method"><ul><li><code>-- input: target = object</code>：シーンの<strong>オブジェクトのメニュー</strong>です。スクリプトはオブジェクトそのものを受けとります：<code>target.x</code>、<code>target.visible = false</code> など（何も選ばれていなければ <code>nil</code>）。</li><li><code>-- input: active = yes</code>（または <code>no</code>）：<strong>はい / いいえ</strong>のメニューです。スクリプトは <code>true</code> か <code>false</code> を受けとります。</li><li><code>-- input: mode = slow | fast</code>：<strong>選択肢のリスト</strong>です（slow = おそい、fast = はやい）。スクリプトは選ばれたテキストを受けとります。</li><li><code>-- input: counter = variable</code>：<strong>変数のメニュー</strong>です。スクリプトは変数の名前を受けとります：<code>get(counter)</code>、<code>set(counter, 5)</code>。</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 項目に緑のノードをつなぐと、いつもメニューより優先されます。</p>
 <h2 id="regles">覚えておきたいルール</h2>
-<div class="method"><ul><li><strong>項目は4つまで</strong>（<code>-- input:</code> の行が4つ。テスト版220より前は2つ）。項目には数字か式を入れられます。最初の2つには、緑のノードもつなげます。</li><li><strong>出力は2つまで</strong>。これとは別に「次に」があります。</li><li><code>-- outputs:</code> の行がなければ、ふつうのアクションと同じで、ノードの出力は1つだけです。</li><li>スクリプトが何も返さなければ（<code>return</code> がなければ）、「次に」にだけ進みます。</li><li>あとから見出しを変えると、もう置いてあるカードも自動で新しくなります（テスト版219から。それより前は、カードを削除して置き直してください）。</li><li>ない変数をスクリプトが使うと（ここでは <code>health</code>）、どの行に問題があるかをお知らせが教えてくれて、ゲームはそのまま続きます。</li></ul></div>
+<div class="method"><ul><li><strong>項目は4つまで</strong>（<code>-- input:</code> の行が4つ。バージョン220より前は2つ）。項目には数字か式を入れられます。最初の2つには、緑のノードもつなげます。</li><li><strong>出力は2つまで</strong>。これとは別に「次に」があります。</li><li><code>-- outputs:</code> の行がなければ、ふつうのアクションと同じで、ノードの出力は1つだけです。</li><li>スクリプトが何も返さなければ（<code>return</code> がなければ）、「次に」にだけ進みます。</li><li>あとから見出しを変えると、もう置いてあるカードも自動で新しくなります（バージョン219から。それより前は、カードを削除して置き直してください）。</li><li>ない変数をスクリプトが使うと（ここでは <code>health</code>）、どの行に問題があるかをお知らせが教えてくれて、ゲームはそのまま続きます。</li></ul></div>
 <h2 id="plus">もっと知りたい人へ</h2>
 <p>スクリプトは、ノードの見出しがなくても<strong>値を渡す</strong>ことができます。緑のノード<strong>スクリプトの値</strong>を置いて、スクリプトを選んでください。スクリプトが <code>return</code> で返したものが、その値になります。</p>
 <pre><code>-- input: n = 4

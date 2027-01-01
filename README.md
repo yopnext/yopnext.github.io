@@ -2,7 +2,7 @@
 
 # YopNext: no-code 2D and 3D game engine for Android and Windows
 
-**YopNext** lets you make 2D and 3D games on a tablet, a phone or a PC by connecting visual nodes, without programming. It is **the successor to [Yop2D](https://zinzin66.github.io/Yop2d-web/)**, by the same independent developer, with a brand-new core written in C++. It is **stable** and already lets you make complete games; it is still called a test version because it keeps getting new features, and it is not on Google Play yet.
+**YopNext** lets you make 2D and 3D games on a tablet, a phone or a PC by connecting visual nodes, without programming. It is **the successor to [Yop2D](https://zinzin66.github.io/Yop2d-web/)**, by the same independent developer, with a brand-new core written in C++. It is **stable** and already lets you make complete games, and it keeps getting new features. Free to download directly from the website, no ads.
 
 👉 **Website, help and downloads: https://yopnext.github.io/** · [Français](https://yopnext.github.io/fr/) · [13 languages](https://yopnext.github.io/)
 
@@ -17,7 +17,7 @@
 
 ## Links
 
-- [Download the test version](https://yopnext.github.io/#essai) (Android and Windows)
+- [Download YopNext](https://yopnext.github.io/#essai) (Android and Windows)
 - [The basics with nodes](https://yopnext.github.io/guides/en/bases.html): short recipes for beginners
 - [I want to make…](https://yopnext.github.io/en/recherche.html): type what you want to do, get the help page, the examples and the nodes
 - [All the nodes](https://yopnext.github.io/en/noeuds.html)
@@ -28,7 +28,7 @@
 
 ## En français
 
-**YopNext est un moteur de jeu 2D et 3D sans programmation, pour Android et Windows.** On crée ses jeux en reliant des nœuds, sur tablette, téléphone ou PC. C'est **le successeur de Yop2D**, par le même développeur indépendant. Il est stable et permet déjà de créer des jeux complets ; on l'appelle encore « version d'essai » parce qu'il s'enrichit régulièrement, et il n'est pas encore sur Google Play. Un projet fait avec Yop2D ne s'ouvre pas dans YopNext.
+**YopNext est un moteur de jeu 2D et 3D sans programmation, pour Android et Windows.** On crée ses jeux en reliant des nœuds, sur tablette, téléphone ou PC. C'est **le successeur de Yop2D**, par le même développeur indépendant. Il est stable et permet déjà de créer des jeux complets , et il s'enrichit régulièrement. Il se télécharge gratuitement sur son site, sans publicité. Un projet fait avec Yop2D ne s'ouvre pas dans YopNext.
 
 👉 **[Site, aides et téléchargement](https://yopnext.github.io/fr/)** · [Discord](https://discord.gg/nHqCcqHZNQ)
 

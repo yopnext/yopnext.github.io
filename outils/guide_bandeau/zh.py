@@ -4,7 +4,7 @@ MENU = "移动、旋转、倾斜（3D）"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "YopNext 里 3D 物体的小工具条：移动、旋转、倾斜、放大、贴地。可以做滑梯、屋顶或横放的木桶。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 280 起。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 280 起。截图为法语界面。"
 PIED = "YopNext · 移动、旋转、倾斜（3D）"
 BLOCS = [
  ('h2', "有什么用", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "屋顶：一边倾斜 35，另一边 -35"),
 
  ('h2', "在游戏中倾斜", 'jeu'),
- ('p', "**{N:Pencher un objet (3D)}** 节点可以在游戏运行时倾斜物体：吊桥、活板门、跷跷板。需要 YopNext 测试版 281 或更新的版本。"),
+ ('p', "**{N:Pencher un objet (3D)}** 节点可以在游戏运行时倾斜物体：吊桥、活板门、跷跷板。需要 YopNext 版本 281 或更新的版本。"),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}**：方向。**{N:Tout droit}** 让物体重新摆正。",
   "**{N:Angle (°)}**：和 **{N:Réglages}** 里的数字一样。**{N:Secondes}**：动作的时长；0 = 立刻。",

@@ -4,7 +4,7 @@ MENU = "Ajustes de un objeto"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "La ventana «Ajustes» de YopNext, en 2D y en 3D: cambiar la posición, el tamaño, la imagen, el color y la opacidad de un objeto, su material, y darle un sonido de motor."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254. Las capturas están en inglés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254. Las capturas están en inglés."
 PIED = "YopNext · Ajustes de un objeto"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Los demás ajustes de esta parte están en la guía [Comportamiento](guide:comportement)."),
 
  ('h2', "Deshacer un error", 'annuler'),
- ('p', "En la parte superior de la pantalla, junto a las pestañas, hay dos flechas: **↶** deshace lo que se acaba de hacer, **↷** lo rehace (a partir de la versión de prueba 259). Funcionan en las páginas **{N:Scène}** y **{N:Nœuds}**, con las variables y con las historias, hasta 60 veces seguidas."),
+ ('p', "En la parte superior de la pantalla, junto a las pestañas, hay dos flechas: **↶** deshace lo que se acaba de hacer, **↷** lo rehace (a partir de la versión 259). Funcionan en las páginas **{N:Scène}** y **{N:Nœuds}**, con las variables y con las historias, hasta 60 veces seguidas."),
  ('p', "Cada herramienta (música, animación, partículas…) tiene sus propias flechas. Un archivo eliminado (imagen, sonido…) no vuelve."),
 
  ('h2', "Si no funciona", 'souci'),

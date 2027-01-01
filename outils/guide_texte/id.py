@@ -4,7 +4,7 @@ MENU = "Teks"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, jendela Teks dipakai untuk menulis skor, petunjuk, atau pesan, menaruhnya dengan jari di adegan yang sebenarnya, serta memilih font, warna, dan garis tepinya."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 252. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 252. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · jendela Teks"
 BLOCS = [
  ('h2', "Yang akan kita buat", 'but'),

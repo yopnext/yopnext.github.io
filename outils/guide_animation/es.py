@@ -4,7 +4,7 @@ MENU = "Animación"
 SOUS_TITRE = "Guía · dibujos animados, hojas de sprites, objetos que se mueven"
 DESCRIPTION = "Con la herramienta Animación de YopNext haces andar a un personaje a partir de varias imágenes o de una hoja de sprites, y mueves cualquier objeto de la escena arrastrándolo con el dedo. Sin escribir nada, con una vista previa en la escena real."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 248. La herramienta Animación funciona en las escenas 2D. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 248. La herramienta Animación funciona en las escenas 2D. Las capturas están en francés."
 PIED = "YopNext · crear una animación"
 BLOCS = [
  ('h2', "Dos tipos de animación", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: la clave desaparece. La primera se queda siempre.",
  ]),
  ('tip', "Si la pantalla es pequeña, **desliza el menú de la derecha hacia arriba**: el botón **{N:Changer l'objet...}** está abajo del todo. Y **{N:Voir la scène} : {N:non}** oculta el decorado cuando te molesta."),
- ('p', "A la izquierda, **{N:En boucle}** repite el movimiento sin fin, **{N:Durée}** ajusta cuánto dura y **↶** vuelve atrás si te has equivocado. **↷** rehace lo que se deshizo (a partir de la versión de prueba 259)."),
+ ('p', "A la izquierda, **{N:En boucle}** repite el movimiento sin fin, **{N:Durée}** ajusta cuánto dura y **↶** vuelve atrás si te has equivocado. **↷** rehace lo que se deshizo (a partir de la versión 259)."),
 
  ('h2', "5. Andar mientras avanza: los bloques de imágenes", 'blocs'),
  ('p', "Un personaje que se desliza sin mover las patas queda raro. Por eso añades su animación **dentro** del movimiento:"),

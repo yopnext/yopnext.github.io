@@ -53,7 +53,7 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».
-- Dire « en test » (jamais « bêta ») ; ne pas dire de date ; ne jamais présenter le téléphone comme une limite.
+- JAMAIS « version de test », « en test », « essai N », « testeurs » ni « bêta » (01/01/2027, décision de l'utilisateur : c'est faux et ça fait fuir) : dire « YopNext », « version 314 ». Google Play n'est pas une finalité : YopNext se télécharge sur son site, ne pas présenter ça comme un manque ; ne jamais présenter le téléphone comme une limite.
 
 - Scripts dans les aides (`guide_scripts`, `guide_noeud_script`) : le français garde ses noms, les 12 autres langues montrent des noms anglais (CODES_EN et ORDRES_EN de codes.py). Nouveau morceau de script = sa version dans CODES_EN.
 - « Night Tower » (`night_tower`, essai_min 281) : fabriqué par `outils_essai/tour_defense/` du dépôt du moteur (branche `zinzin/serene-ritchie-7863jl`), ses 13 langues viennent de son propre `textes.py` : NE PAS le passer dans

@@ -3,7 +3,7 @@ MENU = "做一辆汽车（3D）"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 里做一辆能加速、刹车、漂移和跳跃的 3D 汽车，不用任何节点：操控方式、5 种预设、各项设置、用你自己的 3D 模型。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 282 起。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 282 起。截图为法语界面。"
 PIED = "YopNext · 做一辆汽车（3D）"
 BLOCS = [
 

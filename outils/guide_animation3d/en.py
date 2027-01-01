@@ -4,7 +4,7 @@ MENU = "3D animation"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Open a chest, make a robot wave, move a character's arms: YopNext's 3D animation tool animates a 3D model with your finger, with nothing else to install."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 267. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 267. The screenshots are in French."
 PIED = "YopNext · 3D animation"
 BLOCS = [
  ('h2', "What it is for", 'but'),

@@ -4,7 +4,7 @@ MENU = "Criar um nó com um script"
 SOUS_TITRE = "Guia · passo a passo, com capturas de tela"
 DESCRIPTION = "No YopNext, transformar um pequeno script Lua em nó: escrevê-lo, verificá-lo, encontrá-lo no menu “+” e ligá-lo aos outros nós."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 199. As capturas de tela estão em francês. Nelas, o nó se chama “Soigner” (Heal hero)."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 199. As capturas de tela estão em francês. Nelas, o nó se chama “Soigner” (Heal hero)."
 PIED = "YopNext · criar um nó com um script"
 BLOCS = [
  ('h2', "O que vamos fazer", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Escrever o script", 'ecrire'),
  ('ol', [
-  "Toque em **{N:Créer}**, escreva o nome do script e confirme: ele aparece na lista. (Antes do teste 219, ele se chama simplesmente “Script”.)",
+  "Toque em **{N:Créer}**, escreva o nome do script e confirme: ele aparece na lista. (Antes da versão 219, ele se chama simplesmente “Script”.)",
   "Toque em **{N:Modifier}**: a janela de escrita abre, com o teclado.",
   "Apague tudo e escreva (ou cole) o script abaixo.",
   "Toque em **{N:Enregistrer}**.",
  ]),
- ('tip', 'Na janela de escrita, as teclas ↶ e ↷ desfazem e refazem a última digitação, e ↻ gira a tela para escrever em pé (a partir do teste 219).'),
+ ('tip', 'Na janela de escrita, as teclas ↶ e ↷ desfazem e refazem a última digitação, e ↻ gira a tela para escrever em pé (a partir da versão 219).'),
  ('code', 'soigner'),
  ('p', "As três primeiras linhas formam o **cabeçalho**. É ele que transforma o script em nó:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Mude a caixa **amount** do cartão (por exemplo 60): a saúde sobe até 100 no máximo, e da próxima vez é a saída **already_full** que parte."),
 
  ('h2', '6. Caixas com menu', 'cases'),
- ('tip', 'A partir do teste 219.'),
+ ('tip', 'A partir da versão 219.'),
  ('p', 'Uma caixa não precisa ser um número para escrever. O que você põe depois do `=` decide o que o cartão mostra:'),
  ('ul', [
   '`-- input: target = object`: um **menu dos objetos** da cena. O script recebe o próprio objeto: `target.x`, `target.visible = false`… (ou `nil` se nada for escolhido).',
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Regras para lembrar", 'regles'),
  ('ul', [
-  "**4 caixas no máximo** (quatro linhas `-- input:`; 2 antes do teste 220). Uma caixa aceita um número ou uma fórmula; as duas primeiras também aceitam um nó verde.",
+  "**4 caixas no máximo** (quatro linhas `-- input:`; 2 antes da versão 220). Uma caixa aceita um número ou uma fórmula; as duas primeiras também aceitam um nó verde.",
   "**2 saídas no máximo**, além de “{N:ensuite}”.",
   "Sem a linha `-- outputs:`, o nó tem uma só saída, como uma ação comum.",
   "Se o script não devolver nada (sem `return`), só “{N:ensuite}” parte.",
-  "Se você mudar o cabeçalho depois, os cartões já colocados se atualizam sozinhos (a partir do teste 219; antes, apague o cartão e coloque-o de novo).",
+  "Se você mudar o cabeçalho depois, os cartões já colocados se atualizam sozinhos (a partir da versão 219; antes, apague o cartão e coloque-o de novo).",
   "Se o script usar uma variável que não existe (aqui `health`), uma faixa diz qual linha tem o problema, e o jogo continua.",
  ]),
 

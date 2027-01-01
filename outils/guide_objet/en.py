@@ -4,7 +4,7 @@ MENU = "Object settings"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "The “Settings” window of YopNext, in 2D and in 3D: change the position, size, image, colour and opacity of an object, its material, and give it an engine sound."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 254. The screenshots are in English."
+DEPUIS = "ℹ️ For YopNext, from version 254. The screenshots are in English."
 PIED = "YopNext · Object settings"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "The other settings of this section are in the [Behaviour](guide:comportement) guide."),
 
  ('h2', "Undo a mistake", 'annuler'),
- ('p', "At the top of the screen, next to the tabs, there are two arrows: **↶** undoes what was just done, **↷** redoes it (from test build 259). They work on the **{N:Scène}** and **{N:Nœuds}** pages, for variables and for stories, up to 60 times in a row."),
+ ('p', "At the top of the screen, next to the tabs, there are two arrows: **↶** undoes what was just done, **↷** redoes it (from version 259). They work on the **{N:Scène}** and **{N:Nœuds}** pages, for variables and for stories, up to 60 times in a row."),
  ('p', "Each tool (music, animation, particles…) has its own arrows. A deleted file (image, sound…) does not come back."),
 
  ('h2', "If it does not work", 'souci'),

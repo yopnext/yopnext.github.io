@@ -4,7 +4,7 @@ MENU = "Telecamera di una scena 3D"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Scegliere la vista di un gioco 3D in YopNext: dietro l'eroe, dai suoi occhi, dall'alto o come nell'editor, senza nessun nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254. Le schermate sono in francese."
 PIED = "YopNext · Telecamera di una scena 3D"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
@@ -47,7 +47,7 @@ BLOCS = [
  ('p', "Il nodo **{N:Vue de la caméra (3D)}** cambia la vista quando vuoi, per esempio quando si tocca un pulsante. Ha le stesse scelte; **{N:Vue normale}** rimette la telecamera come nell'editor."),
 
  ('h2', "Ruotare la telecamera con il dito", 'doigt'),
- ('p', "Dalla prova 278: un pollice fa camminare l'eroe, l'altro ruota la telecamera intorno a lui."),
+ ('p', "Dalla versione 278: un pollice fa camminare l'eroe, l'altro ruota la telecamera intorno a lui."),
  ('ol', [
   "Nella scheda **{N:Caméra}**, spunta **{N:Tourner la caméra au doigt}**.",
   "Avvia il gioco: un pollice sul joystick, l'altro scorre in qualsiasi altro punto dello schermo.",

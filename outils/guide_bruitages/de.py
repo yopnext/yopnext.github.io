@@ -3,7 +3,7 @@ MENU = "Soundeffekte"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "In YopNext machst du mit dem Werkzeug Soundeffekte die Töne für dein Spiel: Laser, Sprung, Münze, Explosion… Ton antippen, anhören, ändern und ins Spiel übernehmen. 29 fertige Töne und 435 echte aufgenommene Klänge."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 284."
+DEPUIS = "ℹ️ Für YopNext, ab Version 284."
 PIED = "YopNext · das Werkzeug Soundeffekte"
 BLOCS = [
  ('h2', "Ein Ton in drei Schritten", 'rapide'),

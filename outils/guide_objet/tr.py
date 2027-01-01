@@ -4,7 +4,7 @@ MENU = "Nesne ayarları"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'in “Ayarlar” penceresi, 2D ve 3D'de: bir nesnenin yerini, boyutunu, resmini, rengini, opaklığını ve malzemesini değiştir, ona motor sesi ver."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri İngilizcedir."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri İngilizcedir."
 PIED = "YopNext · Nesne ayarları"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Bu bölümün diğer ayarları [Davranış](guide:comportement) rehberindedir."),
 
  ('h2', "Bir hatayı geri almak", 'annuler'),
- ('p', "Ekranın üstünde, sekmelerin yanında iki ok vardır: **↶** son yapılanı geri alır, **↷** onu yeniden yapar (259 numaralı deneme sürümünden itibaren). **{N:Scène}** ve **{N:Nœuds}** sayfalarında, değişkenlerde ve hikâyelerde çalışırlar; art arda 60 kereye kadar."),
+ ('p', "Ekranın üstünde, sekmelerin yanında iki ok vardır: **↶** son yapılanı geri alır, **↷** onu yeniden yapar (259 numaralı sürümden itibaren). **{N:Scène}** ve **{N:Nœuds}** sayfalarında, değişkenlerde ve hikâyelerde çalışırlar; art arda 60 kereye kadar."),
  ('p', "Her aracın (müzik, animasyon, parçacıklar…) kendi okları vardır. Silinen bir dosya (resim, ses…) geri gelmez."),
 
  ('h2', "Çalışmıyorsa", 'souci'),

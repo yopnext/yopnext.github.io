@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <strong>العربية</strong> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ لتطبيق YopNext، ابتداءً من النسخة التجريبية 202. السكربتات اختيارية: يمكنك استخدام YopNext كله دون كتابة سطر واحد.</p>
+<p class="depuis">ℹ️ لتطبيق YopNext، ابتداءً من النسخة 202. السكربتات اختيارية: يمكنك استخدام YopNext كله دون كتابة سطر واحد.</p>
 <h2 id="quoi">ما هو السكربت؟</h2>
 <p>السكربت نص قصير يعطي YopNext أوامر، سطرًا بعد سطر. إنه يقوم بعمل العقد نفسه، لكن في بضعة أسطر بدلًا من بطاقات كثيرة. تُكتب الأوامر <strong>بالإنجليزية</strong> كما هي، في كل اللغات.</p>
 <p>السكربتات والعقد تعمل <strong>معًا</strong>: العقدة تشغّل السكربت، والسكربت يقرأ المتغيرات نفسها التي تستخدمها العقد ويغيّرها، بل يمكن للسكربت أن يصبح عقدة يضعها أي شخص دون أن يرى النص.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>عندما تلمس سكربتًا في القائمة، يعيد YopNext قراءته: فيخبرك أن السكربت مكتوب جيدًا، أو يعرض الخطأ ورقم سطره.</p>
 <h2 id="debout">الكتابة بالوضع العمودي على الهاتف</h2>
-<p>في أعلى نافذة الكتابة 3 أزرار: <strong>↶</strong> يتراجع عن آخر كتابة، و<strong>↷</strong> يعيدها، و<strong>↻</strong> يدير الشاشة لتكتب <strong>بالوضع العمودي</strong> (ابتداءً من النسخة التجريبية 219). في هذا الوضع تكون الشاشة أطول: ترى أسطرًا أكثر ولا تزعجك لوحة المفاتيح كثيرًا، وهذا أريح بكثير على الهاتف. وعندما تغلق النافذة، تعود الشاشة وحدها إلى الوضع الأفقي.</p>
+<p>في أعلى نافذة الكتابة 3 أزرار: <strong>↶</strong> يتراجع عن آخر كتابة، و<strong>↷</strong> يعيدها، و<strong>↻</strong> يدير الشاشة لتكتب <strong>بالوضع العمودي</strong> (ابتداءً من النسخة 219). في هذا الوضع تكون الشاشة أطول: ترى أسطرًا أكثر ولا تزعجك لوحة المفاتيح كثيرًا، وهذا أريح بكثير على الهاتف. وعندما تغلق النافذة، تعود الشاشة وحدها إلى الوضع الأفقي.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="الفيديو: زر ↻ لكتابة سكربت بالوضع العمودي" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>الفيديو: زر ↻ لكتابة سكربت بالوضع العمودي</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="نافذة الكتابة بالوضع الأفقي، مع ↶ ↷ ↻ في الأعلى (الصورة من الواجهة الفرنسية)" loading="lazy"><figcaption>نافذة الكتابة بالوضع الأفقي، مع ↶ ↷ ↻ في الأعلى (الصورة من الواجهة الفرنسية)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="السكربت نفسه بعد لمس ↻: الشاشة في الوضع العمودي" loading="lazy"><figcaption>السكربت نفسه بعد لمس ↻: الشاشة في الوضع العمودي</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 تظهر عصا التحكم والأزرار على الشاشة وحدها بمجرد أن يستخدمها سكربت.</p>
-<p>ابتداءً من النسخة التجريبية 219، يعرف السكربت أيضًا <strong>أي عنصر تحت الإصبع</strong>: <code>self.touched</code> يخبرك هل الإصبع على العنصر، و <code>touched_object</code> يعطي العنصر الملموس (أو <code>nil</code> إن لم يوجد)، و <code>object_at(x, y)</code> يعطي العنصر الموجود في مكان ما. وتعمل الكلمات نفسها في الصيغ، وهناك أيضًا العقدتان <strong>إذا كان الإصبع على العنصر</strong> و<strong>العنصر تحت الإصبع</strong>. وابتداءً من النسخة التجريبية 220، يمكن للسكربت الذي يعمل على عنصر أن يحتوي على دالة <code>on_tap()</code>: تعمل مرة واحدة، لحظة لمس الإصبع لهذا العنصر.</p>
+<p>ابتداءً من النسخة 219، يعرف السكربت أيضًا <strong>أي عنصر تحت الإصبع</strong>: <code>self.touched</code> يخبرك هل الإصبع على العنصر، و <code>touched_object</code> يعطي العنصر الملموس (أو <code>nil</code> إن لم يوجد)، و <code>object_at(x, y)</code> يعطي العنصر الموجود في مكان ما. وتعمل الكلمات نفسها في الصيغ، وهناك أيضًا العقدتان <strong>إذا كان الإصبع على العنصر</strong> و<strong>العنصر تحت الإصبع</strong>. وابتداءً من النسخة 220، يمكن للسكربت الذي يعمل على عنصر أن يحتوي على دالة <code>on_tap()</code>: تعمل مرة واحدة، لحظة لمس الإصبع لهذا العنصر.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>: اسم العقدة (Heal hero = علاج).</li><li><code>-- input: amount = 10</code>: <strong>خانة</strong> على البطاقة، مع قيمتها الأولى. وهي في السكربت متغير يحمل هذا الاسم. أربع خانات كحد أقصى (اثنتان قبل النسخة التجريبية 220).</li><li><code>-- outputs: healed, already_full</code>: <strong>مخرجان</strong> لكل منهما اسم. يختار السكربت بينهما بـ <code>return "healed"</code>. مخرجان كحد أقصى، بالإضافة إلى «ثم».</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>: اسم العقدة (Heal hero = علاج).</li><li><code>-- input: amount = 10</code>: <strong>خانة</strong> على البطاقة، مع قيمتها الأولى. وهي في السكربت متغير يحمل هذا الاسم. أربع خانات كحد أقصى (اثنتان قبل النسخة 220).</li><li><code>-- outputs: healed, already_full</code>: <strong>مخرجان</strong> لكل منهما اسم. يختار السكربت بينهما بـ <code>return "healed"</code>. مخرجان كحد أقصى، بالإضافة إلى «ثم».</li></ul></div>
 <p class="tip">💡 الأسماء من اختيارك: الأوامر وحدها (<code>return</code> و <code>wait</code> و <code>show</code>…) تبقى كما هي. اكتب الاسم نفسه بالطريقة نفسها في كل مكان. والأسهل داخل السكربت أن تستعمل حروفًا لاتينية دون مسافات.</p>
 <p>يمكن للسكربت أيضًا أن <strong>يعطي قيمة</strong> لعقدة خضراء. ضع العقدة الخضراء <strong>قيمة من سكربت</strong> واختر السكربت: قيمتها هي ما يعيده السكربت بـ <code>return</code>.</p>
 <pre><code>-- input: n = 4

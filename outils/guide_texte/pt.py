@@ -4,7 +4,7 @@ MENU = "Texto"
 SOUS_TITRE = "Guia · com capturas de tela"
 DESCRIPTION = "No YopNext, a janela Texto serve para escrever uma pontuação, uma instrução ou uma mensagem, colocá-la com o dedo na cena de verdade e escolher a fonte, a cor e o contorno."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 252. As capturas estão em francês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 252. As capturas estão em francês."
 PIED = "YopNext · a janela Texto"
 BLOCS = [
  ('h2', "O que vamos fazer", 'but'),

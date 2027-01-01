@@ -4,7 +4,7 @@ MENU = "Ritocco"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "In YopNext, lo strumento Ritocco corregge i piccoli difetti di un'immagine senza uscire dal motore: cancellare un tratto di troppo, rendere trasparente uno sfondo, ridipingere un dettaglio, ritagliare, capovolgere, schiarire. Ci si disegna anche in pixel art, immagine per immagine."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione di prova 279. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 279. Le schermate sono in francese."
 PIED = "YopNext · lo strumento Ritocco"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
