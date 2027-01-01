@@ -1,0 +1,65 @@
+"""Guide « Peindre un décor (2D) » (YopNext), langue : en. Mise en forme : voir outils/generer_site.py."""
+TITRE = "Paint your scenery in 2D in YopNext: brush, rectangle and eraser"
+MENU = "Painting scenery (2D)"
+SOUS_TITRE = "Guide · with screenshots"
+DESCRIPTION = "Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect."
+RETOUR = "← Yop2D"
+DEPUIS = "ℹ️ For YopNext, from version 314."
+PIED = "YopNext · Painting scenery (2D)"
+BLOCS = [
+ ('h2', "What it is for", 'but'),
+ ('p', "Instead of placing images one by one, you paint them with your finger: a floor, a wall or a row of coins in a single gesture. And you choose what the hero can or cannot walk through."),
+
+ ('h2', "Open the brush", 'ouvrir'),
+ ('img', 'pinceau2d_1.jpg', "The bar at the bottom: the tools, then your images"),
+ ('ol', [
+  "In a 2D scene, tap **{N:+ Ajouter...}**, then **{N:Outils}**, **{N:Pinceau de décor}** and **{N:Ajouter}**.",
+  "The grid turns on and a bar opens at the bottom of the screen.",
+  "Tap an image. To add a new one, tap the first tile of the bar.",
+ ]),
+ ('tip', "Another way: the grid window has a **{N:Peindre avec cette grille...}** button. To choose the cell size, read [The snap grid (2D)](guide:grille-2d)."),
+
+ ('h2', "Paint, fill, erase", 'peindre'),
+ ('img', 'pinceau2d_2.jpg', "The stone wall is drawn during the gesture, with its size in cells"),
+ ('ul', [
+  "**{N:Pinceau}**: tap a cell, or drag your finger to fill several.",
+  "**{N:Rectangle}**: drag from one corner to the other, and the whole inside is filled.",
+  "**{N:Gomme}**: drag over what is painted to remove it. Anything you placed another way is safe.",
+  "**−** and **+**: a large image, such as a tree, can take several cells.",
+ ]),
+ ('tip', "Drag with two fingers to move the view, and tap ↶ to undo the last gesture."),
+
+ ('h2', "Background, solid or object?", 'choix'),
+ ('p', "Before painting, choose what the image will do:"),
+ ('ul', [
+  "**{N:Décor}**: the hero walks in front of it, nothing blocks. For a tree, a bush, a flower.",
+  "**{N:Solide}**: the hero walks on it and bumps into it. For a floor or a wall.",
+  "**{N:Objet}**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.",
+ ]),
+ ('p', "While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice."),
+
+ ('h2', "Change what is already painted", 'changer'),
+ ('img', 'pinceau2d_3.jpg', "The first brick is now background, the other two are still solid"),
+ ('ol', [
+  "Tap the image in the bar, then **{N:Décor}**, **{N:Solide}** or **{N:Objet}**. Nothing changes in the scene yet.",
+  "Slide your finger over the pieces to change: only those change.",
+  "Or tap **{N:Tout changer (%1)}**: all the pieces of this image change. The number tells you how many.",
+ ]),
+ ('tip', "Look at the orange outline: if it disappears, the hero can now walk through that piece."),
+
+ ('h2', "Move the bar out of the way", 'bandeau'),
+ ('ul', [
+  "**The two arrows**: the bar moves to the top or the bottom of the screen.",
+  "**The triangle**: it folds up, so you can see the scene better.",
+  "**The cross**: it closes. To carry on later, tap your **{N:Décor peint}** in the scene, then **{N:Peindre...}** in its settings.",
+ ]),
+
+ ('h2', "If it does not work", 'souci'),
+ ('ul', [
+  "**The hero falls through the floor**: it has no orange outline. Choose its image, tap **{N:Solide}**, then **{N:Tout changer (%1)}**.",
+  "**The hero bumps into a tree**: the opposite case, choose **{N:Décor}** for that tree.",
+  "**My finger moves the view instead of painting**: no tool is on. Tap **{N:Pinceau}**.",
+  "**I cannot collect a coin**: it is painted as background. Choose **{N:Objet}**, then use the **{N:Quand se touchent}** node.",
+ ]),
+ ('p', "In 3D, the grid has its own brush: read [Building with the grid (3D)](guide:grille)."),
+]

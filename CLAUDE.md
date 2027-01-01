@@ -43,7 +43,10 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   31/12/2026, versions 308 et 309 : aide « Créer un parcours » (`parcours`, `outils/guide_parcours/`, 13 langues, hors fr / en PAS RELUES), nœud « Suivre le parcours » mis à jour dans la page des nœuds, idée `parcours` de la recherche.
   5 photos du robot du moteur, en français (`parcours_1` à `_5.jpg` = `parcours_1`, `2`, `3`, `5`, `6.png` du cas `parcours_tablette`). Section `#autre-scene` (Assets › Parcours) = version 309 : à fusionner quand la 309 est dans les Releases.
   31/12/2026, version 310 : aide « La grille aimantée (2D) » (`grille-2d`, `outils/guide_grille2d/`, 13 langues, hors fr / en PAS RELUES), lien depuis l'aide `grille` (3D), idée `grille-2d` de la recherche. 4 photos en français par `photos.py` du même dossier
-  (petit niveau dessiné par le script, vrais touchers). À fusionner quand la 310 est dans les Releases. À COMPLÉTER quand la 2D aura le pinceau, le rectangle et la gomme.
+  (petit niveau dessiné par le script, vrais touchers). À fusionner quand la 310 est dans les Releases.
+  01/01/2027, version 314 : aide « Peindre un décor (2D) » (`pinceau-2d`, `outils/guide_pinceau2d/`, 13 langues, hors fr / en PAS RELUES) : pinceau, rectangle, gomme, Décor / Solide / Objet, « Tout changer ». 3 photos en français par `photos.py` du même dossier
+  (projet `essai_312-1.zip` du dépôt du moteur, vrais touchers ; il faut xdotool). Lien depuis `grille-2d`, idée `pinceau-2d` de la recherche. À fusionner quand la 314 est dans les Releases. À COMPLÉTER quand on pourra découper une planche d'images (315).
+  `{N:Tout changer (%1)}` montre « Tout changer ».
   31/12/2026, version 311 : aide « scripts », section 7 : plusieurs doigts (`finger_x(2)`, `finger_y(2)`, `finger_down(2)`, `touch_count`, `self.finger`), exemple `doigts` de codes.py et 3 lignes du tableau des ordres (13 langues, hors fr / en PAS RELUES). À fusionner quand la 311 est dans les Releases.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.

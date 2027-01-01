@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: mette l'oggetto scelto nella casella più vicina. Comodo per un livello già iniziato.",
   "**{N:Voir}** e **{N:Aimanter}** sono separati: puoi vedere la griglia senza che gli oggetti si attacchino.",
  ]),
+ ('tip', "Per riempire un intero livello con il dito, leggi [Dipingere uno scenario (2D)](guide:pinceau-2d)."),
 
  ('h2', "Le altre impostazioni", 'reglages'),
  ('img', 'grille2d_4.jpg', "Tocca {N:Plus...} per vedere tutto"),

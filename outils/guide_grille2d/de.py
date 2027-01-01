@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: setzt das gewählte Objekt ins nächste Feld. Praktisch für ein schon begonnenes Level.",
   "**{N:Voir}** und **{N:Aimanter}** sind getrennt: Du kannst das Raster sehen, ohne dass Objekte einrasten.",
  ]),
+ ('tip', "Um ein ganzes Level mit dem Finger zu füllen, lies [Eine Kulisse malen (2D)](guide:pinceau-2d)."),
 
  ('h2', "Die anderen Einstellungen", 'reglages'),
  ('img', 'grille2d_4.jpg', "Tippe auf {N:Plus...}, um alles zu sehen"),

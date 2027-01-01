@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paint your scenery in 2D in YopNext: brush, rectangle and eraser | YopNext</title>
+<meta name="description" content="Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.">
+<link rel="canonical" href="https://yopnext.github.io/guides/en/pinceau-2d.html">
+<meta property="og:title" content="Paint your scenery in 2D in YopNext: brush, rectangle and eraser | YopNext">
+<meta property="og:description" content="Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/pinceau-2d.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/pinceau-2d.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/pinceau-2d.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/pinceau-2d.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/pinceau-2d.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/pinceau-2d.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/pinceau-2d.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/pinceau-2d.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/pinceau-2d.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/pinceau-2d.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/pinceau-2d.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/pinceau-2d.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/pinceau-2d.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/pinceau-2d.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Help ▾</summary><div class="liste">
+<details><summary>🚀 Getting started</summary><a href="accueil.html">The home screen</a><a href="bases.html">The basics with nodes</a><a href="essentiel.html">The essentials</a><a href="langue.html">Choosing the language</a></details>
+<details><summary>🧩 Nodes, variables and scripts</summary><a href="../../en/noeuds.html">🧩 All the nodes</a><a href="variables.html">Variables</a><a href="tableaux.html">Data tables</a><a href="scripts.html">Scripts in YopNext</a><a href="noeud-script.html">Create a node with a script</a></details>
+<details open><summary>🎮 Objects and scenes</summary><a href="objet.html">Object settings</a><a href="parents.html">Parents and groups</a><a href="comportement.html">Behaviour</a><a href="zone.html">Contact area</a><a href="zone-points.html">Multi-point zone</a><a href="grille-2d.html">The snap grid (2D)</a><a href="pinceau-2d.html" class="ici" aria-current="page">Painting scenery (2D)</a><a href="parcours.html">Create a path</a><a href="pantin.html">Physics puppet</a><a href="voiture.html">Make a car (3D)</a><a href="prendre.html">Pick up and throw an object</a><a href="prefab.html">Prefab</a><a href="interface.html">Buttons and interface</a><a href="scene.html">Scene settings</a><a href="parallaxe.html">Parallax background</a><a href="lumieres.html">Setting up lights</a><a href="camera-3d.html">Camera of a 3D scene</a><a href="bandeau.html">Move, turn, tilt (3D)</a><a href="grille.html">Building with the grid (3D)</a><a href="terrain.html">3D terrain</a></details>
+<details><summary>🎨 Images, text and music</summary><a href="texte.html">Text</a><a href="titres.html">Titles</a><a href="retouche.html">Retouch</a><a href="animation.html">Animation</a><a href="animation-3d.html">3D animation</a><a href="particules.html">Particle effects</a><a href="bruitages.html">Sound effects</a><a href="musique.html">Music</a><a href="video.html">Video</a></details>
+<details><summary>📖 Stories and portraits</summary><a href="novel.html">Novel mode</a><a href="portrait.html">Animated portrait</a></details>
+<details><summary>📦 Sharing your game, YopNext on PC</summary><a href="projet.html">Project menu</a><a href="pc.html">YopNext on PC</a></details>
+</div></details>
+<a class="chercher" href="../../en/recherche.html">🔍 Search</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/">← Yop2D</a>
+</nav>
+<header>
+<h1>Paint your scenery in 2D in YopNext: brush, rectangle and eraser</h1>
+<p>Guide · with screenshots</p>
+<p class="langues" dir="ltr"><a href="../fr/pinceau-2d.html" hreflang="fr">Français</a> · <strong>English</strong> · <a href="../es/pinceau-2d.html" hreflang="es">Español</a> · <a href="../de/pinceau-2d.html" hreflang="de">Deutsch</a> · <a href="../it/pinceau-2d.html" hreflang="it">Italiano</a> · <a href="../pt/pinceau-2d.html" hreflang="pt">Português</a> · <a href="../ru/pinceau-2d.html" hreflang="ru">Русский</a> · <a href="../id/pinceau-2d.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/pinceau-2d.html" hreflang="tr">Türkçe</a> · <a href="../zh/pinceau-2d.html" hreflang="zh">中文</a> · <a href="../ja/pinceau-2d.html" hreflang="ja">日本語</a> · <a href="../ar/pinceau-2d.html" hreflang="ar">العربية</a> · <a href="../fa/pinceau-2d.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">ℹ️ For YopNext, from version 314.</p>
+<h2 id="but">What it is for</h2>
+<p>Instead of placing images one by one, you paint them with your finger: a floor, a wall or a row of coins in a single gesture. And you choose what the hero can or cannot walk through.</p>
+<h2 id="ouvrir">Open the brush</h2>
+<figure class="capture"><img src="../img/pinceau2d_1.jpg" alt="The bar at the bottom: the tools, then your images" loading="lazy"><figcaption>The bar at the bottom: the tools, then your images</figcaption></figure>
+<div class="method"><ol><li>In a 2D scene, tap <strong>+ Add...</strong>, then <strong>Tools</strong>, <strong>Decor brush</strong> and <strong>Add</strong>.</li><li>The grid turns on and a bar opens at the bottom of the screen.</li><li>Tap an image. To add a new one, tap the first tile of the bar.</li></ol></div>
+<p class="tip">💡 Another way: the grid window has a <strong>Paint with this grid...</strong> button. To choose the cell size, read <a href="grille-2d.html">The snap grid (2D)</a>.</p>
+<h2 id="peindre">Paint, fill, erase</h2>
+<figure class="capture"><img src="../img/pinceau2d_2.jpg" alt="The stone wall is drawn during the gesture, with its size in cells" loading="lazy"><figcaption>The stone wall is drawn during the gesture, with its size in cells</figcaption></figure>
+<div class="method"><ul><li><strong>Brush</strong>: tap a cell, or drag your finger to fill several.</li><li><strong>Rectangle</strong>: drag from one corner to the other, and the whole inside is filled.</li><li><strong>Eraser</strong>: drag over what is painted to remove it. Anything you placed another way is safe.</li><li><strong>−</strong> and <strong>+</strong>: a large image, such as a tree, can take several cells.</li></ul></div>
+<p class="tip">💡 Drag with two fingers to move the view, and tap ↶ to undo the last gesture.</p>
+<h2 id="choix">Background, solid or object?</h2>
+<p>Before painting, choose what the image will do:</p>
+<div class="method"><ul><li><strong>Background</strong>: the hero walks in front of it, nothing blocks. For a tree, a bush, a flower.</li><li><strong>Solid</strong>: the hero walks on it and bumps into it. For a floor or a wall.</li><li><strong>Object</strong>: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.</li></ul></div>
+<p>While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice.</p>
+<h2 id="changer">Change what is already painted</h2>
+<figure class="capture"><img src="../img/pinceau2d_3.jpg" alt="The first brick is now background, the other two are still solid" loading="lazy"><figcaption>The first brick is now background, the other two are still solid</figcaption></figure>
+<div class="method"><ol><li>Tap the image in the bar, then <strong>Background</strong>, <strong>Solid</strong> or <strong>Object</strong>. Nothing changes in the scene yet.</li><li>Slide your finger over the pieces to change: only those change.</li><li>Or tap <strong>Change all</strong>: all the pieces of this image change. The number tells you how many.</li></ol></div>
+<p class="tip">💡 Look at the orange outline: if it disappears, the hero can now walk through that piece.</p>
+<h2 id="bandeau">Move the bar out of the way</h2>
+<div class="method"><ul><li><strong>The two arrows</strong>: the bar moves to the top or the bottom of the screen.</li><li><strong>The triangle</strong>: it folds up, so you can see the scene better.</li><li><strong>The cross</strong>: it closes. To carry on later, tap your <strong>Painted decor</strong> in the scene, then <strong>Paint...</strong> in its settings.</li></ul></div>
+<h2 id="souci">If it does not work</h2>
+<div class="method"><ul><li><strong>The hero falls through the floor</strong>: it has no orange outline. Choose its image, tap <strong>Solid</strong>, then <strong>Change all</strong>.</li><li><strong>The hero bumps into a tree</strong>: the opposite case, choose <strong>Background</strong> for that tree.</li><li><strong>My finger moves the view instead of painting</strong>: no tool is on. Tap <strong>Brush</strong>.</li><li><strong>I cannot collect a coin</strong>: it is painted as background. Choose <strong>Object</strong>, then use the <strong>When they touch</strong> node.</li></ul></div>
+<p>In 3D, the grid has its own brush: read <a href="grille.html">Building with the grid (3D)</a>.</p>
+<p class="tip">🚀 <strong>YopNext gets better regularly!</strong> It may be a little ahead of this help: a button may have moved, or something new may not be explained yet. Want to try it, have a question or an idea? Come and see us on <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, we will be happy to answer.</p>
+</main>
+<footer>YopNext · Painting scenery (2D)<br><a href="../../confidentialite.html#en">Privacy</a></footer>
+</body>
+</html>

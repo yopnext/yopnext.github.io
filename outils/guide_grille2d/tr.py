@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: seçili nesneyi en yakın kareye koyar. Başlanmış bir bölüm için kullanışlıdır.",
   "**{N:Voir}** ve **{N:Aimanter}** ayrıdır: nesneler yapışmadan ızgarayı görebilirsiniz.",
  ]),
+ ('tip', "Bütün bir bölümü parmağınla doldurmak için şunu oku: [Dekor boyama (2D)](guide:pinceau-2d)."),
 
  ('h2', "Diğer ayarlar", 'reglages'),
  ('img', 'grille2d_4.jpg', "Hepsini görmek için {N:Plus...} düğmesine dokunun"),

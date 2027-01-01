@@ -163,6 +163,7 @@ fichiers | YopNext'in okuyabildiği dosyalar (resim, ses, 3D…) | dosya dosyala
 unites | Birimler ve sahnenin merkezi (metre, X, Y) | birim birimler ölçü metre piksel pikseller derece saniye merkez orta başlangıç sıfır koordinat koordinatlar eksen eksenler x y z konum yer köşe boyut resim çözünürlük
 pencher-3d | 3D nesneyi eğmek, döndürmek, büyütmek | eğmek eğim döndürmek yatırmak düzeltmek dik büyütmek uzatmak boyut yere koymak taşımak çubuk halka halkalar oklar kaydırak rampa çatı fıçı açı seçimi kaldırmak asma köprü kapak tahterevalli menteşe oyun sırasında
 grille-2d | Platformları 2D ızgarayla hizalamak | ızgara mıknatıslı kare kareler hizala yapıştır kenar platform platformlar zemin karo boşluk düz koy bölüm dekor boyut renk 2d
+pinceau-2d | 2D'de dekor, zemin veya duvar boyamak | boyamak boya fırça dikdörtgen silgi silmek doldurmak dekor arka plan zemin yer duvar katı içinden geçmek engellemek karo karolar tile tilemap kare seviye bölüm hızlı çok resim nesne altın parmak çizgi turuncu mor
 grille-3d | Ev inşa etmek, parçaları 3D'de birleştirmek | inşa bina ev duvar duvarlar zemin yol şehir parça parçalar kit yapıştır kenar hizala ızgara mıknatıslı kare kat fırça dikdörtgen silgi katı geçmek aynı hepsi
 prendre | Bir nesneyi almak, tutmak ve fırlatmak | alma al almak toplama tutma tutmak taşıma el fırlatma fırlatmak atmak kavis top bomba taş silah birinci şahıs fps
 hud | Oyuncunun joystick'ini ve düğmelerini değiştirmek | hud arayüz joystick kontrol kumanda düğme buton zıplama eylem renk resim değiştirme özelleştirme görünüm ekran oyuncu

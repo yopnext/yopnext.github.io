@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: põe o objeto escolhido na casa mais próxima. Prático para uma fase já começada.",
   "**{N:Voir}** e **{N:Aimanter}** são separados: você pode ver a grade sem que os objetos colem nela.",
  ]),
+ ('tip', "Para preencher uma fase inteira com o dedo, leia [Pintar um cenário (2D)](guide:pinceau-2d)."),
 
  ('h2', "Os outros ajustes", 'reglages'),
  ('img', 'grille2d_4.jpg', "Toque em {N:Plus...} para ver tudo"),

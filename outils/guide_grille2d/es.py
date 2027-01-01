@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**: pone el objeto elegido en la casilla más cercana. Práctico para un nivel ya empezado.",
   "**{N:Voir}** y **{N:Aimanter}** van por separado: puedes ver la cuadrícula sin que los objetos se peguen.",
  ]),
+ ('tip', "Para llenar todo un nivel con el dedo, lee [Pintar un decorado (2D)](guide:pinceau-2d)."),
 
  ('h2', "Los otros ajustes", 'reglages'),
  ('img', 'grille2d_4.jpg', "Toca {N:Plus...} para verlo todo"),

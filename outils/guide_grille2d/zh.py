@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Coller l'objet}**：把所选对象放进最近的格子。适合已经开始制作的关卡。",
   "**{N:Voir}** 和 **{N:Aimanter}** 是分开的：可以只看网格而不吸附。",
  ]),
+ ('tip', "想用手指填满整个关卡，请看 [绘制布景（2D）](guide:pinceau-2d)。"),
 
  ('h2', "其他设置", 'reglages'),
  ('img', 'grille2d_4.jpg', "点 {N:Plus...} 查看全部"),
