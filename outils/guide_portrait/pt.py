@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**: {N:À gauche}, {N:À droite}, {N:Tout droit} ou {N:Toute seule}.",
  ]),
  ('p', "Por exemplo: **{N:Au démarrage}** → **{N:Faire parler (portrait)}** durante 3 segundos, enquanto um texto aparece."),
+ ('tip', "Um exemplo para abrir: o jogo **Space 2** (página Exemplos do YopNext). Os dois personagens que falam pelo rádio são retratos: estão em {N:Assets} → {N:Portraits}, e o nó **{N:Faire parler (portrait)}** está na cena “Menu”."),
 
  ('h2', "Para ir mais longe", 'plus'),
  ('p', "Um retrato é perfeito para histórias: leia [O modo Novel](guide:novel) para montar uma história em cartões."),

@@ -68,6 +68,7 @@ BLOCS = [
   "**{N:Pencher la tête (portrait)}**：{N:À gauche}、{N:À droite}、{N:Tout droit}或{N:Toute seule}。",
  ]),
  ('p', "例如：**{N:Au démarrage}** → **{N:Faire parler (portrait)}**，持续 3 秒，同时显示一段文本。"),
+ ('tip', "可以打开的示例：游戏 **Space 2**（YopNext 的示例页面）。通过无线电说话的两个角色就是头像：在 {N:Assets} → {N:Portraits} 里可以找到，节点 **{N:Faire parler (portrait)}** 在“Menu”场景里。"),
 
  ('h2', "更进一步", 'plus'),
  ('p', "头像非常适合用来讲故事：请看 [Novel 模式](guide:novel)，学习用卡片搭建故事。"),
