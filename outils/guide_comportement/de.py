@@ -4,7 +4,7 @@ MENU = "Verhalten"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "In YopNext lässt das Verhalten ein Objekt laufen, springen, fallen oder patrouillieren, ganz ohne Knoten. Die 8 Bewegungsarten und alle ihre Einstellungen, mit Screenshots."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 254. Die Screenshots sind auf Englisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 254. Die Screenshots sind auf Englisch."
 PIED = "YopNext · Verhalten"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -95,10 +95,10 @@ BLOCS = [
  ('p', "Mit **{N:Glissé au doigt}** nimmt der Spieler das Objekt und bewegt es mit dem Finger. Lässt er es los, fällt es. Für ein Puzzle setze **{N:Gravité (0 = flotte)}** auf 0: Es bleibt, wo man es loslässt."),
 
  ('h2', "In 3D", '3d'),
- ('p', "Das Fenster ist dasselbe, mit weniger Einstellungen. **{N:Personnage de plateforme}** heißt dort **{N:Personnage (joystick, saut)}**, und **{N:Personnage vu de dessus}** gibt es nicht. Ab Testversion 282 gibt es auch **{N:Voiture}**: Lies [Ein Auto bauen](guide:voiture)."),
+ ('p', "Das Fenster ist dasselbe, mit weniger Einstellungen. **{N:Personnage de plateforme}** heißt dort **{N:Personnage (joystick, saut)}**, und **{N:Personnage vu de dessus}** gibt es nicht. Ab Version 282 gibt es auch **{N:Voiture}**: Lies [Ein Auto bauen](guide:voiture)."),
 
  ('h2', "In 3D in ein Haus gehen: die feste Form", 'forme'),
- ('p', "Ab Test 271 sagt die Einstellung **{N:Forme solide}** (Spalte **{N:Physique}**), welche Form die anderen Objekte aufhält. Ein 3D-Modell, das du von **{N:Décor (traversable)}** auf **{N:Solide (ne bouge pas)}** umstellst, bekommt von selbst **{N:Exacte}**. In einem alten Projekt wählst du sie selbst."),
+ ('p', "Ab Version 271 sagt die Einstellung **{N:Forme solide}** (Spalte **{N:Physique}**), welche Form die anderen Objekte aufhält. Ein 3D-Modell, das du von **{N:Décor (traversable)}** auf **{N:Solide (ne bouge pas)}** umstellst, bekommt von selbst **{N:Exacte}**. In einem alten Projekt wählst du sie selbst."),
  ('ul', [
   "**{N:Boîte}**: ein unsichtbarer Quader um das Modell. Einfach und schnell, aber man kann nicht hinein.",
   "**{N:Exacte}**: die echte Form des Modells mit ihren Hohlräumen: Man geht durch die Tür hinein und unter dem Bogen durch.",
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "Die Tür ist offen: Der Ritter geht zwischen den beiden Häusern durch"),
  ('tip', "Mit **{N:Exacte}** hält ein animiertes Teil dort auf, wo man es sieht: Tür zu, man wird gestoppt; Tür offen, man kommt durch. Schiebt die Tür deine Figur beim Öffnen weg, drehe das Objekt um 180°."),
  ('att', "Ein Objekt mit **{N:Tombe (gravité)}** hat nie Hohlräume, auch nicht mit **{N:Exacte}**: Eine Murmel bleibt nicht in einer fallenden Schüssel."),
- ('tip', "Tipp: Um allen gleichen Objekten dieselben Einstellungen zu geben, tippe oben im Fenster auf **{N:Appliquer aux pareils}** (Testversion 276). Siehe [Bauen mit dem Raster (3D)](guide:grille)."),
+ ('tip', "Tipp: Um allen gleichen Objekten dieselben Einstellungen zu geben, tippe oben im Fenster auf **{N:Appliquer aux pareils}** (Version 276). Siehe [Bauen mit dem Raster (3D)](guide:grille)."),
 
  ('h2', "Im Spiel ändern", 'jeu'),
  ('p', "Der Knoten **{N:Changer le comportement}** gibt einem Objekt im laufenden Spiel eine andere Bewegungsart: eine feste Kiste, die plötzlich fällt, eine Wache, die stehen bleibt. Wenn du das Spiel stoppst, ist alles wieder wie vorher."),

@@ -4,7 +4,7 @@ MENU = "Lo esencial"
 SOUS_TITRE = "Ficha para tener siempre a mano"
 DESCRIPTION = "Los archivos que YopNext sabe leer (imágenes, sonidos, músicas, 3D, vídeos, fuentes), las unidades (metros, segundos, grados), el centro de la escena y de los objetos, los límites."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 264."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 264."
 PIED = "YopNext · Lo esencial"
 BLOCS = [
  ('h2', "En 10 líneas", 'resume'),

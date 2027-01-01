@@ -4,7 +4,7 @@ MENU = "La schermata iniziale"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "La prima schermata di YopNext: ritrovare i progetti, creare un gioco, aprire un esempio, installare un modulo e regolare la lingua o la grandezza dei pulsanti."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254. Le schermate sono in inglese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254. Le schermate sono in inglese."
 PIED = "YopNext · La schermata iniziale"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),

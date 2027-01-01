@@ -3,7 +3,7 @@ MENU = "車を作る（3D）"
 SOUS_TITRE = "ガイド · スクリーンショット付き"
 DESCRIPTION = "YopNextで、加速・ブレーキ・ドリフト・ジャンプができる3Dの車を、ノードなしで作ります。操作方法、5つのプリセット、設定、自分の3Dモデルの使い方。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 282 以降。スクリーンショットはフランス語です。"
+DEPUIS = "ℹ️ YopNext バージョン 282 以降。スクリーンショットはフランス語です。"
 PIED = "YopNext · 車を作る（3D）"
 BLOCS = [
 

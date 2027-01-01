@@ -4,7 +4,7 @@ MENU = "Der Startbildschirm"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Der erste Bildschirm von YopNext: Projekte finden, ein Spiel erstellen, ein Beispiel öffnen, ein Modul installieren und Sprache oder Größe der Knöpfe einstellen."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 254. Die Bilder sind auf Englisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 254. Die Bilder sind auf Englisch."
 PIED = "YopNext · Der Startbildschirm"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),

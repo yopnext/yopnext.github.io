@@ -4,7 +4,7 @@ MENU = "Building with the grid (3D)"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Build a house or a road in 3D in YopNext: the grid snaps pieces edge to edge, with a brush, a rectangle and an eraser, and the walls are solid."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 276. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 276. The screenshots are in French."
 PIED = "YopNext · Building with the grid (3D)"
 BLOCS = [
  ('h2', "What it is for", 'but'),

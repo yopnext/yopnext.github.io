@@ -4,7 +4,7 @@ MENU = "Kamera einer 3D-Szene"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Die Ansicht eines 3D-Spiels in YopNext wählen: hinter dem Helden, durch seine Augen, von oben oder wie im Editor, ganz ohne Knoten."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 254. Die Screenshots sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 254. Die Screenshots sind auf Französisch."
 PIED = "YopNext · Kamera einer 3D-Szene"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -47,7 +47,7 @@ BLOCS = [
  ('p', "Der Knoten **{N:Vue de la caméra (3D)}** wechselt die Ansicht, wann du willst, zum Beispiel beim Tippen auf einen Knopf. Er hat dieselben Möglichkeiten; **{N:Vue normale}** stellt die Kamera wieder wie im Editor ein."),
 
  ('h2', "Die Kamera mit dem Finger drehen", 'doigt'),
- ('p', "Ab Test 278: Ein Daumen lässt den Helden laufen, der andere dreht die Kamera um ihn herum."),
+ ('p', "Ab Version 278: Ein Daumen lässt den Helden laufen, der andere dreht die Kamera um ihn herum."),
  ('ol', [
   "Setze im Reiter **{N:Caméra}** das Häkchen bei **{N:Tourner la caméra au doigt}**.",
   "Starte das Spiel: ein Daumen auf dem Joystick, der andere gleitet irgendwo sonst über den Bildschirm.",

@@ -4,7 +4,7 @@ MENU = "Novel mode"
 SOUS_TITRE = "Overview · with screenshots"
 DESCRIPTION = "In YopNext, build a visual novel like a comic strip: every card is a real scene, you link the cards, choose when to move on to the next one, and add nodes only if you want to."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext. The screenshots come from test build 206, in French. This page will grow little by little."
+DEPUIS = "ℹ️ For YopNext. The screenshots come from version 206, in French. This page will grow little by little."
 PIED = "YopNext · Novel mode"
 BLOCS = [
  ('h2', "A story you build like a comic strip", 'idee'),

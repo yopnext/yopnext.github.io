@@ -4,7 +4,7 @@ MENU = "3D 动画"
 SOUS_TITRE = "指南 · 附截图"
 DESCRIPTION = "打开宝箱、让机器人挥手、移动角色的手臂：YopNext 的 3D 动画工具用手指就能让 3D 模型动起来，不需要安装其他软件。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 267 起。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 267 起。截图为法语界面。"
 PIED = "YopNext · 3D 动画"
 BLOCS = [
  ('h2', "有什么用", 'but'),

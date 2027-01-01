@@ -4,7 +4,7 @@ MENU = "Música"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "En YopNext, la herramienta Música crea la música de tu juego sin saber nada de solfeo: colocas bloques ya hechos, eliges entre 34 instrumentos o dejas que YopNext invente una música."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 243. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 243. Las capturas están en francés."
 PIED = "YopNext · la herramienta Música"
 BLOCS = [
  ('h2', "Lo que vamos a hacer", 'but'),
@@ -22,7 +22,7 @@ BLOCS = [
   "**A la izquierda**, los **{N:Instruments}**: una fila por instrumento. **{N:Muet}** lo hace callar, **{N:Seul}** hace callar a todos los demás, el **deslizador verde** ajusta su volumen.",
   "**A la derecha**, la cuadrícula: las columnas numeradas son los **compases** (el tiempo que pasa). Un rectángulo de color es un **bloque**.",
   "**Arriba**: el **nombre** de la música, **{N:▶ Écouter}**, la **{N:Vitesse}**, el número de compases (botones **–** y **+**) y **{N:Boucle}** (la música vuelve a empezar, sin corte).",
-  "**↶** y **↷** deshacen o rehacen, tantas veces como haga falta (a partir de la versión de prueba 259).",
+  "**↶** y **↷** deshacen o rehacen, tantas veces como haga falta (a partir de la versión 259).",
  ]),
  ('tip', "Con **dos dedos** sobre la cuadrícula, te mueves y amplías. Un dedo que se desliza por la columna de instrumentos la hace desplazarse."),
 

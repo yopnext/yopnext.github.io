@@ -4,7 +4,7 @@ MENU = "Animated portrait"
 SOUS_TITRE = "Guide · with a video and screenshots"
 DESCRIPTION = "In YopNext, a single picture of a character seen from the front becomes a living portrait: it blinks, breathes, tilts its head and talks. You outline the head, the eyes and the mouth with your finger."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 210. The video and the screenshots come from test build 211, in French."
+DEPUIS = "ℹ️ For YopNext, from version 210. The video and the screenshots come from version 211, in French."
 PIED = "YopNext · the animated portrait"
 BLOCS = [
  ('h2', "What we are going to do", 'but'),
@@ -43,7 +43,7 @@ BLOCS = [
   "**{N:Main}**: move the picture without drawing anything.",
   "**{N:Bouger}**: slide a whole part at once (a misplaced eye, for example).",
   "**{N:Enlever}**: tap a point without moving, it turns white; {N:Enlever} deletes it.",
-  "**↶** and **↷** undo or redo, as many times as you need (from test build 259). **{N:Tout voir}**: shows the whole picture.",
+  "**↶** and **↷** undo or redo, as many times as you need (from version 259). **{N:Tout voir}**: shows the whole picture.",
  ]),
  ('tip', "To **zoom**, spread two fingers on the picture, whatever tool is chosen. Nothing is drawn while you zoom."),
  ('img', 'portrait_4.jpg', "The outline of the left eye, as points: the white point is selected, {N:Enlever} is ready"),

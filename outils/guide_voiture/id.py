@@ -3,7 +3,7 @@ MENU = "Membuat mobil (3D)"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Mobil 3D yang melaju, mengerem, drift, dan melompat di YopNext, tanpa satu node pun: kontrol, 5 preset, pengaturan, model 3D-mu sendiri."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 282. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 282. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · Membuat mobil (3D)"
 BLOCS = [
 

@@ -3,7 +3,7 @@ TITRE = "Skrip di YopNext"
 SOUS_TITRE = "Panduan · melangkah lebih jauh dari node"
 DESCRIPTION = "Menulis skrip kecil di YopNext: membuat skrip, menjalankannya dengan node, variabel, objek, joystick, kamera, dan mengubah skrip menjadi node."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 202. Skrip tidak wajib: seluruh YopNext bisa dipakai tanpa menulis satu baris pun."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 202. Skrip tidak wajib: seluruh YopNext bisa dipakai tanpa menulis satu baris pun."
 TABLE = ("Yang ditulis", "Yang terjadi")
 PIED = "YopNext · panduan skrip"
 BLOCS = [
@@ -22,7 +22,7 @@ BLOCS = [
  ('code', 'premier'),
  ('p', "Saat kamu menyentuh skrip di daftar, YopNext memeriksanya lagi: YopNext menjawab “Skrip sudah benar”, atau menunjukkan kesalahannya beserta nomor barisnya."),
  ('h2', "Menulis dengan layar tegak, di ponsel", 'debout'),
- ('p', "Jendela penulisan punya 3 tombol di atas: **↶** membatalkan ketikan terakhir, **↷** mengulanginya, dan **↻** memutar layar supaya kamu bisa menulis dengan layar **tegak** (mulai versi uji 219). Saat tegak, layar jadi lebih tinggi: lebih banyak baris yang terlihat dan keyboard tidak terlalu menghalangi, jadi jauh lebih nyaman di ponsel. Saat jendela ditutup, layar kembali mendatar dengan sendirinya."),
+ ('p', "Jendela penulisan punya 3 tombol di atas: **↶** membatalkan ketikan terakhir, **↷** mengulanginya, dan **↻** memutar layar supaya kamu bisa menulis dengan layar **tegak** (mulai versi 219). Saat tegak, layar jadi lebih tinggi: lebih banyak baris yang terlihat dan keyboard tidak terlalu menghalangi, jadi jauh lebih nyaman di ponsel. Saat jendela ditutup, layar kembali mendatar dengan sendirinya."),
  ('video', 'uVZj8gs9XNE', "Videonya: tombol ↻ untuk menulis skrip dengan layar tegak"),
  ('img', 'scripts_ecrire_couche.jpg', "Jendela penulisan saat layar mendatar, dengan ↶ ↷ ↻ di atas (tangkapan layar dalam bahasa Prancis)"),
  ('img', 'scripts_ecrire_debout.jpg', "Skrip yang sama setelah ↻: layarnya tegak"),
@@ -62,7 +62,7 @@ BLOCS = [
  ('code', 'manette'),
  ('tip', "Joystick dan tombol muncul sendiri di layar begitu ada skrip yang memakainya."),
 
- ('p', "Mulai versi uji 219, skrip juga tahu **objek mana yang ada di bawah jari**: `self.touched` memberi tahu apakah jari ada di objek, `touched_object` memberikan objek yang disentuh (atau `nil` kalau tidak ada), dan `object_at(x, y)` memberikan objek yang ada di suatu tempat. Kata-kata yang sama juga bisa dipakai di rumus, dan ada node **{N:Si le doigt est sur l'objet}** serta **{N:Objet sous le doigt}**. Mulai versi uji 220, skrip yang dipasang pada objek juga bisa punya fungsi `on_tap()`: fungsi ini berjalan satu kali, tepat saat jari menyentuh objek itu."),
+ ('p', "Mulai versi 219, skrip juga tahu **objek mana yang ada di bawah jari**: `self.touched` memberi tahu apakah jari ada di objek, `touched_object` memberikan objek yang disentuh (atau `nil` kalau tidak ada), dan `object_at(x, y)` memberikan objek yang ada di suatu tempat. Kata-kata yang sama juga bisa dipakai di rumus, dan ada node **{N:Si le doigt est sur l'objet}** serta **{N:Objet sous le doigt}**. Mulai versi 220, skrip yang dipasang pada objek juga bisa punya fungsi `on_tap()`: fungsi ini berjalan satu kali, tepat saat jari menyentuh objek itu."),
  ('code', 'doigt'),
  ('p', "Mulai versi 311, **beberapa jari** dihitung sekaligus: setiap objek bereaksi pada jari yang menyentuhnya. Setiap jari punya nomor (1, 2, 3…) yang tetap sama sampai jari itu diangkat. `finger_x(2)` dan `finger_y(2)` memberikan posisi jari nomor 2, `finger_down(2)` memberi tahu apakah jari itu sedang menyentuh, `touch_count` menghitung jari yang menyentuh. `self.finger` memberikan nomor jari yang menahan objek (0 kalau tidak ada). Jari di joystick atau di tombol aksi tidak dihitung. Kata-kata yang sama juga bisa dipakai di rumus. Contoh: setiap objek mengikuti jari yang menahannya."),
  ('code', 'doigts'),
@@ -76,7 +76,7 @@ BLOCS = [
  ('code', 'noeud'),
  ('ul', [
   "`-- node: Heal hero`: nama node.",
-  "`-- input: amount = 10`: sebuah **kolom** di kartu, dengan nilai awalnya. Di dalam skrip, ini adalah variabel dengan nama itu. Maksimal empat kolom (dua sebelum versi uji 220).",
+  "`-- input: amount = 10`: sebuah **kolom** di kartu, dengan nilai awalnya. Di dalam skrip, ini adalah variabel dengan nama itu. Maksimal empat kolom (dua sebelum versi 220).",
   "`-- outputs: healed, already_full`: dua **keluaran** yang diberi nama. Skrip memilih dengan `return \"healed\"`. Maksimal dua keluaran, selain “{N:ensuite}”.",
  ]),
  ('tip', "Namanya bebas, dalam bahasa apa pun: hanya perintahnya (`return`, `wait`, `show`…) yang tidak boleh diubah. Pakai nama yang sama di semua tempat; paling mudah tanpa spasi."),
@@ -102,9 +102,9 @@ BLOCS = [
 ORDRES = {
  'bases': "Dasar-dasar", 'jeu': "Game", 'objets': "Objek", 'camera': "Kamera",
  'o_note': "Catatan untuk diri sendiri: YopNext tidak membacanya", 'o_local': "Variabel yang hanya ada di skrip", 'o_var': "Variabel game atau adegan",
- 'o_get': "Sama, lewat namanya (spasi, aksen)", 'o_if': "Jika… jika tidak", 'o_for': "Ulangi 10 kali", 'o_tap': "Saat objek disentuh (versi uji 220)", 'o_update': "Di setiap frame",
+ 'o_get': "Sama, lewat namanya (spasi, aksen)", 'o_if': "Jika… jika tidak", 'o_for': "Ulangi 10 kali", 'o_tap': "Saat objek disentuh (versi 220)", 'o_update': "Di setiap frame",
  'o_wait': "Tunggu 1,5 detik, lalu lanjut", 'o_stop': "Hentikan skrip ini", 'o_random': "Angka acak dari 1 sampai 6",
- 'o_time': "Lama bermain dalam detik", 'o_calc': "Rumus YopNext", 'o_joy': "Joystick, dari −1 sampai 1", 'o_touch': "Posisi jari; apakah jari sedang menyentuh?", 'o_finger': "Posisi jari nomor 2", 'o_finger_down': "Apakah jari nomor 2 sedang menyentuh? ; berapa jari yang menyentuh (versi 311)", 'o_self_finger': "Nomor jari yang menahannya, 0 kalau tidak ada (versi 311)", 'o_touched_object': "Objek di bawah jari; objek di tempat ini (versi uji 219)",
+ 'o_time': "Lama bermain dalam detik", 'o_calc': "Rumus YopNext", 'o_joy': "Joystick, dari −1 sampai 1", 'o_touch': "Posisi jari; apakah jari sedang menyentuh?", 'o_finger': "Posisi jari nomor 2", 'o_finger_down': "Apakah jari nomor 2 sedang menyentuh? ; berapa jari yang menyentuh (versi 311)", 'o_self_finger': "Nomor jari yang menahannya, 0 kalau tidak ada (versi 311)", 'o_touched_object': "Objek di bawah jari; objek di tempat ini (versi 219)",
  'o_tilt': "Kemiringan perangkat", 'o_button': "Apakah tombol game ini sedang ditahan?",
  'o_message': "Pesan singkat selama 2 detik", 'o_show': "Teks besar; menghapusnya", 'o_print': "Tulis ke log",
  'o_sound': "Putar suara (namanya, atau 1 sampai 4)", 'o_music': "Putar musik; hentikan musik", 'o_scene': "Pindah ke sebuah adegan",
@@ -113,6 +113,6 @@ ORDRES = {
  'o_objects': "Semua objek dengan suatu tag; semua objek", 'o_create': "Salinan objek", 'o_pos': "Posisinya",
  'o_taille': "Lebarnya, tingginya", 'o_size': "Skalanya (1 = normal), sudutnya", 'o_opacity': "Opasitasnya (0 sampai 100); terlihat atau tidak",
  'o_text': "Teksnya, tagnya, namanya", 'o_life': "Nyawanya; sebuah variabel objek", 'o_speed': "Kecepatannya",
- 'o_touches': "Apakah kedua objek ini bersentuhan?", 'o_touched': "Apakah jari ada di atasnya? (versi uji 219)", 'o_push': "Dorong (sudut, kekuatan); lompat", 'o_destroy': "Hancurkan; apakah masih ada?",
+ 'o_touches': "Apakah kedua objek ini bersentuhan?", 'o_touched': "Apakah jari ada di atasnya? (versi 219)", 'o_push': "Dorong (sudut, kekuatan); lompat", 'o_destroy': "Hancurkan; apakah masih ada?",
  'o_camera': "Kamera mengikuti objek; ditaruh di suatu tempat; tetap diam", 'o_camxy': "Posisi kamera", 'o_zoom': "Zoom; guncangan (detik)",
 }

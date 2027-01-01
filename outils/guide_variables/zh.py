@@ -4,7 +4,7 @@ MENU = "变量"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 中创建变量，用来计算分数、生命，或者记住名字：游戏变量、场景变量或对象变量，配有截图。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 254 起。截图为英语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 254 起。截图为英语界面。"
 PIED = "YopNext · 变量"
 BLOCS = [
  ('h2', "有什么用", 'but'),

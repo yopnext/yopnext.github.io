@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <strong>Deutsch</strong> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Für YopNext ab Testversion 199. Die Bildschirmfotos sind auf Französisch. Dort heißt der Knoten „Soigner“ (Heal hero).</p>
+<p class="depuis">ℹ️ Für YopNext ab Version 199. Die Bildschirmfotos sind auf Französisch. Dort heißt der Knoten „Soigner“ (Heal hero).</p>
 <h2 id="but">Was wir vorhaben</h2>
 <p>Wir schreiben ein kleines Skript, das den Helden heilt, und benutzen es dann wie jeden anderen Knoten: den Knoten <strong>Heal hero</strong> (heilen), mit einem Feld und zwei Ausgängen. Ist er einmal geschrieben, kann ihn jeder platzieren, ohne das Skript je zu sehen.</p>
 <p class="tip">💡 Bevor es losgeht: Erstelle eine Spielvariable namens <code>health</code> (Gesundheit) mit dem Startwert 50 (Seite Knoten, Button Variablen, dann + Variable). Das Skript benutzt sie.</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>Das Fenster Assets öffnet sich beim Ordner Skripte. Er bleibt leer, solange kein Skript geschrieben ist.</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="Der Ordner Skripte mit der Reihe von Buttons oben" loading="lazy"><figcaption>Der Ordner Skripte mit der Reihe von Buttons oben</figcaption></figure>
 <h2 id="ecrire">2. Das Skript schreiben</h2>
-<div class="method"><ol><li>Tippe auf <strong>Erstellen</strong>, gib den Namen des Skripts ein und bestätige: Es erscheint in der Liste. (Vor Testversion 219 heißt es einfach „Script“.)</li><li>Tippe auf <strong>Bearbeiten</strong>: Das Schreibfenster öffnet sich, mit der Tastatur.</li><li>Lösche alles und schreibe (oder füge ein) das Skript hier unten.</li><li>Tippe auf <strong>Speichern</strong>.</li></ol></div>
-<p class="tip">💡 Im Schreibfenster machen die Tasten ↶ und ↷ die letzte Eingabe rückgängig oder stellen sie wieder her, und ↻ dreht den Bildschirm, damit du im Hochformat schreiben kannst (ab Testversion 219).</p>
+<div class="method"><ol><li>Tippe auf <strong>Erstellen</strong>, gib den Namen des Skripts ein und bestätige: Es erscheint in der Liste. (Vor Version 219 heißt es einfach „Script“.)</li><li>Tippe auf <strong>Bearbeiten</strong>: Das Schreibfenster öffnet sich, mit der Tastatur.</li><li>Lösche alles und schreibe (oder füge ein) das Skript hier unten.</li><li>Tippe auf <strong>Speichern</strong>.</li></ol></div>
+<p class="tip">💡 Im Schreibfenster machen die Tasten ↶ und ↷ die letzte Eingabe rückgängig oder stellen sie wieder her, und ↻ dreht den Bildschirm, damit du im Hochformat schreiben kannst (ab Version 219).</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li>Platziere den Knoten <strong>Beim Start</strong> und verbinde ihn mit <strong>Heal hero</strong>.</li><li>Verbinde den Ausgang <strong>healed</strong> mit einem Knoten <strong>Text zeigen</strong>, der schreibt: „Geheilt! Gesundheit: {health}“.</li><li>Verbinde den Ausgang <strong>already_full</strong> mit einem weiteren Knoten <strong>Text zeigen</strong>, der schreibt: „Schon topfit“.</li><li>Tippe auf <strong>▶  Spielen</strong>: Die Gesundheit steigt von 50 auf 60, und die Meldung zeigt es an.</li></ol></div>
 <p class="tip">💡 Ändere das Feld <strong>amount</strong> auf der Karte (zum Beispiel 60): Die Gesundheit steigt höchstens auf 100, und beim nächsten Mal wird der Ausgang <strong>already_full</strong> ausgelöst.</p>
 <h2 id="cases">6. Felder mit Menü</h2>
-<p class="tip">💡 Ab Testversion 219.</p>
+<p class="tip">💡 Ab Version 219.</p>
 <p>In ein Feld muss man nicht unbedingt eine Zahl schreiben. Was du nach dem <code>=</code> schreibst, bestimmt, was die Karte zeigt:</p>
 <div class="method"><ul><li><code>-- input: target = object</code>: ein <strong>Menü der Objekte</strong> der Szene. Das Skript bekommt das Objekt selbst: <code>target.x</code>, <code>target.visible = false</code>… (oder <code>nil</code>, wenn nichts gewählt ist).</li><li><code>-- input: active = yes</code> (oder <code>no</code>): ein Menü <strong>Ja / Nein</strong>. Das Skript bekommt <code>true</code> oder <code>false</code>.</li><li><code>-- input: mode = slow | fast</code>: eine <strong>Auswahlliste</strong>. Das Skript bekommt den gewählten Text.</li><li><code>-- input: counter = variable</code>: das <strong>Menü der Variablen</strong>. Das Skript bekommt den Namen der Variable: <code>get(counter)</code>, <code>set(counter, 5)</code>.</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 Ein grüner Knoten, der am Feld angeschlossen ist, hat immer Vorrang vor dem Menü.</p>
 <h2 id="regles">Regeln zum Merken</h2>
-<div class="method"><ul><li><strong>Höchstens 4 Felder</strong> (vier Zeilen <code>-- input:</code>; 2 vor Testversion 220). Ein Feld nimmt eine Zahl oder eine Formel an; die ersten beiden nehmen auch einen grünen Knoten an.</li><li><strong>Höchstens 2 Ausgänge</strong>, dazu „danach“.</li><li>Ohne die Zeile <code>-- outputs:</code> hat der Knoten nur einen Ausgang, wie eine gewöhnliche Aktion.</li><li>Gibt das Skript nichts zurück (kein <code>return</code>), wird nur „danach“ ausgelöst.</li><li>Änderst du später den Kopf, passen sich schon platzierte Karten von selbst an (ab Testversion 219; davor: Karte löschen und neu platzieren).</li><li>Benutzt das Skript eine Variable, die es nicht gibt (hier <code>health</code>), nennt ein Hinweis die Zeile mit dem Problem, und das Spiel läuft weiter.</li></ul></div>
+<div class="method"><ul><li><strong>Höchstens 4 Felder</strong> (vier Zeilen <code>-- input:</code>; 2 vor Version 220). Ein Feld nimmt eine Zahl oder eine Formel an; die ersten beiden nehmen auch einen grünen Knoten an.</li><li><strong>Höchstens 2 Ausgänge</strong>, dazu „danach“.</li><li>Ohne die Zeile <code>-- outputs:</code> hat der Knoten nur einen Ausgang, wie eine gewöhnliche Aktion.</li><li>Gibt das Skript nichts zurück (kein <code>return</code>), wird nur „danach“ ausgelöst.</li><li>Änderst du später den Kopf, passen sich schon platzierte Karten von selbst an (ab Version 219; davor: Karte löschen und neu platzieren).</li><li>Benutzt das Skript eine Variable, die es nicht gibt (hier <code>health</code>), nennt ein Hinweis die Zeile mit dem Problem, und das Spiel läuft weiter.</li></ul></div>
 <h2 id="plus">Wie geht es weiter?</h2>
 <p>Ein Skript kann auch ohne Knoten-Kopf <strong>einen Wert liefern</strong>: Platziere den grünen Knoten <strong>Wert eines Skripts</strong> und wähle das Skript; sein Wert ist das, was das Skript mit <code>return</code> zurückgibt.</p>
 <pre><code>-- input: n = 4

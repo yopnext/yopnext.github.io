@@ -4,7 +4,7 @@ MENU = "3D animasyon"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "Bir sandığı açmak, bir robota el sallatmak, bir karakterin kollarını oynatmak: YopNext'in 3D animasyon aracı, başka bir şey kurmadan 3D modeli parmağınla canlandırır."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 267 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 267 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · 3D animasyon"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

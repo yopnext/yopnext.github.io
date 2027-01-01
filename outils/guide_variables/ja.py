@@ -4,7 +4,7 @@ MENU = "変数"
 SOUS_TITRE = "ガイド · スクリーンショット付き"
 DESCRIPTION = "YopNext で変数を作り、スコアや残り回数を数えたり、名前を覚えたりします。ゲーム、シーン、オブジェクトの変数を画像付きで説明します。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 254 以降。スクリーンショットは英語です。"
+DEPUIS = "ℹ️ YopNext バージョン 254 以降。スクリーンショットは英語です。"
 PIED = "YopNext · 変数"
 BLOCS = [
  ('h2', "何に使うの？", 'but'),

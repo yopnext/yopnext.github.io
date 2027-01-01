@@ -4,7 +4,7 @@ MENU = "The essentials"
 SOUS_TITRE = "A sheet to keep at hand"
 DESCRIPTION = "The files YopNext can read (images, sounds, music, 3D, videos, fonts), the units (metres, seconds, degrees), the centre of the scene and of objects, the limits."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 264."
+DEPUIS = "ℹ️ For YopNext, from version 264."
 PIED = "YopNext · The essentials"
 BLOCS = [
  ('h2', "In 10 lines", 'resume'),

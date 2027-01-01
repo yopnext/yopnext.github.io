@@ -4,7 +4,7 @@ MENU = "Bir nesneyi almak ve fırlatmak"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te bir nesneyi yerden al, elde tut ve kavisli fırlat: 2D, 3D ve birinci şahıs görünümünde, düğüm resimleriyle."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 280 numaralı deneme sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 280 numaralı sürümden itibaren."
 PIED = "YopNext · Bir nesneyi almak ve fırlatmak"
 BLOCS = [
  ('p', "Kahraman bir topa dokunur: onu alır. Oyuncu bir düğmeye basar: top fırlar. Yöntem 2D ve 3D'de aynıdır."),

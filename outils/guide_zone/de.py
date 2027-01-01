@@ -4,7 +4,7 @@ MENU = "Kontaktzone"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "In YopNext legt das Werkzeug Kontaktzone fest, wo ein Bild die anderen wirklich berührt: Rechteck, Kreis, automatischer Umriss oder Punkte von Hand. Schluss mit Berührungen im leeren Raum um die Zeichnung."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 286."
+DEPUIS = "ℹ️ Für YopNext, ab Version 286."
 PIED = "YopNext · Kontaktzone"
 BLOCS = [
 

@@ -4,7 +4,7 @@ MENU = "Novel 模式"
 SOUS_TITRE = "介绍 · 附截图"
 DESCRIPTION = "在 YopNext 中，像画漫画一样制作视觉小说：每张卡片都是一个真正的场景，把卡片连接起来，决定什么时候进入下一张，想用节点时再添加节点。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext。截图来自测试版 206，界面为法语。本页会逐步补充。"
+DEPUIS = "ℹ️ 适用于 YopNext。截图来自版本 206，界面为法语。本页会逐步补充。"
 PIED = "YopNext · Novel 模式"
 BLOCS = [
  ('h2', "像漫画一样搭建的故事", 'idee'),

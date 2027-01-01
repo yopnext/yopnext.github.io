@@ -4,7 +4,7 @@ MENU = "Bilmen gerekenler"
 SOUS_TITRE = "Elinin altında dursun diye kısa bir sayfa"
 DESCRIPTION = "YopNext'in okuyabildiği dosyalar (resim, ses, müzik, 3D, video, yazı tipi), birimler (metre, saniye, derece), sahnenin ve nesnelerin merkezi, sınırlar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 264 numaralı deneme sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 264 numaralı sürümden itibaren."
 PIED = "YopNext · Bilmen gerekenler"
 BLOCS = [
  ('h2', "10 satırda özet", 'resume'),

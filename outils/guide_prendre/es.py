@@ -4,7 +4,7 @@ MENU = "Coger y lanzar un objeto"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Coger un objeto, sostenerlo en la mano y lanzarlo en arco en YopNext, en 2D, en 3D y en primera persona, con los nodos en imágenes."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 280."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 280."
 PIED = "YopNext · Coger y lanzar un objeto"
 BLOCS = [
  ('p', "El héroe toca una pelota: la coge. El jugador toca un botón: la pelota sale volando. El método es el mismo en 2D y en 3D."),

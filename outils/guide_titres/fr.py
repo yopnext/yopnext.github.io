@@ -4,7 +4,7 @@ MENU = "Titres"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Dans YopNext, l'outil Titres transforme un texte en logo de jeu : 12 modèles, des palettes de couleurs, du relief, des images dans les lettres et des animations, sans aucun nœud."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 252. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 252. Les captures sont en français."
 PIED = "YopNext · l'outil Titres"
 BLOCS = [
  ('h2', "Ce qu'on va faire", 'but'),

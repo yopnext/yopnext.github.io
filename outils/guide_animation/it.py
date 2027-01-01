@@ -4,7 +4,7 @@ MENU = "Animazione"
 SOUS_TITRE = "Guida · cartoni animati, fogli di sprite, oggetti che si muovono"
 DESCRIPTION = "Con lo strumento Animazione di YopNext fai camminare un personaggio partendo da più immagini o da un foglio di sprite, e muovi qualsiasi oggetto della scena trascinandolo con il dito. Senza scrivere niente, con un'anteprima nella vera scena."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione di prova 248. Lo strumento Animazione funziona nelle scene 2D. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 248. Lo strumento Animazione funziona nelle scene 2D. Le schermate sono in francese."
 PIED = "YopNext · creare un'animazione"
 BLOCS = [
  ('h2', "Due tipi di animazione", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: la chiave sparisce. La prima, invece, resta sempre.",
  ]),
  ('tip', "Se lo schermo è piccolo, **fai scorrere il menu di destra verso l'alto**: il pulsante **{N:Changer l'objet...}** è in fondo. E **{N:Voir la scène} : {N:non}** nasconde lo scenario quando ti dà fastidio."),
- ('p', "A sinistra, **{N:En boucle}** ripete il movimento senza fine, **{N:Durée}** ne regola la lunghezza e **↶** torna indietro se hai sbagliato. **↷** rifà ciò che è stato annullato (dalla versione di prova 259)."),
+ ('p', "A sinistra, **{N:En boucle}** ripete il movimento senza fine, **{N:Durée}** ne regola la lunghezza e **↶** torna indietro se hai sbagliato. **↷** rifà ciò che è stato annullato (dalla versione 259)."),
 
  ('h2', "5. Camminare avanzando: i blocchi di immagini", 'blocs'),
  ('p', "Un personaggio che scivola senza muovere le zampe è strano. Perciò aggiungi la sua animazione **dentro** il movimento:"),

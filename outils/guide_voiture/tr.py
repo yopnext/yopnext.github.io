@@ -3,7 +3,7 @@ MENU = "Araba yapmak (3D)"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te hızlanan, fren yapan, kayan ve zıplayan bir 3D araba, tek bir düğüm bile olmadan: kontroller, 5 hazır ayar, ayarlar, kendi 3D modelin."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 282 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 282 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Araba yapmak (3D)"
 BLOCS = [
 

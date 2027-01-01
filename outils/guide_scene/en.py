@@ -4,7 +4,7 @@ MENU = "Scene settings"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "The “Scene settings” window of YopNext: frames per second, a camera that follows the hero, background, sky, gravity, music and image style, without a single node."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 254. The screenshots are in English."
+DEPUIS = "ℹ️ For YopNext, from version 254. The screenshots are in English."
 PIED = "YopNext · Scene settings"
 BLOCS = [
  ('h2', "What it is for", 'but'),

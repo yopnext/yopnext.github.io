@@ -4,7 +4,7 @@ MENU = "Construir com a grade (3D)"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "Construa uma casa ou uma estrada em 3D no YopNext: a grade cola as peças borda com borda, com pincel, retângulo e borracha, e as paredes são sólidas."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 276. As capturas estão em francês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 276. As capturas estão em francês."
 PIED = "YopNext · Construir com a grade (3D)"
 BLOCS = [
  ('h2', "Para que serve", 'but'),

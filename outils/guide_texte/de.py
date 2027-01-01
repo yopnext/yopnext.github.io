@@ -4,7 +4,7 @@ MENU = "Text"
 SOUS_TITRE = "Anleitung · mit Bildschirmfotos"
 DESCRIPTION = "In YopNext schreibst du im Fenster Text einen Punktestand, eine Anweisung oder eine Nachricht, platzierst sie mit dem Finger auf der echten Szene und wählst Schrift, Farbe und Umriss."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 252. Die Bildschirmfotos sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 252. Die Bildschirmfotos sind auf Französisch."
 PIED = "YopNext · das Fenster Text"
 BLOCS = [
  ('h2', "Was wir vorhaben", 'but'),

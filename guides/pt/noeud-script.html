@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <strong>Português</strong> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/noeud-script.html" hreflang="tr">Türkçe</a> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Para o YopNext, a partir da versão de teste 199. As capturas de tela estão em francês. Nelas, o nó se chama “Soigner” (Heal hero).</p>
+<p class="depuis">ℹ️ Para o YopNext, a partir da versão 199. As capturas de tela estão em francês. Nelas, o nó se chama “Soigner” (Heal hero).</p>
 <h2 id="but">O que vamos fazer</h2>
 <p>Vamos escrever um pequeno script que cura o herói e depois usá-lo como qualquer outro nó: o nó <strong>Heal hero</strong> (curar), com uma caixa e duas saídas. Depois de escrito, qualquer pessoa pode colocá-lo sem nunca ver o script.</p>
 <p class="tip">💡 Antes de começar: crie uma variável do jogo chamada <code>health</code> (saúde), que vale 50 no início (página Nós, botão Variáveis, depois + Variável). O script a usa.</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>A janela Assets abre na pasta Scripts. Ela fica vazia enquanto nenhum script for escrito.</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="A pasta Scripts, com a fileira de botões no alto" loading="lazy"><figcaption>A pasta Scripts, com a fileira de botões no alto</figcaption></figure>
 <h2 id="ecrire">2. Escrever o script</h2>
-<div class="method"><ol><li>Toque em <strong>Criar</strong>, escreva o nome do script e confirme: ele aparece na lista. (Antes do teste 219, ele se chama simplesmente “Script”.)</li><li>Toque em <strong>Editar</strong>: a janela de escrita abre, com o teclado.</li><li>Apague tudo e escreva (ou cole) o script abaixo.</li><li>Toque em <strong>Salvar</strong>.</li></ol></div>
-<p class="tip">💡 Na janela de escrita, as teclas ↶ e ↷ desfazem e refazem a última digitação, e ↻ gira a tela para escrever em pé (a partir do teste 219).</p>
+<div class="method"><ol><li>Toque em <strong>Criar</strong>, escreva o nome do script e confirme: ele aparece na lista. (Antes da versão 219, ele se chama simplesmente “Script”.)</li><li>Toque em <strong>Editar</strong>: a janela de escrita abre, com o teclado.</li><li>Apague tudo e escreva (ou cole) o script abaixo.</li><li>Toque em <strong>Salvar</strong>.</li></ol></div>
+<p class="tip">💡 Na janela de escrita, as teclas ↶ e ↷ desfazem e refazem a última digitação, e ↻ gira a tela para escrever em pé (a partir da versão 219).</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li>Coloque o nó <strong>Ao iniciar</strong> e ligue-o a <strong>Heal hero</strong>.</li><li>Ligue a saída <strong>healed</strong> a um nó <strong>Mostrar texto</strong> que escreve: “Curado! Saúde: {health}”.</li><li>Ligue a saída <strong>already_full</strong> a outro <strong>Mostrar texto</strong> que escreve: “Já está em plena forma”.</li><li>Toque em <strong>▶  Jogar</strong>: a saúde passa de 50 para 60, e a mensagem diz isso.</li></ol></div>
 <p class="tip">💡 Mude a caixa <strong>amount</strong> do cartão (por exemplo 60): a saúde sobe até 100 no máximo, e da próxima vez é a saída <strong>already_full</strong> que parte.</p>
 <h2 id="cases">6. Caixas com menu</h2>
-<p class="tip">💡 A partir do teste 219.</p>
+<p class="tip">💡 A partir da versão 219.</p>
 <p>Uma caixa não precisa ser um número para escrever. O que você põe depois do <code>=</code> decide o que o cartão mostra:</p>
 <div class="method"><ul><li><code>-- input: target = object</code>: um <strong>menu dos objetos</strong> da cena. O script recebe o próprio objeto: <code>target.x</code>, <code>target.visible = false</code>… (ou <code>nil</code> se nada for escolhido).</li><li><code>-- input: active = yes</code> (ou <code>no</code>): um menu <strong>Sim / Não</strong>. O script recebe <code>true</code> ou <code>false</code>.</li><li><code>-- input: mode = slow | fast</code>: uma <strong>lista de opções</strong>. O script recebe o texto escolhido.</li><li><code>-- input: counter = variable</code>: o <strong>menu das variáveis</strong>. O script recebe o nome da variável: <code>get(counter)</code>, <code>set(counter, 5)</code>.</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 Um nó verde ligado à caixa sempre passa na frente do menu.</p>
 <h2 id="regles">Regras para lembrar</h2>
-<div class="method"><ul><li><strong>4 caixas no máximo</strong> (quatro linhas <code>-- input:</code>; 2 antes do teste 220). Uma caixa aceita um número ou uma fórmula; as duas primeiras também aceitam um nó verde.</li><li><strong>2 saídas no máximo</strong>, além de “depois”.</li><li>Sem a linha <code>-- outputs:</code>, o nó tem uma só saída, como uma ação comum.</li><li>Se o script não devolver nada (sem <code>return</code>), só “depois” parte.</li><li>Se você mudar o cabeçalho depois, os cartões já colocados se atualizam sozinhos (a partir do teste 219; antes, apague o cartão e coloque-o de novo).</li><li>Se o script usar uma variável que não existe (aqui <code>health</code>), uma faixa diz qual linha tem o problema, e o jogo continua.</li></ul></div>
+<div class="method"><ul><li><strong>4 caixas no máximo</strong> (quatro linhas <code>-- input:</code>; 2 antes da versão 220). Uma caixa aceita um número ou uma fórmula; as duas primeiras também aceitam um nó verde.</li><li><strong>2 saídas no máximo</strong>, além de “depois”.</li><li>Sem a linha <code>-- outputs:</code>, o nó tem uma só saída, como uma ação comum.</li><li>Se o script não devolver nada (sem <code>return</code>), só “depois” parte.</li><li>Se você mudar o cabeçalho depois, os cartões já colocados se atualizam sozinhos (a partir da versão 219; antes, apague o cartão e coloque-o de novo).</li><li>Se o script usar uma variável que não existe (aqui <code>health</code>), uma faixa diz qual linha tem o problema, e o jogo continua.</li></ul></div>
 <h2 id="plus">Para ir mais longe</h2>
 <p>Um script também pode <strong>dar um valor</strong> sem cabeçalho de nó: coloque o nó verde <strong>Valor de um script</strong> e escolha o script; o valor dele é o que o script devolve com <code>return</code>.</p>
 <pre><code>-- input: n = 4

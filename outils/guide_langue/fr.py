@@ -5,7 +5,7 @@ MENU = "Choisir la langue"
 SOUS_TITRE = "Guide · 13 langues, avec des captures"
 DESCRIPTION = "YopNext parle 13 langues : français, anglais, espagnol, allemand, italien, portugais, russe, indonésien, turc, arabe, persan, chinois et japonais. Voici comment choisir sa langue au premier démarrage et comment en changer ensuite."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 228 (13 langues ; 9 depuis l'essai 216)."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 228 (13 langues ; 9 depuis la version 216)."
 PIED = "YopNext · choisir la langue"
 BLOCS = [
  ('h2', "Les 13 langues de YopNext", 'langues'),

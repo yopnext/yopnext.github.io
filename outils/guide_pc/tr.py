@@ -3,12 +3,12 @@ TITRE = "Bilgisayarda YopNext (Windows): kurma ve .exe olarak aktarma"
 MENU = "Bilgisayarda YopNext"
 SOUS_TITRE = "Kılavuz · Windows sürümü"
 DESCRIPTION = "YopNext, Windows 10 ve 11 yüklü bilgisayarlar için de var: bilgisayar sürümünü kur, projeni tabletten bilgisayara taşı ve oyununu .exe olarak aktar."
-DEPUIS = "ℹ️ Windows'ta YopNext için, Windows deneme sürümü 11'dan itibaren."
+DEPUIS = "ℹ️ Windows'ta YopNext için, Windows sürüm 11'den itibaren."
 PIED = "YopNext · Bilgisayarda YopNext"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),
  ('p', "Android'dekiyle aynı YopNext, ama fare ve büyük ekranla. Oyuna tabletinde başlayıp bilgisayarında devam edebilirsin. Bilgisayar sürümü, tek bir **.exe** dosyası hâlinde Windows oyunu da yapabilir."),
- ('tip', "Bilgisayar sürümü her deneme sürümünde gelişiyor. Projelerinin bir kopyasını saklamayı unutma."),
+ ('tip', "Bilgisayar sürümü her sürümde gelişiyor. Projelerinin bir kopyasını saklamayı unutma."),
 
  ('h2', "YopNext'i kurmak", 'installer'),
  ('ol', [
@@ -66,7 +66,7 @@ BLOCS = [
 
  ('h2', "Çalışmazsa", 'souci'),
  ('ul', [
-  "**“Windows bilgisayarınızı korudu”**: deneme sürümü imzalı değil. Dosyan gerçekten bizim sitemizden veya Discord'umuzdan geldiyse “Ek bilgi”yi, sonra “Yine de çalıştır”ı seç.",
+  "**“Windows bilgisayarınızı korudu”**: sürüm imzalı değil. Dosyan gerçekten bizim sitemizden veya Discord'umuzdan geldiyse “Ek bilgi”yi, sonra “Yine de çalıştır”ı seç.",
   "**YopNext başlamıyor**: zip'in ayıklandığını ve `YopNext.pak` dosyasının `YopNext.exe` ile aynı yerde olduğunu kontrol et.",
   "**Yavaş veya bir hata var**: `YopNext.exe` ile aynı yerdeki `DIAGNOSTIC.txt` dosyasını bize [Discord](https://discord.gg/nHqCcqHZNQ) üzerinden gönder. İçinde kişisel hiçbir şey yok.",
  ]),

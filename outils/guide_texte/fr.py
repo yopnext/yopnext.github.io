@@ -4,7 +4,7 @@ MENU = "Texte"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Dans YopNext, la fenêtre Texte sert à écrire un score, une consigne ou un message, à le placer au doigt sur la vraie scène et à choisir sa police, sa couleur et son contour."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 252. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 252. Les captures sont en français."
 PIED = "YopNext · la fenêtre Texte"
 BLOCS = [
  ('h2', "Ce qu'on va faire", 'but'),

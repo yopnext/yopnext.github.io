@@ -4,7 +4,7 @@ MENU = "Animation"
 SOUS_TITRE = "Anleitung · Bilder wie im Zeichentrickfilm, Spritesheets, bewegte Objekte"
 DESCRIPTION = "Mit dem Animations-Werkzeug von YopNext lässt du eine Figur aus mehreren Bildern oder einem Spritesheet laufen, und du bewegst jedes Objekt der Szene, indem du es mit dem Finger ziehst. Ohne etwas zu schreiben, mit einer Vorschau in der echten Szene."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 248. Das Animations-Werkzeug funktioniert in 2D-Szenen. Die Bildschirmfotos sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 248. Das Animations-Werkzeug funktioniert in 2D-Szenen. Die Bildschirmfotos sind auf Französisch."
 PIED = "YopNext · eine Animation erstellen"
 BLOCS = [
  ('h2', "Zwei Arten von Animationen", 'deux'),
@@ -78,7 +78,7 @@ BLOCS = [
   "**{N:Enlever la clé}**: Der Schlüssel verschwindet. Nur der erste bleibt immer.",
  ]),
  ('tip', "Wenn der Bildschirm klein ist, **schieb das Menü rechts nach oben**: Der Knopf **{N:Changer l'objet...}** ist ganz unten. Und **{N:Voir la scène} : {N:non}** blendet die Umgebung aus, wenn sie dich stört."),
- ('p', "Links wiederholt **{N:En boucle}** die Bewegung ohne Ende, **{N:Durée}** stellt ihre Länge ein, und **↶** geht einen Schritt zurück, wenn du dich vertan hast. **↷** stellt den rückgängig gemachten Schritt wieder her (ab Testversion 259)."),
+ ('p', "Links wiederholt **{N:En boucle}** die Bewegung ohne Ende, **{N:Durée}** stellt ihre Länge ein, und **↶** geht einen Schritt zurück, wenn du dich vertan hast. **↷** stellt den rückgängig gemachten Schritt wieder her (ab Version 259)."),
 
  ('h2', "5. Laufen und dabei vorankommen: die Bilderblöcke", 'blocs'),
  ('p', "Eine Figur, die gleitet, ohne die Füße zu bewegen, sieht komisch aus. Deshalb fügst du ihre Animation **in** die Bewegung ein:"),

@@ -3,7 +3,7 @@ MENU = "Ein Auto bauen (3D)"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Ein 3D-Auto, das in YopNext beschleunigt, bremst, driftet und springt, ganz ohne Knoten: Steuerung, 5 Vorlagen, Einstellungen, dein eigenes 3D-Modell."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 282. Die Screenshots sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 282. Die Screenshots sind auf Französisch."
 PIED = "YopNext · Ein Auto bauen (3D)"
 BLOCS = [
 

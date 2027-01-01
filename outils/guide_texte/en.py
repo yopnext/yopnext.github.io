@@ -4,7 +4,7 @@ MENU = "Text"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, the Text window lets you write a score, an instruction or a message, place it with your finger on the real scene, and choose its font, color and outline."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 252. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 252. The screenshots are in French."
 PIED = "YopNext · the Text window"
 BLOCS = [
  ('h2', "What we will do", 'but'),

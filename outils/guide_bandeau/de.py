@@ -4,7 +4,7 @@ MENU = "Bewegen, drehen, neigen (3D)"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Die kleine Leiste für 3D-Objekte in YopNext: bewegen, drehen, neigen, vergrößern, auf den Boden stellen. Für eine Rutsche, ein Dach oder ein liegendes Fass."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 280. Die Screenshots sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext, ab Version 280. Die Screenshots sind auf Französisch."
 PIED = "YopNext · Bewegen, drehen, neigen (3D)"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "Ein Dach: eine Seite um 35 geneigt, die andere um -35"),
 
  ('h2', "Während des Spiels neigen", 'jeu'),
- ('p', "Der Knoten **{N:Pencher un objet (3D)}** neigt ein Objekt, während das Spiel läuft: eine Zugbrücke, eine Falltür, eine Wippe. Du brauchst YopNext ab Test 281."),
+ ('p', "Der Knoten **{N:Pencher un objet (3D)}** neigt ein Objekt, während das Spiel läuft: eine Zugbrücke, eine Falltür, eine Wippe. Du brauchst YopNext ab Version 281."),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}**: die Richtung. **{N:Tout droit}** richtet das Objekt wieder auf.",
   "**{N:Angle (°)}**: dieselbe Zahl wie in **{N:Réglages}**. **{N:Secondes}**: die Dauer der Bewegung; 0 = sofort.",

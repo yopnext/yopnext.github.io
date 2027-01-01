@@ -4,7 +4,7 @@ MENU = "Einen Knoten mit einem Skript erstellen"
 SOUS_TITRE = "Anleitung · Schritt für Schritt, mit Bildschirmfotos"
 DESCRIPTION = "Mach in YopNext aus einem kleinen Lua-Skript einen Knoten: schreiben, prüfen, im Menü „+“ wiederfinden und mit anderen Knoten verbinden."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 199. Die Bildschirmfotos sind auf Französisch. Dort heißt der Knoten „Soigner“ (Heal hero)."
+DEPUIS = "ℹ️ Für YopNext ab Version 199. Die Bildschirmfotos sind auf Französisch. Dort heißt der Knoten „Soigner“ (Heal hero)."
 PIED = "YopNext · einen Knoten mit einem Skript erstellen"
 BLOCS = [
  ('h2', "Was wir vorhaben", 'but'),
@@ -21,12 +21,12 @@ BLOCS = [
 
  ('h2', "2. Das Skript schreiben", 'ecrire'),
  ('ol', [
-  "Tippe auf **{N:Créer}**, gib den Namen des Skripts ein und bestätige: Es erscheint in der Liste. (Vor Testversion 219 heißt es einfach „Script“.)",
+  "Tippe auf **{N:Créer}**, gib den Namen des Skripts ein und bestätige: Es erscheint in der Liste. (Vor Version 219 heißt es einfach „Script“.)",
   "Tippe auf **{N:Modifier}**: Das Schreibfenster öffnet sich, mit der Tastatur.",
   "Lösche alles und schreibe (oder füge ein) das Skript hier unten.",
   "Tippe auf **{N:Enregistrer}**.",
  ]),
- ('tip', "Im Schreibfenster machen die Tasten ↶ und ↷ die letzte Eingabe rückgängig oder stellen sie wieder her, und ↻ dreht den Bildschirm, damit du im Hochformat schreiben kannst (ab Testversion 219)."),
+ ('tip', "Im Schreibfenster machen die Tasten ↶ und ↷ die letzte Eingabe rückgängig oder stellen sie wieder her, und ↻ dreht den Bildschirm, damit du im Hochformat schreiben kannst (ab Version 219)."),
  ('code', 'soigner'),
  ('p', "Die ersten drei Zeilen sind der **Kopf**. Er macht aus dem Skript einen Knoten:"),
  ('ul', [
@@ -62,7 +62,7 @@ BLOCS = [
  ('tip', "Ändere das Feld **amount** auf der Karte (zum Beispiel 60): Die Gesundheit steigt höchstens auf 100, und beim nächsten Mal wird der Ausgang **already_full** ausgelöst."),
 
  ('h2', "6. Felder mit Menü", 'cases'),
- ('tip', "Ab Testversion 219."),
+ ('tip', "Ab Version 219."),
  ('p', "In ein Feld muss man nicht unbedingt eine Zahl schreiben. Was du nach dem `=` schreibst, bestimmt, was die Karte zeigt:"),
  ('ul', [
   "`-- input: target = object`: ein **Menü der Objekte** der Szene. Das Skript bekommt das Objekt selbst: `target.x`, `target.visible = false`… (oder `nil`, wenn nichts gewählt ist).",
@@ -75,11 +75,11 @@ BLOCS = [
 
  ('h2', "Regeln zum Merken", 'regles'),
  ('ul', [
-  "**Höchstens 4 Felder** (vier Zeilen `-- input:`; 2 vor Testversion 220). Ein Feld nimmt eine Zahl oder eine Formel an; die ersten beiden nehmen auch einen grünen Knoten an.",
+  "**Höchstens 4 Felder** (vier Zeilen `-- input:`; 2 vor Version 220). Ein Feld nimmt eine Zahl oder eine Formel an; die ersten beiden nehmen auch einen grünen Knoten an.",
   "**Höchstens 2 Ausgänge**, dazu „{N:ensuite}“.",
   "Ohne die Zeile `-- outputs:` hat der Knoten nur einen Ausgang, wie eine gewöhnliche Aktion.",
   "Gibt das Skript nichts zurück (kein `return`), wird nur „{N:ensuite}“ ausgelöst.",
-  "Änderst du später den Kopf, passen sich schon platzierte Karten von selbst an (ab Testversion 219; davor: Karte löschen und neu platzieren).",
+  "Änderst du später den Kopf, passen sich schon platzierte Karten von selbst an (ab Version 219; davor: Karte löschen und neu platzieren).",
   "Benutzt das Skript eine Variable, die es nicht gibt (hier `health`), nennt ein Hinweis die Zeile mit dem Problem, und das Spiel läuft weiter.",
  ]),
 

@@ -6,7 +6,7 @@ MENU = "Portrait animé"
 SOUS_TITRE = "Guide · avec une vidéo et des captures"
 DESCRIPTION = "Dans YopNext, une seule image d'un personnage vu de face devient un portrait vivant : il cligne des yeux, respire, penche la tête et parle. On entoure la tête, les yeux et la bouche au doigt."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 210. La vidéo et les captures viennent de l'essai 211, en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 210. La vidéo et les captures viennent de la version 211, en français."
 PIED = "YopNext · le portrait animé"
 BLOCS = [
  ('h2', "Ce qu'on va faire", 'but'),
@@ -45,7 +45,7 @@ BLOCS = [
   "**{N:Main}** : déplace l'image sans rien dessiner.",
   "**{N:Bouger}** : fait glisser toute une partie d'un coup (un œil mal placé, par exemple).",
   "**{N:Enlever}** : touche un point sans bouger, il devient blanc ; {N:Enlever} le supprime.",
-  "**↶** et **↷** reviennent en arrière ou refont, autant de fois qu'il faut (à partir de l'essai 259). **{N:Tout voir}** : montre l'image entière.",
+  "**↶** et **↷** reviennent en arrière ou refont, autant de fois qu'il faut (à partir de la version 259). **{N:Tout voir}** : montre l'image entière.",
  ]),
  ('tip', "Pour **zoomer**, écarte deux doigts sur l'image, quel que soit l'outil choisi. Rien ne se dessine pendant le zoom."),
  ('img', 'portrait_4.jpg', "Le contour de l'œil gauche, en points : le point blanc est choisi, {N:Enlever} est prêt"),

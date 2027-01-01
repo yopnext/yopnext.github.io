@@ -4,7 +4,7 @@ MENU = "El modo Novel"
 SOUS_TITRE = "Presentación · con capturas"
 DESCRIPTION = "En YopNext, crea una novela visual como si fuera un cómic: cada viñeta es una escena de verdad, unes las viñetas, eliges cuándo pasar a la siguiente y añades nodos solo si quieres."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext. Las capturas son de la versión de prueba 206, en francés. Esta página se irá completando poco a poco."
+DEPUIS = "ℹ️ Para YopNext. Las capturas son de la versión 206, en francés. Esta página se irá completando poco a poco."
 PIED = "YopNext · el modo Novel"
 BLOCS = [
  ('h2', "Una historia que se construye como un cómic", 'idee'),

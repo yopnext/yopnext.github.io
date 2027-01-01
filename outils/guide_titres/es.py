@@ -4,7 +4,7 @@ MENU = "Títulos"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "En YopNext, la herramienta Títulos convierte un texto en el logo de un juego: 12 modelos, paletas de colores, relieve, imágenes dentro de las letras y animaciones, sin ningún nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 252. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 252. Las capturas están en francés."
 PIED = "YopNext · la herramienta Títulos"
 BLOCS = [
  ('h2', "Lo que vamos a hacer", 'but'),

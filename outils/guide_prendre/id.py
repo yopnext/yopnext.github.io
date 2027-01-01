@@ -4,7 +4,7 @@ MENU = "Mengambil dan melempar objek"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Mengambil objek, memegangnya di tangan, dan melemparnya melambung di YopNext, dalam 2D, 3D, dan sudut pandang orang pertama, dengan gambar node."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 280."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 280."
 PIED = "YopNext · Mengambil dan melempar objek"
 BLOCS = [
  ('p', "Pahlawan menyentuh bola: ia mengambilnya. Pemain mengetuk tombol: bola melayang. Caranya sama di 2D dan 3D."),

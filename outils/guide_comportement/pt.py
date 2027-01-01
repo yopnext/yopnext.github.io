@@ -4,7 +4,7 @@ MENU = "Comportamento"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "No YopNext, o comportamento de um objeto faz ele andar, pular, cair ou patrulhar sem nenhum nó. As 8 formas de se mover e todos os seus ajustes, com capturas."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 254. As capturas estão em inglês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 254. As capturas estão em inglês."
 PIED = "YopNext · Comportamento"
 BLOCS = [
  ('h2', "Para que serve", 'but'),
@@ -95,10 +95,10 @@ BLOCS = [
  ('p', "Com **{N:Glissé au doigt}**, o jogador pega o objeto e o move com o dedo. Quando solta, ele cai. Para um quebra-cabeça, coloque **{N:Gravité (0 = flotte)}** em 0: ele fica onde foi solto."),
 
  ('h2', "Em 3D", '3d'),
- ('p', "A janela é a mesma, com menos ajustes. **{N:Personnage de plateforme}** se chama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** não existe. A partir do teste 282, há também **{N:Voiture}**: leia [Fazer um carro](guide:voiture)."),
+ ('p', "A janela é a mesma, com menos ajustes. **{N:Personnage de plateforme}** se chama **{N:Personnage (joystick, saut)}**, e **{N:Personnage vu de dessus}** não existe. A partir da versão 282, há também **{N:Voiture}**: leia [Fazer um carro](guide:voiture)."),
 
  ('h2', "Entrar em uma casa em 3D: a forma sólida", 'forme'),
- ('p', "A partir do teste 271, o ajuste **{N:Forme solide}** (coluna **{N:Physique}**) diz qual forma bloqueia os outros objetos. Um modelo 3D que você muda de **{N:Décor (traversable)}** para **{N:Solide (ne bouge pas)}** recebe **{N:Exacte}** sozinho. Em um projeto antigo, escolha você mesmo."),
+ ('p', "A partir da versão 271, o ajuste **{N:Forme solide}** (coluna **{N:Physique}**) diz qual forma bloqueia os outros objetos. Um modelo 3D que você muda de **{N:Décor (traversable)}** para **{N:Solide (ne bouge pas)}** recebe **{N:Exacte}** sozinho. Em um projeto antigo, escolha você mesmo."),
  ('ul', [
   "**{N:Boîte}**: uma caixa invisível em volta do modelo. Simples e rápida, mas não dá para entrar.",
   "**{N:Exacte}**: a forma real do modelo, com seus vãos: dá para entrar pela porta e passar sob o arco.",
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "A porta está aberta: o cavaleiro passa entre as duas casas"),
  ('tip', "Com **{N:Exacte}**, uma peça animada bloqueia onde ela aparece: porta fechada, você para; porta aberta, você passa. Se a porta empurrar seu personagem ao abrir, gire o objeto 180°."),
  ('att', "Um objeto em **{N:Tombe (gravité)}** nunca tem vãos, mesmo com **{N:Exacte}**: uma bolinha não fica dentro de uma tigela que cai."),
- ('tip', "Dica: para dar os mesmos ajustes a todos os objetos iguais, toque em **{N:Appliquer aux pareils}** no alto da janela (versão de teste 276). Veja [Construir com a grade (3D)](guide:grille)."),
+ ('tip', "Dica: para dar os mesmos ajustes a todos os objetos iguais, toque em **{N:Appliquer aux pareils}** no alto da janela (versão 276). Veja [Construir com a grade (3D)](guide:grille)."),
 
  ('h2', "Mudar durante o jogo", 'jeu'),
  ('p', "O nó **{N:Changer le comportement}** dá a um objeto outra forma de se mover durante a partida: uma caixa sólida que começa a cair, um guarda que para. Tudo volta a ser como antes quando você para o jogo."),

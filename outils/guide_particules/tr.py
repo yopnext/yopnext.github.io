@@ -4,7 +4,7 @@ MENU = "Parçacık efektleri"
 SOUS_TITRE = "Kılavuz · ateş, kar, kıvılcım, sihir… 2D ve 3D olarak"
 DESCRIPTION = "YopNext'in Parçacıklar aracıyla hiçbir şey yazmadan kendi efektlerini yaparsın: bir hazır örnekle başla (ateş, duman, kar, patlama…), sonucu canlı izlerken kaydırıcılarla ayarla, sonra efekti sahneye koy ya da bir düğümle başlat. 2D ve 3D olarak."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 247 numaralı deneme sürümünden itibaren (araç 235 numaralı deneme sürümünden beri, 3D ise 243 numaralı deneme sürümünden beri var). Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 247 numaralı sürümden itibaren (araç 235 numaralı sürümden beri, 3D ise 243 numaralı sürümden beri var). Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · kendi parçacık efektlerini yap"
 BLOCS = [
  ('h2', "Parçacık nedir?", 'quoi'),
@@ -109,7 +109,7 @@ BLOCS = [
   "**İyi bir ateş**: {N:Lumineux} açık, başta sarı, sonda kırmızı, başta büyük, sonda küçük.",
   "**İyi bir duman**: {N:Lumineux} kapalı, gri, başta küçük, sonda büyük, düşük opaklık.",
   "**Yağmur ve kar**: geniş bir {N:Zone de départ}, aşağı doğru yön; efekti de ekranın üstüne yerleştir.",
-  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı deneme sürümünden itibaren).",
+  "**↶** ve **↷** geri alır ya da yineler, istediğin kadar (259 numaralı sürümden itibaren).",
  ]),
 
  ('h2', "Daha ileri gitmek için", 'plus'),

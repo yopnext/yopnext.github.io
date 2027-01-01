@@ -4,7 +4,7 @@ MENU = "Réglages d'un objet"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "La fenêtre « Réglages » de YopNext, en 2D et en 3D : changer la place, la taille, l'image, la couleur et l'opacité d'un objet, sa matière, et lui donner un bruit de moteur."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 254. Les captures sont en anglais."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 254. Les captures sont en anglais."
 PIED = "YopNext · Réglages d'un objet"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Les autres réglages de cette partie sont dans l'aide [Comportement](guide:comportement)."),
 
  ('h2', "Annuler une erreur", 'annuler'),
- ('p', "En haut de l'écran, à côté des onglets, il y a deux flèches : **↶** annule ce qui vient d'être fait, **↷** le refait (à partir de l'essai 259). Elles marchent dans les pages **{N:Scène}** et **{N:Nœuds}**, pour les variables et pour les histoires, jusqu'à 60 fois de suite."),
+ ('p', "En haut de l'écran, à côté des onglets, il y a deux flèches : **↶** annule ce qui vient d'être fait, **↷** le refait (à partir de la version 259). Elles marchent dans les pages **{N:Scène}** et **{N:Nœuds}**, pour les variables et pour les histoires, jusqu'à 60 fois de suite."),
  ('p', "Chaque outil (musique, animation, particules…) a ses propres flèches. Un fichier supprimé (image, son…) ne revient pas."),
 
  ('h2', "Si ça ne marche pas", 'souci'),

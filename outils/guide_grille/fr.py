@@ -4,7 +4,7 @@ MENU = "Construire avec la grille (3D)"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Construire une maison ou une route en 3D dans YopNext : la grille colle les pièces bord à bord, avec pinceau, rectangle et gomme, et les murs sont solides."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 276. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 276. Les captures sont en français."
 PIED = "YopNext · Construire avec la grille (3D)"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),

@@ -10,7 +10,7 @@ ACCUEIL = {
  'fr': {
   'video': 'En vidéo : une course de voitures en 3D, faite entièrement avec YopNext.',
   'titre': "YopNext, le prochain Yop2D", 'aides': "Aides", 'retour': "Yop2D",
-  'description': "YopNext, le prochain Yop2D : un cœur en C++ pour une 3D plus fluide et plus belle, et des visual novels qui se construisent comme une bande dessinée. En test.",
+  'description': "YopNext, le prochain Yop2D : un cœur en C++ pour une 3D plus fluide et plus belle, et des visual novels qui se construisent comme une bande dessinée.",
   'accroche': "Le même Yop2D, sans programmer. Un tout nouveau moteur sous le capot.",
   'intro': "On a gardé ce que vous aimez : créer des jeux sur sa tablette ou son téléphone en reliant des **nœuds**. Et on a tout changé en dessous. YopNext repart d'un cœur neuf, écrit en **C++**, le langage des moteurs de jeux professionnels. Le résultat se voit dès la première scène.",
   'blocs': [
@@ -35,14 +35,14 @@ ACCUEIL = {
                "Des **scripts Lua** pour ceux qui veulent aller plus loin (facultatifs).",
                "{n} projets à ouvrir tout de suite depuis l'onglet « En ligne ».",
                "**13 langues** : français, anglais, espagnol, allemand, italien, portugais, russe, indonésien, turc, arabe, persan, chinois et japonais. [Choisir sa langue](guide:langue)"],
-  'test': "YopNext est entre les mains d'un groupe de testeurs, et il progresse presque chaque jour. Envie de suivre l'aventure ou de poser une question ? Rendez-vous sur [le Discord de Yop2D](%s)." % DISCORD,
+  'test': "YopNext progresse presque chaque jour. Envie de suivre l'aventure ou de poser une question ? Rendez-vous sur [le Discord de Yop2D](%s)." % DISCORD,
   'aides_titre': "Les aides de YopNext", 'aides_plus': "D'autres aides arrivent petit à petit.",
   'pied': "YopNext · par le développeur de Yop2D"},
 
  'en': {
   'video': 'On video: a 3D car race, made entirely with YopNext.',
   'titre': "YopNext, the next Yop2D", 'aides': "Help", 'retour': "Yop2D",
-  'description': "YopNext, the next Yop2D: a C++ core for smoother, better-looking 3D, and visual novels you build like a comic book. In testing.",
+  'description': "YopNext, the next Yop2D: a C++ core for smoother, better-looking 3D, and visual novels you build like a comic book.",
   'accroche': "The same Yop2D, no programming. A brand-new engine under the hood.",
   'intro': "We kept what you love: making games on your tablet or phone by connecting **nodes**. And we changed everything underneath. YopNext starts from a brand-new core written in **C++**, the language of professional game engines. You can see the difference from the very first scene.",
   'blocs': [
@@ -67,14 +67,14 @@ ACCUEIL = {
                "**Lua scripts** for those who want to go further (optional).",
                "{n} projects to open right away from the “Online” tab.",
                "**13 languages**: French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese and Japanese. [Choosing your language](guide:langue)"],
-  'test': "YopNext is in the hands of a group of testers, and it improves almost every day. Want to follow the adventure or ask a question? Join [the Yop2D Discord](%s)." % DISCORD,
+  'test': "YopNext improves almost every day. Want to follow the adventure or ask a question? Join [the Yop2D Discord](%s)." % DISCORD,
   'aides_titre': "YopNext help pages", 'aides_plus': "More help pages are coming little by little.",
   'pied': "YopNext · by the Yop2D developer"},
 
  'pt': {
   'video': 'Em vídeo: uma corrida de carros em 3D, feita inteiramente com o YopNext.',
   'titre': "YopNext, o próximo Yop2D", 'aides': "Ajuda", 'retour': "Yop2D",
-  'description': "YopNext, o próximo Yop2D: um núcleo em C++ para um 3D mais fluido e mais bonito, e visual novels que se constroem como uma história em quadrinhos. Em teste.",
+  'description': "YopNext, o próximo Yop2D: um núcleo em C++ para um 3D mais fluido e mais bonito, e visual novels que se constroem como uma história em quadrinhos.",
   'accroche': "O mesmo Yop2D, sem programar. Um motor totalmente novo por baixo.",
   'intro': "Mantivemos o que você gosta: criar jogos no tablet ou no celular ligando **nós**. E mudamos tudo por baixo. O YopNext parte de um núcleo novo, escrito em **C++**, a linguagem dos motores de jogos profissionais. A diferença aparece já na primeira cena.",
   'blocs': [
@@ -99,14 +99,14 @@ ACCUEIL = {
                "**Scripts Lua** para quem quer ir mais longe (opcionais).",
                "{n} projetos para abrir na hora pela aba “Online”.",
                "**13 idiomas**: francês, inglês, espanhol, alemão, italiano, português, russo, indonésio, turco, árabe, persa, chinês e japonês. [Escolher o idioma](guide:langue)"],
-  'test': "O YopNext está nas mãos de um grupo de testadores e avança quase todos os dias. Quer acompanhar a aventura ou fazer uma pergunta? Venha para [o Discord do Yop2D](%s)." % DISCORD,
+  'test': "O YopNext avança quase todos os dias. Quer acompanhar a aventura ou fazer uma pergunta? Venha para [o Discord do Yop2D](%s)." % DISCORD,
   'aides_titre': "Ajuda do YopNext", 'aides_plus': "Outras páginas de ajuda chegam aos poucos.",
   'pied': "YopNext · pelo desenvolvedor do Yop2D"},
 
  'ru': {
   'video': 'Видео: 3D-гонка на машинах, полностью сделанная в YopNext.',
   'titre': "YopNext — следующий Yop2D", 'aides': "Помощь", 'retour': "Yop2D",
-  'description': "YopNext — следующий Yop2D: ядро на C++ для более плавной и красивой 3D-графики и визуальные новеллы, которые собираются как комикс. Сейчас в тестировании.",
+  'description': "YopNext — следующий Yop2D: ядро на C++ для более плавной и красивой 3D-графики и визуальные новеллы, которые собираются как комикс.",
   'accroche': "Тот же Yop2D, без программирования. Совершенно новый движок внутри.",
   'intro': "Мы сохранили то, что вы любите: создавать игры на планшете или телефоне, соединяя **узлы**. А всё, что внутри, поменяли. YopNext построен на новом ядре, написанном на **C++** — языке профессиональных игровых движков. Разницу видно с первой же сцены.",
   'blocs': [
@@ -131,7 +131,7 @@ ACCUEIL = {
                "**Скрипты Lua** для тех, кто хочет большего (по желанию).",
                "{n} проектов можно открыть сразу на вкладке «Онлайн».",
                "**13 языков**: французский, английский, испанский, немецкий, итальянский, португальский, русский, индонезийский, турецкий, арабский, персидский, китайский и японский. [Выбор языка](guide:langue)"],
-  'test': "YopNext сейчас в руках группы тестировщиков и улучшается почти каждый день. Хотите следить за приключением или задать вопрос? Заходите в [Discord Yop2D](%s)." % DISCORD,
+  'test': "YopNext улучшается почти каждый день. Хотите следить за приключением или задать вопрос? Заходите в [Discord Yop2D](%s)." % DISCORD,
   'aides_titre': "Справка YopNext", 'aides_plus': "Новые страницы справки будут появляться понемногу.",
   'pied': "YopNext · от разработчика Yop2D"},
 }
@@ -142,7 +142,7 @@ ACCUEIL.update({
  'es': {
   'video': "En vídeo: una carrera de coches en 3D, hecha por completo con YopNext.",
   'titre': "YopNext, el próximo Yop2D", 'aides': "Ayuda", 'retour': "Yop2D",
-  'description': "YopNext, el próximo Yop2D: un núcleo en C++ para un 3D más fluido y más bonito, y novelas visuales que se construyen como un cómic. En pruebas.",
+  'description': "YopNext, el próximo Yop2D: un núcleo en C++ para un 3D más fluido y más bonito, y novelas visuales que se construyen como un cómic.",
   'accroche': "El mismo Yop2D, sin programar. Un motor totalmente nuevo por dentro.",
   'intro': "Hemos conservado lo que te gusta: crear juegos en tu tableta o tu móvil conectando **nodos**. Y lo hemos cambiado todo por debajo. YopNext parte de un núcleo nuevo, escrito en **C++**, el lenguaje de los motores de juegos profesionales. La diferencia se ve desde la primera escena.",
   'blocs': [
@@ -167,14 +167,14 @@ ACCUEIL.update({
                "**Scripts Lua** para quien quiera ir más lejos (opcionales).",
                "{n} proyectos para abrir al instante desde la pestaña «En línea».",
                "**13 idiomas, entre ellos el español**: francés, inglés, español, alemán, italiano, portugués, ruso, indonesio, turco, árabe, persa, chino y japonés. [Elegir el idioma](guide:langue)"],
-  'test': "YopNext está en manos de un grupo de probadores y mejora casi cada día. ¿Quieres seguir la aventura o hacer una pregunta? Únete a [el Discord de Yop2D](%s)." % DISCORD,
+  'test': "YopNext mejora casi cada día. ¿Quieres seguir la aventura o hacer una pregunta? Únete a [el Discord de Yop2D](%s)." % DISCORD,
   'aides_titre': "Ayuda de YopNext", 'aides_plus': "Llegarán más páginas de ayuda poco a poco.",
   'pied': "YopNext · por el desarrollador de Yop2D"},
 
  'de': {
   'video': "Im Video: ein 3D-Autorennen, komplett mit YopNext gemacht.",
   'titre': "YopNext, das nächste Yop2D", 'aides': "Hilfe", 'retour': "Yop2D",
-  'description': "YopNext, das nächste Yop2D: ein Kern in C++ für flüssigeres und schöneres 3D und Visual Novels, die man wie einen Comic baut. In der Testphase.",
+  'description': "YopNext, das nächste Yop2D: ein Kern in C++ für flüssigeres und schöneres 3D und Visual Novels, die man wie einen Comic baut.",
   'accroche': "Dasselbe Yop2D, ohne Programmieren. Ein brandneuer Motor unter der Haube.",
   'intro': "Wir haben behalten, was du magst: Spiele auf dem Tablet oder Handy erstellen, indem du **Knoten** verbindest. Und darunter haben wir alles verändert. YopNext beruht auf einem neuen Kern in **C++**, der Sprache professioneller Spiel-Engines. Den Unterschied sieht man ab der ersten Szene.",
   'blocs': [
@@ -199,14 +199,14 @@ ACCUEIL.update({
                "**Lua-Skripte** für alle, die weiter gehen wollen (freiwillig).",
                "{n} Projekte, die man sofort über den Reiter „Online“ öffnen kann.",
                "**13 Sprachen, auch Deutsch**: Französisch, Englisch, Spanisch, Deutsch, Italienisch, Portugiesisch, Russisch, Indonesisch, Türkisch, Arabisch, Persisch, Chinesisch und Japanisch. [Sprache wählen](guide:langue)"],
-  'test': "YopNext ist in den Händen einer Gruppe von Testern und wird fast jeden Tag besser. Lust, das Abenteuer zu verfolgen oder eine Frage zu stellen? Komm auf [den Yop2D-Discord](%s)." % DISCORD,
+  'test': "YopNext wird fast jeden Tag besser. Lust, das Abenteuer zu verfolgen oder eine Frage zu stellen? Komm auf [den Yop2D-Discord](%s)." % DISCORD,
   'aides_titre': "YopNext-Hilfe", 'aides_plus': "Weitere Hilfeseiten kommen nach und nach.",
   'pied': "YopNext · vom Entwickler von Yop2D"},
 
  'it': {
   'video': "In video: una corsa d'auto in 3D, fatta interamente con YopNext.",
   'titre': "YopNext, il prossimo Yop2D", 'aides': "Aiuto", 'retour': "Yop2D",
-  'description': "YopNext, il prossimo Yop2D: un cuore in C++ per un 3D più fluido e più bello, e visual novel che si costruiscono come un fumetto. In fase di test.",
+  'description': "YopNext, il prossimo Yop2D: un cuore in C++ per un 3D più fluido e più bello, e visual novel che si costruiscono come un fumetto.",
   'accroche': "Lo stesso Yop2D, senza programmare. Un motore tutto nuovo sotto il cofano.",
   'intro': "Abbiamo tenuto quello che ami: creare giochi sul tablet o sul telefono collegando dei **nodi**. E abbiamo cambiato tutto sotto. YopNext riparte da un cuore nuovo, scritto in **C++**, il linguaggio dei motori di gioco professionali. La differenza si vede dalla prima scena.",
   'blocs': [
@@ -231,14 +231,14 @@ ACCUEIL.update({
                "**Script Lua** per chi vuole andare oltre (facoltativi).",
                "{n} progetti da aprire subito dalla scheda «Online».",
                "**13 lingue, italiano compreso**: francese, inglese, spagnolo, tedesco, italiano, portoghese, russo, indonesiano, turco, arabo, persiano, cinese e giapponese. [Scegliere la lingua](guide:langue)"],
-  'test': "YopNext è nelle mani di un gruppo di tester e migliora quasi ogni giorno. Vuoi seguire l'avventura o fare una domanda? Vieni su [il Discord di Yop2D](%s)." % DISCORD,
+  'test': "YopNext migliora quasi ogni giorno. Vuoi seguire l'avventura o fare una domanda? Vieni su [il Discord di Yop2D](%s)." % DISCORD,
   'aides_titre': "Aiuto di YopNext", 'aides_plus': "Altre pagine di aiuto arriveranno poco a poco.",
   'pied': "YopNext · dallo sviluppatore di Yop2D"},
 
  'zh': {
   'video': "视频：一场完全用 YopNext 制作的 3D 赛车比赛。",
   'titre': "YopNext：下一代 Yop2D", 'aides': "帮助", 'retour': "Yop2D",
-  'description': "YopNext，下一代 Yop2D：C++ 内核带来更流畅、更好看的 3D，视觉小说像漫画一样搭建。测试中。",
+  'description': "YopNext，下一代 Yop2D：C++ 内核带来更流畅、更好看的 3D，视觉小说像漫画一样搭建。",
   'accroche': "还是那个不用编程的 Yop2D，内部却是全新的引擎。",
   'intro': "我们保留了你喜欢的一切：在平板或手机上连接**节点**来做游戏。而底层全部换新。YopNext 建立在一个用 **C++** 编写的全新内核上，这正是专业游戏引擎使用的语言。从第一个场景就能看出不同。",
   'blocs': [
@@ -263,14 +263,14 @@ ACCUEIL.update({
                "为想更进一步的人准备的 **Lua 脚本**（可选）。",
                "{n} 个项目，在“在线”标签中即可打开。",
                "**13 种语言，包括中文**：法语、英语、西班牙语、德语、意大利语、葡萄牙语、俄语、印度尼西亚语、土耳其语、阿拉伯语、波斯语、中文和日语。[选择语言](guide:langue)"],
-  'test': "YopNext 正由一群测试者试用，几乎每天都在进步。想关注进展或提问？欢迎来 [Yop2D 的 Discord](%s)。" % DISCORD,
+  'test': "YopNext 几乎每天都在进步。想关注进展或提问？欢迎来 [Yop2D 的 Discord](%s)。" % DISCORD,
   'aides_titre': "YopNext 帮助", 'aides_plus': "更多帮助页面将陆续推出。",
   'pied': "YopNext · 来自 Yop2D 的开发者"},
 
  'ja': {
   'video': "動画：YopNext だけで作った 3D カーレース。",
   'titre': "YopNext：次の Yop2D", 'aides': "ヘルプ", 'retour': "Yop2D",
-  'description': "YopNext、次の Yop2D：C++ のコアで 3D はもっと滑らかに、もっときれいに。ビジュアルノベルは漫画のように組み立てられます。テスト中。",
+  'description': "YopNext、次の Yop2D：C++ のコアで 3D はもっと滑らかに、もっときれいに。ビジュアルノベルは漫画のように組み立てられます。",
   'accroche': "プログラミング不要の Yop2D はそのまま。中身はまったく新しいエンジンです。",
   'intro': "みなさんが好きなところはそのまま：タブレットやスマホで**ノード**をつないでゲームを作ります。そして中身はすべて作り直しました。YopNext は、プロのゲームエンジンで使われる言語 **C++** で書かれた新しいコアの上に作られています。違いは最初のシーンからわかります。",
   'blocs': [
@@ -295,14 +295,14 @@ ACCUEIL.update({
                "もっと先へ進みたい人のための **Lua スクリプト**（任意）。",
                "「オンライン」タブからすぐに開ける {n} 個のプロジェクト。",
                "**日本語を含む13言語**：フランス語、英語、スペイン語、ドイツ語、イタリア語、ポルトガル語、ロシア語、インドネシア語、トルコ語、アラビア語、ペルシア語、中国語、日本語。[言語の選び方](guide:langue)"],
-  'test': "YopNext はテスターのグループが試していて、ほぼ毎日よくなっています。冒険を見守りたい方、質問したい方は [Yop2D の Discord](%s) へどうぞ。" % DISCORD,
+  'test': "YopNext はほぼ毎日よくなっています。冒険を見守りたい方、質問したい方は [Yop2D の Discord](%s) へどうぞ。" % DISCORD,
   'aides_titre': "YopNext のヘルプ", 'aides_plus': "ヘルプページは少しずつ増えていきます。",
   'pied': "YopNext · Yop2D の開発者より"},
 
  'ar': {
   'video': "بالفيديو: سباق سيارات ثلاثي الأبعاد، صُنع بالكامل باستخدام YopNext.",
   'titre': "YopNext، الإصدار القادم من Yop2D", 'aides': "المساعدة", 'retour': "Yop2D",
-  'description': "YopNext، الإصدار القادم من Yop2D: نواة مكتوبة بلغة C++ لرسوميات ثلاثية الأبعاد أكثر سلاسة وجمالًا، وروايات مرئية تُبنى مثل القصص المصوّرة. قيد الاختبار.",
+  'description': "YopNext، الإصدار القادم من Yop2D: نواة مكتوبة بلغة C++ لرسوميات ثلاثية الأبعاد أكثر سلاسة وجمالًا، وروايات مرئية تُبنى مثل القصص المصوّرة.",
   'accroche': "Yop2D نفسه، بلا برمجة. ومحرّك جديد كليًا في الداخل.",
   'intro': "احتفظنا بما تحبه: صنع الألعاب على جهازك اللوحي أو هاتفك بوصل **العُقد**. وغيّرنا كل ما في الداخل. يقوم YopNext على نواة جديدة مكتوبة بلغة **C++**، لغة محركات الألعاب الاحترافية. ويظهر الفرق من المشهد الأول.",
   'blocs': [
@@ -327,14 +327,14 @@ ACCUEIL.update({
                "**سكربتات Lua** لمن يريد الذهاب أبعد (اختيارية).",
                "{n} مشروعًا تفتحها فورًا من تبويب «على الإنترنت».",
                "**13 لغة، منها العربية**: الفرنسية والإنجليزية والإسبانية والألمانية والإيطالية والبرتغالية والروسية والإندونيسية والتركية والعربية والفارسية والصينية واليابانية. [اختيار اللغة](guide:langue)"],
-  'test': "YopNext بين أيدي مجموعة من المختبِرين، ويتحسّن كل يوم تقريبًا. هل تريد متابعة المغامرة أو طرح سؤال؟ انضم إلى [Discord الخاص بـ Yop2D](%s)." % DISCORD,
+  'test': "يتحسّن YopNext كل يوم تقريبًا. هل تريد متابعة المغامرة أو طرح سؤال؟ انضم إلى [Discord الخاص بـ Yop2D](%s)." % DISCORD,
   'aides_titre': "مساعدة YopNext", 'aides_plus': "ستصل صفحات مساعدة أخرى شيئًا فشيئًا.",
   'pied': "YopNext · من مطوّر Yop2D"},
 
  'fa': {
   'video': "در ویدیو: یک مسابقهٔ ماشین سه‌بعدی که کاملاً با YopNext ساخته شده است.",
   'titre': "YopNext، نسخهٔ بعدی Yop2D", 'aides': "راهنما", 'retour': "Yop2D",
-  'description': "YopNext، نسخهٔ بعدی Yop2D: هسته‌ای به زبان C++ برای سه‌بعدیِ روان‌تر و زیباتر، و رمان‌های تصویری که مثل کمیک ساخته می‌شوند. در حال آزمایش.",
+  'description': "YopNext، نسخهٔ بعدی Yop2D: هسته‌ای به زبان C++ برای سه‌بعدیِ روان‌تر و زیباتر، و رمان‌های تصویری که مثل کمیک ساخته می‌شوند.",
   'accroche': "همان Yop2D، بدون برنامه‌نویسی. با موتوری کاملاً تازه در درون.",
   'intro': "آنچه دوست دارید را نگه داشتیم: ساختن بازی روی تبلت یا گوشی با وصل کردن **گره‌ها**. و همهٔ زیرساخت را عوض کردیم. YopNext روی هسته‌ای تازه ساخته شده که به زبان **C++** نوشته شده، زبان موتورهای بازی حرفه‌ای. تفاوت از همان صحنهٔ اول پیداست.",
   'blocs': [
@@ -359,14 +359,14 @@ ACCUEIL.update({
                "**اسکریپت‌های Lua** برای کسانی که می‌خواهند جلوتر بروند (اختیاری).",
                "{n} پروژه که از زبانهٔ «آنلاین» بی‌درنگ باز می‌شوند.",
                "**۱۳ زبان، از جمله فارسی**: فرانسوی، انگلیسی، اسپانیایی، آلمانی، ایتالیایی، پرتغالی، روسی، اندونزیایی، ترکی، عربی، فارسی، چینی و ژاپنی. [انتخاب زبان](guide:langue)"],
-  'test': "YopNext در دست گروهی از آزمایش‌کنندگان است و تقریباً هر روز بهتر می‌شود. می‌خواهید ماجرا را دنبال کنید یا سؤالی بپرسید؟ به [دیسکورد Yop2D](%s) بیایید." % DISCORD,
+  'test': "YopNext تقریباً هر روز بهتر می‌شود. می‌خواهید ماجرا را دنبال کنید یا سؤالی بپرسید؟ به [دیسکورد Yop2D](%s) بیایید." % DISCORD,
   'aides_titre': "راهنمای YopNext", 'aides_plus': "صفحه‌های راهنمای دیگر کم‌کم اضافه می‌شوند.",
   'pied': "YopNext · از سازندهٔ Yop2D"},
 
  'id': {
   'video': "Dalam video: balapan mobil 3D, dibuat sepenuhnya dengan YopNext.",
   'titre': "YopNext, Yop2D berikutnya", 'aides': "Bantuan", 'retour': "Yop2D",
-  'description': "YopNext, Yop2D berikutnya: inti C++ untuk 3D yang lebih mulus dan lebih indah, serta visual novel yang dibangun seperti komik. Sedang diuji.",
+  'description': "YopNext, Yop2D berikutnya: inti C++ untuk 3D yang lebih mulus dan lebih indah, serta visual novel yang dibangun seperti komik.",
   'accroche': "Yop2D yang sama, tanpa pemrograman. Mesin yang benar-benar baru di dalamnya.",
   'intro': "Kami mempertahankan yang kamu sukai: membuat game di tablet atau ponsel dengan menghubungkan **node**. Dan kami mengubah semua yang ada di bawahnya. YopNext berangkat dari inti baru yang ditulis dalam **C++**, bahasa mesin game profesional. Perbedaannya terlihat sejak adegan pertama.",
   'blocs': [
@@ -391,13 +391,13 @@ ACCUEIL.update({
                "**Skrip Lua** bagi yang ingin melangkah lebih jauh (opsional).",
                "{n} proyek yang bisa langsung dibuka dari tab “Online”.",
                "**13 bahasa, termasuk bahasa Indonesia**: Prancis, Inggris, Spanyol, Jerman, Italia, Portugis, Rusia, Indonesia, Turki, Arab, Persia, Tionghoa, dan Jepang. [Memilih bahasa](guide:langue)"],
-  'test': "YopNext sedang dicoba oleh sekelompok penguji dan makin baik hampir setiap hari. Ingin mengikuti petualangannya atau bertanya? Bergabunglah di [Discord Yop2D](%s)." % DISCORD,
+  'test': "YopNext makin baik hampir setiap hari. Ingin mengikuti petualangannya atau bertanya? Bergabunglah di [Discord Yop2D](%s)." % DISCORD,
   'aides_titre': "Bantuan YopNext", 'aides_plus': "Halaman bantuan lain akan hadir sedikit demi sedikit.",
   'pied': "YopNext · dari pengembang Yop2D"},
  'tr': {
   'video': "Videoda: tamamen YopNext ile yapılmış 3D bir araba yarışı.",
   'titre': "YopNext, sıradaki Yop2D", 'aides': "Yardım", 'retour': "Yop2D",
-  'description': "YopNext, sıradaki Yop2D: daha akıcı ve daha güzel 3D için C++ çekirdek, çizgi roman gibi kurulan görsel romanlar. Deneme aşamasında.",
+  'description': "YopNext, sıradaki Yop2D: daha akıcı ve daha güzel 3D için C++ çekirdek, çizgi roman gibi kurulan görsel romanlar.",
   'accroche': "Aynı Yop2D, yine programlama yok. İçinde yepyeni bir motor.",
   'intro': "Sevdiğiniz şeyi koruduk: tabletinizde ya da telefonunuzda **düğümleri** bağlayarak oyun yapmak. Altındaki her şeyi ise değiştirdik. YopNext, profesyonel oyun motorlarının dili olan **C++** ile yazılmış yepyeni bir çekirdekten yola çıkıyor. Fark daha ilk sahnede görülüyor.",
   'blocs': [
@@ -422,7 +422,7 @@ ACCUEIL.update({
                "Daha ileri gitmek isteyenler için **Lua betikleri** (isteğe bağlı).",
                "“Çevrimiçi” sekmesinden hemen açılabilen {n} proje.",
                "**Türkçe dahil 13 dil**: Fransızca, İngilizce, İspanyolca, Almanca, İtalyanca, Portekizce, Rusça, Endonezce, Türkçe, Arapça, Farsça, Çince ve Japonca. [Dilinizi seçmek](guide:langue)"],
-  'test': "YopNext bir deneme grubunun elinde ve neredeyse her gün gelişiyor. Bu macerayı takip etmek ya da soru sormak ister misiniz? [Yop2D Discord'una](%s) katılın." % DISCORD,
+  'test': "YopNext neredeyse her gün gelişiyor. Bu macerayı takip etmek ya da soru sormak ister misiniz? [Yop2D Discord'una](%s) katılın." % DISCORD,
   'aides_titre': "YopNext yardım sayfaları", 'aides_plus': "Yeni yardım sayfaları yavaş yavaş geliyor.",
   'pied': "YopNext · Yop2D'nin geliştiricisinden"},
 })
@@ -528,40 +528,40 @@ PORTRAIT = {
         "“Canlı portre” aracı: baş, gözler, ağız ve boyun tamam", "Videolu, adım adım yardıma bakın"),
 }
 
-# Bouton « Télécharger l'essai » (24/12/2026) : (titre au-dessus des 2 boutons, mot des compteurs, note en dessous).
+# Bouton « Télécharger YopNext » (24/12/2026) : (titre au-dessus des 2 boutons, mot des compteurs, note en dessous).
 # Le fichier est dans les « Releases » de CE dépôt (voir TELECHARGEMENT de generer_site.py). Hors fr / en : traduits par Claude, PAS RELUS.
 TELECHARGER = {
- 'fr': ("Télécharger l'essai", "Téléchargements", "YopNext est stable et permet déjà de créer des jeux complets. Il s'enrichit régulièrement : si vous voyez un défaut, dites-le-nous sur [le Discord](%s)."),
- 'en': ("Download the test build", "Downloads", "YopNext is stable and already lets you make complete games. It keeps getting better: if you spot a problem, tell us on [Discord](%s)."),
- 'es': ("Descargar la versión de prueba", "Descargas", "YopNext es estable y ya permite crear juegos completos. Mejora con frecuencia: si ves un defecto, cuéntanoslo en [Discord](%s)."),
- 'de': ("Testversion herunterladen", "Downloads", "YopNext ist stabil, und du kannst damit schon komplette Spiele erstellen. Es wird regelmäßig erweitert: Wenn du einen Fehler siehst, melde ihn uns auf [Discord](%s)."),
- 'it': ("Scarica la versione di prova", "Download", "YopNext è stabile e permette già di creare giochi completi. Si arricchisce regolarmente: se vedi un difetto, segnalacelo su [Discord](%s)."),
- 'pt': ("Baixar a versão de teste", "Downloads", "O YopNext é estável e já permite criar jogos completos. Ele melhora regularmente: se você vir um defeito, conte-nos no [Discord](%s)."),
- 'ru': ("Скачать тестовую версию", "Скачиваний", "YopNext работает стабильно, и в нём уже можно создавать полноценные игры. Он регулярно пополняется новыми возможностями: если заметите недочёт, расскажите о нём в [Discord](%s)."),
- 'id': ("Unduh versi uji coba", "Unduhan", "YopNext stabil dan sudah bisa dipakai untuk membuat game yang lengkap. Fiturnya terus bertambah: jika Anda menemukan kekurangan, beri tahu kami di [Discord](%s)."),
- 'tr': ("Deneme sürümünü indir", "İndirme", "YopNext kararlıdır ve şimdiden eksiksiz oyunlar yapmanızı sağlar. Düzenli olarak gelişiyor: bir hata görürseniz bize [Discord](%s) üzerinden bildirin."),
- 'zh': ("下载测试版", "下载次数", "YopNext 运行稳定，现在就能制作完整的游戏。功能还在不断增加：如果发现问题，欢迎在 [Discord](%s) 告诉我们。"),
- 'ja': ("テスト版をダウンロード", "ダウンロード数", "YopNext は安定していて、すでに完成したゲームを作れます。機能は定期的に増えています。不具合を見つけたら、[Discord](%s) で教えてください。"),
- 'ar': ("تنزيل النسخة التجريبية", "مرات التنزيل", "YopNext مستقر ويتيح لك من الآن صنع ألعاب كاملة. وهو يتطور بانتظام: إذا لاحظت عيبًا، أخبرنا به على [Discord](%s)."),
- 'fa': ("دانلود نسخهٔ آزمایشی", "تعداد دانلود", "YopNext پایدار است و همین حالا می‌توانید با آن بازی‌های کامل بسازید. مرتب کامل‌تر می‌شود: اگر ایرادی دیدید، در [Discord](%s) به ما بگویید."),
+ 'fr': ("Télécharger YopNext", "Téléchargements", "YopNext est stable et permet déjà de créer des jeux complets. Il s'enrichit régulièrement : si vous voyez un défaut, dites-le-nous sur [le Discord](%s)."),
+ 'en': ("Download YopNext", "Downloads", "YopNext is stable and already lets you make complete games. It keeps getting better: if you spot a problem, tell us on [Discord](%s)."),
+ 'es': ("Descargar YopNext", "Descargas", "YopNext es estable y ya permite crear juegos completos. Mejora con frecuencia: si ves un defecto, cuéntanoslo en [Discord](%s)."),
+ 'de': ("YopNext herunterladen", "Downloads", "YopNext ist stabil, und du kannst damit schon komplette Spiele erstellen. Es wird regelmäßig erweitert: Wenn du einen Fehler siehst, melde ihn uns auf [Discord](%s)."),
+ 'it': ("Scarica YopNext", "Download", "YopNext è stabile e permette già di creare giochi completi. Si arricchisce regolarmente: se vedi un difetto, segnalacelo su [Discord](%s)."),
+ 'pt': ("Baixar o YopNext", "Downloads", "O YopNext é estável e já permite criar jogos completos. Ele melhora regularmente: se você vir um defeito, conte-nos no [Discord](%s)."),
+ 'ru': ("Скачать YopNext", "Скачиваний", "YopNext работает стабильно, и в нём уже можно создавать полноценные игры. Он регулярно пополняется новыми возможностями: если заметите недочёт, расскажите о нём в [Discord](%s)."),
+ 'id': ("Unduh YopNext", "Unduhan", "YopNext stabil dan sudah bisa dipakai untuk membuat game yang lengkap. Fiturnya terus bertambah: jika Anda menemukan kekurangan, beri tahu kami di [Discord](%s)."),
+ 'tr': ("YopNext'i indir", "İndirme", "YopNext kararlıdır ve şimdiden eksiksiz oyunlar yapmanızı sağlar. Düzenli olarak gelişiyor: bir hata görürseniz bize [Discord](%s) üzerinden bildirin."),
+ 'zh': ("下载 YopNext", "下载次数", "YopNext 运行稳定，现在就能制作完整的游戏。功能还在不断增加：如果发现问题，欢迎在 [Discord](%s) 告诉我们。"),
+ 'ja': ("YopNext をダウンロード", "ダウンロード数", "YopNext は安定していて、すでに完成したゲームを作れます。機能は定期的に増えています。不具合を見つけたら、[Discord](%s) で教えてください。"),
+ 'ar': ("تنزيل YopNext", "مرات التنزيل", "YopNext مستقر ويتيح لك من الآن صنع ألعاب كاملة. وهو يتطور بانتظام: إذا لاحظت عيبًا، أخبرنا به على [Discord](%s)."),
+ 'fa': ("دانلود YopNext", "تعداد دانلود", "YopNext پایدار است و همین حالا می‌توانید با آن بازی‌های کامل بسازید. مرتب کامل‌تر می‌شود: اگر ایرادی دیدید، در [Discord](%s) به ما بگویید."),
 }
 TELECHARGER = {l: (b, c, n % DISCORD) for l, (b, c, n) in TELECHARGER.items()}
 
 # La version PC (24/12/2026) : ligne sous les boutons de téléchargement, vers l'aide « YopNext sur PC ». Hors fr / en : PAS RELUS.
 PC = {
- 'fr': "💻 YopNext existe aussi pour **PC (Windows 10 et 11)**, en version de test. [Installer YopNext sur PC et exporter un jeu en .exe](guide:pc)",
- 'en': "💻 YopNext also exists for **PC (Windows 10 and 11)**, as a test version. [Install YopNext on PC and export a game as an .exe](guide:pc)",
- 'es': "💻 YopNext también existe para **PC (Windows 10 y 11)**, en versión de prueba. [Instalar YopNext en PC y exportar un juego en .exe](guide:pc)",
- 'de': "💻 YopNext gibt es auch für **PC (Windows 10 und 11)**, als Testversion. [YopNext auf dem PC installieren und ein Spiel als .exe exportieren](guide:pc)",
- 'it': "💻 YopNext esiste anche per **PC (Windows 10 e 11)**, in versione di prova. [Installare YopNext su PC ed esportare un gioco in .exe](guide:pc)",
- 'pt': "💻 O YopNext também existe para **PC (Windows 10 e 11)**, em versão de teste. [Instalar o YopNext no PC e exportar um jogo em .exe](guide:pc)",
- 'ru': "💻 YopNext есть и для **ПК (Windows 10 и 11)**, в тестовой версии. [Установить YopNext на ПК и экспортировать игру в .exe](guide:pc)",
- 'id': "💻 YopNext juga ada untuk **PC (Windows 10 dan 11)**, dalam versi uji coba. [Memasang YopNext di PC dan mengekspor game ke .exe](guide:pc)",
- 'tr': "💻 YopNext **bilgisayar (Windows 10 ve 11)** için de var, deneme sürümü olarak. [YopNext'i bilgisayara kurmak ve oyunu .exe olarak aktarmak](guide:pc)",
- 'zh': "💻 YopNext 也有**电脑版（Windows 10 和 11）**，目前是测试版。[在电脑上安装 YopNext 并把游戏导出为 .exe](guide:pc)",
- 'ja': "💻 YopNext には**パソコン版（Windows 10 / 11）**のテスト版もあります。[YopNext をパソコンに入れて、ゲームを .exe で書き出す](guide:pc)",
- 'ar': "💻 يتوفر YopNext أيضًا **للحاسوب (Windows 10 و11)** كنسخة تجريبية. [تثبيت YopNext على الحاسوب وتصدير لعبة بصيغة ‎.exe](guide:pc)",
- 'fa': "💻 YopNext برای **رایانه (Windows 10 و 11)** هم هست، به‌صورت نسخهٔ آزمایشی. [نصب YopNext روی رایانه و گرفتن خروجی ‎.exe](guide:pc)",
+ 'fr': "💻 YopNext existe aussi pour **PC (Windows 10 et 11)**. [Installer YopNext sur PC et exporter un jeu en .exe](guide:pc)",
+ 'en': "💻 YopNext also exists for **PC (Windows 10 and 11)**. [Install YopNext on PC and export a game as an .exe](guide:pc)",
+ 'es': "💻 YopNext también existe para **PC (Windows 10 y 11)**. [Instalar YopNext en PC y exportar un juego en .exe](guide:pc)",
+ 'de': "💻 YopNext gibt es auch für **PC (Windows 10 und 11)**. [YopNext auf dem PC installieren und ein Spiel als .exe exportieren](guide:pc)",
+ 'it': "💻 YopNext esiste anche per **PC (Windows 10 e 11)**. [Installare YopNext su PC ed esportare un gioco in .exe](guide:pc)",
+ 'pt': "💻 O YopNext também existe para **PC (Windows 10 e 11)**. [Instalar o YopNext no PC e exportar um jogo em .exe](guide:pc)",
+ 'ru': "💻 YopNext есть и для **ПК (Windows 10 и 11)**. [Установить YopNext на ПК и экспортировать игру в .exe](guide:pc)",
+ 'id': "💻 YopNext juga ada untuk **PC (Windows 10 dan 11)**. [Memasang YopNext di PC dan mengekspor game ke .exe](guide:pc)",
+ 'tr': "💻 YopNext **bilgisayar (Windows 10 ve 11)** için de var. [YopNext'i bilgisayara kurmak ve oyunu .exe olarak aktarmak](guide:pc)",
+ 'zh': "💻 YopNext 也有**电脑版（Windows 10 和 11）**。[在电脑上安装 YopNext 并把游戏导出为 .exe](guide:pc)",
+ 'ja': "💻 YopNext には**パソコン版（Windows 10 / 11）**もあります。[YopNext をパソコンに入れて、ゲームを .exe で書き出す](guide:pc)",
+ 'ar': "💻 يتوفر YopNext أيضًا **للحاسوب (Windows 10 و11)**. [تثبيت YopNext على الحاسوب وتصدير لعبة بصيغة ‎.exe](guide:pc)",
+ 'fa': "💻 YopNext برای **رایانه (Windows 10 و 11)** هم هست. [نصب YopNext روی رایانه و گرفتن خروجی ‎.exe](guide:pc)",
 }
 
 # Bloc « Commencer sur PC, continuer sur tablette » (27/12/2026, demande de l'utilisateur) : langue -> (titre, texte, puces, texte du lien vers
@@ -651,19 +651,19 @@ CONTINUER = {
 # « YopNext est le futur remplaçant de Yop2D » (25/12/2026, accord de l'utilisateur) : (phrase en gras, suite). MÊME texte sur l'accueil de YopNext
 # (generer_site.py) et sur celui de Yop2D (generer_accueil.py). Rassurer : Yop2D reste disponible. Hors fr / en : traduits par Claude, PAS RELUS.
 REMPLACE = {
- 'fr': ('YopNext est le successeur de Yop2D.', "Il est encore en test. En attendant, Yop2D reste disponible sur Google Play et continue de fonctionner. Ce sont deux applications séparées : un projet fait avec l'une ne s'ouvre pas dans l'autre."),
- 'en': ('YopNext is the successor to Yop2D.', "It is still in testing. In the meantime, Yop2D stays available on Google Play and keeps working. They are two separate apps: a project made with one does not open in the other."),
- 'es': ('YopNext es el sucesor de Yop2D.', "Todavía está en pruebas. Mientras tanto, Yop2D sigue disponible en Google Play y sigue funcionando. Son dos aplicaciones separadas: un proyecto hecho con una no se abre en la otra."),
- 'de': ('YopNext ist der Nachfolger von Yop2D.', "Es wird noch getestet. Bis dahin bleibt Yop2D bei Google Play verfügbar und funktioniert weiter. Es sind zwei getrennte Apps: Ein Projekt aus der einen lässt sich nicht in der anderen öffnen."),
- 'it': ('YopNext è il successore di Yop2D.', "È ancora in fase di test. Nel frattempo Yop2D resta disponibile su Google Play e continua a funzionare. Sono due app separate: un progetto fatto con una non si apre nell'altra."),
- 'pt': ('O YopNext é o sucessor do Yop2D.', "Ele ainda está em teste. Enquanto isso, o Yop2D continua disponível no Google Play e continua funcionando. São dois aplicativos separados: um projeto feito em um não abre no outro."),
- 'ru': ('YopNext — преемник Yop2D.', "Он ещё тестируется. А пока Yop2D остаётся в Google Play и продолжает работать. Это два отдельных приложения: проект, созданный в одном, не открывается в другом."),
- 'id': ('YopNext adalah penerus Yop2D.', "YopNext masih diuji. Sementara itu, Yop2D tetap tersedia di Google Play dan tetap berfungsi. Keduanya aplikasi terpisah: proyek yang dibuat di satu aplikasi tidak bisa dibuka di aplikasi lainnya."),
- 'tr': ("YopNext, Yop2D'nin halefidir.", "Hâlâ test aşamasında. Bu sırada Yop2D, Google Play'de kalmaya ve çalışmaya devam ediyor. Bunlar iki ayrı uygulamadır: birinde yapılan proje diğerinde açılmaz."),
- 'zh': ('YopNext 是 Yop2D 的继任者。', "它仍在测试中。在此期间，Yop2D 仍可在 Google Play 下载，并能继续正常使用。它们是两个独立的应用：用其中一个制作的项目不能在另一个中打开。"),
- 'ja': ('YopNext は Yop2D の後継アプリです。', "まだテスト中です。それまでの間、Yop2D は引き続き Google Play で入手でき、これまでどおり使えます。2 つは別々のアプリなので、片方で作ったプロジェクトをもう片方で開くことはできません。"),
- 'ar': ('YopNext هو خليفة Yop2D.', "لا يزال قيد الاختبار. وحتى ذلك الحين يبقى Yop2D متاحًا على Google Play ويستمر في العمل. إنهما تطبيقان منفصلان: المشروع المصنوع بأحدهما لا يُفتح في الآخر."),
- 'fa': ('YopNext جانشین Yop2D است.', "هنوز در حال آزمایش است. تا آن زمان، Yop2D در Google Play در دسترس می‌ماند و به کار خود ادامه می‌دهد. این‌ها دو برنامهٔ جدا هستند: پروژه‌ای که با یکی ساخته شده در دیگری باز نمی‌شود."),
+ 'fr': ('YopNext est le successeur de Yop2D.', "Yop2D reste disponible sur Google Play et continue de fonctionner. Ce sont deux applications séparées : un projet fait avec l'une ne s'ouvre pas dans l'autre."),
+ 'en': ('YopNext is the successor to Yop2D.', "Yop2D stays available on Google Play and keeps working. They are two separate apps: a project made with one does not open in the other."),
+ 'es': ('YopNext es el sucesor de Yop2D.', "Yop2D sigue disponible en Google Play y sigue funcionando. Son dos aplicaciones separadas: un proyecto hecho con una no se abre en la otra."),
+ 'de': ('YopNext ist der Nachfolger von Yop2D.', "Yop2D bleibt bei Google Play verfügbar und funktioniert weiter. Es sind zwei getrennte Apps: Ein Projekt aus der einen lässt sich nicht in der anderen öffnen."),
+ 'it': ('YopNext è il successore di Yop2D.', "Yop2D resta disponibile su Google Play e continua a funzionare. Sono due app separate: un progetto fatto con una non si apre nell'altra."),
+ 'pt': ('O YopNext é o sucessor do Yop2D.', "O Yop2D continua disponível no Google Play e continua funcionando. São dois aplicativos separados: um projeto feito em um não abre no outro."),
+ 'ru': ('YopNext — преемник Yop2D.', "Yop2D остаётся в Google Play и продолжает работать. Это два отдельных приложения: проект, созданный в одном, не открывается в другом."),
+ 'id': ('YopNext adalah penerus Yop2D.', "Yop2D tetap tersedia di Google Play dan tetap berfungsi. Keduanya aplikasi terpisah: proyek yang dibuat di satu aplikasi tidak bisa dibuka di aplikasi lainnya."),
+ 'tr': ("YopNext, Yop2D'nin halefidir.", "Yop2D, Google Play'de kalmaya ve çalışmaya devam ediyor. Bunlar iki ayrı uygulamadır: birinde yapılan proje diğerinde açılmaz."),
+ 'zh': ('YopNext 是 Yop2D 的继任者。', "Yop2D 仍可在 Google Play 下载，并能继续正常使用。它们是两个独立的应用：用其中一个制作的项目不能在另一个中打开。"),
+ 'ja': ('YopNext は Yop2D の後継アプリです。', "Yop2D は引き続き Google Play で入手でき、これまでどおり使えます。2 つは別々のアプリなので、片方で作ったプロジェクトをもう片方で開くことはできません。"),
+ 'ar': ('YopNext هو خليفة Yop2D.', "يبقى Yop2D متاحًا على Google Play ويستمر في العمل. إنهما تطبيقان منفصلان: المشروع المصنوع بأحدهما لا يُفتح في الآخر."),
+ 'fa': ('YopNext جانشین Yop2D است.', "Yop2D در Google Play در دسترس می‌ماند و به کار خود ادامه می‌دهد. این‌ها دو برنامهٔ جدا هستند: پروژه‌ای که با یکی ساخته شده در دیگری باز نمی‌شود."),
 }
 
 # Mot d'accueil en bas de CHAQUE aide YopNext (24/12/2026) : YopNext avance vite, l'aide suit, Discord. Rassurer, ne pas faire peur. Hors fr / en : PAS RELUS.

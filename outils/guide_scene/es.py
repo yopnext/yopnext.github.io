@@ -4,7 +4,7 @@ MENU = "Ajustes de la escena"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "La ventana de ajustes de la escena de YopNext: imágenes por segundo, cámara que sigue al héroe, fondo, cielo, gravedad, música y estilo de la imagen, sin ningún nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254. Las capturas están en inglés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254. Las capturas están en inglés."
 PIED = "YopNext · Ajustes de la escena"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),

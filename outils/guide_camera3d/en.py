@@ -4,7 +4,7 @@ MENU = "Camera of a 3D scene"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Choose the view of a 3D game in YopNext: behind the hero, through its eyes, from above or as in the editor, without any node."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 254. The screenshots are in French."
+DEPUIS = "ℹ️ For YopNext, from version 254. The screenshots are in French."
 PIED = "YopNext · Camera of a 3D scene"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -47,7 +47,7 @@ BLOCS = [
  ('p', "The **{N:Vue de la caméra (3D)}** node changes the view whenever you want, for example when a button is tapped. It has the same choices; **{N:Vue normale}** puts the camera back as in the editor."),
 
  ('h2', "Turn the camera with a finger", 'doigt'),
- ('p', "From test 278 on: one thumb makes the hero walk, the other turns the camera around them."),
+ ('p', "From version 278 on: one thumb makes the hero walk, the other turns the camera around them."),
  ('ol', [
   "In the **{N:Caméra}** tab, tick **{N:Tourner la caméra au doigt}**.",
   "Start the game: one thumb on the joystick, the other slides anywhere else on the screen.",

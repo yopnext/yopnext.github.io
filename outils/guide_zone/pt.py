@@ -4,7 +4,7 @@ MENU = "Área de contato"
 SOUS_TITRE = "Guia · com capturas de tela"
 DESCRIPTION = "No YopNext, a ferramenta Área de contato diz onde uma imagem toca de verdade nas outras: retângulo, círculo, contorno automático ou pontos à mão. Chega de contatos no vazio em volta do desenho."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 286."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 286."
 PIED = "YopNext · Área de contato"
 BLOCS = [
 

@@ -4,7 +4,7 @@ MENU = "物を拾って投げる"
 SOUS_TITRE = "ガイド · スクリーンショット付き"
 DESCRIPTION = "YopNext で物を拾い、手に持ち、山なりに投げる方法。2D、3D、一人称視点で、ノードの画像付き。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext テスト版 280 以降。"
+DEPUIS = "ℹ️ YopNext バージョン 280 以降。"
 PIED = "YopNext · 物を拾って投げる"
 BLOCS = [
  ('p', "主人公がボールに触れると、拾います。プレイヤーがボタンを押すと、ボールが飛びます。やり方は 2D でも 3D でも同じです。"),

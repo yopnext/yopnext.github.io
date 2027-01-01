@@ -4,7 +4,7 @@ MENU = "Animasi 3D"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Membuka peti, membuat robot melambai, menggerakkan lengan tokoh: alat Animasi 3D di YopNext menganimasikan model 3D dengan jari, tanpa memasang apa pun lagi."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 267. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 267. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · Animasi 3D"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

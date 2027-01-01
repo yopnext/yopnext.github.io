@@ -4,7 +4,7 @@ MENU = "Hal-hal penting"
 SOUS_TITRE = "Lembar ringkas untuk disimpan di dekatmu"
 DESCRIPTION = "File yang bisa dibaca YopNext (gambar, suara, musik, 3D, video, font), satuannya (meter, detik, derajat), titik tengah adegan dan objek, serta batas-batasnya."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 264."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 264."
 PIED = "YopNext · Hal-hal penting"
 BLOCS = [
  ('h2', "Dalam 10 baris", 'resume'),

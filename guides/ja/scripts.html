@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNextのテスト版202以降が対象です。スクリプトは使わなくてもかまいません。YopNextのすべては、1行も書かずに使えます。</p>
+<p class="depuis">ℹ️ YopNextのバージョン202以降が対象です。スクリプトは使わなくてもかまいません。YopNextのすべては、1行も書かずに使えます。</p>
 <h2 id="quoi">スクリプトって何？</h2>
 <p>スクリプトは、YopNextに1行ずつ命令を出す短いテキストです。ノードと同じ仕事をしますが、たくさんのカードの代わりに数行ですみます。命令は、どの言語で使っていても、そのまま<strong>英語で</strong>書きます。</p>
 <p>スクリプトとノードは<strong>いっしょに</strong>働きます。ノードがスクリプトを実行し、スクリプトはノードと同じ変数を読んだり変えたりします。スクリプトをノードにすることもでき、そうすれば、だれでも中のテキストを見ずに置けます。</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>一覧のスクリプトをタッチすると、YopNextがそれを読み直します。「スクリプトに間違いはありません」と答えるか、間違いとその行の番号を教えてくれます。</p>
 <h2 id="debout">スマホを縦にして書く</h2>
-<p>書くためのウィンドウの上には、3つのキーがあります。<strong>↶</strong> は最後の入力を元に戻し、<strong>↷</strong> はそれをやり直し、<strong>↻</strong> は画面を回して<strong>縦向き</strong>で書けるようにします（テスト版219から）。縦向きだと画面が高くなり、見える行が増えてキーボードもじゃまになりにくいので、スマホではずっと楽に書けます。ウィンドウを閉じると、画面は自動で横向きに戻ります。</p>
+<p>書くためのウィンドウの上には、3つのキーがあります。<strong>↶</strong> は最後の入力を元に戻し、<strong>↷</strong> はそれをやり直し、<strong>↻</strong> は画面を回して<strong>縦向き</strong>で書けるようにします（バージョン219から）。縦向きだと画面が高くなり、見える行が増えてキーボードもじゃまになりにくいので、スマホではずっと楽に書けます。ウィンドウを閉じると、画面は自動で横向きに戻ります。</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="動画：↻ キーでスクリプトを縦向きで書く" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>動画：↻ キーでスクリプトを縦向きで書く</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="横向きの書くウィンドウ。上に ↶ ↷ ↻ があります" loading="lazy"><figcaption>横向きの書くウィンドウ。上に ↶ ↷ ↻ があります</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="↻ を押したあとの同じスクリプト：画面が縦向きになりました" loading="lazy"><figcaption>↻ を押したあとの同じスクリプト：画面が縦向きになりました</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 スクリプトがジョイスティックやボタンを使うと、それらは自動で画面に現れます。</p>
-<p>テスト版219からは、スクリプトで<strong>どのオブジェクトが指の下にあるか</strong>もわかります。<code>self.touched</code> は指がそのオブジェクトの上にあるかどうかを教え、<code>touched_object</code> はタッチしているオブジェクトを返し（なければ <code>nil</code>）、<code>object_at(x, y)</code> はその場所にあるオブジェクトを返します。同じ言葉は式でも使えます。<strong>もし指がオブジェクトの上なら</strong>と<strong>指の下のオブジェクト</strong>というノードもあります。テスト版220からは、オブジェクトで動くスクリプトに <code>on_tap()</code> という関数も書けます。指がそのオブジェクトにふれた瞬間に、1回だけ動きます。</p>
+<p>バージョン219からは、スクリプトで<strong>どのオブジェクトが指の下にあるか</strong>もわかります。<code>self.touched</code> は指がそのオブジェクトの上にあるかどうかを教え、<code>touched_object</code> はタッチしているオブジェクトを返し（なければ <code>nil</code>）、<code>object_at(x, y)</code> はその場所にあるオブジェクトを返します。同じ言葉は式でも使えます。<strong>もし指がオブジェクトの上なら</strong>と<strong>指の下のオブジェクト</strong>というノードもあります。バージョン220からは、オブジェクトで動くスクリプトに <code>on_tap()</code> という関数も書けます。指がそのオブジェクトにふれた瞬間に、1回だけ動きます。</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>：ノードの名前です（Heal hero = 回復する）。</li><li><code>-- input: amount = 10</code>：カードに出る<strong>項目</strong>と、その最初の値です（amount = 量）。スクリプトの中では、この名前の変数になります。項目は4つまでです（テスト版220より前は2つ）。</li><li><code>-- outputs: healed, already_full</code>：名前のついた2つの<strong>出力</strong>です（回復した、もう満タン）。スクリプトは <code>return "healed"</code> で出力を選びます。「次に」のほかに2つまでです。</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>：ノードの名前です（Heal hero = 回復する）。</li><li><code>-- input: amount = 10</code>：カードに出る<strong>項目</strong>と、その最初の値です（amount = 量）。スクリプトの中では、この名前の変数になります。項目は4つまでです（バージョン220より前は2つ）。</li><li><code>-- outputs: healed, already_full</code>：名前のついた2つの<strong>出力</strong>です（回復した、もう満タン）。スクリプトは <code>return "healed"</code> で出力を選びます。「次に」のほかに2つまでです。</li></ul></div>
 <p class="tip">💡 名前は自由に決められます。変えてはいけないのは命令（<code>return</code>、<code>wait</code>、<code>show</code>など）だけです。同じ名前はどこでも同じように書きましょう。スクリプトの中では、スペースなしの半角英字がいちばん簡単です。</p>
 <p>スクリプトは、緑のノードに<strong>値を返す</strong>こともできます。緑のノード<strong>スクリプトの値</strong>を置いて、スクリプトを選んでください。スクリプトが <code>return</code> で返したものが、その値になります。</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>もし…なら、そうでなければ</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>10回繰り返す</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>毎フレーム</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>オブジェクトをタッチしたとき（テスト版220）</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>オブジェクトをタッチしたとき（バージョン220）</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>1.5秒待ってから続ける</td></tr>
 <tr><td><code>stop()</code></td><td>このスクリプトを止める</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>1から6までのランダムな数</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>指の位置；指がふれているか？</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2番の指の位置</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>2番の指はふれているか？；ふれている指の数（バージョン311）</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>指の下のオブジェクト；その場所にあるオブジェクト（テスト版219）</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>指の下のオブジェクト；その場所にあるオブジェクト（バージョン219）</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>端末のかたむき</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>ゲームのこのボタンが押されているか？</td></tr>
 <tr class="titre"><td colspan="2">ゲーム</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>HP；オブジェクトの変数</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>速度</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>この2つのオブジェクトはふれているか？</td></tr>
-<tr><td><code>self.touched</code></td><td>指がその上にあるか？（テスト版219）</td></tr>
+<tr><td><code>self.touched</code></td><td>指がその上にあるか？（バージョン219）</td></tr>
 <tr><td><code>self.finger</code></td><td>押さえている指の番号、なければ0（バージョン311）</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>押す（角度、力）；ジャンプ</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>オブジェクトを消す；まだあるか？</td></tr>

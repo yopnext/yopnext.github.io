@@ -4,7 +4,7 @@ MENU = "Taşı, döndür, eğ (3D)"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'in 3D nesneler için küçük çubuğu: taşı, döndür, eğ, büyüt, yere koy. Kaydırak, çatı ya da yatık bir fıçı yapmak için."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 280 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 280 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Taşı, döndür, eğ (3D)"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

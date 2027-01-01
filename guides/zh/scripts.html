@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <strong>中文</strong> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ 适用于 YopNext 测试版 202 及以后。脚本不是必须的：不写一行代码也能使用 YopNext 的全部功能。</p>
+<p class="depuis">ℹ️ 适用于 YopNext 版本 202 及以后。脚本不是必须的：不写一行代码也能使用 YopNext 的全部功能。</p>
 <h2 id="quoi">什么是脚本？</h2>
 <p>脚本是一小段文本，一行一行地给 YopNext 下指令。它做的事和节点一样，但只要几行，不用放很多卡片。无论用哪种语言，指令都<strong>用英文</strong>书写，照原样写。</p>
 <p>脚本和节点<strong>一起</strong>工作：节点运行脚本，脚本读取和修改与节点相同的变量，脚本甚至可以变成一个节点，大家不用看里面的文本就能放置它。</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>在列表里点按一个脚本时，YopNext 会重新读一遍：它会回答“脚本书写正确”，或者指出错误和所在的行号。</p>
 <h2 id="debout">在手机上竖着写</h2>
-<p>编写窗口的上方有 3 个键：<strong>↶</strong> 撤销上一次输入，<strong>↷</strong> 重做，<strong>↻</strong> 旋转屏幕，让你<strong>竖着</strong>写（从测试版 219 起）。竖着时屏幕更高：能看到更多行，键盘也不那么碍事，在手机上舒服得多。关闭窗口时，屏幕会自动转回横屏。</p>
+<p>编写窗口的上方有 3 个键：<strong>↶</strong> 撤销上一次输入，<strong>↷</strong> 重做，<strong>↻</strong> 旋转屏幕，让你<strong>竖着</strong>写（从版本 219 起）。竖着时屏幕更高：能看到更多行，键盘也不那么碍事，在手机上舒服得多。关闭窗口时，屏幕会自动转回横屏。</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="视频：用 ↻ 键竖着写脚本" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>视频：用 ↻ 键竖着写脚本</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="横屏的编写窗口，上方有 ↶ ↷ ↻（截图为法语界面）" loading="lazy"><figcaption>横屏的编写窗口，上方有 ↶ ↷ ↻（截图为法语界面）</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="按下 ↻ 之后的同一个脚本：屏幕变成竖屏" loading="lazy"><figcaption>按下 ↻ 之后的同一个脚本：屏幕变成竖屏</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 只要有脚本用到摇杆和按钮，它们就会自动出现在屏幕上。</p>
-<p>从测试版 219 起，脚本还知道<strong>手指下是哪个对象</strong>：<code>self.touched</code> 告诉你手指是否在这个对象上，<code>touched_object</code> 给出被点按的对象（没有时为 <code>nil</code>），<code>object_at(x, y)</code> 给出某个位置上的对象。这些词在公式里也能用，另外还有节点<strong>如果手指在对象上</strong>和<strong>手指下的对象</strong>。从测试版 220 起，放在对象上的脚本还可以有一个 <code>on_tap()</code> 函数：手指按到这个对象的那一刻，它会运行一次。</p>
+<p>从版本 219 起，脚本还知道<strong>手指下是哪个对象</strong>：<code>self.touched</code> 告诉你手指是否在这个对象上，<code>touched_object</code> 给出被点按的对象（没有时为 <code>nil</code>），<code>object_at(x, y)</code> 给出某个位置上的对象。这些词在公式里也能用，另外还有节点<strong>如果手指在对象上</strong>和<strong>手指下的对象</strong>。从版本 220 起，放在对象上的脚本还可以有一个 <code>on_tap()</code> 函数：手指按到这个对象的那一刻，它会运行一次。</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>：节点的名称（法语，意思是“治疗”）。</li><li><code>-- input: amount = 10</code>：卡片上的一个<strong>参数</strong>，带有初始值。在脚本里，它是同名的变量。最多四个参数（测试版 220 之前是两个）。</li><li><code>-- outputs: healed, already_full</code>：两个有名称的<strong>出口</strong>。脚本用 <code>return "healed"</code> 来选择。除了“然后”之外，最多两个出口。</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>：节点的名称（法语，意思是“治疗”）。</li><li><code>-- input: amount = 10</code>：卡片上的一个<strong>参数</strong>，带有初始值。在脚本里，它是同名的变量。最多四个参数（版本 220 之前是两个）。</li><li><code>-- outputs: healed, already_full</code>：两个有名称的<strong>出口</strong>。脚本用 <code>return "healed"</code> 来选择。除了“然后”之外，最多两个出口。</li></ul></div>
 <p class="tip">💡 名称由你自己决定：只有命令（<code>return</code>、<code>wait</code>、<code>show</code>……）要保持原样。同一个名称在各处要写得一样。在脚本里，最简单的是用英文字母，不带空格。</p>
 <p>脚本也可以给绿色节点<strong>返回一个值</strong>。放置绿色节点<strong>脚本的值</strong>，选择脚本：它的值就是脚本用 <code>return</code> 返回的内容。</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>如果……否则</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>重复 10 次</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>每一帧</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>当点按对象时（测试版 220）</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>当点按对象时（版本 220）</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>等待 1.5 秒，然后继续</td></tr>
 <tr><td><code>stop()</code></td><td>停止这个脚本</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>1 到 6 之间的随机数</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>手指的位置；手指是否按着？</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>2 号手指的位置</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>2 号手指是否按着？；有几根手指按着（版本 311）</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>手指下的对象；这个位置上的对象（测试版 219）</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>手指下的对象；这个位置上的对象（版本 219）</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>设备的倾斜</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>游戏的这个按钮是否被按住？</td></tr>
 <tr class="titre"><td colspan="2">游戏</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>它的生命值；对象的一个变量</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>它的速度</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>这两个对象是否互相碰到？</td></tr>
-<tr><td><code>self.touched</code></td><td>手指是否在它上面？（测试版 219）</td></tr>
+<tr><td><code>self.touched</code></td><td>手指是否在它上面？（版本 219）</td></tr>
 <tr><td><code>self.finger</code></td><td>按住它的手指编号，没有时为 0（版本 311）</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>推动（角度、力度）；跳跃</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>销毁它；它是否还存在？</td></tr>

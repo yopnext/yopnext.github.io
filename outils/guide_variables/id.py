@@ -4,7 +4,7 @@ MENU = "Variabel"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Membuat variabel di YopNext untuk menghitung skor, nyawa, atau mengingat nama: variabel game, adegan, atau objek, dengan tangkapan layar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254. Tangkapan layar dalam bahasa Inggris."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254. Tangkapan layar dalam bahasa Inggris."
 PIED = "YopNext · Variabel"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

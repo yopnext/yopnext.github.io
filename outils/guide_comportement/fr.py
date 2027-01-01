@@ -4,7 +4,7 @@ MENU = "Comportement"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Dans YopNext, le comportement d'un objet le fait marcher, sauter, tomber ou patrouiller sans aucun nœud. Les 8 façons de bouger et tous leurs réglages, avec des captures."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 254. Les captures sont en anglais."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 254. Les captures sont en anglais."
 PIED = "YopNext · Comportement"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),
@@ -95,10 +95,10 @@ BLOCS = [
  ('p', "Avec **{N:Glissé au doigt}**, le joueur prend l'objet et le déplace au doigt. Quand il le lâche, l'objet tombe. Pour un puzzle, mets **{N:Gravité (0 = flotte)}** à 0 : il reste où on le lâche."),
 
  ('h2', "En 3D", '3d'),
- ('p', "La fenêtre est la même, avec moins de réglages. **{N:Personnage de plateforme}** s'appelle **{N:Personnage (joystick, saut)}**, et **{N:Personnage vu de dessus}** n'existe pas. À partir de l'essai 282, il y a aussi **{N:Voiture}** : lis [Faire une voiture](guide:voiture)."),
+ ('p', "La fenêtre est la même, avec moins de réglages. **{N:Personnage de plateforme}** s'appelle **{N:Personnage (joystick, saut)}**, et **{N:Personnage vu de dessus}** n'existe pas. À partir de la version 282, il y a aussi **{N:Voiture}** : lis [Faire une voiture](guide:voiture)."),
 
  ('h2', "Entrer dans une maison en 3D : la forme solide", 'forme'),
- ('p', "À partir de l'essai 271, le réglage **{N:Forme solide}** (colonne **{N:Physique}**) dit quelle forme bloque les autres objets. Un modèle 3D que tu passes de **{N:Décor (traversable)}** à **{N:Solide (ne bouge pas)}** reçoit **{N:Exacte}** tout seul. Dans un ancien projet, choisis-la toi-même."),
+ ('p', "À partir de la version 271, le réglage **{N:Forme solide}** (colonne **{N:Physique}**) dit quelle forme bloque les autres objets. Un modèle 3D que tu passes de **{N:Décor (traversable)}** à **{N:Solide (ne bouge pas)}** reçoit **{N:Exacte}** tout seul. Dans un ancien projet, choisis-la toi-même."),
  ('ul', [
   "**{N:Boîte}** : une boîte invisible autour du modèle. Simple et rapide, mais on ne peut pas y entrer.",
   "**{N:Exacte}** : la vraie forme du modèle, avec ses creux : on entre par la porte, on passe sous l'arche.",
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "La porte est ouverte : le chevalier passe entre les deux maisons"),
  ('tip', "Avec **{N:Exacte}**, une pièce animée bloque là où on la voit : porte fermée, on est arrêté ; porte ouverte, on passe. Si la porte pousse ton personnage en s'ouvrant, tourne l'objet de 180°."),
  ('att', "Un objet réglé sur **{N:Tombe (gravité)}** n'a jamais de creux, même avec **{N:Exacte}** : une bille ne reste pas dans un bol qui tombe."),
- ('tip', "Astuce : pour donner les mêmes réglages à tous les objets pareils, touche **{N:Appliquer aux pareils}** en haut de la fenêtre (essai 276). Voir [Construire avec la grille (3D)](guide:grille)."),
+ ('tip', "Astuce : pour donner les mêmes réglages à tous les objets pareils, touche **{N:Appliquer aux pareils}** en haut de la fenêtre (version 276). Voir [Construire avec la grille (3D)](guide:grille)."),
 
  ('h2', "Changer pendant le jeu", 'jeu'),
  ('p', "Le nœud **{N:Changer le comportement}** donne une autre façon de bouger à un objet pendant la partie : une caisse solide qui se met à tomber, un garde qui s'arrête. Tout revient comme avant quand tu arrêtes le jeu."),

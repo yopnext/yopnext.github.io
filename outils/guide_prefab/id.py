@@ -4,7 +4,7 @@ MENU = "Prefab"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, prefab adalah adegan yang dijadikan satu objek: karakter dengan namanya, musuh, tombol... Buat sekali, lalu pasang di mana saja, lengkap dengan node-nya."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · prefab"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),
@@ -59,7 +59,7 @@ BLOCS = [
 
  ('h2', "Jika tidak berhasil", 'souci'),
  ('ul', [
-  "**Objek-objek bergerak terpisah**: prefab ini dipasang sebelum versi uji 254. Hapus objek-objeknya dan pasang lagi.",
+  "**Objek-objek bergerak terpisah**: prefab ini dipasang sebelum versi 254. Hapus objek-objeknya dan pasang lagi.",
   "**Prefab berwarna abu-abu di pita**: prefab 2D dipasang di adegan 2D, prefab 3D di adegan 3D.",
  ]),
 

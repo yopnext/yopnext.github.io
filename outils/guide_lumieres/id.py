@@ -4,7 +4,7 @@ MENU = "Mengatur cahaya"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Membuat malam, memasang lampu, dan mengubah kekuatannya di YopNext, dalam 2D dan 3D, di editor atau dengan node, disertai gambar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 276."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 276."
 PIED = "YopNext · Mengatur cahaya"
 BLOCS = [
  ('h2', "Dalam 2D: malam dan objek yang bercahaya", '2d'),

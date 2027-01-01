@@ -4,7 +4,7 @@ MENU = "Potret animasi"
 SOUS_TITRE = "Panduan · dengan video dan tangkapan layar"
 DESCRIPTION = "Di YopNext, satu gambar karakter yang menghadap ke depan bisa menjadi potret hidup: berkedip, bernapas, memiringkan kepala, dan berbicara. Cukup lingkari kepala, mata, dan mulutnya dengan jari."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 210. Video dan tangkapan layar berasal dari versi uji 211, dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 210. Video dan tangkapan layar berasal dari versi 211, dalam bahasa Prancis."
 PIED = "YopNext · potret animasi"
 BLOCS = [
  ('h2', "Yang akan kita buat", 'but'),
@@ -43,7 +43,7 @@ BLOCS = [
   "**{N:Main}**: menggeser gambar tanpa menggambar apa pun.",
   "**{N:Bouger}**: memindahkan satu bagian utuh sekaligus (misalnya mata yang letaknya kurang pas).",
   "**{N:Enlever}**: sentuh sebuah titik tanpa menggeser, titik itu menjadi putih; {N:Enlever} menghapusnya.",
-  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi uji 259). **{N:Tout voir}**: menampilkan seluruh gambar.",
+  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi 259). **{N:Tout voir}**: menampilkan seluruh gambar.",
  ]),
  ('tip', "Untuk **zoom**, renggangkan dua jari di gambar, alat apa pun yang sedang dipilih. Tidak ada yang tergambar selama zoom."),
  ('img', 'portrait_4.jpg', "Garis tepi mata kiri, dalam bentuk titik: titik putih sedang dipilih, {N:Enlever} siap dipakai"),

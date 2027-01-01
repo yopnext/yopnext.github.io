@@ -4,7 +4,7 @@ MENU = "Menu Proyek"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, menu Proyek mengatur layar game, menyimpan proyek dalam file zip, dan membuat game kamu menjadi APK Android atau halaman web."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254. Tangkapan layar dalam bahasa Inggris."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254. Tangkapan layar dalam bahasa Inggris."
 PIED = "YopNext · Menu Proyek"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

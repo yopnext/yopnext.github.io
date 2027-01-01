@@ -4,7 +4,7 @@ MENU = "修图"
 SOUS_TITRE = "指南 · 附截图"
 DESCRIPTION = "在 YopNext 中，修图工具不用离开引擎就能修好图片上的小毛病：擦掉多余的线、把背景变透明、重新涂一个细节、裁剪、翻转、调亮。还可以在里面一帧一帧地画像素画。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext 测试版 279 及以后。截图为法语界面。"
+DEPUIS = "ℹ️ 适用于 YopNext 版本 279 及以后。截图为法语界面。"
 PIED = "YopNext · 修图工具"
 BLOCS = [
  ('h2', "它有什么用", 'but'),

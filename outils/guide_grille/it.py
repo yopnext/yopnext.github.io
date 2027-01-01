@@ -4,7 +4,7 @@ MENU = "Costruire con la griglia (3D)"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Costruisci una casa o una strada in 3D in YopNext: la griglia attacca i pezzi bordo a bordo, con pennello, rettangolo e gomma, e i muri sono solidi."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 276. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 276. Le schermate sono in francese."
 PIED = "YopNext · Costruire con la griglia (3D)"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),

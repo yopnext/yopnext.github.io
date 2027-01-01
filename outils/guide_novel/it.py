@@ -4,7 +4,7 @@ MENU = "La modalità Novel"
 SOUS_TITRE = "Presentazione · con schermate"
 DESCRIPTION = "In YopNext, costruisci una visual novel come un fumetto: ogni carta è una vera scena, colleghi le carte, scegli quando passare alla successiva e aggiungi nodi solo se ne hai voglia."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext. Le schermate vengono dalla versione di prova 206, in francese. Questa pagina crescerà poco a poco."
+DEPUIS = "ℹ️ Per YopNext. Le schermate vengono dalla versione 206, in francese. Questa pagina crescerà poco a poco."
 PIED = "YopNext · la modalità Novel"
 BLOCS = [
  ('h2', "Una storia che si costruisce come un fumetto", 'idee'),

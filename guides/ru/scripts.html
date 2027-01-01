@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <strong>Русский</strong> · <a href="../id/scripts.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Для YopNext, начиная с тестовой сборки 202. Скрипты не обязательны: всем YopNext можно пользоваться, не написав ни строчки.</p>
+<p class="depuis">ℹ️ Для YopNext, начиная с версии 202. Скрипты не обязательны: всем YopNext можно пользоваться, не написав ни строчки.</p>
 <h2 id="quoi">Что такое скрипт?</h2>
 <p>Скрипт — это небольшой текст, который отдаёт YopNext команды, строка за строкой. Он делает ту же работу, что и узлы, но в нескольких строках вместо множества карточек. Команды пишутся <strong>по-английски</strong>, как есть, на всех языках.</p>
 <p>Скрипты и узлы работают <strong>вместе</strong>: узел запускает скрипт, скрипт читает и меняет те же переменные, что и узлы, а ещё скрипт может сам стать узлом, который любой поставит, не видя текста.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>Когда вы нажимаете на скрипт в списке, YopNext перечитывает его: он отвечает, что скрипт написан верно, или показывает ошибку и номер её строки.</p>
 <h2 id="debout">Писать вертикально, на телефоне</h2>
-<p>В окне письма наверху 3 кнопки: <strong>↶</strong> отменяет последний ввод, <strong>↷</strong> возвращает его, а <strong>↻</strong> поворачивает экран, чтобы писать <strong>вертикально</strong> (начиная с тестовой сборки 219). В вертикальном положении экран выше: видно больше строк и клавиатура меньше мешает — на телефоне так гораздо удобнее. Когда окно закрывается, экран сам возвращается в горизонтальное положение.</p>
+<p>В окне письма наверху 3 кнопки: <strong>↶</strong> отменяет последний ввод, <strong>↷</strong> возвращает его, а <strong>↻</strong> поворачивает экран, чтобы писать <strong>вертикально</strong> (начиная с версии 219). В вертикальном положении экран выше: видно больше строк и клавиатура меньше мешает — на телефоне так гораздо удобнее. Когда окно закрывается, экран сам возвращается в горизонтальное положение.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="Видео: кнопка ↻, чтобы писать скрипт вертикально" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>Видео: кнопка ↻, чтобы писать скрипт вертикально</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="Окно письма горизонтально, наверху ↶ ↷ ↻ (снимок на французском)" loading="lazy"><figcaption>Окно письма горизонтально, наверху ↶ ↷ ↻ (снимок на французском)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="Тот же скрипт после ↻: экран стоит вертикально" loading="lazy"><figcaption>Тот же скрипт после ↻: экран стоит вертикально</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 Джойстик и кнопки сами появляются на экране, как только скрипт ими пользуется.</p>
-<p>Начиная с тестовой сборки 219 скрипт также знает, <strong>какой объект находится под пальцем</strong>: <code>self.touched</code> говорит, лежит ли палец на объекте, <code>touched_object</code> даёт объект под пальцем (или <code>nil</code>, если его нет), а <code>object_at(x, y)</code> даёт объект, который находится в указанном месте. Те же слова работают в формулах, и есть узлы <strong>Если палец на объекте</strong> и <strong>Объект под пальцем</strong>. Начиная с тестовой сборки 220 у скрипта, запущенного на объекте, может быть функция <code>on_tap()</code>: она срабатывает один раз, в момент, когда палец касается этого объекта.</p>
+<p>Начиная с версии 219 скрипт также знает, <strong>какой объект находится под пальцем</strong>: <code>self.touched</code> говорит, лежит ли палец на объекте, <code>touched_object</code> даёт объект под пальцем (или <code>nil</code>, если его нет), а <code>object_at(x, y)</code> даёт объект, который находится в указанном месте. Те же слова работают в формулах, и есть узлы <strong>Если палец на объекте</strong> и <strong>Объект под пальцем</strong>. Начиная с версии 220 у скрипта, запущенного на объекте, может быть функция <code>on_tap()</code>: она срабатывает один раз, в момент, когда палец касается этого объекта.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code> — название узла.</li><li><code>-- input: amount = 10</code> — <strong>поле</strong> на карточке с начальным значением. В скрипте это переменная с таким именем. Не больше четырёх полей (двух до тестовой сборки 220).</li><li><code>-- outputs: healed, already_full</code> — два именованных <strong>выхода</strong>. Скрипт выбирает через <code>return "healed"</code>. Не больше двух выходов, кроме «затем».</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code> — название узла.</li><li><code>-- input: amount = 10</code> — <strong>поле</strong> на карточке с начальным значением. В скрипте это переменная с таким именем. Не больше четырёх полей (двух до версии 220).</li><li><code>-- outputs: healed, already_full</code> — два именованных <strong>выхода</strong>. Скрипт выбирает через <code>return "healed"</code>. Не больше двух выходов, кроме «затем».</li></ul></div>
 <p class="tip">💡 Имена вы придумываете сами: только команды (<code>return</code>, <code>wait</code>, <code>show</code>…) остаются как есть. Пишите одно и то же имя везде одинаково. В скрипте проще всего имена латиницей, без пробелов.</p>
 <p>Скрипт может и <strong>вернуть значение</strong> зелёному узлу. Поставьте зелёный узел <strong>Значение скрипта</strong>, выберите скрипт: его значение — то, что скрипт возвращает через <code>return</code>.</p>
 <pre><code>-- input: n = 4

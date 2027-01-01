@@ -4,7 +4,7 @@ MENU = "Régler les lumières"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Faire la nuit, poser une lampe et changer sa force dans YopNext, en 2D et en 3D, dans l'éditeur ou avec les nœuds, avec des images."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 276."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 276."
 PIED = "YopNext · Régler les lumières"
 BLOCS = [
  ('h2', "En 2D : la nuit et les objets qui éclairent", '2d'),

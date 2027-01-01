@@ -4,7 +4,7 @@ MENU = "Botones e interfaz"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Colocar y ajustar los elementos de interfaz de YopNext: botón con texto, control deslizante, interruptor, barra de progreso, su color y su estilo, con capturas."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254."
 PIED = "YopNext · Botones e interfaz"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -37,7 +37,7 @@ BLOCS = [
   "**{N:Image}**: una imagen en el botón, al lado del texto, encima o sola.",
  ]),
  ('p', "**{N:Style de départ}** lo deja todo como al principio."),
- ('tip', "El joystick y el botón de acción también tienen **{N:Style...}** (a partir de la versión de prueba 260): colores, imagen de la base y de la bola, texto e imagen del botón."),
+ ('tip', "El joystick y el botón de acción también tienen **{N:Style...}** (a partir de la versión 260): colores, imagen de la base y de la bola, texto e imagen del botón."),
  ('tip', "Para un botón totalmente dibujado, con su texto (versión 304): elige tu dibujo en **{N:Image}** y luego **{N:Place de l'image}** → **{N:Remplit le bouton}**. Solo se ve la imagen, nunca estirada, y se oscurece bajo el dedo."),
 
  ('h2', "Cambiar el joystick y los botones del jugador", 'hud'),

@@ -5,7 +5,7 @@ MENU = "Effets de particules"
 SOUS_TITRE = "Guide · feu, neige, étincelles, magie… en 2D et en 3D"
 DESCRIPTION = "Avec l'outil Particules de YopNext, on fabrique ses propres effets sans rien écrire : on part d'un modèle (feu, fumée, neige, explosion…), on le règle avec des curseurs en regardant le résultat en direct, puis on le pose dans la scène ou on le lance avec un nœud. En 2D comme en 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 247 (l'outil existe depuis l'essai 235, la 3D depuis l'essai 243). Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 247 (l'outil existe depuis la version 235, la 3D depuis la version 243). Les captures sont en français."
 PIED = "YopNext · créer ses effets de particules"
 BLOCS = [
  ('h2', "C'est quoi, des particules ?", 'quoi'),
@@ -110,7 +110,7 @@ BLOCS = [
   "**Un feu réussi** : {N:Lumineux} allumé, jaune au départ, rouge à la fin, grand au départ, petit à la fin.",
   "**Une fumée réussie** : {N:Lumineux} éteint, gris, petite au départ, grande à la fin, peu d'opacité.",
   "**Pluie et neige** : une grande {N:Zone de départ}, une direction vers le bas, et pose l'effet au-dessus de l'écran.",
-  "**↶** et **↷** reviennent en arrière ou refont, autant de fois qu'il faut (à partir de l'essai 259).",
+  "**↶** et **↷** reviennent en arrière ou refont, autant de fois qu'il faut (à partir de la version 259).",
  ]),
 
  ('h2', "Pour aller plus loin", 'plus'),

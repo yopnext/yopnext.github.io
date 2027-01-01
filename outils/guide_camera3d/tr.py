@@ -4,7 +4,7 @@ MENU = "3D sahnenin kamerası"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te 3D oyunun görünümünü seçmek: kahramanın arkasından, gözünden, üstten ya da düzenleyicideki gibi; tek bir düğüm olmadan."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 254 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 254 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · 3D sahnenin kamerası"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

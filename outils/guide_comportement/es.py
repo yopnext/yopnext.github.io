@@ -4,7 +4,7 @@ MENU = "Comportamiento"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "En YopNext, el comportamiento de un objeto lo hace andar, saltar, caer o patrullar sin ningún nodo. Las 8 formas de moverse y todos sus ajustes, con capturas."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254. Las capturas están en inglés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254. Las capturas están en inglés."
 PIED = "YopNext · Comportamiento"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "Con **{N:Glissé au doigt}**, el jugador coge el objeto y lo mueve con el dedo. Al soltarlo, cae. Para un puzle, pon **{N:Gravité (0 = flotte)}** a 0: se queda donde lo sueltan."),
 
  ('h2', "En 3D", '3d'),
- ('p', "La ventana es la misma, con menos ajustes. **{N:Personnage de plateforme}** se llama **{N:Personnage (joystick, saut)}**, y **{N:Personnage vu de dessus}** no existe. A partir de la prueba 282, también está **{N:Voiture}**: lee [Hacer un coche](guide:voiture)."),
+ ('p', "La ventana es la misma, con menos ajustes. **{N:Personnage de plateforme}** se llama **{N:Personnage (joystick, saut)}**, y **{N:Personnage vu de dessus}** no existe. A partir de la versión 282, también está **{N:Voiture}**: lee [Hacer un coche](guide:voiture)."),
 
  ('h2', "Entrar en una casa en 3D: la forma sólida", 'forme'),
  ('p', "A partir del ensayo 271, el ajuste **{N:Forme solide}** (columna **{N:Physique}**) dice qué forma bloquea a los demás objetos. Un modelo 3D que pasas de **{N:Décor (traversable)}** a **{N:Solide (ne bouge pas)}** recibe **{N:Exacte}** solo. En un proyecto antiguo, elígela tú."),
@@ -107,7 +107,7 @@ BLOCS = [
  ('img', 'comportement_8.jpg', "La puerta está abierta: el caballero pasa entre las dos casas"),
  ('tip', "Con **{N:Exacte}**, una pieza animada bloquea allí donde se ve: puerta cerrada, te detiene; puerta abierta, pasas. Si la puerta empuja a tu personaje al abrirse, gira el objeto 180°."),
  ('att', "Un objeto en **{N:Tombe (gravité)}** nunca tiene huecos, ni siquiera con **{N:Exacte}**: una canica no se queda en un cuenco que cae."),
- ('tip', "Truco: para dar los mismos ajustes a todos los objetos iguales, toca **{N:Appliquer aux pareils}** arriba en la ventana (versión de prueba 276). Mira [Construir con la cuadrícula (3D)](guide:grille)."),
+ ('tip', "Truco: para dar los mismos ajustes a todos los objetos iguales, toca **{N:Appliquer aux pareils}** arriba en la ventana (versión 276). Mira [Construir con la cuadrícula (3D)](guide:grille)."),
 
  ('h2', "Cambiarlo durante el juego", 'jeu'),
  ('p', "El nodo **{N:Changer le comportement}** da a un objeto otra forma de moverse durante la partida: una caja sólida que empieza a caer, un guardia que se para. Todo vuelve a ser como antes cuando detienes el juego."),

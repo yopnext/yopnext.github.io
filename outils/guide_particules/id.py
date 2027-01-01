@@ -4,7 +4,7 @@ MENU = "Efek partikel"
 SOUS_TITRE = "Panduan · api, salju, percikan, sihir… dalam 2D dan 3D"
 DESCRIPTION = "Dengan alat Partikel di YopNext, kamu membuat efekmu sendiri tanpa menulis apa pun: mulai dari sebuah contoh (api, asap, salju, ledakan…), atur dengan penggeser sambil melihat hasilnya langsung, lalu taruh di adegan atau jalankan dengan sebuah node. Dalam 2D dan 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 247 (alat ini ada sejak versi uji 235, 3D sejak versi uji 243). Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 247 (alat ini ada sejak versi 235, 3D sejak versi 243). Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · membuat efek partikelmu sendiri"
 BLOCS = [
  ('h2', "Apa itu partikel?", 'quoi'),
@@ -109,7 +109,7 @@ BLOCS = [
   "**Api yang bagus**: {N:Lumineux} dinyalakan, kuning di awal, merah di akhir, besar di awal, kecil di akhir.",
   "**Asap yang bagus**: {N:Lumineux} dimatikan, abu-abu, kecil di awal, besar di akhir, kepekatan rendah.",
   "**Hujan dan salju**: {N:Zone de départ} yang lebar, arah ke bawah, dan taruh efeknya di atas layar.",
-  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi uji 259).",
+  "**↶** dan **↷** membatalkan atau mengulangi, sebanyak yang kamu perlukan (mulai versi 259).",
  ]),
 
  ('h2', "Lebih jauh lagi", 'plus'),

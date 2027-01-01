@@ -4,7 +4,7 @@ MENU = "Cámara de una escena 3D"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Elegir la vista de un juego 3D en YopNext: detrás del héroe, por sus ojos, desde arriba o como en el editor, sin ningún nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 254. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 254. Las capturas están en francés."
 PIED = "YopNext · Cámara de una escena 3D"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -47,7 +47,7 @@ BLOCS = [
  ('p', "El nodo **{N:Vue de la caméra (3D)}** cambia la vista cuando quieras, por ejemplo al tocar un botón. Tiene las mismas opciones; **{N:Vue normale}** vuelve a poner la cámara como en el editor."),
 
  ('h2', "Girar la cámara con el dedo", 'doigt'),
- ('p', "A partir de la prueba 278: un pulgar hace andar al héroe y el otro gira la cámara a su alrededor."),
+ ('p', "A partir de la versión 278: un pulgar hace andar al héroe y el otro gira la cámara a su alrededor."),
  ('ol', [
   "En la pestaña **{N:Caméra}**, marca **{N:Tourner la caméra au doigt}**.",
   "Inicia el juego: un pulgar en el joystick y el otro se desliza por cualquier otra parte de la pantalla.",

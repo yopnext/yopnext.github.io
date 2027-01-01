@@ -4,7 +4,7 @@ MENU = "Geser, putar, miringkan (3D)"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Bilah kecil untuk objek 3D di YopNext: geser, putar, miringkan, perbesar, letakkan di tanah. Untuk membuat perosotan, atap, atau tong yang rebah."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 280. Tangkapan layar dalam bahasa Prancis."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 280. Tangkapan layar dalam bahasa Prancis."
 PIED = "YopNext · Geser, putar, miringkan (3D)"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

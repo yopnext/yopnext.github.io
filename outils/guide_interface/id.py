@@ -4,7 +4,7 @@ MENU = "Tombol dan antarmuka"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Menempatkan dan mengatur elemen antarmuka YopNext: tombol dengan teks, penggeser, sakelar, bar progres, warna dan gayanya, dengan tangkapan layar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254."
 PIED = "YopNext · Tombol dan antarmuka"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),
@@ -37,7 +37,7 @@ BLOCS = [
   "**{N:Image}**: gambar di dalam tombol, di samping teks, di atasnya, atau sendirian.",
  ]),
  ('p', "**{N:Style de départ}** mengembalikan semuanya seperti semula."),
- ('tip', "Joystick dan tombol aksi juga punya **{N:Style...}** (mulai versi uji 260): warna, gambar alas dan bola, teks dan gambar tombol."),
+ ('tip', "Joystick dan tombol aksi juga punya **{N:Style...}** (mulai versi 260): warna, gambar alas dan bola, teks dan gambar tombol."),
  ('tip', "Untuk tombol yang seluruhnya digambar, termasuk teksnya (versi 304): pilih gambarmu di **{N:Image}**, lalu **{N:Place de l'image}** → **{N:Remplit le bouton}**. Hanya gambarnya yang terlihat, tidak pernah ditarik, dan menggelap saat disentuh."),
 
  ('h2', "Mengubah joystick dan tombol pemain", 'hud'),

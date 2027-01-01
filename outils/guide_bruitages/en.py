@@ -3,7 +3,7 @@ MENU = "Sound effects"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "In YopNext, the Sound effects tool makes the sounds of your game: laser, jump, coin, explosion… Tap a sound, hear it, change it and put it in your game. 29 ready-made sounds and 435 real recorded sounds."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 284."
+DEPUIS = "ℹ️ For YopNext, from version 284."
 PIED = "YopNext · the Sound effects tool"
 BLOCS = [
  ('h2', "A sound in three steps", 'rapide'),

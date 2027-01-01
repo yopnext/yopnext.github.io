@@ -4,7 +4,7 @@ MENU = "Temas alanı"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Temas alanı aracı, bir resmin diğerlerine gerçekten nerede değdiğini belirler: dikdörtgen, daire, otomatik kontur ya da elle konan noktalar. Çizimin çevresindeki boşlukta temas olmaz artık."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 286 numaralı deneme sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 286 numaralı sürümden itibaren."
 PIED = "YopNext · Temas alanı"
 BLOCS = [
 

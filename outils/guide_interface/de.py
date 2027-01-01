@@ -4,7 +4,7 @@ MENU = "Buttons und Oberfläche"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Oberflächen-Elemente in YopNext platzieren und einstellen: Button mit Text, Schieberegler, Schalter, Fortschrittsbalken, ihre Farbe und ihr Stil, mit Screenshots."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Testversion 254."
+DEPUIS = "ℹ️ Für YopNext, ab Version 254."
 PIED = "YopNext · Buttons und Oberfläche"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -37,7 +37,7 @@ BLOCS = [
   "**{N:Image}**: ein Bild im Button, neben dem Text, darüber oder allein.",
  ]),
  ('p', "**{N:Style de départ}** stellt alles wie am Anfang ein."),
- ('tip', "Auch der Joystick und der Aktionsknopf haben **{N:Style...}** (ab Testversion 260): Farben, Bild für Sockel und Kugel, Text und Bild des Buttons."),
+ ('tip', "Auch der Joystick und der Aktionsknopf haben **{N:Style...}** (ab Version 260): Farben, Bild für Sockel und Kugel, Text und Bild des Buttons."),
  ('tip', "Für einen komplett gezeichneten Button samt Text (Version 304): Wähle dein Bild bei **{N:Image}**, dann **{N:Place de l'image}** → **{N:Remplit le bouton}**. Man sieht nur noch das Bild, nie verzerrt, und es wird unter dem Finger dunkler."),
 
  ('h2', "Den Joystick und die Buttons des Spielers ändern", 'hud'),

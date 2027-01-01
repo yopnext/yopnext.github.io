@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/noeud-script.html" hreflang="fr">Français</a> · <a href="../en/noeud-script.html" hreflang="en">English</a> · <a href="../es/noeud-script.html" hreflang="es">Español</a> · <a href="../de/noeud-script.html" hreflang="de">Deutsch</a> · <a href="../it/noeud-script.html" hreflang="it">Italiano</a> · <a href="../pt/noeud-script.html" hreflang="pt">Português</a> · <a href="../ru/noeud-script.html" hreflang="ru">Русский</a> · <a href="../id/noeud-script.html" hreflang="id">Bahasa Indonesia</a> · <strong>Türkçe</strong> · <a href="../zh/noeud-script.html" hreflang="zh">中文</a> · <a href="../ja/noeud-script.html" hreflang="ja">日本語</a> · <a href="../ar/noeud-script.html" hreflang="ar">العربية</a> · <a href="../fa/noeud-script.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNext için, 199 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır. Orada düğümün adı “Soigner” (Heal hero).</p>
+<p class="depuis">ℹ️ YopNext için, 199 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır. Orada düğümün adı “Soigner” (Heal hero).</p>
 <h2 id="but">Ne yapacağız?</h2>
 <p>Kahramanı iyileştiren küçük bir betik yazacağız, sonra onu herhangi bir düğüm gibi kullanacağız: bir kutusu ve iki çıkışı olan <strong>Heal hero</strong> (iyileştir) düğümü. Bir kez yazıldıktan sonra herkes onu betiği hiç görmeden yerleştirebilir.</p>
 <p class="tip">💡 Başlamadan önce: başlangıç değeri 50 olan <code>health</code> (sağlık) adlı bir oyun değişkeni oluşturun (Düğümler sayfası, Değişkenler düğmesi, sonra + Değişken). Betik onu kullanır.</p>
@@ -147,8 +147,8 @@ main [id] { scroll-margin-top: 5rem; }
 <p>Assets penceresi Betikler klasöründe açılır. Henüz betik yazılmadıysa klasör boştur.</p>
 <figure class="capture"><img src="../img/noeud_script_2.jpg" alt="Betikler klasörü ve üstteki düğme sırası" loading="lazy"><figcaption>Betikler klasörü ve üstteki düğme sırası</figcaption></figure>
 <h2 id="ecrire">2. Betiği yazın</h2>
-<div class="method"><ol><li><strong>Oluştur</strong> düğmesine dokunun, betiğin adını yazıp onaylayın: betik listede görünür. (219 numaralı deneme sürümünden önce adı yalnızca “Script” olur.)</li><li><strong>Düzenle</strong> düğmesine dokunun: yazma penceresi klavyeyle birlikte açılır.</li><li>Her şeyi silin, sonra aşağıdaki betiği yazın (ya da yapıştırın).</li><li><strong>Kaydet</strong> düğmesine dokunun.</li></ol></div>
-<p class="tip">💡 Yazma penceresinde ↶ ve ↷ tuşları son yazdığınızı geri alır ve yineler, ↻ ise dik yazabilmeniz için ekranı döndürür (219 numaralı deneme sürümünden itibaren).</p>
+<div class="method"><ol><li><strong>Oluştur</strong> düğmesine dokunun, betiğin adını yazıp onaylayın: betik listede görünür. (219 numaralı sürümden önce adı yalnızca “Script” olur.)</li><li><strong>Düzenle</strong> düğmesine dokunun: yazma penceresi klavyeyle birlikte açılır.</li><li>Her şeyi silin, sonra aşağıdaki betiği yazın (ya da yapıştırın).</li><li><strong>Kaydet</strong> düğmesine dokunun.</li></ol></div>
+<p class="tip">💡 Yazma penceresinde ↶ ve ↷ tuşları son yazdığınızı geri alır ve yineler, ↻ ise dik yazabilmeniz için ekranı döndürür (219 numaralı sürümden itibaren).</p>
 <pre><code>-- node: Heal hero
 -- input: amount = 10
 -- outputs: healed, already_full
@@ -172,7 +172,7 @@ return "healed"</code></pre>
 <div class="method"><ol><li><strong>Başlangıçta</strong> düğümünü yerleştirin ve <strong>Heal hero</strong> düğümüne bağlayın.</li><li><strong>healed</strong> çıkışını, şunu yazan bir <strong>Metin göster</strong> düğümüne bağlayın: “İyileşti! Sağlık: {health}”.</li><li><strong>already_full</strong> çıkışını, şunu yazan başka bir <strong>Metin göster</strong> düğümüne bağlayın: “Zaten turp gibi”.</li><li><strong>▶  Oynat</strong> düğmesine dokunun: sağlık 50'den 60'a çıkar ve mesaj bunu söyler.</li></ol></div>
 <p class="tip">💡 Karttaki <strong>amount</strong> kutusunu değiştirin (örneğin 60): sağlık en çok 100'e çıkar ve bir sonraki sefer <strong>already_full</strong> çıkışı çalışır.</p>
 <h2 id="cases">6. Menülü kutular</h2>
-<p class="tip">💡 219 numaralı deneme sürümünden itibaren.</p>
+<p class="tip">💡 219 numaralı sürümden itibaren.</p>
 <p>Bir kutuya illa sayı yazılması gerekmez. Kartın ne göstereceğini <code>=</code> işaretinden sonra yazdığınız şey belirler:</p>
 <div class="method"><ul><li><code>-- input: target = object</code>: sahnedeki <strong>nesnelerin menüsü</strong>. Betik nesnenin kendisini alır: <code>target.x</code>, <code>target.visible = false</code>… (hiçbir şey seçilmediyse <code>nil</code>).</li><li><code>-- input: active = yes</code> (ya da <code>no</code>): <strong>Evet / Hayır</strong> menüsü. Betik <code>true</code> ya da <code>false</code> alır.</li><li><code>-- input: mode = slow | fast</code>: bir <strong>seçenek listesi</strong>. Betik seçilen metni alır.</li><li><code>-- input: counter = variable</code>: <strong>değişkenler menüsü</strong>. Betik değişkenin adını alır: <code>get(counter)</code>, <code>set(counter, 5)</code>.</li></ul></div>
 <pre><code>-- node: Aim
@@ -184,7 +184,7 @@ if mode == "fast" then step = 3 end
 if target.x &gt; self.x then self.x = self.x + step else self.x = self.x - step end</code></pre>
 <p class="tip">💡 Kutuya bağlanan yeşil bir düğüm her zaman menünün önüne geçer.</p>
 <h2 id="regles">Akılda tutulacak kurallar</h2>
-<div class="method"><ul><li><strong>En çok 4 kutu</strong> (dört <code>-- input:</code> satırı; 220 numaralı deneme sürümünden önce 2). Bir kutuya sayı ya da formül yazılabilir; ilk ikisine yeşil bir düğüm de bağlanabilir.</li><li><strong>En çok 2 çıkış</strong>, ayrıca “sonra”.</li><li><code>-- outputs:</code> satırı yoksa düğümün, sıradan bir eylem gibi, tek çıkışı olur.</li><li>Betik hiçbir şey döndürmezse (<code>return</code> yoksa) yalnızca “sonra” çalışır.</li><li>Başlığı sonradan değiştirirseniz, yerleştirilmiş kartlar kendiliğinden güncellenir (219 numaralı deneme sürümünden itibaren; daha önce kartı silip yeniden yerleştirmek gerekir).</li><li>Betik var olmayan bir değişken kullanırsa (burada <code>health</code>), bir şerit sorunun hangi satırda olduğunu söyler ve oyun devam eder.</li></ul></div>
+<div class="method"><ul><li><strong>En çok 4 kutu</strong> (dört <code>-- input:</code> satırı; 220 numaralı sürümden önce 2). Bir kutuya sayı ya da formül yazılabilir; ilk ikisine yeşil bir düğüm de bağlanabilir.</li><li><strong>En çok 2 çıkış</strong>, ayrıca “sonra”.</li><li><code>-- outputs:</code> satırı yoksa düğümün, sıradan bir eylem gibi, tek çıkışı olur.</li><li>Betik hiçbir şey döndürmezse (<code>return</code> yoksa) yalnızca “sonra” çalışır.</li><li>Başlığı sonradan değiştirirseniz, yerleştirilmiş kartlar kendiliğinden güncellenir (219 numaralı sürümden itibaren; daha önce kartı silip yeniden yerleştirmek gerekir).</li><li>Betik var olmayan bir değişken kullanırsa (burada <code>health</code>), bir şerit sorunun hangi satırda olduğunu söyler ve oyun devam eder.</li></ul></div>
 <h2 id="plus">Daha fazlası</h2>
 <p>Bir betik, düğüm başlığı olmadan da <strong>değer verebilir</strong>: yeşil <strong>Betik değeri</strong> düğümünü yerleştirin ve betiği seçin; değeri, betiğin <code>return</code> ile döndürdüğü şeydir.</p>
 <pre><code>-- input: n = 4

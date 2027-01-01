@@ -4,7 +4,7 @@ MENU = "Pengaturan objek"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Jendela “Pengaturan” di YopNext, dalam 2D dan 3D: mengubah posisi, ukuran, gambar, warna, dan opasitas objek, bahannya, serta memberinya suara mesin."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254. Tangkapan layar dalam bahasa Inggris."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254. Tangkapan layar dalam bahasa Inggris."
 PIED = "YopNext · Pengaturan objek"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),
@@ -75,7 +75,7 @@ BLOCS = [
  ('p', "Pengaturan lain di bagian ini ada di panduan [Perilaku](guide:comportement)."),
 
  ('h2', "Membatalkan kesalahan", 'annuler'),
- ('p', "Di bagian atas layar, di samping tab, ada dua panah: **↶** membatalkan yang baru saja dilakukan, **↷** mengulanginya (mulai versi uji 259). Keduanya berfungsi di halaman **{N:Scène}** dan **{N:Nœuds}**, untuk variabel dan untuk cerita, hingga 60 kali berturut-turut."),
+ ('p', "Di bagian atas layar, di samping tab, ada dua panah: **↶** membatalkan yang baru saja dilakukan, **↷** mengulanginya (mulai versi 259). Keduanya berfungsi di halaman **{N:Scène}** dan **{N:Nœuds}**, untuk variabel dan untuk cerita, hingga 60 kali berturut-turut."),
  ('p', "Setiap alat (musik, animasi, partikel…) punya panahnya sendiri. File yang dihapus (gambar, suara…) tidak kembali."),
 
  ('h2', "Kalau tidak berhasil", 'souci'),

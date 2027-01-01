@@ -4,7 +4,7 @@ MENU = "Animiertes Porträt"
 SOUS_TITRE = "Anleitung · mit Video und Bildschirmfotos"
 DESCRIPTION = "In YopNext wird aus einem einzigen Bild einer Figur, die man von vorne sieht, ein lebendiges Porträt: Es blinzelt, atmet, neigt den Kopf und spricht. Du umkreist Kopf, Augen und Mund mit dem Finger."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 210. Das Video und die Bildschirmfotos stammen aus Testversion 211, auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 210. Das Video und die Bildschirmfotos stammen aus Version 211, auf Französisch."
 PIED = "YopNext · das animierte Porträt"
 BLOCS = [
  ('h2', "Was wir vorhaben", 'but'),
@@ -43,7 +43,7 @@ BLOCS = [
   "**{N:Main}**: verschiebt das Bild, ohne etwas zu zeichnen.",
   "**{N:Bouger}**: verschiebt einen ganzen Teil auf einmal (zum Beispiel ein falsch sitzendes Auge).",
   "**{N:Enlever}**: Tippe auf einen Punkt, ohne den Finger zu bewegen: Er wird weiß. {N:Enlever} löscht ihn.",
-  "**↶** und **↷** machen einen Schritt rückgängig oder stellen ihn wieder her, so oft du willst (ab Testversion 259). **{N:Tout voir}**: zeigt das ganze Bild.",
+  "**↶** und **↷** machen einen Schritt rückgängig oder stellen ihn wieder her, so oft du willst (ab Version 259). **{N:Tout voir}**: zeigt das ganze Bild.",
  ]),
  ('tip', "Zum **Zoomen** spreizt du zwei Finger auf dem Bild, egal welches Werkzeug gewählt ist. Beim Zoomen wird nichts gezeichnet."),
  ('img', 'portrait_4.jpg', "Der Umriss des linken Auges aus Punkten: Der weiße Punkt ist gewählt, {N:Enlever} ist bereit"),

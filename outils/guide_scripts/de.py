@@ -3,7 +3,7 @@ TITRE = "Skripte in YopNext"
 SOUS_TITRE = "Anleitung · mehr als Knoten"
 DESCRIPTION = "Kleine Skripte in YopNext schreiben: ein Skript erstellen, es mit einem Knoten starten, Variablen, Objekte, Joystick, Kamera, und wie aus einem Skript ein Knoten wird."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 202. Skripte sind freiwillig: Du kannst ganz YopNext benutzen, ohne eine einzige Zeile zu schreiben."
+DEPUIS = "ℹ️ Für YopNext ab Version 202. Skripte sind freiwillig: Du kannst ganz YopNext benutzen, ohne eine einzige Zeile zu schreiben."
 TABLE = ("Was du schreibst", "Was es macht")
 PIED = "YopNext · Anleitung zu den Skripten"
 BLOCS = [
@@ -22,7 +22,7 @@ BLOCS = [
  ('code', 'premier'),
  ('p', "Wenn du in der Liste auf ein Skript tippst, liest YopNext es noch einmal: Es sagt dir, dass das Skript richtig geschrieben ist, oder zeigt den Fehler und die Nummer der Zeile."),
  ('h2', "Im Hochformat schreiben, auf dem Handy", 'debout'),
- ('p', "Das Schreibfenster hat oben 3 Tasten: **↶** macht die letzte Eingabe rückgängig, **↷** stellt sie wieder her, und **↻** dreht den Bildschirm, damit du **im Hochformat** schreiben kannst (ab Testversion 219). Im Hochformat ist der Bildschirm höher: Du siehst mehr Zeilen und die Tastatur stört weniger, das ist auf dem Handy viel bequemer. Wenn du das Fenster schließt, dreht sich der Bildschirm von selbst zurück ins Querformat."),
+ ('p', "Das Schreibfenster hat oben 3 Tasten: **↶** macht die letzte Eingabe rückgängig, **↷** stellt sie wieder her, und **↻** dreht den Bildschirm, damit du **im Hochformat** schreiben kannst (ab Version 219). Im Hochformat ist der Bildschirm höher: Du siehst mehr Zeilen und die Tastatur stört weniger, das ist auf dem Handy viel bequemer. Wenn du das Fenster schließt, dreht sich der Bildschirm von selbst zurück ins Querformat."),
  ('video', 'uVZj8gs9XNE', "Das Video: mit der Taste ↻ ein Skript im Hochformat schreiben"),
  ('img', 'scripts_ecrire_couche.jpg', "Das Schreibfenster im Querformat, mit ↶ ↷ ↻ oben (Bildschirmfoto auf Französisch)"),
  ('img', 'scripts_ecrire_debout.jpg', "Dasselbe Skript nach ↻: Der Bildschirm ist im Hochformat"),
@@ -62,7 +62,7 @@ BLOCS = [
  ('code', 'manette'),
  ('tip', "Der Joystick und die Tasten erscheinen von selbst auf dem Bildschirm, sobald ein Skript sie benutzt."),
 
- ('p', "Ab Testversion 219 weiß ein Skript auch, **welches Objekt unter dem Finger ist**: `self.touched` sagt, ob der Finger auf dem Objekt ist, `touched_object` liefert das berührte Objekt (oder `nil`, wenn es keins gibt) und `object_at(x, y)` das Objekt an einer Stelle. Dieselben Wörter funktionieren in Formeln, und es gibt die Knoten **{N:Si le doigt est sur l'objet}** und **{N:Objet sous le doigt}**. Ab Testversion 220 kann ein Skript, das auf einem Objekt läuft, auch eine Funktion `on_tap()` haben: Sie läuft einmal, in dem Moment, in dem der Finger dieses Objekt berührt."),
+ ('p', "Ab Version 219 weiß ein Skript auch, **welches Objekt unter dem Finger ist**: `self.touched` sagt, ob der Finger auf dem Objekt ist, `touched_object` liefert das berührte Objekt (oder `nil`, wenn es keins gibt) und `object_at(x, y)` das Objekt an einer Stelle. Dieselben Wörter funktionieren in Formeln, und es gibt die Knoten **{N:Si le doigt est sur l'objet}** und **{N:Objet sous le doigt}**. Ab Version 220 kann ein Skript, das auf einem Objekt läuft, auch eine Funktion `on_tap()` haben: Sie läuft einmal, in dem Moment, in dem der Finger dieses Objekt berührt."),
  ('code', 'doigt'),
  ('p', "Ab Version 311 zählen **mehrere Finger** gleichzeitig: Jedes Objekt reagiert auf den Finger, der es berührt. Jeder Finger hat eine Nummer (1, 2, 3…), die er behält, bis er sich hebt. `finger_x(2)` und `finger_y(2)` geben an, wo Finger 2 ist, `finger_down(2)` sagt, ob er aufliegt, `touch_count` zählt die aufliegenden Finger. `self.finger` liefert die Nummer des Fingers, der das Objekt hält (0, wenn keiner). Ein Finger auf dem Joystick oder auf einem Aktionsknopf zählt nicht. Dieselben Wörter funktionieren in Formeln. Beispiel: Jedes Objekt folgt dem Finger, der es hält."),
  ('code', 'doigts'),
@@ -76,7 +76,7 @@ BLOCS = [
  ('code', 'noeud'),
  ('ul', [
   "`-- node: Heal hero`: der Name des Knotens (hier „heilen“).",
-  "`-- input: amount = 10`: ein **Feld** auf der Karte, mit seinem Startwert. Im Skript ist es eine Variable mit diesem Namen. Höchstens vier Felder (zwei vor Testversion 220).",
+  "`-- input: amount = 10`: ein **Feld** auf der Karte, mit seinem Startwert. Im Skript ist es eine Variable mit diesem Namen. Höchstens vier Felder (zwei vor Version 220).",
   "`-- outputs: healed, already_full`: zwei benannte **Ausgänge**. Das Skript wählt mit `return \"healed\"`. Höchstens zwei Ausgänge, dazu „{N:ensuite}“.",
  ]),
  ('tip', "Die Namen bestimmst du selbst, in jeder Sprache: Nur die Befehle (`return`, `wait`, `show`…) bleiben, wie sie sind. Schreibe denselben Namen überall gleich; am einfachsten ohne Leerzeichen und ohne Umlaute."),
@@ -102,9 +102,9 @@ BLOCS = [
 ORDRES = {
  'bases': "Die Grundlagen", 'jeu': "Das Spiel", 'objets': "Die Objekte", 'camera': "Die Kamera",
  'o_note': "Eine Notiz für dich: YopNext liest sie nicht", 'o_local': "Eine Variable nur für das Skript", 'o_var': "Eine Variable des Spiels oder der Szene",
- 'o_get': "Dasselbe, über den Namen (Leerzeichen, Umlaute)", 'o_if': "Wenn… sonst", 'o_for': "10-mal wiederholen", 'o_tap': "Wenn das Objekt angetippt wird (Testversion 220)", 'o_update': "In jedem Bild",
+ 'o_get': "Dasselbe, über den Namen (Leerzeichen, Umlaute)", 'o_if': "Wenn… sonst", 'o_for': "10-mal wiederholen", 'o_tap': "Wenn das Objekt angetippt wird (Version 220)", 'o_update': "In jedem Bild",
  'o_wait': "1,5 Sekunden warten, dann weiter", 'o_stop': "Dieses Skript stoppen", 'o_random': "Eine Zufallszahl von 1 bis 6",
- 'o_time': "Die Spielzeit in Sekunden", 'o_calc': "Eine YopNext-Formel", 'o_joy': "Der Joystick, von −1 bis 1", 'o_touch': "Wo der Finger ist; berührt er den Bildschirm?", 'o_finger': "Wo Finger 2 ist", 'o_finger_down': "Liegt Finger 2 auf? ; wie viele Finger aufliegen (Version 311)", 'o_self_finger': "Die Nummer des Fingers, der es hält, 0 wenn keiner (Version 311)", 'o_touched_object': "Das Objekt unter dem Finger; das Objekt an dieser Stelle (Testversion 219)",
+ 'o_time': "Die Spielzeit in Sekunden", 'o_calc': "Eine YopNext-Formel", 'o_joy': "Der Joystick, von −1 bis 1", 'o_touch': "Wo der Finger ist; berührt er den Bildschirm?", 'o_finger': "Wo Finger 2 ist", 'o_finger_down': "Liegt Finger 2 auf? ; wie viele Finger aufliegen (Version 311)", 'o_self_finger': "Die Nummer des Fingers, der es hält, 0 wenn keiner (Version 311)", 'o_touched_object': "Das Objekt unter dem Finger; das Objekt an dieser Stelle (Version 219)",
  'o_tilt': "Das geneigte Gerät", 'o_button': "Ist diese Spieltaste gedrückt?",
  'o_message': "Ein Hinweis für 2 Sekunden", 'o_show': "Ein großer Text; ihn löschen", 'o_print': "Ins Protokoll schreiben",
  'o_sound': "Einen Ton abspielen (sein Name oder 1 bis 4)", 'o_music': "Eine Musik abspielen; sie stoppen", 'o_scene': "Zu einer Szene gehen",
@@ -113,6 +113,6 @@ ORDRES = {
  'o_objects': "Alle Objekte mit einem Tag; alle Objekte", 'o_create': "Eine Kopie des Objekts", 'o_pos': "Seine Position",
  'o_taille': "Seine Breite, seine Höhe", 'o_size': "Sein Maßstab (1 = normal), sein Winkel", 'o_opacity': "Seine Deckkraft (0 bis 100); sichtbar oder nicht",
  'o_text': "Sein Text, sein Tag, sein Name", 'o_life': "Sein Leben; eine Variable des Objekts", 'o_speed': "Seine Geschwindigkeit",
- 'o_touches': "Berühren sich diese beiden Objekte?", 'o_touched': "Ist der Finger darauf? (Testversion 219)", 'o_push': "Schieben (Winkel, Kraft); springen", 'o_destroy': "Es zerstören; gibt es das Objekt noch?",
+ 'o_touches': "Berühren sich diese beiden Objekte?", 'o_touched': "Ist der Finger darauf? (Version 219)", 'o_push': "Schieben (Winkel, Kraft); springen", 'o_destroy': "Es zerstören; gibt es das Objekt noch?",
  'o_camera': "Die Kamera folgt dem Objekt; steht an einer Stelle; bleibt fest", 'o_camxy': "Wo die Kamera ist", 'o_zoom': "Zoom; wackeln (Sekunden)",
 }

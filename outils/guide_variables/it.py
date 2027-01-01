@@ -4,7 +4,7 @@ MENU = "Variabili"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Creare una variabile in YopNext per contare un punteggio, delle vite o ricordare un nome: variabile del gioco, della scena o di un oggetto, con schermate."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254. Le schermate sono in inglese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254. Le schermate sono in inglese."
 PIED = "YopNext · Variabili"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),

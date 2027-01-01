@@ -3,7 +3,7 @@ TITRE = "Scripts in YopNext"
 SOUS_TITRE = "Guide · going further than nodes"
 DESCRIPTION = "Writing small scripts in YopNext: create a script, run it from a node, variables, objects, joystick, camera, and turning a script into a node."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 202. Scripts are optional: all of YopNext can be used without writing a single line."
+DEPUIS = "ℹ️ For YopNext, from version 202. Scripts are optional: all of YopNext can be used without writing a single line."
 TABLE = ("What you write", "What it does")
 PIED = "YopNext · scripts guide"
 BLOCS = [
@@ -22,7 +22,7 @@ BLOCS = [
  ('code', 'premier'),
  ('p', "When you tap a script in the list, YopNext reads it again: it answers that the script is well written, or it shows the mistake and its line number."),
  ('h2', "Writing upright, on a phone", 'debout'),
- ('p', "The writing window has 3 keys at the top: **↶** undoes the last typing, **↷** redoes it, and **↻** turns the screen so you can write **upright** (from test build 219). Upright, the screen is taller: you see more lines and the keyboard gets in the way less, which is much more comfortable on a phone. When you close the window, the screen lies back down on its own."),
+ ('p', "The writing window has 3 keys at the top: **↶** undoes the last typing, **↷** redoes it, and **↻** turns the screen so you can write **upright** (from version 219). Upright, the screen is taller: you see more lines and the keyboard gets in the way less, which is much more comfortable on a phone. When you close the window, the screen lies back down on its own."),
  ('video', 'uVZj8gs9XNE', "The video: the ↻ key to write a script upright"),
  ('img', 'scripts_ecrire_couche.jpg', "The writing window lying down, with ↶ ↷ ↻ at the top (screenshot in French)"),
  ('img', 'scripts_ecrire_debout.jpg', "The same script after ↻: the screen is upright"),
@@ -62,7 +62,7 @@ BLOCS = [
  ('code', 'manette'),
  ('tip', "The joystick and the buttons show up on screen by themselves as soon as a script uses them."),
 
- ('p', "From test build 219, a script also knows **which object is under the finger**: `self.touched` says whether the finger is on the object, `touched_object` gives the touched object (or `nil` if there is none) and `object_at(x, y)` gives the object found at a place. The same words work in formulas, and there are the nodes **{N:Si le doigt est sur l'objet}** and **{N:Objet sous le doigt}**. From test build 220, a script running on an object can also have an `on_tap()` function: it runs once, at the moment the finger lands on that object."),
+ ('p', "From version 219, a script also knows **which object is under the finger**: `self.touched` says whether the finger is on the object, `touched_object` gives the touched object (or `nil` if there is none) and `object_at(x, y)` gives the object found at a place. The same words work in formulas, and there are the nodes **{N:Si le doigt est sur l'objet}** and **{N:Objet sous le doigt}**. From version 220, a script running on an object can also have an `on_tap()` function: it runs once, at the moment the finger lands on that object."),
  ('code', 'doigt'),
  ('p', "From version 311, **several fingers** count at the same time: each object reacts to the finger that touches it. Each finger has a number (1, 2, 3…), which it keeps until it lifts. `finger_x(2)` and `finger_y(2)` give the place of finger 2, `finger_down(2)` says whether it is down, `touch_count` counts the fingers that are down. `self.finger` gives the number of the finger holding the object (0 if none). A finger on the joystick or on an action button does not count. The same words work in formulas. Example: each object follows the finger that holds it."),
  ('code', 'doigts'),
@@ -76,7 +76,7 @@ BLOCS = [
  ('code', 'noeud'),
  ('ul', [
   "`-- node: Heal hero`: the name of the node.",
-  "`-- input: amount = 10`: a **field** on the card, with its starting value. In the script, it is a variable of that name. Four fields at most (two before test build 220).",
+  "`-- input: amount = 10`: a **field** on the card, with its starting value. In the script, it is a variable of that name. Four fields at most (two before version 220).",
   "`-- outputs: healed, already_full`: two named **outputs**. The script chooses with `return \"healed\"`. Two outputs at most, besides “{N:ensuite}”.",
  ]),
  ('tip', "The names are up to you, in any language: only the commands (`return`, `wait`, `show`…) must stay as they are. Write the same name everywhere. The easiest names have no spaces and no accents."),
@@ -104,7 +104,7 @@ ORDRES = {
  'o_note': "A note for yourself: YopNext does not read it", 'o_local': "A variable of the script only", 'o_var': "A game or scene variable",
  'o_get': "The same, by its name (spaces, accents)", 'o_if': "If… else", 'o_for': "Repeat 10 times", 'o_tap': 'When the object is tapped (build 220)', 'o_update': "Every frame",
  'o_wait': "Wait 1.5 seconds, then go on", 'o_stop': "Stop this script", 'o_random': "A random number from 1 to 6",
- 'o_time': "Seconds of play", 'o_calc': "A YopNext formula", 'o_joy': "The joystick, from −1 to 1", 'o_touch': "Where the finger is; is it down?", 'o_finger': "Where finger 2 is", 'o_finger_down': "Is finger 2 down? ; how many fingers are down (version 311)", 'o_self_finger': "The number of the finger holding it, 0 if none (version 311)", 'o_touched_object': "The object under the finger; the object at this place (test build 219)",
+ 'o_time': "Seconds of play", 'o_calc': "A YopNext formula", 'o_joy': "The joystick, from −1 to 1", 'o_touch': "Where the finger is; is it down?", 'o_finger': "Where finger 2 is", 'o_finger_down': "Is finger 2 down? ; how many fingers are down (version 311)", 'o_self_finger': "The number of the finger holding it, 0 if none (version 311)", 'o_touched_object': "The object under the finger; the object at this place (version 219)",
  'o_tilt': "The tilted device", 'o_button': "Is this game button held?",
  'o_message': "A banner for 2 seconds", 'o_show': "A big text; erase it", 'o_print': "Write in the log",
  'o_sound': "Play a sound (its name, or 1 to 4)", 'o_music': "Play a music; stop it", 'o_scene': "Go to a scene",
@@ -113,6 +113,6 @@ ORDRES = {
  'o_objects': "All objects of a tag; all objects", 'o_create': "A copy of the object", 'o_pos': "Its position",
  'o_taille': "Its width, its height", 'o_size': "Its scale (1 = normal), its angle", 'o_opacity': "Its opacity (0 to 100); visible or not",
  'o_text': "Its text, its tag, its name", 'o_life': "Its life; a variable of the object", 'o_speed': "Its speed",
- 'o_touches': "Do these two objects touch?", 'o_touched': "Is the finger on it? (test build 219)", 'o_push': "Push (angle, force); jump", 'o_destroy': "Destroy it; does it still exist?",
+ 'o_touches': "Do these two objects touch?", 'o_touched': "Is the finger on it? (version 219)", 'o_push': "Push (angle, force); jump", 'o_destroy': "Destroy it; does it still exist?",
  'o_camera': "The camera follows the object; is placed; stays fixed", 'o_camxy': "Where the camera is", 'o_zoom': "Zoom; shake (seconds)",
 }

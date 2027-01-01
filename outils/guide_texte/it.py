@@ -4,7 +4,7 @@ MENU = "Testo"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "In YopNext, la finestra Testo serve a scrivere un punteggio, un'istruzione o un messaggio, a metterlo con il dito sulla scena vera e a scegliere il suo font, il suo colore e il suo contorno."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione di prova 252. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 252. Le schermate sono in francese."
 PIED = "YopNext · la finestra Testo"
 BLOCS = [
  ('h2', "Che cosa faremo", 'but'),

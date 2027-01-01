@@ -4,7 +4,7 @@ MENU = "Prendre et lancer un objet"
 SOUS_TITRE = "Guide · avec des images"
 DESCRIPTION = "Ramasser un objet, le tenir dans la main et le lancer en cloche dans YopNext, en 2D, en 3D et en vue à la première personne, avec les nœuds en images."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 280."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 280."
 PIED = "YopNext · Prendre et lancer un objet"
 BLOCS = [
  ('p', "Le héros touche une balle : il la prend. Le joueur touche un bouton : la balle part. La méthode est la même en 2D et en 3D."),

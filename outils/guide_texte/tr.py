@@ -4,7 +4,7 @@ MENU = "Metin"
 SOUS_TITRE = "Kılavuz · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Metin penceresiyle bir skor, bir yönerge ya da bir mesaj yazarsın, onu parmağınla gerçek sahnenin üzerine yerleştirirsin ve yazı tipini, rengini, kenar çizgisini seçersin."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 252 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 252 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Metin penceresi"
 BLOCS = [
  ('h2', "Ne yapacağız?", 'but'),

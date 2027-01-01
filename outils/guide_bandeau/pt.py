@@ -4,7 +4,7 @@ MENU = "Mover, girar, inclinar (3D)"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "A pequena barra dos objetos 3D do YopNext: mover, girar, inclinar, aumentar, pôr no chão. Para fazer um escorregador, um telhado ou um barril deitado."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 280. As capturas estão em francês."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 280. As capturas estão em francês."
 PIED = "YopNext · Mover, girar, inclinar (3D)"
 BLOCS = [
  ('h2', "Para que serve", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "Um telhado: um lado inclinado 35, o outro -35"),
 
  ('h2', "Inclinar durante o jogo", 'jeu'),
- ('p', "O nó **{N:Pencher un objet (3D)}** inclina um objeto enquanto o jogo está rodando: uma ponte levadiça, um alçapão, uma gangorra. É preciso o YopNext a partir do teste 281."),
+ ('p', "O nó **{N:Pencher un objet (3D)}** inclina um objeto enquanto o jogo está rodando: uma ponte levadiça, um alçapão, uma gangorra. É preciso o YopNext a partir da versão 281."),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}**: o sentido. **{N:Tout droit}** deixa o objeto reto de novo.",
   "**{N:Angle (°)}**: o mesmo número que em **{N:Réglages}**. **{N:Secondes}**: a duração do movimento; 0 = de uma vez.",

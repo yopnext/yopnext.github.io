@@ -4,7 +4,7 @@ MENU = "Izgarayla inşa etmek (3D)"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te 3D bir ev veya yol inşa edin: ızgara parçaları kenar kenara yapıştırır; fırça, dikdörtgen ve silgi vardır, duvarlar da katıdır."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 276 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 276 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Izgarayla inşa etmek (3D)"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),

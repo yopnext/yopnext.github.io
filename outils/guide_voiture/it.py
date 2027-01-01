@@ -3,7 +3,7 @@ MENU = "Creare un'auto (3D)"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Un'auto 3D che accelera, frena, sbanda e salta in YopNext, senza nessun nodo: i comandi, i 5 modelli, le impostazioni, il tuo modello 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 282. Le schermate sono in francese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 282. Le schermate sono in francese."
 PIED = "YopNext · Creare un'auto (3D)"
 BLOCS = [
 

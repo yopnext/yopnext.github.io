@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/comportement.html" hreflang="fr">Français</a> · <a href="../en/comportement.html" hreflang="en">English</a> · <a href="../es/comportement.html" hreflang="es">Español</a> · <a href="../de/comportement.html" hreflang="de">Deutsch</a> · <a href="../it/comportement.html" hreflang="it">Italiano</a> · <a href="../pt/comportement.html" hreflang="pt">Português</a> · <a href="../ru/comportement.html" hreflang="ru">Русский</a> · <a href="../id/comportement.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/comportement.html" hreflang="tr">Türkçe</a> · <a href="../zh/comportement.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/comportement.html" hreflang="ar">العربية</a> · <a href="../fa/comportement.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNext テスト版 254 以降。スクリーンショットは英語です。</p>
+<p class="depuis">ℹ️ YopNext バージョン 254 以降。スクリーンショットは英語です。</p>
 <h2 id="but">何に使うの？</h2>
 <p><strong>動き方</strong>は、ゲーム中にオブジェクトがどう動くかを決めます。道をふさぐ、落ちる、走って跳ぶ、見回る……。リストから選んで数字をいくつか決めれば、<strong>ノードなしで</strong>動きます。</p>
 <p>ノードはそのほかのことに使います。コインを数える、ライフを減らす、ドアを開けるなどです。</p>
@@ -179,14 +179,14 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="glisse">指で動かす</h2>
 <p><strong>指でドラッグ</strong> を選ぶと、プレイヤーが指でつかんで動かせます。放すと落ちます。パズルなら <strong>重力（0 = 浮く）</strong> を 0 にすると、放した場所にとどまります。</p>
 <h2 id="3d">3D では</h2>
-<p>ウィンドウは同じですが、設定は少なめです。<strong>横から見たキャラクター</strong> は <strong>キャラクター（ジョイスティック、ジャンプ）</strong> という名前になり、<strong>上から見たキャラクター</strong> はありません。テスト版282からは <strong>車</strong> もあります。<a href="voiture.html">車を作る</a>を読んでください。</p>
+<p>ウィンドウは同じですが、設定は少なめです。<strong>横から見たキャラクター</strong> は <strong>キャラクター（ジョイスティック、ジャンプ）</strong> という名前になり、<strong>上から見たキャラクター</strong> はありません。バージョン282からは <strong>車</strong> もあります。<a href="voiture.html">車を作る</a>を読んでください。</p>
 <h2 id="forme">3D で家の中に入る：当たり判定の形</h2>
-<p>テスト版 271 から、<strong>当たり判定の形</strong> の設定（<strong>物理</strong> の列）で、ほかのオブジェクトをさえぎる形を決められます。3D モデルを <strong>背景（通り抜けられる）</strong> から <strong>固い（動かない）</strong> に変えると、自動で <strong>正確</strong> になります。古いプロジェクトでは自分で選んでください。</p>
+<p>バージョン 271 から、<strong>当たり判定の形</strong> の設定（<strong>物理</strong> の列）で、ほかのオブジェクトをさえぎる形を決められます。3D モデルを <strong>背景（通り抜けられる）</strong> から <strong>固い（動かない）</strong> に変えると、自動で <strong>正確</strong> になります。古いプロジェクトでは自分で選んでください。</p>
 <div class="method"><ul><li><strong>箱</strong>：モデルを囲む見えない箱。単純で速いですが、中には入れません。</li><li><strong>正確</strong>：くぼみも含めたモデルの本当の形。ドアから中に入ったり、アーチの下をくぐったりできます。</li><li><strong>簡略</strong>：くぼみのない包み。軽いので岩などに向いています。</li></ul></div>
 <figure class="capture"><img src="../img/comportement_8.jpg" alt="ドアが開いています：騎士が 2 軒の家の間を通ります" loading="lazy"><figcaption>ドアが開いています：騎士が 2 軒の家の間を通ります</figcaption></figure>
 <p class="tip">💡 <strong>正確</strong> では、動く部品は見えている場所でさえぎります。ドアが閉まっていれば止まり、開いていれば通れます。開くときにドアがキャラクターを押す場合は、オブジェクトを 180° 回してください。</p>
 <p class="tip attention">⚠️ <strong>落ちる（重力）</strong> のオブジェクトには、<strong>正確</strong> を選んでもくぼみはありません。落ちていくお椀の中にビー玉は残りません。</p>
-<p class="tip">💡 ヒント：同じオブジェクトすべてに同じ設定を付けるには、ウィンドウの上の <strong>同じ物に適用</strong> をタップします（テスト版 276）。<a href="grille.html">グリッドで建てる（3D）</a> を見てください。</p>
+<p class="tip">💡 ヒント：同じオブジェクトすべてに同じ設定を付けるには、ウィンドウの上の <strong>同じ物に適用</strong> をタップします（バージョン 276）。<a href="grille.html">グリッドで建てる（3D）</a> を見てください。</p>
 <h2 id="jeu">ゲーム中に変える</h2>
 <p><strong>動作を変更</strong> ノードを使うと、ゲームの途中で動き方を変えられます。固い箱が落ち始める、見張りが止まる、などです。ゲームを止めると、すべて元に戻ります。</p>
 <h2 id="souci">うまくいかないとき</h2>

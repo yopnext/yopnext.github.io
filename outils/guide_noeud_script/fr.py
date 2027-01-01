@@ -5,7 +5,7 @@ MENU = "Créer un nœud avec un script"
 SOUS_TITRE = "Guide · pas à pas, avec des captures"
 DESCRIPTION = "Dans YopNext, transformer un petit script Lua en nœud : l'écrire, le vérifier, le trouver dans le menu « + » et le relier aux autres nœuds."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 199. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 199. Les captures sont en français."
 PIED = "YopNext · créer un nœud avec un script"
 BLOCS = [
  ('h2', "Ce qu'on va faire", 'but'),
@@ -22,12 +22,12 @@ BLOCS = [
 
  ('h2', "2. Écrire le script", 'ecrire'),
  ('ol', [
-  "Touche **{N:Créer}**, écris le nom du script puis valide : il apparaît dans la liste. (Avant l'essai 219, il se nomme « Script » tout seul.)",
+  "Touche **{N:Créer}**, écris le nom du script puis valide : il apparaît dans la liste. (Avant la version 219, il se nomme « Script » tout seul.)",
   "Touche **{N:Modifier}** : la fenêtre d'écriture s'ouvre, avec le clavier.",
   "Efface tout, puis écris (ou colle) le script ci-dessous.",
   "Touche **{N:Enregistrer}**.",
  ]),
- ('tip', "Dans la fenêtre d'écriture, les touches ↶ et ↷ annulent et refont la dernière frappe, et ↻ tourne l'écran pour écrire debout (à partir de l'essai 219)."),
+ ('tip', "Dans la fenêtre d'écriture, les touches ↶ et ↷ annulent et refont la dernière frappe, et ↻ tourne l'écran pour écrire debout (à partir de la version 219)."),
  ('code', 'soigner'),
  ('p', "Les trois premières lignes forment l'**en-tête**. C'est lui qui transforme le script en nœud :"),
  ('ul', [
@@ -63,7 +63,7 @@ BLOCS = [
  ('tip', "Change la case **quantite** de la carte (par exemple 60) : la santé monte à 100 au plus, et la fois suivante c'est la sortie **deja_plein** qui part."),
 
  ('h2', '6. Des cases à menu', 'cases'),
- ('tip', "À partir de l'essai 219."),
+ ('tip', "À partir de la version 219."),
  ('p', "Une case n'est pas forcément un nombre à écrire. Ce que tu mets après le `=` décide de ce que la carte montre :"),
  ('ul', [
   "`-- input: cible = object` : un **menu des objets** de la scène. Le script reçoit l'objet lui-même : `cible.x`, `cible.visible = false`… (ou `nil` si rien n'est choisi).",
@@ -76,11 +76,11 @@ BLOCS = [
 
  ('h2', "Les règles à retenir", 'regles'),
  ('ul', [
-  "**4 cases au plus** (quatre lignes `-- input:` ; 2 avant l'essai 220). Une case accepte un nombre ou une formule ; les deux premières acceptent aussi un nœud vert.",
+  "**4 cases au plus** (quatre lignes `-- input:` ; 2 avant la version 220). Une case accepte un nombre ou une formule ; les deux premières acceptent aussi un nœud vert.",
   "**2 sorties au plus**, en plus de « {N:ensuite} ».",
   "Sans la ligne `-- outputs:`, le nœud n'a qu'une sortie, comme une action ordinaire.",
   "Si le script ne rend rien (pas de `return`), seule « {N:ensuite} » part.",
-  "Si tu changes l'en-tête après coup, les cartes déjà posées se mettent à jour toutes seules (à partir de l'essai 219 ; avant, il faut supprimer la carte et la poser de nouveau).",
+  "Si tu changes l'en-tête après coup, les cartes déjà posées se mettent à jour toutes seules (à partir de la version 219 ; avant, il faut supprimer la carte et la poser de nouveau).",
   "Si le script utilise une variable qui n'existe pas (ici `sante`), un bandeau dit quelle ligne pose problème, et le jeu continue.",
  ]),
 

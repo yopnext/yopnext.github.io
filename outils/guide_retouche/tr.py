@@ -4,7 +4,7 @@ MENU = "Rötuş"
 SOUS_TITRE = "Kılavuz · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te Rötuş aracı bir resmin küçük kusurlarını motordan çıkmadan düzeltir: fazla bir çizgiyi silmek, arka planı saydam yapmak, bir ayrıntıyı yeniden boyamak, kırpmak, çevirmek, aydınlatmak. Burada kare kare piksel sanatı da çizebilirsin."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 279 numaralı deneme sürümünden itibaren. Ekran görüntüleri Fransızcadır."
+DEPUIS = "ℹ️ YopNext için, 279 numaralı sürümden itibaren. Ekran görüntüleri Fransızcadır."
 PIED = "YopNext · Rötuş aracı"
 BLOCS = [
  ('h2', "Ne işe yarar?", 'but'),

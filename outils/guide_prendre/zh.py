@@ -4,7 +4,7 @@ MENU = "拿起和投掷物体"
 SOUS_TITRE = "教程 · 附截图"
 DESCRIPTION = "在 YopNext 中捡起物体、拿在手里并抛出去：2D、3D 和第一人称视角，附节点图片。"
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ 适用于 YopNext，测试版 280 起。"
+DEPUIS = "ℹ️ 适用于 YopNext，版本 280 起。"
 PIED = "YopNext · 拿起和投掷物体"
 BLOCS = [
  ('p', "主角碰到球：他把球拿起来。玩家点按钮：球飞出去。2D 和 3D 的方法一样。"),

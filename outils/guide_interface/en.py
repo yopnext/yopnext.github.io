@@ -4,7 +4,7 @@ MENU = "Buttons and interface"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Place and set up interface elements in YopNext: button with text, slider, switch, progress bar, their colour and their style, with screenshots."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from test build 254."
+DEPUIS = "ℹ️ For YopNext, from version 254."
 PIED = "YopNext · Buttons and interface"
 BLOCS = [
  ('h2', "What it is for", 'but'),

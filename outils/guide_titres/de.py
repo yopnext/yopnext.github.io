@@ -4,7 +4,7 @@ MENU = "Titel"
 SOUS_TITRE = "Anleitung · mit Bildschirmfotos"
 DESCRIPTION = "In YopNext macht das Werkzeug Titel aus einem Text ein Spiel-Logo: 12 Vorlagen, Farbpaletten, Relief, Bilder in den Buchstaben und Animationen, ohne einen einzigen Knoten."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext ab Testversion 252. Die Bildschirmfotos sind auf Französisch."
+DEPUIS = "ℹ️ Für YopNext ab Version 252. Die Bildschirmfotos sind auf Französisch."
 PIED = "YopNext · das Werkzeug Titel"
 BLOCS = [
  ('h2', "Was wir vorhaben", 'but'),

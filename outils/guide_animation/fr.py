@@ -5,7 +5,7 @@ MENU = "Animation"
 SOUS_TITRE = "Guide · dessin animé, planche à découper, objet qui se déplace"
 DESCRIPTION = "Avec l'outil Animation de YopNext, on fait marcher un personnage à partir de plusieurs images ou d'une planche, et on fait bouger n'importe quel objet de la scène en le glissant au doigt. Sans rien écrire, avec un aperçu dans la vraie scène."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 248. L'outil Animation travaille dans les scènes 2D. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 248. L'outil Animation travaille dans les scènes 2D. Les captures sont en français."
 PIED = "YopNext · créer une animation"
 BLOCS = [
  ('h2', "Deux sortes d'animation", 'deux'),
@@ -79,7 +79,7 @@ BLOCS = [
   "**{N:Enlever la clé}** : la clé disparaît. La première, elle, reste toujours.",
  ]),
  ('tip', "Si l'écran est petit, **fais glisser le menu de droite vers le haut** : le bouton **{N:Changer l'objet...}** est tout en bas. Et **{N:Voir la scène} : {N:non}** cache le décor quand il te gêne."),
- ('p', "À gauche, **{N:En boucle}** fait recommencer le mouvement sans fin, **{N:Durée}** règle sa longueur, et **↶** revient en arrière si tu t'es trompé. **↷** refait ce qui a été annulé (à partir de l'essai 259)."),
+ ('p', "À gauche, **{N:En boucle}** fait recommencer le mouvement sans fin, **{N:Durée}** règle sa longueur, et **↶** revient en arrière si tu t'es trompé. **↷** refait ce qui a été annulé (à partir de la version 259)."),
 
  ('h2', "5. Marcher en avançant : les blocs d'images", 'blocs'),
  ('p', "Un personnage qui glisse sans bouger les pattes, c'est bizarre. On ajoute donc son animation **dans** le mouvement :"),

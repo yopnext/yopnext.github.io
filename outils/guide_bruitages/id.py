@@ -4,7 +4,7 @@ MENU = "Efek suara"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Di YopNext, alat Efek suara membuat suara untuk game-mu: laser, lompatan, koin, ledakan… Sentuh sebuah suara, dengarkan, ubah, lalu masukkan ke game-mu. 29 suara siap pakai dan 435 suara rekaman asli."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 284."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 284."
 PIED = "YopNext · alat Efek suara"
 BLOCS = [
  ('h2', "Satu suara dalam tiga langkah", 'rapide'),

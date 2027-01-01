@@ -4,7 +4,7 @@ MENU = "Pengaturan adegan"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Jendela pengaturan adegan di YopNext: gambar per detik, kamera yang mengikuti pahlawan, latar, langit, gravitasi, musik, dan gaya gambar, tanpa satu node pun."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi uji 254. Tangkapan layar dalam bahasa Inggris."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 254. Tangkapan layar dalam bahasa Inggris."
 PIED = "YopNext · Pengaturan adegan"
 BLOCS = [
  ('h2', "Untuk apa", 'but'),

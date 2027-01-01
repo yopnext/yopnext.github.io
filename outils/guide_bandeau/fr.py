@@ -4,7 +4,7 @@ MENU = "Bouger, tourner, pencher (3D)"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Le petit bandeau des objets 3D de YopNext : bouger, tourner, pencher, agrandir, poser au sol. Pour faire un toboggan, un toit ou un tonneau couché."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 280. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 280. Les captures sont en français."
 PIED = "YopNext · Bouger, tourner, pencher (3D)"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),
@@ -38,7 +38,7 @@ BLOCS = [
  ('img', 'bandeau_4.jpg', "Un toit : un côté penché de 35, l'autre de -35"),
 
  ('h2', "Pencher pendant le jeu", 'jeu'),
- ('p', "Le nœud **{N:Pencher un objet (3D)}** penche un objet pendant que le jeu tourne : un pont-levis, une trappe, une planche à bascule. Il faut YopNext à partir de l'essai 281."),
+ ('p', "Le nœud **{N:Pencher un objet (3D)}** penche un objet pendant que le jeu tourne : un pont-levis, une trappe, une planche à bascule. Il faut YopNext à partir de la version 281."),
  ('ul', [
   "**{N:En avant}**, **{N:En arrière}**, **{N:À gauche}**, **{N:À droite}** : le sens. **{N:Tout droit}** remet l'objet droit.",
   "**{N:Angle (°)}** : le même nombre que dans **{N:Réglages}**. **{N:Secondes}** : la durée du mouvement ; 0 = d'un coup.",

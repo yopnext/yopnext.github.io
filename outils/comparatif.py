@@ -1,6 +1,7 @@
 """Comparatif de l'accueil : YopNext et les autres moteurs (13 langues). Utilisé par generer_site.py (tableau) et par llms.py (anglais).
 Même forme que le comparatif de Yop2D. RESTER HONNÊTE : dire aussi ce que YopNext ne fait pas et quand un autre moteur est meilleur ; ne pas dénigrer.
-À RELIRE : quand YopNext sort sur Google Play, sait exporter en AAB ou gagne un appareil ; et de temps en temps pour les autres moteurs (date dans 'note').
+NE JAMAIS écrire « version de test » ni présenter l'absence de Google Play comme un manque (01/01/2027, décision de l'utilisateur : YopNext est stable, Google Play n'est pas une finalité).
+À RELIRE : quand YopNext sait exporter en AAB ou gagne un appareil ; et de temps en temps pour les autres moteurs (date dans 'note').
 Vérifié le 01/01/2027 : GDevelop a des applis Android et iOS ; Godot sait fabriquer un APK sur Android (ne jamais écrire que YopNext est le seul).
 Hors fr / en : traduit par Claude, PAS RELU."""
 
@@ -10,7 +11,7 @@ COMPARATIF = {
   'intro': "Il existe d'excellents moteurs de jeu. Voici un comparatif honnête pour vous aider à choisir, y compris ce que YopNext ne fait pas.",
   'colonnes': ["Moteur", "Où l'on crée", "Comment on programme", "2D / 3D", "Prix", "Le jeu fonctionne sur"],
   'lignes': [
-   ["YopNext", "Appli Android (téléphone, tablette) et PC Windows, hors ligne", "Nœuds visuels, sans code (scripts Lua en option)", "2D et 3D", "Version de test gratuite, sans publicité", "Android (APK), Windows (.exe, depuis le PC), web (une page HTML)"],
+   ["YopNext", "Appli Android (téléphone, tablette) et PC Windows, hors ligne", "Nœuds visuels, sans code (scripts Lua en option)", "2D et 3D", "Téléchargement gratuit, sans publicité", "Android (APK), Windows (.exe, depuis le PC), web (une page HTML)"],
    ["GDevelop", "Ordinateur, navigateur web, appli mobile", "Événements, sans code (JavaScript en option)", "2D et 3D", "Gratuit et open source ; offres payantes pour plus de services en ligne", "Android, iOS, web, ordinateur (versions mobiles fabriquées en ligne)"],
    ["Construct 3", "Navigateur web (aussi sur tablette)", "Feuilles d'événements, sans code (JavaScript en option)", "Surtout 2D", "Abonnement payant ; version gratuite limitée", "Android, iOS, web, ordinateur (versions mobiles fabriquées en ligne)"],
    ["Godot", "Ordinateur, navigateur web, éditeur Android", "Code (GDScript, C#)", "2D et 3D", "Gratuit et open source", "Android, iOS, web, ordinateur"],
@@ -26,7 +27,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Ce que YopNext ne fait pas (encore)",
   'limites': [
-   "Pas encore sur Google Play : la version de test se télécharge sur cette page.",
    "Pas encore d'export AAB, le format demandé pour publier un jeu sur Google Play.",
    "Pas de version pour iPhone, Mac ou Linux, ni de jeux à installer sur ces appareils. Un jeu exporté en page web se joue dans un navigateur.",
    "Le code source n'est pas public.",
@@ -44,7 +44,7 @@ COMPARATIF = {
   'intro': "There are excellent game engines. Here is an honest comparison to help you choose, including what YopNext does not do.",
   'colonnes': ["Engine", "Where you create", "How you program", "2D / 3D", "Price", "Your game runs on"],
   'lignes': [
-   ["YopNext", "Android app (phone, tablet) and Windows PC, works offline", "Visual nodes, no code (optional Lua scripts)", "2D and 3D", "Free test version, no ads", "Android (APK), Windows (.exe, from the PC version), web (an HTML page)"],
+   ["YopNext", "Android app (phone, tablet) and Windows PC, works offline", "Visual nodes, no code (optional Lua scripts)", "2D and 3D", "Free to download, no ads", "Android (APK), Windows (.exe, from the PC version), web (an HTML page)"],
    ["GDevelop", "Computer, web browser, mobile app", "Events, no code (JavaScript optional)", "2D and 3D", "Free and open source; paid plans for more online services", "Android, iOS, web, computer (mobile builds made online)"],
    ["Construct 3", "Web browser (also on tablets)", "Event sheets, no code (JavaScript optional)", "Mainly 2D", "Paid subscription; limited free version", "Android, iOS, web, computer (mobile builds made online)"],
    ["Godot", "Computer, web browser, Android editor", "Code (GDScript, C#)", "2D and 3D", "Free and open source", "Android, iOS, web, computer"],
@@ -60,7 +60,6 @@ COMPARATIF = {
   ],
   'limites_titre': "What YopNext does not do (yet)",
   'limites': [
-   "Not on Google Play yet: the test version is downloaded from this page.",
    "No AAB export yet, the format required to publish a game on Google Play.",
    "No version for iPhone, Mac or Linux, and no installable games for them. A game exported as a web page plays in a browser.",
    "The source code is not public.",
@@ -78,7 +77,7 @@ COMPARATIF = {
   'intro': "Existen motores de juego excelentes. Aquí tienes una comparación honesta para ayudarte a elegir, incluido lo que YopNext no hace.",
   'colonnes': ["Motor", "Dónde se crea", "Cómo se programa", "2D / 3D", "Precio", "El juego funciona en"],
   'lignes': [
-   ["YopNext", "App de Android (teléfono, tableta) y PC con Windows, sin conexión", "Nodos visuales, sin código (scripts en Lua opcionales)", "2D y 3D", "Versión de prueba gratis, sin anuncios", "Android (APK), Windows (.exe, desde el PC), web (una página HTML)"],
+   ["YopNext", "App de Android (teléfono, tableta) y PC con Windows, sin conexión", "Nodos visuales, sin código (scripts en Lua opcionales)", "2D y 3D", "Descarga gratuita, sin anuncios", "Android (APK), Windows (.exe, desde el PC), web (una página HTML)"],
    ["GDevelop", "Ordenador, navegador web, app móvil", "Eventos, sin código (JavaScript opcional)", "2D y 3D", "Gratis y de código abierto; planes de pago para más servicios en línea", "Android, iOS, web, ordenador (versiones móviles creadas en línea)"],
    ["Construct 3", "Navegador web (también en tabletas)", "Hojas de eventos, sin código (JavaScript opcional)", "Sobre todo 2D", "Suscripción de pago; versión gratuita limitada", "Android, iOS, web, ordenador (versiones móviles creadas en línea)"],
    ["Godot", "Ordenador, navegador web, editor para Android", "Código (GDScript, C#)", "2D y 3D", "Gratis y de código abierto", "Android, iOS, web, ordenador"],
@@ -94,7 +93,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Lo que YopNext no hace (todavía)",
   'limites': [
-   "Todavía no está en Google Play: la versión de prueba se descarga en esta página.",
    "Todavía no exporta en AAB, el formato necesario para publicar un juego en Google Play.",
    "No hay versión para iPhone, Mac ni Linux, ni juegos instalables en ellos. Un juego exportado como página web se juega en un navegador.",
    "El código fuente no es público.",
@@ -112,7 +110,7 @@ COMPARATIF = {
   'intro': "Es gibt hervorragende Spiel-Engines. Hier ein ehrlicher Vergleich, der dir bei der Wahl hilft, einschließlich dessen, was YopNext nicht kann.",
   'colonnes': ["Engine", "Wo man erstellt", "Wie man programmiert", "2D / 3D", "Preis", "Das Spiel läuft auf"],
   'lignes': [
-   ["YopNext", "Android-App (Smartphone, Tablet) und Windows-PC, offline", "Visuelle Knoten, ohne Code (Lua-Skripte optional)", "2D und 3D", "Kostenlose Testversion, ohne Werbung", "Android (APK), Windows (.exe, mit der PC-Version), Web (eine HTML-Seite)"],
+   ["YopNext", "Android-App (Smartphone, Tablet) und Windows-PC, offline", "Visuelle Knoten, ohne Code (Lua-Skripte optional)", "2D und 3D", "Kostenloser Download, ohne Werbung", "Android (APK), Windows (.exe, mit der PC-Version), Web (eine HTML-Seite)"],
    ["GDevelop", "Computer, Webbrowser, mobile App", "Ereignisse, ohne Code (JavaScript optional)", "2D und 3D", "Kostenlos und Open Source; bezahlte Pakete für mehr Online-Dienste", "Android, iOS, Web, Computer (mobile Versionen werden online gebaut)"],
    ["Construct 3", "Webbrowser (auch auf Tablets)", "Ereignisblätter, ohne Code (JavaScript optional)", "Vor allem 2D", "Kostenpflichtiges Abo; eingeschränkte Gratisversion", "Android, iOS, Web, Computer (mobile Versionen werden online gebaut)"],
    ["Godot", "Computer, Webbrowser, Android-Editor", "Code (GDScript, C#)", "2D und 3D", "Kostenlos und Open Source", "Android, iOS, Web, Computer"],
@@ -128,7 +126,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Was YopNext (noch) nicht kann",
   'limites': [
-   "Noch nicht bei Google Play: Die Testversion gibt es auf dieser Seite.",
    "Noch kein AAB-Export, das Format, das für die Veröffentlichung bei Google Play verlangt wird.",
    "Keine Version für iPhone, Mac oder Linux und keine dort installierbaren Spiele. Ein als Webseite exportiertes Spiel läuft im Browser.",
    "Der Quellcode ist nicht öffentlich.",
@@ -146,7 +143,7 @@ COMPARATIF = {
   'intro': "Esistono ottimi motori di gioco. Ecco un confronto onesto per aiutarti a scegliere, compreso ciò che YopNext non fa.",
   'colonnes': ["Motore", "Dove si crea", "Come si programma", "2D / 3D", "Prezzo", "Il gioco funziona su"],
   'lignes': [
-   ["YopNext", "App Android (telefono, tablet) e PC Windows, offline", "Nodi visivi, senza codice (script Lua facoltativi)", "2D e 3D", "Versione di prova gratuita, senza pubblicità", "Android (APK), Windows (.exe, dal PC), web (una pagina HTML)"],
+   ["YopNext", "App Android (telefono, tablet) e PC Windows, offline", "Nodi visivi, senza codice (script Lua facoltativi)", "2D e 3D", "Download gratuito, senza pubblicità", "Android (APK), Windows (.exe, dal PC), web (una pagina HTML)"],
    ["GDevelop", "Computer, browser web, app mobile", "Eventi, senza codice (JavaScript facoltativo)", "2D e 3D", "Gratuito e open source; piani a pagamento per più servizi online", "Android, iOS, web, computer (versioni mobili create online)"],
    ["Construct 3", "Browser web (anche su tablet)", "Fogli di eventi, senza codice (JavaScript facoltativo)", "Soprattutto 2D", "Abbonamento a pagamento; versione gratuita limitata", "Android, iOS, web, computer (versioni mobili create online)"],
    ["Godot", "Computer, browser web, editor Android", "Codice (GDScript, C#)", "2D e 3D", "Gratuito e open source", "Android, iOS, web, computer"],
@@ -162,7 +159,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Cosa YopNext non fa (ancora)",
   'limites': [
-   "Non è ancora su Google Play: la versione di prova si scarica da questa pagina.",
    "Non c'è ancora l'esportazione AAB, il formato richiesto per pubblicare un gioco su Google Play.",
    "Nessuna versione per iPhone, Mac o Linux, né giochi installabili su questi dispositivi. Un gioco esportato come pagina web si gioca in un browser.",
    "Il codice sorgente non è pubblico.",
@@ -180,7 +176,7 @@ COMPARATIF = {
   'intro': "Existem motores de jogo excelentes. Aqui vai uma comparação honesta para ajudar você a escolher, incluindo o que o YopNext não faz.",
   'colonnes': ["Motor", "Onde se cria", "Como se programa", "2D / 3D", "Preço", "O jogo roda em"],
   'lignes': [
-   ["YopNext", "App Android (celular, tablet) e PC com Windows, offline", "Nós visuais, sem código (scripts em Lua opcionais)", "2D e 3D", "Versão de teste grátis, sem anúncios", "Android (APK), Windows (.exe, pelo PC), web (uma página HTML)"],
+   ["YopNext", "App Android (celular, tablet) e PC com Windows, offline", "Nós visuais, sem código (scripts em Lua opcionais)", "2D e 3D", "Download grátis, sem anúncios", "Android (APK), Windows (.exe, pelo PC), web (uma página HTML)"],
    ["GDevelop", "Computador, navegador, app para celular", "Eventos, sem código (JavaScript opcional)", "2D e 3D", "Gratuito e de código aberto; planos pagos para mais serviços online", "Android, iOS, web, computador (versões móveis criadas online)"],
    ["Construct 3", "Navegador (também em tablets)", "Folhas de eventos, sem código (JavaScript opcional)", "Principalmente 2D", "Assinatura paga; versão gratuita limitada", "Android, iOS, web, computador (versões móveis criadas online)"],
    ["Godot", "Computador, navegador, editor para Android", "Código (GDScript, C#)", "2D e 3D", "Gratuito e de código aberto", "Android, iOS, web, computador"],
@@ -196,7 +192,6 @@ COMPARATIF = {
   ],
   'limites_titre': "O que o YopNext (ainda) não faz",
   'limites': [
-   "Ainda não está no Google Play: a versão de teste é baixada nesta página.",
    "Ainda não exporta em AAB, o formato exigido para publicar um jogo no Google Play.",
    "Não há versão para iPhone, Mac ou Linux, nem jogos instaláveis neles. Um jogo exportado como página web roda no navegador.",
    "O código-fonte não é público.",
@@ -214,7 +209,7 @@ COMPARATIF = {
   'intro': "Существуют отличные игровые движки. Вот честное сравнение, которое поможет выбрать, — включая то, чего YopNext не умеет.",
   'colonnes': ["Движок", "Где создаётся игра", "Как программировать", "2D / 3D", "Цена", "Где работает игра"],
   'lignes': [
-   ["YopNext", "Приложение для Android (телефон, планшет) и ПК с Windows, без интернета", "Визуальные узлы, без кода (скрипты Lua по желанию)", "2D и 3D", "Бесплатная тестовая версия, без рекламы", "Android (APK), Windows (.exe, из версии для ПК), веб (HTML-страница)"],
+   ["YopNext", "Приложение для Android (телефон, планшет) и ПК с Windows, без интернета", "Визуальные узлы, без кода (скрипты Lua по желанию)", "2D и 3D", "Скачивается бесплатно, без рекламы", "Android (APK), Windows (.exe, из версии для ПК), веб (HTML-страница)"],
    ["GDevelop", "Компьютер, браузер, мобильное приложение", "События, без кода (JavaScript по желанию)", "2D и 3D", "Бесплатно, открытый код; платные планы для дополнительных онлайн-услуг", "Android, iOS, веб, компьютер (мобильные версии собираются онлайн)"],
    ["Construct 3", "Браузер (в том числе на планшете)", "Листы событий, без кода (JavaScript по желанию)", "В основном 2D", "Платная подписка; ограниченная бесплатная версия", "Android, iOS, веб, компьютер (мобильные версии собираются онлайн)"],
    ["Godot", "Компьютер, браузер, редактор для Android", "Код (GDScript, C#)", "2D и 3D", "Бесплатно, открытый код", "Android, iOS, веб, компьютер"],
@@ -230,7 +225,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Чего YopNext (пока) не умеет",
   'limites': [
-   "Его пока нет в Google Play: тестовая версия скачивается на этой странице.",
    "Пока нет экспорта в AAB — формат, который нужен для публикации игры в Google Play.",
    "Нет версии для iPhone, Mac и Linux, и нет устанавливаемых игр для них. Игра, экспортированная как веб-страница, запускается в браузере.",
    "Исходный код закрыт.",
@@ -248,7 +242,7 @@ COMPARATIF = {
   'intro': "Ada banyak mesin game yang luar biasa. Berikut perbandingan jujur untuk membantu Anda memilih, termasuk apa yang tidak bisa dilakukan YopNext.",
   'colonnes': ["Mesin", "Tempat membuat game", "Cara memprogram", "2D / 3D", "Harga", "Game berjalan di"],
   'lignes': [
-   ["YopNext", "Aplikasi Android (ponsel, tablet) dan PC Windows, bisa offline", "Node visual, tanpa kode (skrip Lua opsional)", "2D dan 3D", "Versi uji coba gratis, tanpa iklan", "Android (APK), Windows (.exe, dari versi PC), web (satu halaman HTML)"],
+   ["YopNext", "Aplikasi Android (ponsel, tablet) dan PC Windows, bisa offline", "Node visual, tanpa kode (skrip Lua opsional)", "2D dan 3D", "Gratis diunduh, tanpa iklan", "Android (APK), Windows (.exe, dari versi PC), web (satu halaman HTML)"],
    ["GDevelop", "Komputer, browser web, aplikasi seluler", "Event, tanpa kode (JavaScript opsional)", "2D dan 3D", "Gratis dan open source; paket berbayar untuk layanan online tambahan", "Android, iOS, web, komputer (versi seluler dibuat secara online)"],
    ["Construct 3", "Browser web (juga di tablet)", "Lembar event, tanpa kode (JavaScript opsional)", "Terutama 2D", "Langganan berbayar; versi gratis terbatas", "Android, iOS, web, komputer (versi seluler dibuat secara online)"],
    ["Godot", "Komputer, browser web, editor Android", "Kode (GDScript, C#)", "2D dan 3D", "Gratis dan open source", "Android, iOS, web, komputer"],
@@ -264,7 +258,6 @@ COMPARATIF = {
   ],
   'limites_titre': "Yang belum bisa dilakukan YopNext",
   'limites': [
-   "Belum ada di Google Play: versi uji coba diunduh dari halaman ini.",
    "Belum ada ekspor AAB, format yang diwajibkan untuk menerbitkan game di Google Play.",
    "Tidak ada versi untuk iPhone, Mac, atau Linux, dan tidak ada game yang bisa dipasang di sana. Game yang diekspor sebagai halaman web dimainkan di browser.",
    "Kode sumbernya tidak dibuka untuk umum.",
@@ -282,7 +275,7 @@ COMPARATIF = {
   'intro': "Çok iyi oyun motorları var. Seçmene yardımcı olacak dürüst bir karşılaştırma; YopNext'in yapamadıkları da burada.",
   'colonnes': ["Motor", "Nerede yapılır", "Nasıl programlanır", "2D / 3D", "Fiyat", "Oyun nerede çalışır"],
   'lignes': [
-   ["YopNext", "Android uygulaması (telefon, tablet) ve Windows PC, çevrimdışı çalışır", "Görsel düğümler, kodsuz (isteğe bağlı Lua betikleri)", "2D ve 3D", "Ücretsiz test sürümü, reklamsız", "Android (APK), Windows (.exe, PC sürümünden), web (bir HTML sayfası)"],
+   ["YopNext", "Android uygulaması (telefon, tablet) ve Windows PC, çevrimdışı çalışır", "Görsel düğümler, kodsuz (isteğe bağlı Lua betikleri)", "2D ve 3D", "Ücretsiz indirilir, reklamsız", "Android (APK), Windows (.exe, PC sürümünden), web (bir HTML sayfası)"],
    ["GDevelop", "Bilgisayar, web tarayıcısı, mobil uygulama", "Olaylar, kodsuz (isteğe bağlı JavaScript)", "2D ve 3D", "Ücretsiz ve açık kaynak; daha fazla çevrimiçi hizmet için ücretli paketler", "Android, iOS, web, bilgisayar (mobil sürümler çevrimiçi hazırlanır)"],
    ["Construct 3", "Web tarayıcısı (tablette de)", "Olay sayfaları, kodsuz (isteğe bağlı JavaScript)", "Çoğunlukla 2D", "Ücretli abonelik; sınırlı ücretsiz sürüm", "Android, iOS, web, bilgisayar (mobil sürümler çevrimiçi hazırlanır)"],
    ["Godot", "Bilgisayar, web tarayıcısı, Android düzenleyicisi", "Kod (GDScript, C#)", "2D ve 3D", "Ücretsiz ve açık kaynak", "Android, iOS, web, bilgisayar"],
@@ -298,7 +291,6 @@ COMPARATIF = {
   ],
   'limites_titre': "YopNext'in (henüz) yapamadıkları",
   'limites': [
-   "Henüz Google Play'de değil: test sürümü bu sayfadan indirilir.",
    "Google Play'de oyun yayımlamak için gereken AAB biçiminde dışa aktarma henüz yok.",
    "iPhone, Mac veya Linux sürümü ve bu cihazlara kurulabilen oyunlar yok. Web sayfası olarak dışa aktarılan oyun tarayıcıda oynanır.",
    "Kaynak kodu herkese açık değil.",
@@ -316,7 +308,7 @@ COMPARATIF = {
   'intro': "市面上有很多优秀的游戏引擎。下面是一份坦诚的比较，帮助你做出选择，也包括 YopNext 做不到的事情。",
   'colonnes': ["引擎", "在哪里制作", "如何编程", "2D / 3D", "价格", "游戏运行平台"],
   'lignes': [
-   ["YopNext", "安卓应用（手机、平板）和 Windows 电脑，可离线", "可视化节点，无需代码（可选 Lua 脚本）", "2D 和 3D", "测试版免费，无广告", "安卓（APK）、Windows（.exe，由电脑版导出）、网页（一个 HTML 页面）"],
+   ["YopNext", "安卓应用（手机、平板）和 Windows 电脑，可离线", "可视化节点，无需代码（可选 Lua 脚本）", "2D 和 3D", "免费下载，无广告", "安卓（APK）、Windows（.exe，由电脑版导出）、网页（一个 HTML 页面）"],
    ["GDevelop", "电脑、网页浏览器、手机应用", "事件，无需代码（可选 JavaScript）", "2D 和 3D", "免费开源；付费套餐提供更多在线服务", "安卓、iOS、网页、电脑（移动版在线生成）"],
    ["Construct 3", "网页浏览器（平板也可用）", "事件表，无需代码（可选 JavaScript）", "以 2D 为主", "付费订阅；免费版有限制", "安卓、iOS、网页、电脑（移动版在线生成）"],
    ["Godot", "电脑、网页浏览器、安卓编辑器", "代码（GDScript、C#）", "2D 和 3D", "免费开源", "安卓、iOS、网页、电脑"],
@@ -332,7 +324,6 @@ COMPARATIF = {
   ],
   'limites_titre': "YopNext（目前）做不到的事",
   'limites': [
-   "尚未上架 Google Play：测试版在本页下载。",
    "尚不能导出 AAB，即在 Google Play 发布游戏所需的格式。",
    "没有 iPhone、Mac 或 Linux 版本，也不能制作在这些设备上安装的游戏。导出为网页的游戏可以在浏览器中玩。",
    "源代码不公开。",
@@ -350,7 +341,7 @@ COMPARATIF = {
   'intro': "世の中には優れたゲームエンジンがたくさんあります。YopNext にできないことも含めて、選ぶ手助けになる正直な比較をまとめました。",
   'colonnes': ["エンジン", "どこで作るか", "プログラムの方法", "2D / 3D", "価格", "ゲームが動く環境"],
   'lignes': [
-   ["YopNext", "Android アプリ（スマホ、タブレット）と Windows PC、オフライン可", "ビジュアルノード、コード不要（Lua スクリプトは任意）", "2D と 3D", "テスト版は無料・広告なし", "Android（APK）、Windows（.exe、PC 版から）、Web（HTML ページ 1 つ）"],
+   ["YopNext", "Android アプリ（スマホ、タブレット）と Windows PC、オフライン可", "ビジュアルノード、コード不要（Lua スクリプトは任意）", "2D と 3D", "無料ダウンロード・広告なし", "Android（APK）、Windows（.exe、PC 版から）、Web（HTML ページ 1 つ）"],
    ["GDevelop", "パソコン、ウェブブラウザー、モバイルアプリ", "イベント、コード不要（JavaScript も可）", "2D と 3D", "無料・オープンソース。オンラインサービスを増やす有料プランあり", "Android、iOS、ウェブ、パソコン（モバイル版はオンラインで作成）"],
    ["Construct 3", "ウェブブラウザー（タブレットでも可）", "イベントシート、コード不要（JavaScript も可）", "主に 2D", "有料サブスクリプション。機能制限付きの無料版あり", "Android、iOS、ウェブ、パソコン（モバイル版はオンラインで作成）"],
    ["Godot", "パソコン、ウェブブラウザー、Android 版エディター", "コード（GDScript、C#）", "2D と 3D", "無料・オープンソース", "Android、iOS、ウェブ、パソコン"],
@@ -366,7 +357,6 @@ COMPARATIF = {
   ],
   'limites_titre': "YopNext に（まだ）できないこと",
   'limites': [
-   "まだ Google Play にはありません。テスト版はこのページからダウンロードします。",
    "Google Play での公開に必要な AAB 形式の書き出しは、まだありません。",
    "iPhone、Mac、Linux 版はなく、それらにインストールするゲームも作れません。ウェブページとして書き出したゲームはブラウザで遊べます。",
    "ソースコードは公開されていません。",
@@ -384,7 +374,7 @@ COMPARATIF = {
   'intro': "هناك محركات ألعاب ممتازة. إليك مقارنة صادقة تساعدك على الاختيار، بما في ذلك ما لا يفعله YopNext.",
   'colonnes': ["المحرك", "أين تصنع", "كيف تبرمج", "ثنائي / ثلاثي الأبعاد", "السعر", "أين تعمل لعبتك"],
   'lignes': [
-   ["YopNext", "تطبيق أندرويد (هاتف، جهاز لوحي) وحاسوب Windows، يعمل دون إنترنت", "عقد مرئية، بلا برمجة (نصوص Lua اختيارية)", "ثنائي وثلاثي الأبعاد", "نسخة تجريبية مجانية، بلا إعلانات", "أندرويد (APK)، وWindows (.exe من نسخة الحاسوب)، والويب (صفحة HTML)"],
+   ["YopNext", "تطبيق أندرويد (هاتف، جهاز لوحي) وحاسوب Windows، يعمل دون إنترنت", "عقد مرئية، بلا برمجة (نصوص Lua اختيارية)", "ثنائي وثلاثي الأبعاد", "تنزيل مجاني، بلا إعلانات", "أندرويد (APK)، وWindows (.exe من نسخة الحاسوب)، والويب (صفحة HTML)"],
    ["GDevelop", "حاسوب، متصفح، تطبيق جوال", "أحداث، بلا برمجة (JavaScript اختياري)", "ثنائي وثلاثي الأبعاد", "مجاني ومفتوح المصدر؛ خطط مدفوعة لخدمات إضافية عبر الإنترنت", "أندرويد، iOS، ويب، حاسوب (تُصنع نسخ الجوال عبر الإنترنت)"],
    ["Construct 3", "متصفح (وعلى الأجهزة اللوحية أيضاً)", "أوراق أحداث، بلا برمجة (JavaScript اختياري)", "ثنائي الأبعاد غالباً", "اشتراك مدفوع؛ نسخة مجانية محدودة", "أندرويد، iOS، ويب، حاسوب (تُصنع نسخ الجوال عبر الإنترنت)"],
    ["Godot", "حاسوب، متصفح، محرر أندرويد", "برمجة (GDScript وC#)", "ثنائي وثلاثي الأبعاد", "مجاني ومفتوح المصدر", "أندرويد، iOS، ويب، حاسوب"],
@@ -400,7 +390,6 @@ COMPARATIF = {
   ],
   'limites_titre': "ما لا يفعله YopNext (بعد)",
   'limites': [
-   "ليس على Google Play بعد: تُنزَّل النسخة التجريبية من هذه الصفحة.",
    "لا يوجد بعد تصدير بصيغة AAB المطلوبة لنشر لعبة على Google Play.",
    "لا توجد نسخة لأجهزة iPhone أو Mac أو Linux، ولا ألعاب تُثبَّت عليها. اللعبة المصدَّرة كصفحة ويب تُلعب في المتصفح.",
    "الشفرة المصدرية ليست متاحة للعموم.",
@@ -418,7 +407,7 @@ COMPARATIF = {
   'intro': "موتورهای بازی‌سازی بسیار خوبی وجود دارند. این یک مقایسه‌ی صادقانه است تا به انتخابتان کمک کند، همراه با کارهایی که YopNext انجام نمی‌دهد.",
   'colonnes': ["موتور", "کجا می‌سازید", "چطور برنامه‌نویسی می‌کنید", "دوبعدی / سه‌بعدی", "قیمت", "بازی روی چه چیزی اجرا می‌شود"],
   'lignes': [
-   ["YopNext", "برنامهٔ Android (گوشی، تبلت) و رایانهٔ Windows، بدون اینترنت", "گره‌های دیداری، بدون کدنویسی (اسکریپت Lua اختیاری)", "دوبعدی و سه‌بعدی", "نسخهٔ آزمایشی رایگان، بدون تبلیغات", "Android (فایل APK)، Windows (فایل .exe از نسخهٔ رایانه)، وب (یک صفحهٔ HTML)"],
+   ["YopNext", "برنامهٔ Android (گوشی، تبلت) و رایانهٔ Windows، بدون اینترنت", "گره‌های دیداری، بدون کدنویسی (اسکریپت Lua اختیاری)", "دوبعدی و سه‌بعدی", "دانلود رایگان، بدون تبلیغات", "Android (فایل APK)، Windows (فایل .exe از نسخهٔ رایانه)، وب (یک صفحهٔ HTML)"],
    ["GDevelop", "رایانه، مرورگر وب، برنامه‌ی موبایل", "رویدادها، بدون کدنویسی (JavaScript اختیاری)", "دوبعدی و سه‌بعدی", "رایگان و متن‌باز؛ طرح‌های پولی برای خدمات آنلاین بیشتر", "Android، iOS، وب، رایانه (نسخه‌های موبایل به‌صورت آنلاین ساخته می‌شوند)"],
    ["Construct 3", "مرورگر وب (روی تبلت هم)", "برگه‌های رویداد، بدون کدنویسی (JavaScript اختیاری)", "بیشتر دوبعدی", "اشتراک پولی؛ نسخه‌ی رایگانِ محدود", "Android، iOS، وب، رایانه (نسخه‌های موبایل به‌صورت آنلاین ساخته می‌شوند)"],
    ["Godot", "رایانه، مرورگر وب، ویرایشگر Android", "کد (GDScript، C#)", "دوبعدی و سه‌بعدی", "رایگان و متن‌باز", "Android، iOS، وب، رایانه"],
@@ -434,7 +423,6 @@ COMPARATIF = {
   ],
   'limites_titre': "کارهایی که YopNext (هنوز) انجام نمی‌دهد",
   'limites': [
-   "هنوز در Google Play نیست: نسخهٔ آزمایشی از همین صفحه دانلود می‌شود.",
    "هنوز خروجی AAB ندارد؛ قالبی که برای انتشار بازی در Google Play لازم است.",
    "نسخه‌ای برای iPhone، Mac یا Linux ندارد و بازی نصب‌شدنی برای آن‌ها نمی‌سازد. بازی‌ای که به شکل صفحهٔ وب خروجی گرفته شود در مرورگر اجرا می‌شود.",
    "کد منبع آن عمومی نیست.",

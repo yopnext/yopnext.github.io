@@ -4,7 +4,7 @@ MENU = "Impostazioni della scena"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "La finestra delle impostazioni della scena di YopNext: immagini al secondo, telecamera che segue l'eroe, sfondo, cielo, gravità, musica e stile dell'immagine, senza nessun nodo."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, a partire dalla versione di prova 254. Le schermate sono in inglese."
+DEPUIS = "ℹ️ Per YopNext, a partire dalla versione 254. Le schermate sono in inglese."
 PIED = "YopNext · Impostazioni della scena"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),

@@ -3,7 +3,7 @@ MENU = "Faire une voiture (3D)"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Une voiture 3D qui accélère, freine, dérape et saute dans YopNext, sans aucun nœud : les commandes, les 5 modèles, les réglages, ton propre modèle 3D."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de l'essai 282. Les captures sont en français."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 282. Les captures sont en français."
 PIED = "YopNext · Faire une voiture (3D)"
 BLOCS = [
 

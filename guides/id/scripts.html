@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/scripts.html" hreflang="fr">Français</a> · <a href="../en/scripts.html" hreflang="en">English</a> · <a href="../es/scripts.html" hreflang="es">Español</a> · <a href="../de/scripts.html" hreflang="de">Deutsch</a> · <a href="../it/scripts.html" hreflang="it">Italiano</a> · <a href="../pt/scripts.html" hreflang="pt">Português</a> · <a href="../ru/scripts.html" hreflang="ru">Русский</a> · <strong>Bahasa Indonesia</strong> · <a href="../tr/scripts.html" hreflang="tr">Türkçe</a> · <a href="../zh/scripts.html" hreflang="zh">中文</a> · <a href="../ja/scripts.html" hreflang="ja">日本語</a> · <a href="../ar/scripts.html" hreflang="ar">العربية</a> · <a href="../fa/scripts.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ Untuk YopNext, mulai versi uji 202. Skrip tidak wajib: seluruh YopNext bisa dipakai tanpa menulis satu baris pun.</p>
+<p class="depuis">ℹ️ Untuk YopNext, mulai versi 202. Skrip tidak wajib: seluruh YopNext bisa dipakai tanpa menulis satu baris pun.</p>
 <h2 id="quoi">Apa itu skrip?</h2>
 <p>Skrip adalah teks pendek yang memberi perintah kepada YopNext, baris demi baris. Tugasnya sama seperti node, tetapi cukup dengan beberapa baris, tidak perlu banyak kartu. Perintahnya ditulis <strong>dalam bahasa Inggris</strong>, apa adanya, di semua bahasa.</p>
 <p>Skrip dan node bekerja <strong>bersama</strong>: node menjalankan skrip, skrip membaca dan mengubah variabel yang sama dengan node, dan skrip bahkan bisa menjadi node yang dapat dipasang siapa saja tanpa melihat teksnya.</p>
@@ -147,7 +147,7 @@ main [id] { scroll-margin-top: 5rem; }
 <pre><code>message("Hello!")</code></pre>
 <p>Saat kamu menyentuh skrip di daftar, YopNext memeriksanya lagi: YopNext menjawab “Skrip sudah benar”, atau menunjukkan kesalahannya beserta nomor barisnya.</p>
 <h2 id="debout">Menulis dengan layar tegak, di ponsel</h2>
-<p>Jendela penulisan punya 3 tombol di atas: <strong>↶</strong> membatalkan ketikan terakhir, <strong>↷</strong> mengulanginya, dan <strong>↻</strong> memutar layar supaya kamu bisa menulis dengan layar <strong>tegak</strong> (mulai versi uji 219). Saat tegak, layar jadi lebih tinggi: lebih banyak baris yang terlihat dan keyboard tidak terlalu menghalangi, jadi jauh lebih nyaman di ponsel. Saat jendela ditutup, layar kembali mendatar dengan sendirinya.</p>
+<p>Jendela penulisan punya 3 tombol di atas: <strong>↶</strong> membatalkan ketikan terakhir, <strong>↷</strong> mengulanginya, dan <strong>↻</strong> memutar layar supaya kamu bisa menulis dengan layar <strong>tegak</strong> (mulai versi 219). Saat tegak, layar jadi lebih tinggi: lebih banyak baris yang terlihat dan keyboard tidak terlalu menghalangi, jadi jauh lebih nyaman di ponsel. Saat jendela ditutup, layar kembali mendatar dengan sendirinya.</p>
 <figure class="video"><div class="video-cadre"><iframe src="https://www.youtube-nocookie.com/embed/uVZj8gs9XNE" title="Videonya: tombol ↻ untuk menulis skrip dengan layar tegak" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe></div><figcaption>Videonya: tombol ↻ untuk menulis skrip dengan layar tegak</figcaption></figure>
 <figure class="capture"><img src="../img/scripts_ecrire_couche.jpg" alt="Jendela penulisan saat layar mendatar, dengan ↶ ↷ ↻ di atas (tangkapan layar dalam bahasa Prancis)" loading="lazy"><figcaption>Jendela penulisan saat layar mendatar, dengan ↶ ↷ ↻ di atas (tangkapan layar dalam bahasa Prancis)</figcaption></figure>
 <figure class="capture" style="max-width:360px"><img src="../img/scripts_ecrire_debout.jpg" alt="Skrip yang sama setelah ↻: layarnya tegak" loading="lazy"><figcaption>Skrip yang sama setelah ↻: layarnya tegak</figcaption></figure>
@@ -201,7 +201,7 @@ show()</code></pre>
     end
 end</code></pre>
 <p class="tip">💡 Joystick dan tombol muncul sendiri di layar begitu ada skrip yang memakainya.</p>
-<p>Mulai versi uji 219, skrip juga tahu <strong>objek mana yang ada di bawah jari</strong>: <code>self.touched</code> memberi tahu apakah jari ada di objek, <code>touched_object</code> memberikan objek yang disentuh (atau <code>nil</code> kalau tidak ada), dan <code>object_at(x, y)</code> memberikan objek yang ada di suatu tempat. Kata-kata yang sama juga bisa dipakai di rumus, dan ada node <strong>Jika jari di objek</strong> serta <strong>Objek di bawah jari</strong>. Mulai versi uji 220, skrip yang dipasang pada objek juga bisa punya fungsi <code>on_tap()</code>: fungsi ini berjalan satu kali, tepat saat jari menyentuh objek itu.</p>
+<p>Mulai versi 219, skrip juga tahu <strong>objek mana yang ada di bawah jari</strong>: <code>self.touched</code> memberi tahu apakah jari ada di objek, <code>touched_object</code> memberikan objek yang disentuh (atau <code>nil</code> kalau tidak ada), dan <code>object_at(x, y)</code> memberikan objek yang ada di suatu tempat. Kata-kata yang sama juga bisa dipakai di rumus, dan ada node <strong>Jika jari di objek</strong> serta <strong>Objek di bawah jari</strong>. Mulai versi 220, skrip yang dipasang pada objek juga bisa punya fungsi <code>on_tap()</code>: fungsi ini berjalan satu kali, tepat saat jari menyentuh objek itu.</p>
 <pre><code>function update(dt)
     if self.touched then
         self.size = 1.3
@@ -235,7 +235,7 @@ self:push(90, 5)</code></pre>
 if health &gt;= 100 then return "already_full" end
 health = math.min(100, health + amount)
 return "healed"</code></pre>
-<div class="method"><ul><li><code>-- node: Heal hero</code>: nama node.</li><li><code>-- input: amount = 10</code>: sebuah <strong>kolom</strong> di kartu, dengan nilai awalnya. Di dalam skrip, ini adalah variabel dengan nama itu. Maksimal empat kolom (dua sebelum versi uji 220).</li><li><code>-- outputs: healed, already_full</code>: dua <strong>keluaran</strong> yang diberi nama. Skrip memilih dengan <code>return "healed"</code>. Maksimal dua keluaran, selain “lalu”.</li></ul></div>
+<div class="method"><ul><li><code>-- node: Heal hero</code>: nama node.</li><li><code>-- input: amount = 10</code>: sebuah <strong>kolom</strong> di kartu, dengan nilai awalnya. Di dalam skrip, ini adalah variabel dengan nama itu. Maksimal empat kolom (dua sebelum versi 220).</li><li><code>-- outputs: healed, already_full</code>: dua <strong>keluaran</strong> yang diberi nama. Skrip memilih dengan <code>return "healed"</code>. Maksimal dua keluaran, selain “lalu”.</li></ul></div>
 <p class="tip">💡 Namanya bebas, dalam bahasa apa pun: hanya perintahnya (<code>return</code>, <code>wait</code>, <code>show</code>…) yang tidak boleh diubah. Pakai nama yang sama di semua tempat; paling mudah tanpa spasi.</p>
 <p>Skrip juga bisa <strong>memberikan nilai</strong> ke node hijau. Pasang node hijau <strong>Nilai skrip</strong>, lalu pilih skripnya: nilainya adalah apa yang dikembalikan skrip dengan <code>return</code>.</p>
 <pre><code>-- input: n = 4
@@ -261,7 +261,7 @@ end</code></pre>
 <tr><td><code>if n &gt; 3 then ... else ... end</code></td><td>Jika… jika tidak</td></tr>
 <tr><td><code>for i = 1, 10 do ... end</code></td><td>Ulangi 10 kali</td></tr>
 <tr><td><code>function update(dt) ... end</code></td><td>Di setiap frame</td></tr>
-<tr><td><code>function on_tap() ... end</code></td><td>Saat objek disentuh (versi uji 220)</td></tr>
+<tr><td><code>function on_tap() ... end</code></td><td>Saat objek disentuh (versi 220)</td></tr>
 <tr><td><code>wait(1.5)</code></td><td>Tunggu 1,5 detik, lalu lanjut</td></tr>
 <tr><td><code>stop()</code></td><td>Hentikan skrip ini</td></tr>
 <tr><td><code>math.random(1, 6)</code></td><td>Angka acak dari 1 sampai 6</td></tr>
@@ -271,7 +271,7 @@ end</code></pre>
 <tr><td><code>touch_x  touch_y  touching</code></td><td>Posisi jari; apakah jari sedang menyentuh?</td></tr>
 <tr><td><code>finger_x(2)  finger_y(2)</code></td><td>Posisi jari nomor 2</td></tr>
 <tr><td><code>finger_down(2)  touch_count</code></td><td>Apakah jari nomor 2 sedang menyentuh? ; berapa jari yang menyentuh (versi 311)</td></tr>
-<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Objek di bawah jari; objek di tempat ini (versi uji 219)</td></tr>
+<tr><td><code>touched_object  object_at(2, 3)</code></td><td>Objek di bawah jari; objek di tempat ini (versi 219)</td></tr>
 <tr><td><code>tilt_x  tilt_y</code></td><td>Kemiringan perangkat</td></tr>
 <tr><td><code>button("jump")  "left"  "right"  "action"</code></td><td>Apakah tombol game ini sedang ditahan?</td></tr>
 <tr class="titre"><td colspan="2">Game</td></tr>
@@ -297,7 +297,7 @@ end</code></pre>
 <tr><td><code>self.life  self.energy</code></td><td>Nyawanya; sebuah variabel objek</td></tr>
 <tr><td><code>self.speedx  self.speedy</code></td><td>Kecepatannya</td></tr>
 <tr><td><code>self:touches(other)</code></td><td>Apakah kedua objek ini bersentuhan?</td></tr>
-<tr><td><code>self.touched</code></td><td>Apakah jari ada di atasnya? (versi uji 219)</td></tr>
+<tr><td><code>self.touched</code></td><td>Apakah jari ada di atasnya? (versi 219)</td></tr>
 <tr><td><code>self.finger</code></td><td>Nomor jari yang menahannya, 0 kalau tidak ada (versi 311)</td></tr>
 <tr><td><code>self:push(90, 5)  self:jump(2)</code></td><td>Dorong (sudut, kekuatan); lompat</td></tr>
 <tr><td><code>self:destroy()  self.exists</code></td><td>Hancurkan; apakah masih ada?</td></tr>

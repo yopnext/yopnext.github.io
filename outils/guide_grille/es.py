@@ -4,7 +4,7 @@ MENU = "Construir con la cuadrícula (3D)"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Construye una casa o una carretera en 3D en YopNext: la cuadrícula pega las piezas borde con borde, con pincel, rectángulo y goma, y las paredes son sólidas."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión de prueba 276. Las capturas están en francés."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 276. Las capturas están en francés."
 PIED = "YopNext · Construir con la cuadrícula (3D)"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),

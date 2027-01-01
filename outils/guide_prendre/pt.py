@@ -4,7 +4,7 @@ MENU = "Pegar e lançar um objeto"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "Pegar um objeto, segurá-lo na mão e lançá-lo em arco no YopNext, em 2D, em 3D e em primeira pessoa, com os nós em imagens."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão de teste 280."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 280."
 PIED = "YopNext · Pegar e lançar um objeto"
 BLOCS = [
  ('p', "O herói toca numa bola: ele a pega. O jogador toca num botão: a bola sai voando. O método é o mesmo em 2D e em 3D."),
