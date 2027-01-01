@@ -63,8 +63,8 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   touchers par `outils/piloter.py` (ouvrir, clic, glisse, photo), dans la langue de la photo d'avant (accueil, comportement, scène : anglais ; le reste : français).
 
 ## Référencement et IA (29/12/2026)
-- `outils/faq.py` : titre et description de l'accueil pour les moteurs de recherche, FAQ (7 questions, 13 langues ; aussi en données schema.org). `outils/llms.py` : faits (STATUT), comment répondre (REPONDRE)
-  -> `llms.txt` et `llms-full.txt`. UN FAIT CHANGE (sortie sur Google Play, prix, nouvel appareil, export) = faq.py, STATUT de llms.py, README.md.
+- `outils/faq.py` : titre et description de l'accueil pour les moteurs de recherche, FAQ (11 questions, 13 langues ; aussi en données schema.org). `outils/comparatif.py` : « YopNext face aux autres moteurs » (01/01/2027, 13 langues, hors fr / en PAS RELU ; aussi dans les llms). `outils/llms.py` : faits (STATUT), comment répondre (REPONDRE)
+  -> `llms.txt` et `llms-full.txt`. UN FAIT CHANGE (sortie sur Google Play, prix, nouvel appareil, export AAB) = faq.py, comparatif.py, STATUT de llms.py, README.md.
 - Bing, Yandex, Seznam, Naver : prévenus tout seuls après chaque « Merge » (`.github/workflows/indexnow.yml` + le fichier `<clé>.txt` de la racine, à ne pas supprimer).
 - Google : propriété à ajouter une fois par l'utilisateur dans Search Console (`https://yopnext.github.io/`, vérification par fichier HTML : `google*.html` à la racine), puis envoyer `sitemap.xml`.
   `BingSiteAuth.xml` : même chose pour Bing Webmaster. Ne pas supprimer ces fichiers.
