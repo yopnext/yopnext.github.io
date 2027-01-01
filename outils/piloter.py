@@ -50,7 +50,7 @@ def main(a):
             time.sleep(.15); x('mouseup', 1); time.sleep(.4)
             i += 5
         elif m == 'ecrit':
-            x('type', '--delay', '60', a[i + 1]); time.sleep(.3); i += 2
+            x('type', '--delay', '60', '--', a[i + 1]); time.sleep(.3); i += 2
         elif m == 'touche':
             x('key', a[i + 1]); time.sleep(.2); i += 2
         elif m == 'attend':

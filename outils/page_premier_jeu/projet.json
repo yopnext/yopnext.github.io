@@ -1,0 +1,201 @@
+{
+ "version": 2,
+ "nom": "Mon jeu",
+ "mode": "2d",
+ "ecran": "paysage",
+ "cadre_hauteur": 9.0,
+ "temps_reel": true,
+ "variables": [
+  {
+   "nom": "score",
+   "sorte": "entier",
+   "depart": "0",
+   "montree": false
+  }
+ ],
+ "tableaux": [],
+ "scenes": [
+  {
+   "nom": "Scène 1",
+   "mode": "2d",
+   "objets": [
+    {
+     "nom": "Rectangle",
+     "modele": "forme_carre",
+     "x": 0.0,
+     "y": -4,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 16.0,
+     "taille0": 1.0,
+     "echelle": [
+      16.0,
+      1.0,
+      16.0
+     ],
+     "chaine": false,
+     "ordre": 0,
+     "teinte": "#5CC66B",
+     "comportement": 1
+    },
+    {
+     "nom": "Texte",
+     "modele": "texte",
+     "x": 0.0,
+     "y": 3.5,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 1.0,
+     "taille0": 1.0,
+     "ordre": 1,
+     "texte": "Score : {score}",
+     "teinte": "#FFFFFF",
+     "comportement": 0
+    },
+    {
+     "nom": "Lutin",
+     "modele": "Images2D/imp/imp.scml",
+     "x": -5.0,
+     "y": -2.9,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 0.5,
+     "taille0": 0.5,
+     "ordre": 2,
+     "comportement": 3
+    },
+    {
+     "nom": "Pièce",
+     "modele": "Images2D/GoldIcon.scml",
+     "x": -1.0,
+     "y": -2,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 1.5625,
+     "taille0": 1.0,
+     "tag": "piece",
+     "ordre": 3,
+     "comportement": 0
+    },
+    {
+     "nom": "Pièce 2",
+     "modele": "Images2D/GoldIcon.scml",
+     "x": 2.0,
+     "y": -1.5,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 1.5625,
+     "taille0": 1.0,
+     "tag": "piece",
+     "ordre": 4,
+     "comportement": 0
+    },
+    {
+     "nom": "Pièce 3",
+     "modele": "Images2D/GoldIcon.scml",
+     "x": 5.0,
+     "y": -2,
+     "z": 0.0,
+     "angle": 0.0,
+     "taille": 1.5625,
+     "taille0": 1.0,
+     "tag": "piece",
+     "ordre": 5,
+     "comportement": 0
+    }
+   ],
+   "variables": [],
+   "noeuds": [
+    {
+     "id": 1,
+     "type": "Quand touche un tag",
+     "x": 262,
+     "y": 126,
+     "objet": 2,
+     "objet2": 0,
+     "choix": 0,
+     "texte": "piece",
+     "valeur": 0.0,
+     "suite": 2,
+     "sinon": -1
+    },
+    {
+     "id": 2,
+     "type": "Détruire",
+     "x": 560,
+     "y": 123,
+     "objet": -1,
+     "objet2": 0,
+     "choix": 0,
+     "valeur": 0.0,
+     "suite": 3,
+     "sinon": -1
+    },
+    {
+     "id": 3,
+     "type": "Ajouter à variable",
+     "x": 860,
+     "y": 120,
+     "objet": 1,
+     "objet2": 0,
+     "choix": 0,
+     "texte": "1",
+     "variable": "score",
+     "valeur": 0.0,
+     "suite": 4,
+     "sinon": -1
+    },
+    {
+     "id": 4,
+     "type": "Si variable",
+     "x": 1130,
+     "y": 108,
+     "objet": 1,
+     "objet2": 0,
+     "choix": 0,
+     "texte": "3",
+     "variable": "score",
+     "valeur": 0.0,
+     "suite": 5,
+     "sinon": -1
+    },
+    {
+     "id": 5,
+     "type": "Afficher",
+     "x": 1419,
+     "y": 107,
+     "objet": 1,
+     "objet2": 0,
+     "choix": 0,
+     "texte": "Gagné !",
+     "valeur": 0.0,
+     "suite": -1,
+     "sinon": -1
+    }
+   ],
+   "cadre": {
+    "x": 0.0,
+    "y": 0.0,
+    "hauteur": 9.0
+   },
+   "vue": {
+    "x": 0.0,
+    "z": 3.0,
+    "tour": 25.0,
+    "hauteur": 32.0,
+    "distance": 22.0,
+    "x2d": 0.0,
+    "y2d": 0.0,
+    "hauteur2d": 12.0,
+    "plan_x": -202,
+    "plan_y": 232
+   },
+   "reglages": {
+    "fond": "#4C9BE8"
+   }
+  }
+ ],
+ "courante": 0,
+ "depart": 0,
+ "fonctions": []
+}

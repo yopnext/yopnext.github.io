@@ -71,6 +71,12 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - Google : propriété à ajouter une fois par l'utilisateur dans Search Console (`https://yopnext.github.io/`, vérification par fichier HTML : `google*.html` à la racine), puis envoyer `sitemap.xml`.
   `BingSiteAuth.xml` : même chose pour Bing Webmaster. Ne pas supprimer ces fichiers.
 
+- 01/01/2027 : le GRAND TITRE de l'accueil dit ce qu'on fait (« créez vos jeux 2D et 3D sans programmer », NOUVEAU de accueil.py, 13 langues, hors fr / en PAS RELU) ; la phrase dessous garde « le nouveau moteur de Yop2D ».
+- DATES (`<lastmod>`) de sitemap.xml : calculées par generer_site.py, gardées dans `outils/dates_pages.json` ; une page change de date seulement si son contenu change (pas le menu). Conflit de fusion sur ce fichier : en garder une version et relancer.
+- PAGES POUR DÉBUTANTS (ce que cherche quelqu'un qui ne connaît pas YopNext) : liste DEBUTANTS de generer_site.py, adresse dans la langue de la page, carte 🎮 sur l'accueil des langues qui l'ont. 1re : `fr/creer-jeu-android-sans-programmer.html`
+  (`outils/page_premier_jeu/` : fr.py, projet.json = le jeu fabriqué en suivant la page, photos.py). FRANÇAIS SEULEMENT : traduire (12 langues, adresse traduite, photos par langue) APRÈS la validation de l'utilisateur, puis l'ajouter à llms.py.
+  Prévues ensuite : jeu 3D sur tablette, visual novel, page « Nouveautés ».
+
 ## Publier une version
 Releases de CE dépôt : Android = `YopNext.apk`, « latest », étiquette `yopnext-<numéro>`, titre « YopNext <numéro> » ; Windows = `YopNext-Windows.zip`, « pre-release »,
 étiquette `yopnext-windows-<numéro>`, titre « YopNext Windows <numéro> ». Une NOUVELLE Release par version (remplacer un fichier remet son compteur à zéro). Les boutons du
