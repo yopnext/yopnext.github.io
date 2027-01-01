@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "Mit **{N:Glissé au doigt}** nimmt der Spieler das Objekt und bewegt es mit dem Finger. Lässt er es los, fällt es. Für ein Puzzle setze **{N:Gravité (0 = flotte)}** auf 0: Es bleibt, wo man es loslässt."),
 
  ('h2', "In 3D", '3d'),
- ('p', "Das Fenster ist dasselbe, mit weniger Einstellungen. **{N:Personnage de plateforme}** heißt dort **{N:Personnage (joystick, saut)}**, und **{N:Personnage vu de dessus}** gibt es nicht. Ab Version 282 gibt es auch **{N:Voiture}**: Lies [Ein Auto bauen](guide:voiture)."),
+ ('p', 'Das Fenster ist dasselbe, mit weniger Einstellungen. **{N:Personnage de plateforme}** heißt dort **{N:Personnage (joystick, saut)}**, und **{N:Personnage vu de dessus}** gibt es nicht. Ab Version 282 gibt es auch **{N:Voiture}**: Lies [Ein Auto bauen](guide:voiture). Ab Version 318 gibt es auch **{N:Vaisseau}**: Lies [Ein Schwebebike bauen](guide:vaisseau).'),
 
  ('h2', "In 3D in ein Haus gehen: die feste Form", 'forme'),
  ('p', "Ab Version 271 sagt die Einstellung **{N:Forme solide}** (Spalte **{N:Physique}**), welche Form die anderen Objekte aufhält. Ein 3D-Modell, das du von **{N:Décor (traversable)}** auf **{N:Solide (ne bouge pas)}** umstellst, bekommt von selbst **{N:Exacte}**. In einem alten Projekt wählst du sie selbst."),

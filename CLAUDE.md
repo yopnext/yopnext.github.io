@@ -52,6 +52,10 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   À fusionner quand la 315 est dans les Releases.
   `{N:Tout changer (%1)}` montre « Tout changer ».
   31/12/2026, version 311 : aide « scripts », section 7 : plusieurs doigts (`finger_x(2)`, `finger_y(2)`, `finger_down(2)`, `touch_count`, `self.finger`), exemple `doigts` de codes.py et 3 lignes du tableau des ordres (13 langues, hors fr / en PAS RELUES). À fusionner quand la 311 est dans les Releases.
+  01/01/2027, version 318 : 2 AIDES NEUVES, 13 langues (hors fr / en PAS RELUES) : `vaisseau` (Faire une moto volante (3D) : conduire, réglages, turbo, « Commander le véhicule ») et `course` (Faire une course (3D) : circuit, adversaires, place, tours, arrivée, hors piste).
+  Images des deux par `outils/guide_course/photos.py` (robot du moteur ; nœuds par langue). Aides complétées : `voiture` (« Reculer avec », `#noeuds`), `interface` (`#bords` : « Collé au bord »), `comportement` ; 4 nœuds des véhicules, 7 fiches de réglages, idées `vaisseau` et `course`.
+  Jeu en ligne « Motos du désert » (`motos_desert`, essai_min 318, fabriqué par `outils_essai/motos/creer_motos.py` du dépôt du moteur, qui met lui-même son `textes.json` : NE PAS le passer dans `traduire_exemples.py`).
+  À COMPLÉTER quand le moteur saura monter dans un véhicule et en descendre.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).
 - Les traductions autres que fr / en sont de Claude, PAS RELUES par des humains.
 - STABLE (30/12/2026, décision de l'utilisateur) : dire que YopNext est stable et permet déjà des jeux complets, qu'il s'enrichit régulièrement (note sous les boutons de l'accueil, TELECHARGER de accueil.py ; STATUT de llms.py ; README.md) ; ne plus écrire « il peut rester des défauts ».
@@ -72,7 +76,7 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   `BingSiteAuth.xml` : même chose pour Bing Webmaster. Ne pas supprimer ces fichiers.
 
 - 01/01/2027 : le GRAND TITRE de l'accueil dit ce qu'on fait (« créez vos jeux 2D et 3D sans programmer », NOUVEAU de accueil.py, 13 langues, hors fr / en PAS RELU) ; la phrase dessous garde « le nouveau moteur de Yop2D ».
-- DATES (`<lastmod>`) de sitemap.xml : calculées par generer_site.py, gardées dans `outils/dates_pages.json` ; une page change de date seulement si son contenu change (pas le menu). Conflit de fusion sur ce fichier : en garder une version et relancer.
+- DATES (`<lastmod>`) de sitemap.xml : calculées par generer_site.py, gardées dans `outils/dates_pages.json` ; une page change de date seulement si son contenu change (pas le menu). CONFLIT DE FUSION (deux chats en même temps, vu le 01/01/2027) sur sitemap.xml ou ce fichier : fusionner `origin/main`, garder l'une des versions, relancer generer_site.py.
 - PAGES POUR DÉBUTANTS (ce que cherche quelqu'un qui ne connaît pas YopNext) : liste DEBUTANTS de generer_site.py, adresse dans la langue de la page, carte 🎮 sur l'accueil des langues qui l'ont. 1re : `fr/creer-jeu-android-sans-programmer.html`
   (`outils/page_premier_jeu/` : fr.py, projet.json = le jeu fabriqué en suivant la page, photos.py). FRANÇAIS SEULEMENT : traduire (12 langues, adresse traduite, photos par langue) APRÈS la validation de l'utilisateur, puis l'ajouter à llms.py.
   Prévues ensuite : jeu 3D sur tablette, visual novel, page « Nouveautés ».

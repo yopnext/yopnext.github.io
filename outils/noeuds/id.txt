@@ -89,6 +89,10 @@ N_ANGLE: Memberi objek sudut ini. 0 = tegak.
 N_PENCHER_OBJET: Memiringkan objek sampai sudut ini, dalam waktu ini (0 = langsung): jembatan angkat, pintu jebakan, jungkat-jungkit. {N:Tout droit} menegakkannya. {N:Ce qui ne bouge pas} = engselnya.
 N_LIEN: Membuka halaman web di browser pemain. Hanya alamat https, dan hanya tepat setelah sentuhan. Versi 293.
 N_LAMPE: Mengubah kekuatan lampu, obor, atau lampu sorot: 0 = mati, 100 = normal, 300 = tiga kali lebih kuat. Detik: 0 = langsung, selain itu perlahan. Versi 304.
+N_TURBO: Mobil atau pesawat melampaui kecepatan maksimumnya selama waktu ini, walaupun gas tidak ditekan. Mengerem menghentikan efeknya. Versi 318.
+N_VEHICULE: Mengemudikan mobil atau pesawat menggantikan pemain. Perintah berlaku sampai {N:Laisser conduire}. {N:Remettre sur la piste}: dikembalikan ke tengah sirkuit, diam, menghadap arah yang benar. Versi 318.
+N_TOUR_COURSE: Berjalan setiap kali kendaraan ini menyelesaikan satu putaran sirkuit {N:Suivre le parcours}. Versi 318.
+N_V_COURSE: Memberi posisi, putaran, putaran selesai, jumlah peserta, atau jarak ke lintasan, dalam balapan yang dibuat dengan {N:Suivre le parcours}. Versi 318.
 N_PF_CASSER: Boneka fisika: memutus sambungan yang menahan bagian ini (namanya), lalu bagian itu jatuh. Kosong = semua sambungan. Versi 300.
 N_PF_MOTEUR: Boneka fisika: mengatur motor yang menahan bagian ini (kosong = semua). Putaran per detik; angka negatif berputar ke arah lain. Untuk engsel yang menuju sudut: sudut itu dalam derajat. Versi 300.
 N_PF_PIECE: Boneka fisika: menampilkan, menyembunyikan, memperbesar, atau memperberat bagian saat bermain, atau mengatur pantulan dan gesekannya. Bagian yang tersembunyi tidak menyentuh apa pun. Versi 302.
@@ -194,7 +198,7 @@ N_EFFET_LUMINEUX: Gambar ditambahkan ke apa yang ada di belakangnya: cocok untuk
 N_CAMERA_TOURNE: Kamera berputar sendiri mengelilingi adegan. 0 = kamera berhenti.
 N_SI_VOIT: Ya jika objek kedua ada di depan objek pertama, pada jarak ini atau lebih dekat. Dinding tidak menghalangi pandangan.
 N_GRILLE_REMPLIR: Mengisi grid dengan salinan objek, satu per petak, ke kanan dan ke bawah.
-N_PARCOURS: Lintasan yang digambar dengan jari di adegan 2D ({N:Créer un parcours}): objek berangkat dari titik mulainya dan mengikutinya. Tanpa itu, {N:Étapes par tag}: objek melewati semua objek dengan tag ini, sesuai urutan di daftar objek. {N:Course (en boucle)}: seperti mobil yang mengerem sebelum tikungan.
+N_PARCOURS: Lintasan yang digambar dengan jari di adegan 2D ({N:Créer un parcours}): objek berangkat dari titik mulainya dan mengikutinya. Tanpa itu, {N:Étapes par tag}: objek melewati semua objek dengan tag ini, sesuai urutan di daftar objek. {N:Course (en boucle)}: seperti mobil yang mengerem sebelum tikungan. Di 3D, mobil atau pesawat benar-benar mengemudi.
 N_CASE_APPROCHER: Objek mendekati objek terdekat yang punya tag ini, paling jauh sebanyak petak ini. Pakai untuk membuat komputer ikut bermain.
 N_JOYSTICK_BOUGE: Joystick mengarahkan objek dengan kecepatan ini. Joystick muncul sendiri di layar. 0 = joystick tidak lagi mengarahkannya.
 N_JOURNAL: Menulis satu baris untukmu, di jendela “Variabel” selama permainan. Berguna untuk mencari kesalahan. 8 baris terakhir tetap ada.

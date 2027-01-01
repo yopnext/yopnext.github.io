@@ -52,7 +52,12 @@ BLOCS = [
  ]),
  ('img', 'prendre/{langue}/hud.png', "Le HUD s'ouvre avec le jeu"),
  ('p', "Le joystick et le bouton de YopNext disparaissent : les tiens les remplacent. Le nœud **{N:Bouton appuyé}**, réglé sur **{N:Action}**, lance ce que tu veux. Exemple : [Prendre et lancer un objet](guide:prendre)."),
+ ('p', 'Pour une voiture ou un vaisseau en 3D (version 318), **{N:Ce bouton fait}** propose aussi **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}** et **{N:Frein à main}**.'),
  ('tip', "Mets aussi dans ce HUD le score ou la barre de vie : ils resteront à l'écran."),
+
+ ('h2', 'Des boutons près des bords', 'bords'),
+ ('p', 'Sur un écran très large, un bouton du HUD se retrouve trop vers le milieu. Choisis-le, puis règle **{N:Collé au bord (HUD)}** sur **{N:À gauche}** ou **{N:À droite}** (version 318) : il reste sous ton pouce. Ça marche aussi pour un texte ou un compteur.'),
+ ('img', 'interface_6.jpg', 'Un écran très large : les boutons, la mini-carte et le compteur restent sur les côtés'),
 
  ('h2', "Un curseur ou une barre", 'curseur'),
  ('p', "**{N:Départ, min, max}** : la valeur au début du jeu, la plus petite et la plus grande."),

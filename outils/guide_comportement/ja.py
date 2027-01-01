@@ -95,7 +95,7 @@ BLOCS = [
  ('p', "**{N:Glissé au doigt}** を選ぶと、プレイヤーが指でつかんで動かせます。放すと落ちます。パズルなら **{N:Gravité (0 = flotte)}** を 0 にすると、放した場所にとどまります。"),
 
  ('h2', "3D では", '3d'),
- ('p', "ウィンドウは同じですが、設定は少なめです。**{N:Personnage de plateforme}** は **{N:Personnage (joystick, saut)}** という名前になり、**{N:Personnage vu de dessus}** はありません。バージョン282からは **{N:Voiture}** もあります。[車を作る](guide:voiture)を読んでください。"),
+ ('p', 'ウィンドウは同じですが、設定は少なめです。**{N:Personnage de plateforme}** は **{N:Personnage (joystick, saut)}** という名前になり、**{N:Personnage vu de dessus}** はありません。バージョン282からは **{N:Voiture}** もあります。[車を作る](guide:voiture)を読んでください。バージョン318からは **{N:Vaisseau}** もあります。[ホバーバイクを作る](guide:vaisseau)を読んでください。'),
 
  ('h2', "3D で家の中に入る：当たり判定の形", 'forme'),
  ('p', "バージョン 271 から、**{N:Forme solide}** の設定（**{N:Physique}** の列）で、ほかのオブジェクトをさえぎる形を決められます。3D モデルを **{N:Décor (traversable)}** から **{N:Solide (ne bouge pas)}** に変えると、自動で **{N:Exacte}** になります。古いプロジェクトでは自分で選んでください。"),

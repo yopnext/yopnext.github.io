@@ -52,7 +52,12 @@ BLOCS = [
  ]),
  ('img', 'prendre/{langue}/hud.png', "HUD 和游戏一起打开"),
  ('p', "YopNext 的摇杆和按钮会消失，由你的来代替。把**{N:Bouton appuyé}**节点设为**{N:Action}**，就能启动你想要的动作。例子：[拿起和投掷物体](guide:prendre)。"),
+ ('p', '对于 3D 汽车或飞行器（版本 318），**{N:Ce bouton fait}**里还有**{N:Accélérer}**、**{N:Freiner}**、**{N:Reculer}**和**{N:Frein à main}**。'),
  ('tip', "分数或生命条也可以放进这个 HUD：它们会留在屏幕上。"),
+
+ ('h2', '靠近边缘的按钮', 'bords'),
+ ('p', '在很宽的屏幕上，HUD 按钮会太靠中间。选中它，把**{N:Collé au bord (HUD)}**设为**{N:À gauche}**或**{N:À droite}**（版本 318）：它会留在你的拇指下面。文字和速度表也可以这样设置。'),
+ ('img', 'interface_6.jpg', '很宽的屏幕：按钮、小地图和速度表都留在两侧'),
 
  ('h2', "滑块或进度条", 'curseur'),
  ('p', "**{N:Départ, min, max}**：游戏开始时的值、最小值和最大值。"),

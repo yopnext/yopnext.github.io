@@ -128,6 +128,8 @@ lancer | Lançar ou empurrar um objeto com força | lançar lança arremessar jo
 corde | Uma corda, uma ponte, cortar uma corda | corda cordas cortar corta ponte corrente mola amarrar pendurar pêndulo balanço dobradiça
 pantin-physique | Um buggy, um guindaste, um boneco de pano (boneco físico) | boneco físico ligação ligações buggy guindaste pano ragdoll roda suspensão amortecedor mola corda dobradiça corrediça polia pistão motor bola peças
 vehicule | Um carro, um veículo com rodas | carro carros automóvel veículo dirigir roda rodas caminhão corrida corridas moto kart acelerar frear freio pedal volante derrapar suspensão velocímetro
+vaisseau | Uma moto voadora, uma nave que flutua | moto voadora nave voar flutuar planar aerobarco speeder star wars wipeout futurista disco tapete turbo impulso inclinar pilotar
+course | Uma corrida com adversários | corrida corridas circuito pista volta voltas posição colocação classificação primeiro adversário adversários rival ia computador piloto chegada largada ultrapassar minimapa rali grand prix
 accrocher | Prender um objeto em outro | prender grudar colar juntar anexar segurar carregar mão arma seguir acoplar
 aligner | Alinhar 3 gemas (match 3) | alinhar juntar combinar três 3 gemas doces candy crush match grade linha
 cases | Andar casa por casa | casa casas célula grade quadriculado tabuleiro xadrez damas peão hexágono isométrico tática terreno

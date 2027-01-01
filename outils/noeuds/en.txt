@@ -90,6 +90,10 @@ N_ANGLE: Gives the object this angle. 0 = straight.
 N_PENCHER_OBJET: Tilts the object to this angle, in this time (0 = at once): drawbridge, trapdoor, seesaw. {N:Tout droit} puts it upright. {N:Ce qui ne bouge pas} = the hinge.
 N_LIEN: Opens a web page in the player's browser. Only an https address, and only right after a touch. Version 293.
 N_LAMPE: Changes the strength of a lamp, a torch or a spotlight: 0 = off, 100 = normal, 300 = three times stronger. Seconds: 0 = at once, otherwise smoothly. Version 304.
+N_TURBO: A car or a hovercraft goes beyond its top speed during this time, even without touching the accelerator. Braking cuts the effect. Version 318.
+N_VEHICULE: Drives a car or a hovercraft instead of the player. The order lasts until {N:Laisser conduire}. {N:Remettre sur la piste}: put back in the middle of the circuit, stopped, facing the right way. Version 318.
+N_TOUR_COURSE: Fires each time this vehicle finishes a lap of the {N:Suivre le parcours} circuit. Version 318.
+N_V_COURSE: Gives the position, the lap, the finished laps, the number of racers or the distance to the track, in a race made with {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Physics puppet: breaks the joints that hold this part (its name), so it falls off. Empty = all the joints. Version 300.
 N_PF_MOTEUR: Physics puppet: sets the motor that holds this part (empty = all). Turns per second; a negative number turns the other way. For a hinge that aims at an angle: that angle in degrees. Version 300.
 N_PF_PIECE: Physics puppet: shows, hides, enlarges or makes a part heavier during the game, or sets its bounce and friction. A hidden part no longer touches anything. Version 302.
@@ -195,7 +199,7 @@ N_EFFET_LUMINEUX: The image is added to what is behind it: perfect for fire, a l
 N_CAMERA_TOURNE: The camera turns around the scene by itself. 0 = it stops.
 N_SI_VOIT: Yes if the second object is in front of the first one, at this distance or closer. Walls do not block the view.
 N_GRILLE_REMPLIR: Fills a grid with copies of the object, one per cell, to the right and downward.
-N_PARCOURS: A path drawn with the finger in a 2D scene ({N:Créer un parcours}): the object starts from its beginning and follows it. Without one, {N:Étapes par tag}: the object goes through all the objects with this tag, in the order of the list of objects. {N:Course (en boucle)}: like a car that brakes before the bends.
+N_PARCOURS: A path drawn with the finger in a 2D scene ({N:Créer un parcours}): the object starts from its beginning and follows it. Without one, {N:Étapes par tag}: the object goes through all the objects with this tag, in the order of the list of objects. {N:Course (en boucle)}: like a car that brakes before the bends. In 3D, a car or a hovercraft really drives.
 N_CASE_APPROCHER: The object gets closer to the nearest object with the tag, by this many cells at most. Use it to make the computer play.
 N_JOYSTICK_BOUGE: The joystick steers the object at this speed. It appears on the screen by itself. 0 = it no longer steers it.
 N_JOURNAL: Writes a line for you, in the "Variables" window during the game. Handy to look for a mistake. The last 8 lines stay.

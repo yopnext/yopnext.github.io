@@ -128,6 +128,8 @@ lancer | Melempar atau mendorong objek dengan kuat | lempar melempar melemparkan
 corde | Tali, jembatan, memotong tali | tali potong memotong putus jembatan rantai pegas ikat mengikat gantung menggantung bergantung ayunan bandul engsel
 pantin-physique | Buggy, derek, boneka kain (boneka fisika) | boneka fisika sambungan buggy derek kain ragdoll roda suspensi peredam kejut pegas tali engsel rel geser katrol piston motor bola bagian
 vehicule | Mobil, kendaraan yang melaju | mobil kendaraan roda ban motor truk balap balapan menyetir mengemudi nyetir sepeda ngebut kart gas rem pedal setir drift suspensi spidometer
+vaisseau | Motor terbang, pesawat yang melayang | motor terbang pesawat melayang terbang mengambang hover speeder star wars wipeout futuristik piring permadani turbo dorongan miring pilot
+course | Balapan dengan lawan | balapan balap sirkuit lintasan putaran posisi peringkat pertama lawan musuh saingan ai komputer pengemudi finis start menyalip peta mini reli grand prix
 accrocher | Menempelkan objek ke objek lain | tempel menempel menempelkan lekat melekat pegang memegang bawa membawa tangan senjata ikut kaitkan mengaitkan
 aligner | Mencocokkan 3 permata (match 3) | match 3 tiga cocok mencocokkan permata permen candy crush sejajar sejajarkan baris tukar
 cases | Bergerak petak demi petak | petak kotak grid papan catur dam bidak pion heksagon segi enam isometrik taktik ubin tile

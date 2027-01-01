@@ -52,7 +52,12 @@ BLOCS = [
  ]),
  ('img', 'prendre/{langue}/hud.png', "El HUD se abre con el juego"),
  ('p', "El joystick y el botón de YopNext desaparecen: los tuyos los sustituyen. El nodo **{N:Bouton appuyé}**, puesto en **{N:Action}**, lanza lo que quieras. Ejemplo: [Coger y lanzar un objeto](guide:prendre)."),
+ ('p', 'Para un coche o una nave en 3D (versión 318), **{N:Ce bouton fait}** ofrece también **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}** y **{N:Frein à main}**.'),
  ('tip', "Pon también en este HUD la puntuación o la barra de vida: se quedarán en la pantalla."),
+
+ ('h2', 'Botones cerca de los bordes', 'bords'),
+ ('p', 'En una pantalla muy ancha, un botón del HUD queda demasiado hacia el centro. Elígelo y pon **{N:Collé au bord (HUD)}** en **{N:À gauche}** o **{N:À droite}** (versión 318): se queda bajo tu pulgar. También funciona con un texto o un velocímetro.'),
+ ('img', 'interface_6.jpg', 'Una pantalla muy ancha: los botones, el minimapa y el velocímetro se quedan a los lados'),
 
  ('h2', "Un control deslizante o una barra", 'curseur'),
  ('p', "**{N:Départ, min, max}**: el valor al empezar el juego, el más pequeño y el más grande."),

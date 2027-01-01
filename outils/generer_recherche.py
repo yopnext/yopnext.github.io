@@ -29,7 +29,7 @@ INFO_REGLAGES = json.load(open(os.path.join(ICI, 'recherche', 'reglages.json'), 
 NOMS_REGLAGES = INFO_REGLAGES['noms']
 COMPS = {'2d1': "Solide (ne bouge pas)", '2d2': "Tombe (gravité)", '2d3': "Personnage de plateforme", '2d4': "Personnage vu de dessus", '2d5': "Patrouille",
          '2d6': "Plateforme mobile", '2d7': "Glissé au doigt", '3d1': "Solide (ne bouge pas)", '3d2': "Tombe (gravité)",
-         '3d3': "Personnage (joystick, saut)", '3d5': "Patrouille", '3d6': "Plateforme mobile", '3d7': "Glissé au doigt", '3d8': "Voiture"}
+         '3d3': "Personnage (joystick, saut)", '3d5': "Patrouille", '3d6': "Plateforme mobile", '3d7': "Glissé au doigt", '3d8': "Voiture", '3d9': "Vaisseau"}
 OBJETS = {'joystick': "Joystick", 'bouton_action': "Bouton d'action", 'ui_compteur': "Compteur", 'ui_bouton': "Bouton avec texte", 'ui_onglets': "Onglets", 'ui_panneau': "Panneau", 'ui_curseur': "Curseur",
           'ui_case': "Case à cocher", 'ui_interrupteur': "Interrupteur", 'ui_liste': "Liste de choix", 'ui_choix': "Choix unique",
           'ui_nombre': "Nombre − / +", 'ui_etoiles': "Étoiles", 'ui_jauge': "Jauge ronde", 'barre_progression': "Barre de progression",

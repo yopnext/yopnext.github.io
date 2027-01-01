@@ -17,7 +17,7 @@ BLOCS = [
  ('h2', "Conducir", 'conduire'),
  ('ul', [
   "**{N:Accélérer}**: avanza. **{N:Freiner}**: frena. Mantén el dedo encima: da marcha atrás.",
-  "**<** y **>**: gira.",
+  '**<** y **>**: gira, aunque tu dedo resbale un poco fuera del botón (versión 318).',
   "**{N:Frein à main}** en una curva: derrapa.",
   "En PC: las flechas del teclado, y la barra espaciadora para el freno de mano.",
  ]),
@@ -33,6 +33,7 @@ BLOCS = [
   "**{N:Suspension (%)}**: número pequeño = blanda, se balancea. Número grande = dura.",
   "**{N:Braquage (°)}**: cuanto mayor es el número, más cerrado gira.",
   "**{N:Se remet sur ses roues}**: si vuelca, se endereza solo después de 2 segundos.",
+  '**{N:Reculer avec}** (versión 318): **{N:Frein}** = deja el dedo en el freno para ir hacia atrás. **{N:Bouton}** = un botón **{N:Reculer}** aparte.',
  ]),
  ('tip', "Elige primero el modelo y cambia después los números: un modelo nuevo los reemplaza todos."),
 
@@ -45,6 +46,9 @@ BLOCS = [
 
  ('h2', "Un coche sin jugador", 'seule'),
  ('p', "Pon **{N:Commandes}** en **{N:Aucune}**: el coche se queda aparcado. Para que circule solo, une **{N:Au démarrage}** con el nodo **{N:Avancer}**: 5 = 5 metros por segundo, es decir, 18 km/h."),
+
+ ('h2', 'Turbo, salida y carrera', 'noeuds'),
+ ('p', 'Los nodos **{N:Turbo (véhicule 3D)}** y **{N:Commander le véhicule (3D)}** (versión 318) también funcionan con un coche: lee [Hacer una moto voladora](guide:vaisseau#turbo). Para rivales, vueltas y una meta, lee [Hacer una carrera](guide:course).'),
 
  ('h2', "Ruido, polvo y velocímetro", 'bruit'),
  ('ul', [

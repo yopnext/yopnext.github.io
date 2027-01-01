@@ -123,7 +123,7 @@ main [id] { scroll-margin-top: 5rem; }
 <details><summary>帮助 ▾</summary><div class="liste">
 <details><summary>🚀 入门</summary><a href="accueil.html">主页</a><a href="bases.html">用节点做基础功能</a><a href="essentiel.html">必备知识</a><a href="langue.html">选择语言</a></details>
 <details><summary>🧩 节点、变量和脚本</summary><a href="../../zh/noeuds.html">🧩 所有节点</a><a href="variables.html">变量</a><a href="tableaux.html">数据表格</a><a href="scripts.html">YopNext 中的脚本</a><a href="noeud-script.html">用脚本创建节点</a></details>
-<details open><summary>🎮 物体和场景</summary><a href="objet.html">对象设置</a><a href="parents.html">父对象和分组</a><a href="comportement.html">行为</a><a href="zone.html">接触区域</a><a href="zone-points.html">多点区域</a><a href="grille-2d.html">吸附网格（2D）</a><a href="pinceau-2d.html">绘制布景（2D）</a><a href="parcours.html">创建路线</a><a href="pantin.html">物理人偶</a><a href="voiture.html" class="ici" aria-current="page">做一辆汽车（3D）</a><a href="prendre.html">拿起和投掷物体</a><a href="prefab.html">Prefab</a><a href="interface.html">按钮和界面</a><a href="scene.html">场景设置</a><a href="parallaxe.html">视差背景</a><a href="lumieres.html">设置灯光</a><a href="camera-3d.html">3D 场景的摄像机</a><a href="bandeau.html">移动、旋转、倾斜（3D）</a><a href="grille.html">用网格搭建（3D）</a><a href="terrain.html">3D 地形</a></details>
+<details open><summary>🎮 物体和场景</summary><a href="objet.html">对象设置</a><a href="parents.html">父对象和分组</a><a href="comportement.html">行为</a><a href="zone.html">接触区域</a><a href="zone-points.html">多点区域</a><a href="grille-2d.html">吸附网格（2D）</a><a href="pinceau-2d.html">绘制布景（2D）</a><a href="parcours.html">创建路线</a><a href="pantin.html">物理人偶</a><a href="voiture.html" class="ici" aria-current="page">做一辆汽车（3D）</a><a href="vaisseau.html">做一辆悬浮摩托（3D）</a><a href="course.html">做一场比赛（3D）</a><a href="prendre.html">拿起和投掷物体</a><a href="prefab.html">Prefab</a><a href="interface.html">按钮和界面</a><a href="scene.html">场景设置</a><a href="parallaxe.html">视差背景</a><a href="lumieres.html">设置灯光</a><a href="camera-3d.html">3D 场景的摄像机</a><a href="bandeau.html">移动、旋转、倾斜（3D）</a><a href="grille.html">用网格搭建（3D）</a><a href="terrain.html">3D 地形</a></details>
 <details><summary>🎨 图片、文字和音乐</summary><a href="texte.html">文本</a><a href="titres.html">标题</a><a href="retouche.html">修图</a><a href="animation.html">动画</a><a href="animation-3d.html">3D 动画</a><a href="particules.html">粒子特效</a><a href="bruitages.html">音效</a><a href="musique.html">音乐</a><a href="video.html">视频</a></details>
 <details><summary>📖 故事和肖像</summary><a href="novel.html">Novel 模式</a><a href="portrait.html">动态头像</a></details>
 <details><summary>📦 分享游戏、电脑版 YopNext</summary><a href="projet.html">项目菜单</a><a href="pc.html">电脑版 YopNext</a></details>
@@ -142,18 +142,20 @@ main [id] { scroll-margin-top: 5rem; }
 <div class="method"><ol><li>在 3D 场景里，点<strong>+ 添加...</strong>，再点<strong>汽车</strong>。</li><li>点<strong>▶  运行</strong>。它<strong>不用任何节点</strong>就能开，摄像机会跟着它。</li></ol></div>
 <figure class="capture"><img src="../img/voiture_1.jpg" alt="测试项目：小卡车、操控按钮和速度表" loading="lazy"><figcaption>测试项目：小卡车、操控按钮和速度表</figcaption></figure>
 <h2 id="conduire">驾驶</h2>
-<div class="method"><ul><li><strong>加速</strong>：向前开。<strong>刹车</strong>：刹车。按住不放：倒车。</li><li><strong>&lt;</strong> 和 <strong>&gt;</strong>：转弯。</li><li>转弯时按<strong>手刹</strong>：漂移。</li><li>在电脑上：用键盘方向键，空格键是手刹。</li></ul></div>
+<div class="method"><ul><li><strong>加速</strong>：向前开。<strong>刹车</strong>：刹车。按住不放：倒车。</li><li><strong>&lt;</strong> 和 <strong>&gt;</strong>：转弯，手指稍微滑到按钮旁边也没关系（版本 318）。</li><li>转弯时按<strong>手刹</strong>：漂移。</li><li>在电脑上：用键盘方向键，空格键是手刹。</li></ul></div>
 <figure class="capture"><img src="../img/voiture_2.jpg" alt="用手刹过弯：车会滑动并留下轮胎印" loading="lazy"><figcaption>用手刹过弯：车会滑动并留下轮胎印</figcaption></figure>
 <h2 id="reglages">各项设置</h2>
 <p>选中汽车。在<strong>设置</strong>的<strong>行为</strong>部分，点<strong>设置...</strong>。</p>
 <figure class="capture"><img src="../img/voiture_3.jpg" alt="运动方式汽车和它的设置" loading="lazy"><figcaption>运动方式汽车和它的设置</figcaption></figure>
-<div class="method"><ul><li><strong>操控</strong>：<strong>箭头和踏板</strong>、<strong>摇杆和踏板</strong>、<strong>仅摇杆</strong>（上 = 加速，下 = 刹车）或<strong>倾斜设备</strong>。</li><li><strong>预设</strong>：<strong>小汽车</strong>、<strong>赛车</strong>、<strong>越野车</strong>、<strong>卡车</strong>或<strong>卡丁车</strong>。一次填好六个数字。</li><li><strong>抓地力 (%)</strong>：数字越小，越容易打滑。</li><li><strong>悬挂硬度 (%)</strong>：数字小 = 软，车身会晃；数字大 = 硬。</li><li><strong>转向 (°)</strong>：数字越大，转弯越急。</li><li><strong>翻车后自动复位</strong>：翻车后，2 秒后会自己翻正。</li></ul></div>
+<div class="method"><ul><li><strong>操控</strong>：<strong>箭头和踏板</strong>、<strong>摇杆和踏板</strong>、<strong>仅摇杆</strong>（上 = 加速，下 = 刹车）或<strong>倾斜设备</strong>。</li><li><strong>预设</strong>：<strong>小汽车</strong>、<strong>赛车</strong>、<strong>越野车</strong>、<strong>卡车</strong>或<strong>卡丁车</strong>。一次填好六个数字。</li><li><strong>抓地力 (%)</strong>：数字越小，越容易打滑。</li><li><strong>悬挂硬度 (%)</strong>：数字小 = 软，车身会晃；数字大 = 硬。</li><li><strong>转向 (°)</strong>：数字越大，转弯越急。</li><li><strong>翻车后自动复位</strong>：翻车后，2 秒后会自己翻正。</li><li><strong>倒车用</strong>（版本 318）：<strong>刹车</strong> = 手指按住刹车就会后退。<strong>按钮</strong> = 单独的<strong>倒退</strong>按钮。</li></ul></div>
 <p class="tip">💡 先选预设，再改数字：换预设会替换所有数字。</p>
 <h2 id="modele">用你自己的 3D 模型</h2>
 <div class="method"><ol><li>导入你的模型，放进场景。</li><li>在<strong>设置</strong>的<strong>行为</strong>部分，选<strong>汽车</strong>。</li></ol></div>
 <p>如果车轮是单独的部件，而且名字以 <code>wheel</code> 或 <code>roue</code> 开头，车轮就会转。否则车照样能开，只是车轮不动。</p>
 <h2 id="seule">没有玩家的汽车</h2>
 <p>把<strong>操控</strong>设为<strong>无</strong>：车会停着不动。想让它自己开，把<strong>启动时</strong>连到<strong>移动</strong>节点：5 = 每秒 5 米，也就是 18 km/h。</p>
+<h2 id="noeuds">加速冲刺、起步和比赛</h2>
+<p>节点<strong>加速冲刺（3D载具）</strong>和<strong>控制载具（3D）</strong>（版本 318）也能用在汽车上：请看<a href="vaisseau.html#turbo">做一辆悬浮摩托</a>。想要对手、圈数和终点，请看<a href="course.html">做一场比赛</a>。</p>
 <h2 id="bruit">声音、扬尘和速度表</h2>
 <div class="method"><ul><li><strong>引擎声...</strong>：引擎声，一开始是关闭的。请看<a href="objet.html#moteur">引擎、扬尘和轮胎印</a>。</li><li><strong>扬尘和轮胎印...</strong>：现成的汽车已经打开。</li><li><strong>速度表</strong>：把它加到你的 HUD 场景里。它显示摄像机跟随的物体的速度。</li></ul></div>
 <figure class="capture"><img src="../img/voiture_4.jpg" alt="它从跳台上飞起来" loading="lazy"><figcaption>它从跳台上飞起来</figcaption></figure>
