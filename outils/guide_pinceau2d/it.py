@@ -4,7 +4,7 @@ MENU = "Dipingere uno scenario (2D)"
 SOUS_TITRE = "Guida · con schermate"
 DESCRIPTION = "Dipingi con il dito lo scenario del tuo gioco 2D in YopNext: pennello, rettangolo e gomma, casella per casella. Ogni immagine può essere un semplice sfondo, un suolo solido o un oggetto da raccogliere."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Per YopNext, dalla versione 314."
+DEPUIS = "ℹ️ Per YopNext, dalla versione 315."
 PIED = "YopNext · Dipingere uno scenario (2D)"
 BLOCS = [
  ('h2', "A cosa serve", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: ogni casella diventa un vero oggetto, per una moneta da raccogliere o un nemico. Regola bene il primo (il suo tag, il suo comportamento): i successivi sono sue copie.",
  ]),
  ('p', "Con la barra aperta, ciò che è solido ha un contorno arancione e gli oggetti uno viola. Questi colori non si vedono mai durante il gioco. Ogni immagine conserva la sua scelta."),
+ ('tip', "**Questa scelta vale per le prossime immagini che dipingi.** Se passi il mattone da **{N:Décor}** a **{N:Solide}**, i mattoni già dipinti non cambiano: saranno solidi quelli nuovi. Per quelli vecchi, leggi [Cambiare ciò che è già dipinto](guide:pinceau-2d#changer)."),
 
  ('h2', "Cambiare ciò che è già dipinto", 'changer'),
  ('img', 'pinceau2d_3.jpg', "Il primo mattone è diventato sfondo, gli altri due restano solidi"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Guarda il contorno arancione: se sparisce, l'eroe ora può attraversare il pezzo."),
 
+ ('h2', "Dipingere con un foglio di immagini", 'planche'),
+ ('p', "Un foglio è una grande immagine piena di piccoli disegni: suoli, alberi, case. YopNext lo ritaglia da solo."),
+ ('img', 'pinceau2d_4.jpg', "L'albero è preso intero dal foglio, poi dipinto sui mattoni"),
+ ('ol', [
+  "Tocca la casella **{N:Planche}** della barra, poi scegli la tua immagine. Puoi anche importarne una.",
+  "Il foglio si apre accanto alla scena, o sopra la barra se tieni lo schermo in verticale. Tocca un disegno: è preso intero, anche se occupa più riquadri, e messo nella barra.",
+  "Dipingi subito nella scena. Il foglio resta aperto finché non tocchi la sua croce.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Un solo gesto su tre disegni: tre nuove immagini nella barra"),
+ ('ul', [
+  "**Trascina su più disegni**: ognuno diventa un'immagine della barra. Per farne una sola grande immagine, tocca **{N:En un seul bloc}**.",
+  "**{N:Carreau}**: se il ritaglio non va bene, cambia la dimensione con − e +. **{N:Écart}** serve quando c'è uno spazio vuoto tra i disegni.",
+  "**{N:Enlever du bandeau}**: il disegno scelto esce dalla barra.",
+ ]),
+ ('tip', "Un riquadro pieno, come la terra, all'inizio è **{N:Solide}**; un albero o un fiore è **{N:Décor}**. Puoi scegliere altro prima di dipingere."),
+
  ('h2', "Spostare la barra", 'bandeau'),
  ('ul', [
-  "**Le due frecce**: la barra passa in alto o in basso sullo schermo.",
+  "**Le quattro frecce, a sinistra**: trascinale per spostare la barra. Un semplice tocco la manda in alto o in basso sullo schermo.",
+  "**La freccia in diagonale, a destra**: tirala per ingrandire la barra e vedere più immagini. Funziona anche un semplice tocco.",
   "**Il triangolo**: si ripiega, per vedere meglio la scena.",
   "**La croce**: si chiude. Per continuare più tardi, tocca il tuo **{N:Décor peint}** nella scena, poi **{N:Peindre...}** nelle sue impostazioni.",
  ]),

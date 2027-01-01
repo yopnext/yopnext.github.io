@@ -3076,7 +3076,7 @@ In 3D, the grid also has storeys, a brush and a rectangle: read Building with th
 (https://yopnext.github.io/guides/en/pinceau-2d.html)
 
 Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.
-ℹ️ For YopNext, from version 314.
+ℹ️ For YopNext, from version 315.
 
 
 #### What it is for
@@ -3105,6 +3105,7 @@ Before painting, choose what the image will do:
 - **Solid**: the hero walks on it and bumps into it. For a floor or a wall.
 - **Object**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.
 While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice.
+Tip: **This choice applies to the next images you paint.** If you switch the brick from **Background** to **Solid**, the bricks already painted do not change: the new ones will be solid. For the old ones, read Change what is already painted (https://yopnext.github.io/guides/en/pinceau-2d.html#changer).
 
 #### Change what is already painted
 
@@ -3113,9 +3114,21 @@ While the bar is open, solid pieces have an orange outline and objects a purple 
 3. Or tap **Change all (%1)**: all the pieces of this image change. The number tells you how many.
 Tip: Look at the orange outline: if it disappears, the hero can now walk through that piece.
 
+#### Paint with an image sheet
+
+A sheet is one large image full of small drawings: floors, trees, houses. YopNext cuts it up by itself.
+1. Tap the **Sheet** tile of the bar, then choose your image. You can also import one.
+2. The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles, and added to the bar.
+3. Paint in the scene right away. The sheet stays open until you tap its cross.
+- **Drag over several drawings**: each one becomes an image in the bar. To make a single large image, tap **As one block**.
+- **Tile**: if the cutting is off, change the size with − and +. **Spacing** is for sheets with an empty space between the drawings.
+- **Remove from the bar**: the chosen drawing leaves the bar.
+Tip: A full tile, such as earth, starts as **Solid**; a tree or a flower starts as **Background**. You can choose something else before painting.
+
 #### Move the bar out of the way
 
-- **The two arrows**: the bar moves to the top or the bottom of the screen.
+- **The four arrows, on the left**: drag them to move the bar. A simple tap sends it to the top or the bottom of the screen.
+- **The diagonal arrow, on the right**: pull it to enlarge the bar and see more images. A simple tap works too.
 - **The triangle**: it folds up, so you can see the scene better.
 - **The cross**: it closes. To carry on later, tap your **Painted decor** in the scene, then **Paint...** in its settings.
 
@@ -3572,7 +3585,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 338 nodes of YopNext (version 314): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 338 nodes of YopNext (version 315): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 

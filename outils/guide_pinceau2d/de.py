@@ -4,7 +4,7 @@ MENU = "Eine Kulisse malen (2D)"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Male die Kulisse deines 2D-Spiels in YopNext mit dem Finger: Pinsel, Rechteck und Radierer, Feld für Feld. Jedes Bild kann Hintergrund, fester Boden oder ein Objekt zum Einsammeln sein."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Version 314."
+DEPUIS = "ℹ️ Für YopNext, ab Version 315."
 PIED = "YopNext · Eine Kulisse malen (2D)"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: Jedes Feld wird ein echtes Objekt, für eine Münze zum Einsammeln oder einen Gegner. Stelle das erste gut ein (sein Tag, sein Verhalten): Die nächsten sind Kopien davon.",
  ]),
  ('p', "Solange die Leiste offen ist, hat Festes einen orangen Umriss und Objekte einen violetten. Diese Farben sieht man nie im Spiel. Jedes Bild behält seine Wahl."),
+ ('tip', "**Diese Wahl gilt für die nächsten Bilder, die du malst.** Stellst du den Ziegel von **{N:Décor}** auf **{N:Solide}** um, ändern sich die schon gemalten Ziegel nicht: Erst die neuen werden fest. Für die alten lies [Schon Gemaltes ändern](guide:pinceau-2d#changer)."),
 
  ('h2', "Schon Gemaltes ändern", 'changer'),
  ('img', 'pinceau2d_3.jpg', "Der erste Ziegel ist jetzt Hintergrund, die beiden anderen bleiben fest"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Achte auf den orangen Umriss: Verschwindet er, kann der Held jetzt durch das Teil gehen."),
 
+ ('h2', "Mit einem Bilderbogen malen", 'planche'),
+ ('p', "Ein Bogen ist ein großes Bild voller kleiner Zeichnungen: Böden, Bäume, Häuser. YopNext zerschneidet ihn von selbst."),
+ ('img', 'pinceau2d_4.jpg', "Der Baum wird ganz aus dem Bogen genommen und auf die Ziegel gemalt"),
+ ('ol', [
+  "Tippe in der Leiste auf das Feld **{N:Planche}** und wähle dein Bild. Du kannst auch eines importieren.",
+  "Der Bogen öffnet sich neben der Szene, oder über der Leiste, wenn du den Bildschirm hochkant hältst. Tippe auf eine Zeichnung: Sie wird ganz genommen, auch wenn sie mehrere Kacheln belegt, und kommt in die Leiste.",
+  "Male gleich in der Szene. Der Bogen bleibt offen, bis du auf sein Kreuz tippst.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Eine einzige Geste über drei Zeichnungen: drei neue Bilder in der Leiste"),
+ ('ul', [
+  "**Ziehe über mehrere Zeichnungen**: Jede wird ein Bild in der Leiste. Für ein einziges großes Bild tippe auf **{N:En un seul bloc}**.",
+  "**{N:Carreau}**: Passt der Zuschnitt nicht, ändere die Größe mit − und +. **{N:Écart}** hilft, wenn zwischen den Zeichnungen Platz frei ist.",
+  "**{N:Enlever du bandeau}**: Die gewählte Zeichnung verschwindet aus der Leiste.",
+ ]),
+ ('tip', "Eine volle Kachel, etwa Erde, ist am Anfang **{N:Solide}**; ein Baum oder eine Blume ist **{N:Décor}**. Vor dem Malen kannst du etwas anderes wählen."),
+
  ('h2', "Die Leiste wegräumen", 'bandeau'),
  ('ul', [
-  "**Die zwei Pfeile**: Die Leiste wandert nach oben oder unten.",
+  "**Die vier Pfeile links**: Ziehe daran, um die Leiste zu verschieben. Einmal tippen schickt sie nach oben oder unten.",
+  "**Der schräge Pfeil rechts**: Ziehe daran, um die Leiste zu vergrößern und mehr Bilder zu sehen. Einmal tippen geht auch.",
   "**Das Dreieck**: Sie klappt zusammen, damit du die Szene besser siehst.",
   "**Das Kreuz**: Sie schließt sich. Um später weiterzumalen, tippe in der Szene auf deine **{N:Décor peint}**, dann in den Einstellungen auf **{N:Peindre...}**.",
  ]),
