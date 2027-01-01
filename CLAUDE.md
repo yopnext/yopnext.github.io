@@ -78,7 +78,7 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
 - 01/01/2027 : le GRAND TITRE de l'accueil dit ce qu'on fait (« créez vos jeux 2D et 3D sans programmer », NOUVEAU de accueil.py, 13 langues, hors fr / en PAS RELU) ; la phrase dessous garde « le nouveau moteur de Yop2D ».
 - DATES (`<lastmod>`) de sitemap.xml : calculées par generer_site.py, gardées dans `outils/dates_pages.json` ; une page change de date seulement si son contenu change (pas le menu). CONFLIT DE FUSION (deux chats en même temps, vu le 01/01/2027) sur sitemap.xml ou ce fichier : fusionner `origin/main`, garder l'une des versions, relancer generer_site.py.
 - PAGES POUR DÉBUTANTS (ce que cherche quelqu'un qui ne connaît pas YopNext) : liste DEBUTANTS de generer_site.py, adresse dans la langue de la page, carte 🎮 sur l'accueil des langues qui l'ont. 1re : `fr/creer-jeu-android-sans-programmer.html`
-  (`outils/page_premier_jeu/` : fr.py, projet.json = le jeu fabriqué en suivant la page, photos.py). FRANÇAIS SEULEMENT : traduire (12 langues, adresse traduite, photos par langue) APRÈS la validation de l'utilisateur, puis l'ajouter à llms.py.
+  (`outils/page_premier_jeu/` : fr.py, projet.json = le jeu fabriqué en suivant la page, photos.py). 13 LANGUES depuis le 01/01/2027 (hors fr / en PAS RELUES ; photos par langue : `photos.py <langues> <numéros>` ; tag « piece » en français, « coin » ailleurs ; aussi dans les llms). En arabe et persan, « X = 0 » et < > sont isolés (U+2066 … U+2069), sinon ils se mélangent.
   Prévues ensuite : jeu 3D sur tablette, visual novel, page « Nouveautés ».
 
 ## Publier une version

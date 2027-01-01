@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kodlama bilmeden Android oyunu yapmak: adım adım ilk oyunun | YopNext</title>
+<meta name="description" content="Kod yazmadan, doğrudan tabletinde veya telefonunda gerçek bir küçük Android oyunu yap: koşan ve zıplayan bir kahraman, paralar, skor ve sonunda kendi APK&#x27;n.">
+<link rel="canonical" href="https://yopnext.github.io/tr/kodlama-bilmeden-android-oyunu-yapma.html">
+<meta property="og:title" content="Kodlama bilmeden Android oyunu yapmak: adım adım ilk oyunun | YopNext">
+<meta property="og:description" content="Kod yazmadan, doğrudan tabletinde veya telefonunda gerçek bir küçük Android oyunu yap: koşan ve zıplayan bir kahraman, paralar, skor ve sonunda kendi APK&#x27;n.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/es/crear-juego-android-sin-programar.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/de/android-spiel-erstellen-ohne-programmieren.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/it/creare-gioco-android-senza-programmare.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/pt/criar-jogo-android-sem-programar.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/ru/sozdat-igru-android-bez-programmirovaniya.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/id/membuat-game-android-tanpa-coding.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/tr/kodlama-bilmeden-android-oyunu-yapma.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/zh/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/ja/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/ar/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/fa/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="index.html"><img src="../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Yardım ▾</summary><div class="liste">
+<details><summary>🚀 Başlangıç</summary><a href="../guides/tr/accueil.html">Açılış ekranı</a><a href="../guides/tr/bases.html">Düğümlerle temel bilgiler</a><a href="../guides/tr/essentiel.html">Bilmen gerekenler</a><a href="../guides/tr/langue.html">Dili seçmek</a></details>
+<details><summary>🧩 Düğümler, değişkenler ve betikler</summary><a href="noeuds.html">🧩 Bütün düğümler</a><a href="../guides/tr/variables.html">Değişkenler</a><a href="../guides/tr/tableaux.html">Veri tabloları</a><a href="../guides/tr/scripts.html">YopNext&#x27;te betikler</a><a href="../guides/tr/noeud-script.html">Betikle düğüm oluşturmak</a></details>
+<details><summary>🎮 Nesneler ve sahneler</summary><a href="../guides/tr/objet.html">Nesne ayarları</a><a href="../guides/tr/parents.html">Ebeveynler ve gruplar</a><a href="../guides/tr/comportement.html">Davranış</a><a href="../guides/tr/zone.html">Temas alanı</a><a href="../guides/tr/zone-points.html">Çok noktalı bölge</a><a href="../guides/tr/grille-2d.html">Mıknatıslı ızgara (2D)</a><a href="../guides/tr/pinceau-2d.html">Dekor boyama (2D)</a><a href="../guides/tr/parcours.html">Güzergâh oluşturmak</a><a href="../guides/tr/pantin.html">Fizikli kukla</a><a href="../guides/tr/voiture.html">Araba yapmak (3D)</a><a href="../guides/tr/vaisseau.html">Uçan motor yapmak (3D)</a><a href="../guides/tr/course.html">Yarış yapmak (3D)</a><a href="../guides/tr/prendre.html">Bir nesneyi almak ve fırlatmak</a><a href="../guides/tr/prefab.html">Prefab</a><a href="../guides/tr/interface.html">Düğmeler ve arayüz</a><a href="../guides/tr/scene.html">Sahne ayarları</a><a href="../guides/tr/parallaxe.html">Paralaks arka plan</a><a href="../guides/tr/lumieres.html">Işıkları ayarlama</a><a href="../guides/tr/camera-3d.html">3D sahnenin kamerası</a><a href="../guides/tr/bandeau.html">Taşı, döndür, eğ (3D)</a><a href="../guides/tr/grille.html">Izgarayla inşa etmek (3D)</a><a href="../guides/tr/terrain.html">3D arazi</a></details>
+<details><summary>🎨 Resimler, yazılar ve müzik</summary><a href="../guides/tr/texte.html">Metin</a><a href="../guides/tr/titres.html">Başlıklar</a><a href="../guides/tr/retouche.html">Rötuş</a><a href="../guides/tr/animation.html">Animasyon</a><a href="../guides/tr/animation-3d.html">3D animasyon</a><a href="../guides/tr/particules.html">Parçacık efektleri</a><a href="../guides/tr/bruitages.html">Ses efektleri</a><a href="../guides/tr/musique.html">Müzik</a><a href="../guides/tr/video.html">Video</a></details>
+<details><summary>📖 Hikâyeler ve portreler</summary><a href="../guides/tr/novel.html">Novel modu</a><a href="../guides/tr/portrait.html">Canlı portre</a></details>
+<details><summary>📦 Oyununu paylaş, PC&#x27;de YopNext</summary><a href="../guides/tr/projet.html">Proje menüsü</a><a href="../guides/tr/pc.html">Bilgisayarda YopNext</a></details>
+</div></details>
+<a class="chercher" href="recherche.html">🔍 Ara</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/">← Yop2D</a>
+</nav>
+<header>
+<h1>Kodlama bilmeden Android oyunu yapmak: adım adım ilk oyunun</h1>
+<p>Yeni başlayanlar için ders · önceden bir şey bilmek gerekmez · ücretsiz</p>
+<p class="langues" dir="ltr"><a href="../fr/creer-jeu-android-sans-programmer.html" hreflang="fr">Français</a> · <a href="../en/create-android-game-without-coding.html" hreflang="en">English</a> · <a href="../es/crear-juego-android-sin-programar.html" hreflang="es">Español</a> · <a href="../de/android-spiel-erstellen-ohne-programmieren.html" hreflang="de">Deutsch</a> · <a href="../it/creare-gioco-android-senza-programmare.html" hreflang="it">Italiano</a> · <a href="../pt/criar-jogo-android-sem-programar.html" hreflang="pt">Português</a> · <a href="../ru/sozdat-igru-android-bez-programmirovaniya.html" hreflang="ru">Русский</a> · <a href="../id/membuat-game-android-tanpa-coding.html" hreflang="id">Bahasa Indonesia</a> · <strong>Türkçe</strong> · <a href="../zh/create-android-game-without-coding.html" hreflang="zh">中文</a> · <a href="../ja/create-android-game-without-coding.html" hreflang="ja">日本語</a> · <a href="../ar/create-android-game-without-coding.html" hreflang="ar">العربية</a> · <a href="../fa/create-android-game-without-coding.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis"><strong>YopNext</strong> kullanıyoruz: Android'e (sürüm 8 ve üstü) veya Windows bilgisayara kurulan ücretsiz bir oyun motoru. <a href="index.html#essai">YopNext'i indir</a></p>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/0.jpg" alt="Yapacağın oyun: bir cüce koşar, zıplar ve 3 para toplar" loading="lazy"><figcaption>Yapacağın oyun: bir cüce koşar, zıplar ve 3 para toplar</figcaption></figure>
+<p>Evet, <strong>programlama bilmeden</strong>, hatta <strong>bilgisayar olmadan</strong> Android oyunu yapılabilir. YopNext'te bir sahneye nesneler koyarsın, sonra ne olacağını söylemek için küçük kartları, yani <strong>düğümleri</strong> bağlarsın: "cüce bir paraya değince para kaybolur".</p>
+<p>Bu sayfanın sonunda, telefonuna kurabileceğin ve arkadaşlarına verebileceğin eksiksiz küçük bir oyunun olacak.</p>
+<h2 id="projet">1. Projeyi oluştur</h2>
+<div class="method"><ol><li>YopNext'i <a href="index.html#essai">indirme düğmesiyle</a> kur, sonra aç.</li><li><strong>+ Proje oluştur...</strong> düğmesine dokun ve oyununun adını yaz.</li><li><strong>2D</strong> ve <strong>Yatay</strong> seçili kalsın, sonra <strong>Oluştur</strong> düğmesine dokun.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/1.jpg" alt="Yeni bir 2D proje" loading="lazy"><figcaption>Yeni bir 2D proje</figcaption></figure>
+<p><strong>Sarı çerçeve</strong> oyuncunun ne göreceğini gösterir. Çalışman kendiliğinden kaydedilir.</p>
+<h2 id="sol">2. Zemini koy</h2>
+<div class="method"><ol><li>Önce <strong>+ Ekle...</strong>, sonra <strong>Temel şekiller</strong>, <strong>Kare</strong> ve <strong>Ekle</strong> düğmelerine dokun.</li><li>Sağda, <strong>Ayarlar</strong> içinde, <strong>Genişlik, yükseklik</strong> yanındaki küçük <strong>zincire</strong> dokunup onu kapat: genişlik ve yükseklik artık ayrı ayrı ayarlanır.</li><li>Şu sayıları yaz: X = <code>0</code>, Y = <code>-4</code>, genişlik = <code>16</code>, yükseklik = <code>1</code>.</li><li><strong>Ayarlar</strong> içinde biraz aşağı in, <strong>Renk</strong> düğmesine dokun ve bir yeşil seç.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/2.jpg" alt="Zemin, sarı çerçevenin altını doldurur" loading="lazy"><figcaption>Zemin, sarı çerçevenin altını doldurur</figcaption></figure>
+<p class="tip">💡 Bir kare zaten <strong>Katı (hareket etmez)</strong> olarak ayarlıdır: kahraman üstünde yürüyebilir. Uzaklıklar metredir ve 0, 0 noktası çerçevenin ortasındadır.</p>
+<h2 id="heros">3. Kahramanı ekle</h2>
+<div class="method"><ol><li>Önce <strong>+ Ekle...</strong>, sonra <strong>Temel şekiller</strong>, <strong>Resim</strong> ve <strong>Ekle</strong> düğmelerine dokun. Altta bir şerit açılır.</li><li>Şeridin menüsünden <strong>Hazır resimler</strong> seç, <strong>Cüce</strong> resmine dokun, sonra şeridi çarpıyla kapat.</li><li>Yerini yaz: X = <code>-5</code>, Y = <code>-2.9</code>.</li><li><strong>Ayarlar</strong> içinde <strong>Davranış</strong> bölümüne kadar in. <strong>Düşer (yer çekimi)</strong> yazısına dokun ve <strong>Platform karakteri</strong> seç.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/3.jpg" alt="Tek bir seçim, ve cüce koşup zıplayabilir" loading="lazy"><figcaption>Tek bir seçim, ve cüce koşup zıplayabilir</figcaption></figure>
+<p>Sağ üstteki <strong>▶  Oynat</strong> düğmesine dokun. <strong>&lt;</strong>, <strong>&gt;</strong> ve <strong>Zıplama</strong> düğmeleri hazır: cücen koşuyor ve zıplıyor! Geri dönmek için <strong>Durdur</strong> düğmesine dokun.</p>
+<p class="tip">💡 Kendi çizimlerin mi var? Aynı menüden <strong>Resimlerim</strong> seç.</p>
+<h2 id="pieces">4. Üç para ekle</h2>
+<div class="method"><ol><li>Cüceyi eklediğin gibi bir <strong>Para</strong> ekle.</li><li><strong>Ayarlar</strong> penceresinin en üstündeki <strong>Etiket</strong> kutusuna <code>coin</code> yaz. Etiket, oyuna bu nesnenin bir para olduğunu söyler.</li><li>Genişliğini <code>1</code> yap, sonra yerini yaz: X = <code>-1</code>, Y = <code>-2</code>.</li><li><strong>Çoğalt</strong> düğmesine dokun: kopyada aynı etiket zaten var. Yeri: X = <code>2</code>, Y = <code>-1.5</code>. Bunu almak için zıplamak gerekecek.</li><li>Bir kez daha <strong>Çoğalt</strong> düğmesine dokun: X = <code>5</code>, Y = <code>-2</code>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/4.jpg" alt="Üç paranın etiketi aynı: coin (üçüncüsü sağdaki pencerenin arkasında)" loading="lazy"><figcaption>Üç paranın etiketi aynı: coin (üçüncüsü sağdaki pencerenin arkasında)</figcaption></figure>
+<h2 id="score">5. Skoru göster</h2>
+<p>Skor, oyunun aklında tutması gereken bir sayıdır. Onu bir <strong>değişkende</strong> saklarız: adı olan bir kutu.</p>
+<div class="method"><ol><li>Solda <strong>Değişkenler...</strong>, sonra <strong>+ Değişken</strong> düğmesine dokun.</li><li>Ad olarak <code>score</code> yaz, başka bir şey değiştirme ve <strong>Onayla</strong> düğmesine dokun. Pencereyi kapat.</li><li>Önce <strong>+ Ekle...</strong>, sonra <strong>Metinler</strong>, <strong>Metin</strong> ve <strong>Ekle</strong> düğmelerine dokun. Yukarı koy: X = <code>0</code>, Y = <code>3.5</code>.</li><li><strong>Metin</strong> kutusuna <code>Skor: {score}</code> yaz.</li></ol></div>
+<p class="tip">💡 Oyun sırasında <code>{score}</code> yerine kendiliğinden sayı gelir. Süslü parantezleri { } unutma.</p>
+<h2 id="noeuds">6. Paraları 3 düğümle topla</h2>
+<p>Başkaları burada kod yazardı. Sen yalnızca üç kart bağlıyorsun. Yukarıdaki <strong>Düğümler</strong> düğmesine dokun.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/5.jpg" alt="&quot;Cüce bir paraya değince parayı yok et, sonra skora 1 ekle&quot;" loading="lazy"><figcaption>"Cüce bir paraya değince parayı yok et, sonra skora 1 ekle"</figcaption></figure>
+<div class="method"><ol><li>Büyük <strong>+</strong> düğmesine, sonra <strong>Olaylar</strong> içinde <strong>Bir etikete değince</strong> düğmesine dokun. Kartta <strong>Cüce</strong> seç; <strong>Etiket</strong> kutusuna, sonra listede <strong>coin</strong> yazısına dokun ve çarpıyla kapat.</li><li>Parmağını kartın sağındaki küçük oka koy, teli sağa doğru çek ve boş bir yerde bırak. Menü açılır: <strong>Nesneler</strong>, sonra <strong>Yok et</strong> seç. İki kart zaten bağlandı!</li><li><strong>Yok et</strong> kartında <strong>İlgili nesne</strong> seç: bu, az önce değilen paradır.</li><li><strong>Yok et</strong> kartından bir tel çek: <strong>Değişkenler</strong>, sonra <strong>Değişkene ekle</strong>. Bu kart <strong>score</strong> değerine zaten 1 ekler.</li></ol></div>
+<p><strong>▶  Oynat</strong> düğmesine dokun: paralar kaybolur ve skor artar.</p>
+<h2 id="gagne">7. "Kazandın!" yazısını göster</h2>
+<div class="method"><ol><li><strong>Değişkene ekle</strong> kartından bir tel çek: <strong>Koşullar</strong>, sonra <strong>Değişken ise</strong>.</li><li><strong>score</strong> ve <strong>en az</strong> kalsın, <code>0</code> yerine <code>3</code> yaz.</li><li><strong>evet</strong> çıkışından bir tel çek: <strong>Görüntü ve sesler</strong>, sonra <strong>Metin göster</strong>. Kutuya <code>Kazandın!</code> yaz.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/6.jpg" alt="Skor en az 3 ise &quot;Kazandın!&quot; göster" loading="lazy"><figcaption>Skor en az 3 ise "Kazandın!" göster</figcaption></figure>
+<h2 id="ciel">8. Mavi bir gökyüzü</h2>
+<p><strong>Sahne</strong> sekmesine dön, <strong>Sahne ayarları...</strong> düğmesine, <strong>Ortam</strong> sekmesine ve <strong>Oyunda arka plan</strong> yanındaki <strong>Değiştir</strong> düğmesine dokun. Bir mavi seç.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/8.jpg" alt="Üç para: kazandın!" loading="lazy"><figcaption>Üç para: kazandın!</figcaption></figure>
+<h2 id="apk">9. Oyununun APK'sını oluştur</h2>
+<p><strong>APK</strong>, Android'e oyun kuran dosyadır. YopNext onu bilgisayar olmadan, doğrudan tabletinde veya telefonunda yapar.</p>
+<div class="method"><ol><li><strong>Proje</strong>, sonra <strong>Oyunu yayımla (APK, web sayfası)...</strong> düğmesine dokun.</li><li>Oyunun adını kontrol et ve <strong>Oyunu APK olarak aktar (Android)</strong> düğmesine dokun. Dosyanın nereye kaydedileceğini seç.</li><li>Oyununu kurmak için dosyayı aç. Android izin ister: Play Store'dan gelmeyen bir oyun için bu normaldir.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/tr/7.jpg" alt="Android için bir APK ya da her yerde açılan bir web sayfası" loading="lazy"><figcaption>Android için bir APK ya da her yerde açılan bir web sayfası</figcaption></figure>
+<p class="tip">💡 Bilgisayarda mı çalışıyorsun? APK bir Android cihazda yapılır: <a href="../guides/tr/pc.html#passer">projeni birinden ötekine geçir</a>. Bilgisayar bir Windows oyunu (.exe) veya bir web sayfası yapabilir.</p>
+<h2 id="questions">Sık sorulan sorular</h2>
+<div class="method"><ul><li><strong>Gerçekten ücretsiz mi?</strong> Evet, YopNext ücretsiz indirilir ve reklam içermez.</li><li><strong>Bilgisayar gerekli mi?</strong> Hayır. Bu dersin tamamı tablette veya telefonda, parmakla yapılır.</li><li><strong>3D oyun yapılabilir mi?</strong> Evet, aynı düğümlerle: başta 2D yerine <strong>3D</strong> seç.</li><li><strong>Oyunumu bir arkadaşıma nasıl veririm?</strong> Ona APK dosyasını gönder: oynamak için YopNext gerekmez.</li><li><strong>Oyunu Google Play'de yayımlayabilir miyim?</strong> Doğrudan değil: Google Play başka bir biçim, AAB ister ve YopNext bunu henüz yapmıyor. APK'yı veya web sayfasını paylaşabilirsin.</li></ul></div>
+<h2 id="suite">Peki şimdi?</h2>
+<div class="method"><ul><li>Bir düşman, canlar, ikinci bir bölüm veya müzik ekle: her fikrin mini kartı <a href="../guides/tr/bases.html">Düğümlerle temel bilgiler</a> sayfasında.</li><li>Parmağınla gerçek bir dekor boya: <a href="../guides/tr/pinceau-2d.html">Dekor boyamak (2D)</a>.</li><li>Cücenin hızını ve zıplamasını ayarla: <a href="../guides/tr/comportement.html">Bir nesnenin davranışı</a>.</li><li>Hazır bir oyunu aç ve nasıl çalıştığına bak: <a href="../guides/tr/accueil.html">giriş ekranında</a> <strong>Örnekler</strong> sekmesi.</li></ul></div>
+<p class="tip">🚀 <strong>YopNext düzenli olarak gelişiyor!</strong> Bu yardımın biraz önünde olabilir: belki bir düğmenin yeri değişmiştir ya da bir yenilik henüz anlatılmamıştır. Denemek mi istiyorsun, bir sorun ya da fikrin mi var? Bize <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> üzerinden uğra, seve seve yanıtlarız.</p>
+</main>
+<footer>YopNext · İlk oyununu yap<br><a href="../confidentialite.html#en">Gizlilik</a></footer>
+</body>
+</html>

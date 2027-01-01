@@ -6,7 +6,7 @@ DESCRIPTION = "Crée un vrai petit jeu Android sans écrire de code, directement
 DEPUIS = "On utilise **YopNext**, un moteur de jeu gratuit qui s'installe sur Android (version 8 ou plus) ou sur un PC Windows. [Télécharger YopNext](accueil:essai)"
 PIED = "YopNext · Créer ton premier jeu"
 BLOCS = [
- ('img', 'premier_jeu_0.jpg', "Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces"),
+ ('img', 'premier_jeu/{langue}/0.jpg', "Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces"),
  ('p', "Oui, on peut créer un jeu Android **sans savoir programmer** et même **sans ordinateur**. Dans YopNext, tu poses des objets dans une scène, puis tu relies de petites cartes, les **nœuds**, pour dire ce qui se passe : « quand le lutin touche une pièce, la pièce disparaît »."),
  ('p', "À la fin de cette page, tu auras un petit jeu complet, que tu pourras installer sur ton téléphone et donner à tes amis."),
 
@@ -16,7 +16,7 @@ BLOCS = [
   "Touche **{N:+ Créer un projet...}** et écris le nom de ton jeu.",
   "Garde **2D** et **{N:Paysage (couché)}**, puis touche **{N:Créer}**.",
  ]),
- ('img', 'premier_jeu_1.jpg', "Un nouveau projet en 2D"),
+ ('img', 'premier_jeu/{langue}/1.jpg', "Un nouveau projet en 2D"),
  ('p', "Le **cadre jaune** montre ce que verra le joueur. Ton travail s'enregistre tout seul."),
 
  ('h2', "2. Poser le sol", 'sol'),
@@ -26,7 +26,7 @@ BLOCS = [
   "Écris ces nombres : X = `0`, Y = `-4`, largeur = `16`, hauteur = `1`.",
   "Descends un peu dans **{N:Réglages}**, touche **{N:Couleur}** et choisis un vert.",
  ]),
- ('img', 'premier_jeu_2.jpg', "Le sol remplit le bas du cadre jaune"),
+ ('img', 'premier_jeu/{langue}/2.jpg', "Le sol remplit le bas du cadre jaune"),
  ('tip', "Un carré est déjà réglé sur **{N:Solide (ne bouge pas)}** : le héros pourra marcher dessus. Les distances sont en mètres, et le point 0, 0 est au milieu du cadre."),
 
  ('h2', "3. Ajouter le héros", 'heros'),
@@ -36,7 +36,7 @@ BLOCS = [
   "Place-le : X = `-5`, Y = `-2.9`.",
   "Descends dans **{N:Réglages}** jusqu'à **{N:Comportement}**. Touche **{N:Tombe (gravité)}** et choisis **{N:Personnage de plateforme}**.",
  ]),
- ('img', 'premier_jeu_3.jpg', "Un seul choix, et le lutin sait courir et sauter"),
+ ('img', 'premier_jeu/{langue}/3.jpg', "Un seul choix, et le lutin sait courir et sauter"),
  ('p', "Touche **{N:▶  Jouer}**, en haut à droite. Les boutons **<**, **>** et **{N:Saut}** sont déjà là : ton lutin court et saute ! Touche **{N:Arrêter}** pour revenir."),
  ('tip', "Tu as tes propres dessins ? Choisis **{N:Mes images}** dans le même menu."),
 
@@ -48,7 +48,7 @@ BLOCS = [
   "Touche **{N:Dupliquer}** : la copie a déjà le même tag. Place-la : X = `2`, Y = `-1.5`. Il faudra sauter pour l'avoir.",
   "Touche **{N:Dupliquer}** encore une fois : X = `5`, Y = `-2`.",
  ]),
- ('img', 'premier_jeu_4.jpg', "Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)"),
+ ('img', 'premier_jeu/{langue}/4.jpg', "Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)"),
 
  ('h2', "5. Afficher le score", 'score'),
  ('p', "Le score est un nombre que le jeu doit retenir. On le range dans une **variable** : une boîte avec un nom."),
@@ -62,7 +62,7 @@ BLOCS = [
 
  ('h2', "6. Ramasser les pièces avec 3 nœuds", 'noeuds'),
  ('p', "C'est ici que d'autres écriraient du code. Toi, tu relies trois cartes. Touche **{N:Nœuds}**, en haut."),
- ('img', 'premier_jeu_5.jpg', "« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »"),
+ ('img', 'premier_jeu/{langue}/5.jpg', "« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »"),
  ('ol', [
   "Touche le gros **+**, puis **{N:Quand touche un tag}** dans **{N:Événements}**. Sur la carte, choisis **{N:Lutin}** ; touche la case **{N:Tag}**, puis **piece** dans la liste, et ferme avec la croix.",
   "Pose le doigt sur la petite flèche à droite de la carte, tire le fil vers la droite et lâche dans le vide. Le menu s'ouvre : choisis **{N:Objets}**, puis **{N:Détruire}**. Les deux cartes sont déjà reliées !",
@@ -77,11 +77,11 @@ BLOCS = [
   "Garde **score** et **{N:est au moins}**, et remplace `0` par `3`.",
   "Tire un fil depuis la sortie **{N:oui}** : **{N:Affichage et sons}**, puis **{N:Afficher}**. Écris `Gagné !` dans la case.",
  ]),
- ('img', 'premier_jeu_6.jpg', "Si le score est au moins 3, afficher « Gagné ! »"),
+ ('img', 'premier_jeu/{langue}/6.jpg', "Si le score est au moins 3, afficher « Gagné ! »"),
 
  ('h2', "8. Mettre un ciel bleu", 'ciel'),
  ('p', "Reviens sur **{N:Scène}**, puis touche **{N:Réglages de la scène...}**, l'onglet **{N:Ambiance}**, et **{N:Changer}** à côté de **{N:Fond pendant le jeu}**. Choisis un bleu."),
- ('img', 'premier_jeu_8.jpg', "Trois pièces : c'est gagné !"),
+ ('img', 'premier_jeu/{langue}/8.jpg', "Trois pièces : c'est gagné !"),
 
  ('h2', "9. Créer l'APK de ton jeu", 'apk'),
  ('p', "Un **APK** est le fichier qui installe un jeu sur Android. YopNext le fabrique directement sur ta tablette ou ton téléphone, sans ordinateur."),
@@ -90,7 +90,7 @@ BLOCS = [
   "Vérifie le nom du jeu et touche **{N:Exporter le jeu en APK (Android)}**. Choisis où ranger le fichier.",
   "Ouvre le fichier pour installer ton jeu. Android demande une autorisation : c'est normal pour un jeu qui ne vient pas du Play Store.",
  ]),
- ('img', 'premier_jeu_7.jpg', "Un APK pour Android, ou une page web qui s'ouvre partout"),
+ ('img', 'premier_jeu/{langue}/7.jpg', "Un APK pour Android, ou une page web qui s'ouvre partout"),
  ('tip', "Tu travailles sur PC ? L'APK se fait depuis un appareil Android : [passe ton projet de l'un à l'autre](guide:pc#passer). Le PC, lui, peut créer un jeu Windows (.exe) ou une page web."),
 
  ('h2', "Questions fréquentes", 'questions'),

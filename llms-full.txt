@@ -112,6 +112,98 @@ No, not to create, test and export a game. The internet is only used to download
 
 It is the same app: YopD was renamed YopNext in December 2026. YopNext installs next to the old app. To move a project: export it as a zip in the old app, import the zip in YopNext, check it, then uninstall the old app.
 
+### YopNext help: Make an Android game without coding: your first game, step by step
+(https://yopnext.github.io/en/create-android-game-without-coding.html)
+
+Make a real little Android game without writing code, right on your tablet or phone: a hero who runs and jumps, coins, a score, then your own APK.
+We use **YopNext**, a free game engine that installs on Android (version 8 or later) or on a Windows PC. Download YopNext (https://yopnext.github.io/#essai)
+
+Yes, you can make an Android game **without knowing how to code**, and even **without a computer**. In YopNext, you place objects in a scene, then you connect small cards, called **nodes**, to say what happens: "when the imp touches a coin, the coin disappears".
+By the end of this page, you will have a complete little game that you can install on your phone and give to your friends.
+
+#### 1. Create the project
+
+1. Install YopNext with the download button (https://yopnext.github.io/#essai), then open it.
+2. Tap **+ Create a project...** and type the name of your game.
+3. Keep **2D** and **Landscape (wide)**, then tap **Create**.
+The **yellow frame** shows what the player will see. Your work is saved automatically.
+
+#### 2. Add the ground
+
+1. Tap **+ Add...**, then **Basic shapes**, **Square** and **Add**.
+2. On the right, in **Settings**, tap the little **chain** next to **Width, height** to turn it off: the width and the height can now be set separately.
+3. Type these numbers: X = `0`, Y = `-4`, width = `16`, height = `1`.
+4. Scroll down a little in **Settings**, tap **Colour** and choose a green.
+Tip: A square is already set to **Solid (does not move)**: the hero can walk on it. Distances are in metres, and the point 0, 0 is in the middle of the frame.
+
+#### 3. Add the hero
+
+1. Tap **+ Add...**, then **Basic shapes**, **Image** and **Add**. A strip opens at the bottom.
+2. In the menu of the strip, choose **Included images**, tap **Imp**, then close the strip with the cross.
+3. Place it: X = `-5`, Y = `-2.9`.
+4. Scroll down in **Settings** to **Behaviour**. Tap **Falls (gravity)** and choose **Platformer character**.
+Tap **▶  Play**, at the top right. The buttons **<**, **>** and **Jump** are already there: your imp runs and jumps! Tap **Stop** to come back.
+Tip: Do you have your own drawings? Choose **My images** in the same menu.
+
+#### 4. Add three coins
+
+1. Add a **Coin**, the same way as the imp.
+2. In the **Tag** box, at the very top of **Settings**, type `coin`. A tag is a label: it tells the game that this object is a coin.
+3. Set its width to `1`, then place it: X = `-1`, Y = `-2`.
+4. Tap **Duplicate**: the copy already has the same tag. Place it: X = `2`, Y = `-1.5`. You will have to jump to get this one.
+5. Tap **Duplicate** once more: X = `5`, Y = `-2`.
+
+#### 5. Show the score
+
+The score is a number that the game must remember. We keep it in a **variable**: a box with a name.
+1. On the left, tap **Variables...**, then **+ Variable**.
+2. Type the name `score`, change nothing else, and tap **OK**. Close the window.
+3. Tap **+ Add...**, then **Texts**, **Text** and **Add**. Place it at the top: X = `0`, Y = `3.5`.
+4. In the **The text** box, type `Score: {score}`.
+Tip: During the game, `{score}` is replaced by the number automatically. Keep the curly brackets { }.
+
+#### 6. Collect the coins with 3 nodes
+
+This is where others would write code. You just connect three cards. Tap **Nodes**, at the top.
+1. Tap the big **+**, then **When touching a tag** in **Events**. On the card, choose **Imp**; tap the **Tag** box, then **coin** in the list, and close with the cross.
+2. Put your finger on the small arrow on the right of the card, pull the wire to the right and let go in an empty spot. The menu opens: choose **Objects**, then **Destroy**. The two cards are already connected!
+3. On **Destroy**, choose **The object involved**: it is the coin that has just been touched.
+4. Pull a wire from **Destroy**: **Variables**, then **Add to variable**. It already adds 1 to **score**.
+Tap **▶  Play**: the coins disappear and the score goes up.
+
+#### 7. Show "You win!"
+
+1. Pull a wire from **Add to variable**: **Conditions**, then **If variable**.
+2. Keep **score** and **is at least**, and replace `0` with `3`.
+3. Pull a wire from the **yes** output: **Display and sounds**, then **Show text**. Type `You win!` in the box.
+
+#### 8. Add a blue sky
+
+Go back to **Scene**, then tap **Scene settings...**, the **Mood** tab, and **Change** next to **Background during the game**. Choose a blue.
+
+#### 9. Create the APK of your game
+
+An **APK** is the file that installs a game on Android. YopNext builds it right on your tablet or phone, without a computer.
+1. Tap **Project**, then **Publish the game (APK, web page)...**
+2. Check the name of the game and tap **Export the game as APK (Android)**. Choose where to save the file.
+3. Open the file to install your game. Android asks for permission: this is normal for a game that does not come from the Play Store.
+Tip: Working on a PC? The APK is made from an Android device: move your project from one to the other (https://yopnext.github.io/guides/en/pc.html#passer). The PC can make a Windows game (.exe) or a web page.
+
+#### Frequently asked questions
+
+- **Is it really free?** Yes, YopNext is free to download and contains no ads.
+- **Do I need a computer?** No. This whole tutorial is done with your finger, on a tablet or a phone.
+- **Can I make a 3D game?** Yes, with the same nodes: at the start, choose **3D** instead of 2D.
+- **How do I give my game to a friend?** Send them the APK file: they do not need YopNext to play.
+- **Can I publish the game on Google Play?** Not directly: Google Play asks for another format, AAB, which YopNext does not make yet. You can share the APK or the web page.
+
+#### What next?
+
+- Add an enemy, lives, a second level or music: each idea has its mini card in The basics with nodes (https://yopnext.github.io/guides/en/bases.html).
+- Paint real scenery with your finger: Painting scenery (2D) (https://yopnext.github.io/guides/en/pinceau-2d.html).
+- Set the speed and the jump of the imp: The behaviour of an object (https://yopnext.github.io/guides/en/comportement.html).
+- Open a finished game and see how it works: the **Examples** tab, on the home screen (https://yopnext.github.io/guides/en/accueil.html).
+
 ### YopNext help: The YopNext home screen
 (https://yopnext.github.io/guides/en/accueil.html)
 
