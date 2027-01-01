@@ -4,7 +4,7 @@ MENU = "Peindre un décor (2D)"
 SOUS_TITRE = "Guide · avec des captures"
 DESCRIPTION = "Peins le décor de ton jeu 2D au doigt dans YopNext : pinceau, rectangle et gomme, case par case. Chaque image peut être un simple décor, un sol solide ou un objet à ramasser."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Pour YopNext, à partir de la version 314."
+DEPUIS = "ℹ️ Pour YopNext, à partir de la version 315."
 PIED = "YopNext · Peindre un décor (2D)"
 BLOCS = [
  ('h2', "À quoi ça sert", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}** : chaque case devient un vrai objet, pour une pièce à ramasser ou un ennemi. Règle bien le premier (son tag, son comportement) : les suivants sont ses copies.",
  ]),
  ('p', "Quand le bandeau est ouvert, le solide est entouré en orange et les objets en violet. Ces couleurs ne se voient jamais pendant le jeu. Chaque image garde son choix."),
+ ('tip', "**Ce choix compte pour les prochaines images que tu vas peindre.** Si tu fais passer la brique de **{N:Décor}** à **{N:Solide}**, les briques déjà peintes ne changent pas : ce sont les nouvelles qui seront solides. Pour les anciennes, lis [Changer ce qui est déjà peint](guide:pinceau-2d#changer)."),
 
  ('h2', "Changer ce qui est déjà peint", 'changer'),
  ('img', 'pinceau2d_3.jpg', "La première brique est devenue du décor, les deux autres restent solides"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Regarde le contour orange : s'il disparaît, le héros peut maintenant traverser la pièce."),
 
+ ('h2', "Peindre avec une planche d'images", 'planche'),
+ ('p', "Une planche est une grande image remplie de petits dessins : des sols, des arbres, des maisons. YopNext la découpe tout seul."),
+ ('img', 'pinceau2d_4.jpg', "L'arbre est pris en entier dans la planche, puis peint sur les briques"),
+ ('ol', [
+  "Touche la case **{N:Planche}** du bandeau, puis choisis ton image. Tu peux aussi en importer une.",
+  "La planche s'ouvre à côté de la scène, ou au-dessus du bandeau si tu tiens l'écran debout. Touche un dessin : il est pris en entier, même s'il occupe plusieurs carreaux, et rangé dans le bandeau.",
+  "Peins tout de suite dans la scène. La planche reste ouverte tant que tu ne touches pas sa croix.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Un seul geste sur trois dessins : trois nouvelles images dans le bandeau"),
+ ('ul', [
+  "**Glisse sur plusieurs dessins** : chacun devient une image du bandeau. Pour en faire une seule grande image, touche **{N:En un seul bloc}**.",
+  "**{N:Carreau}** : si la découpe tombe mal, change la taille avec − et +. **{N:Écart}** sert quand il y a un espace vide entre les dessins.",
+  "**{N:Enlever du bandeau}** : le dessin choisi quitte le bandeau.",
+ ]),
+ ('tip', "Un carreau plein, comme la terre, est **{N:Solide}** au départ ; un arbre ou une fleur est **{N:Décor}**. Tu peux choisir autre chose avant de peindre."),
+
  ('h2', "Ranger le bandeau", 'bandeau'),
  ('ul', [
-  "**Les deux flèches** : le bandeau passe en haut ou en bas de l'écran.",
+  "**Les quatre flèches, à gauche** : glisse-les pour déplacer le bandeau. Un simple toucher l'envoie en haut ou en bas de l'écran.",
+  "**La flèche en diagonale, à droite** : tire-la pour agrandir le bandeau et voir plus d'images. Un simple toucher marche aussi.",
   "**Le triangle** : il se replie, pour mieux voir la scène.",
   "**La croix** : il se ferme. Pour continuer plus tard, touche ton **{N:Décor peint}** dans la scène, puis **{N:Peindre...}** dans ses réglages.",
  ]),

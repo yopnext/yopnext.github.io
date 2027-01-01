@@ -4,7 +4,7 @@ MENU = "Dekor boyama (2D)"
 SOUS_TITRE = "Rehber · ekran görüntüleriyle"
 DESCRIPTION = "YopNext'te 2D oyununun dekorunu parmağınla boya: fırça, dikdörtgen ve silgi, kare kare. Her resim basit bir arka plan, katı bir zemin veya toplanacak bir nesne olabilir."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ YopNext için, 314 sürümünden itibaren."
+DEPUIS = "ℹ️ YopNext için, 315 sürümünden itibaren."
 PIED = "YopNext · Dekor boyama (2D)"
 BLOCS = [
  ('h2', "Ne işe yarar", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: her kare gerçek bir nesne olur; toplanacak bir altın veya bir düşman için. İlkini iyi ayarla (etiketi, davranışı): sonrakiler onun kopyasıdır.",
  ]),
  ('p', "Şerit açıkken katı olanların çevresi turuncu, nesnelerin çevresi mordur. Bu renkler oyunda asla görünmez. Her resim kendi seçimini korur."),
+ ('tip', "**Bu seçim, bundan sonra boyayacağın resimler için geçerlidir.** Tuğlayı **{N:Décor}** yerine **{N:Solide}** yaparsan, önceden boyanmış tuğlalar değişmez: yeni boyayacakların katı olur. Eskiler için şunu oku: [Boyanmış olanı değiştirmek](guide:pinceau-2d#changer)."),
 
  ('h2', "Boyanmış olanı değiştirmek", 'changer'),
  ('img', 'pinceau2d_3.jpg', "İlk tuğla arka plan oldu, diğer ikisi katı kaldı"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Turuncu çizgiye bak: kaybolursa kahraman artık o parçanın içinden geçebilir."),
 
+ ('h2', "Resim sayfasıyla boyamak", 'planche'),
+ ('p', "Sayfa, içinde bir sürü küçük çizim olan büyük bir resimdir: zeminler, ağaçlar, evler. YopNext onu kendisi keser."),
+ ('img', 'pinceau2d_4.jpg', "Ağaç sayfadan bütün olarak alındı, sonra tuğlaların üstüne boyandı"),
+ ('ol', [
+  "Şeritteki **{N:Planche}** karesine dokun, sonra resmini seç. Bir resim içe de aktarabilirsin.",
+  "Sayfa sahnenin yanında açılır; ekranı dik tutuyorsan şeridin üstünde açılır. Bir çizime dokun: birkaç kare kaplasa bile bütün olarak alınır ve şeride eklenir.",
+  "Hemen sahnede boya. Sayfa, çarpısına dokunana kadar açık kalır.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Üç çizimin üzerinden tek hareket: şeritte üç yeni resim"),
+ ('ul', [
+  "**Parmağını birkaç çizimin üzerinden sürükle**: her biri şeritte bir resim olur. Tek bir büyük resim yapmak için **{N:En un seul bloc}** düğmesine dokun.",
+  "**{N:Carreau}**: kesim uymuyorsa boyutu − ve + ile değiştir. **{N:Écart}**, çizimler arasında boşluk olduğunda işe yarar.",
+  "**{N:Enlever du bandeau}**: seçili çizim şeritten çıkar.",
+ ]),
+ ('tip', "Toprak gibi dolu bir kare başlangıçta **{N:Solide}** olur; ağaç veya çiçek **{N:Décor}** olur. Boyamadan önce başka bir şey seçebilirsin."),
+
  ('h2', "Şeridi kenara almak", 'bandeau'),
  ('ul', [
-  "**İki ok**: şerit ekranın üstüne veya altına geçer.",
+  "**Soldaki dört ok**: şeridi taşımak için sürükle. Tek dokunuş onu ekranın üstüne veya altına gönderir.",
+  "**Sağdaki çapraz ok**: şeridi büyütmek ve daha çok resim görmek için çek. Tek dokunuş da olur.",
   "**Üçgen**: sahneyi daha iyi görmen için şerit katlanır.",
   "**Çarpı**: şerit kapanır. Daha sonra devam etmek için sahnede **{N:Décor peint}** nesnene, sonra ayarlarında **{N:Peindre...}** düğmesine dokun.",
  ]),

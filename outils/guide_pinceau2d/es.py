@@ -4,7 +4,7 @@ MENU = "Pintar un decorado (2D)"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Pinta con el dedo el decorado de tu juego 2D en YopNext: pincel, rectángulo y goma, casilla a casilla. Cada imagen puede ser un simple fondo, un suelo sólido o un objeto para recoger."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión 314."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 315."
 PIED = "YopNext · Pintar un decorado (2D)"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: cada casilla se convierte en un objeto de verdad, para una moneda que se recoge o un enemigo. Ajusta bien el primero (su tag, su comportamiento): los siguientes son copias suyas.",
  ]),
  ('p', "Con la barra abierta, lo sólido tiene un contorno naranja y los objetos uno violeta. Estos colores nunca se ven durante el juego. Cada imagen conserva su elección."),
+ ('tip', "**Esta elección vale para las próximas imágenes que pintes.** Si cambias el ladrillo de **{N:Décor}** a **{N:Solide}**, los ladrillos ya pintados no cambian: serán sólidos los nuevos. Para los antiguos, lee [Cambiar lo que ya está pintado](guide:pinceau-2d#changer)."),
 
  ('h2', "Cambiar lo que ya está pintado", 'changer'),
  ('img', 'pinceau2d_3.jpg', "El primer ladrillo es ahora fondo, los otros dos siguen sólidos"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Mira el contorno naranja: si desaparece, el héroe ya puede atravesar la pieza."),
 
+ ('h2', "Pintar con una lámina de imágenes", 'planche'),
+ ('p', "Una lámina es una imagen grande llena de dibujos pequeños: suelos, árboles, casas. YopNext la recorta solo."),
+ ('img', 'pinceau2d_4.jpg', "El árbol se toma entero de la lámina y se pinta sobre los ladrillos"),
+ ('ol', [
+  "Toca la casilla **{N:Planche}** de la barra y elige tu imagen. También puedes importar una.",
+  "La lámina se abre al lado de la escena, o encima de la barra si tienes la pantalla en vertical. Toca un dibujo: se toma entero, aunque ocupe varios cuadros, y se guarda en la barra.",
+  "Pinta enseguida en la escena. La lámina sigue abierta hasta que toques su cruz.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Un solo gesto sobre tres dibujos: tres imágenes nuevas en la barra"),
+ ('ul', [
+  "**Desliza sobre varios dibujos**: cada uno se convierte en una imagen de la barra. Para hacer una sola imagen grande, toca **{N:En un seul bloc}**.",
+  "**{N:Carreau}**: si el recorte no encaja, cambia el tamaño con − y +. **{N:Écart}** sirve cuando hay un espacio vacío entre los dibujos.",
+  "**{N:Enlever du bandeau}**: el dibujo elegido sale de la barra.",
+ ]),
+ ('tip', "Un cuadro lleno, como la tierra, empieza como **{N:Solide}**; un árbol o una flor, como **{N:Décor}**. Puedes elegir otra cosa antes de pintar."),
+
  ('h2', "Apartar la barra", 'bandeau'),
  ('ul', [
-  "**Las dos flechas**: la barra pasa arriba o abajo de la pantalla.",
+  "**Las cuatro flechas, a la izquierda**: deslízalas para mover la barra. Un simple toque la lleva arriba o abajo de la pantalla.",
+  "**La flecha en diagonal, a la derecha**: tira de ella para agrandar la barra y ver más imágenes. Un simple toque también funciona.",
   "**El triángulo**: se pliega, para ver mejor la escena.",
   "**La cruz**: se cierra. Para seguir más tarde, toca tu **{N:Décor peint}** en la escena y luego **{N:Peindre...}** en sus ajustes.",
  ]),

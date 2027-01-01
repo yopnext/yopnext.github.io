@@ -4,7 +4,7 @@ MENU = "Melukis dekor (2D)"
 SOUS_TITRE = "Panduan · dengan tangkapan layar"
 DESCRIPTION = "Lukis dekor game 2D-mu dengan jari di YopNext: kuas, persegi, dan penghapus, kotak demi kotak. Setiap gambar bisa menjadi latar biasa, lantai padat, atau benda yang bisa diambil."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Untuk YopNext, mulai versi 314."
+DEPUIS = "ℹ️ Untuk YopNext, mulai versi 315."
 PIED = "YopNext · Melukis dekor (2D)"
 BLOCS = [
  ('h2', "Apa gunanya", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: setiap kotak menjadi objek sungguhan, untuk koin yang bisa diambil atau musuh. Atur yang pertama dengan baik (tag dan perilakunya): yang berikutnya adalah salinannya.",
  ]),
  ('p', "Saat bilah terbuka, yang padat diberi garis tepi oranye dan objek diberi garis ungu. Warna ini tidak pernah terlihat saat bermain. Setiap gambar mengingat pilihannya."),
+ ('tip', "**Pilihan ini berlaku untuk gambar berikutnya yang akan kamu lukis.** Jika bata kamu ubah dari **{N:Décor}** ke **{N:Solide}**, bata yang sudah dilukis tidak berubah: bata yang baru yang akan padat. Untuk yang lama, baca [Mengubah yang sudah dilukis](guide:pinceau-2d#changer)."),
 
  ('h2', "Mengubah yang sudah dilukis", 'changer'),
  ('img', 'pinceau2d_3.jpg', "Bata pertama menjadi latar, dua lainnya tetap padat"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Perhatikan garis oranye: jika hilang, jagoan sekarang bisa menembus bagian itu."),
 
+ ('h2', "Melukis dengan lembar gambar", 'planche'),
+ ('p', "Lembar adalah satu gambar besar berisi banyak gambar kecil: lantai, pohon, rumah. YopNext memotongnya sendiri."),
+ ('img', 'pinceau2d_4.jpg', "Pohon diambil utuh dari lembar, lalu dilukis di atas bata"),
+ ('ol', [
+  "Sentuh kotak **{N:Planche}** di bilah, lalu pilih gambarmu. Kamu juga bisa mengimpor gambar.",
+  "Lembar terbuka di samping scene, atau di atas bilah jika layar dipegang tegak. Sentuh sebuah gambar: gambar itu diambil utuh, walaupun memakai beberapa petak, lalu masuk ke bilah.",
+  "Langsung lukis di scene. Lembar tetap terbuka sampai kamu menyentuh tanda silangnya.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "Satu gerakan di atas tiga gambar: tiga gambar baru di bilah"),
+ ('ul', [
+  "**Geser di atas beberapa gambar**: masing-masing menjadi satu gambar di bilah. Untuk membuat satu gambar besar saja, sentuh **{N:En un seul bloc}**.",
+  "**{N:Carreau}**: jika potongannya tidak pas, ubah ukurannya dengan − dan +. **{N:Écart}** dipakai saat ada ruang kosong di antara gambar.",
+  "**{N:Enlever du bandeau}**: gambar yang dipilih keluar dari bilah.",
+ ]),
+ ('tip', "Petak yang penuh, seperti tanah, awalnya **{N:Solide}**; pohon atau bunga awalnya **{N:Décor}**. Kamu bisa memilih yang lain sebelum melukis."),
+
  ('h2', "Menyingkirkan bilah", 'bandeau'),
  ('ul', [
-  "**Dua panah**: bilah pindah ke atas atau ke bawah layar.",
+  "**Empat panah di kiri**: geser untuk memindahkan bilah. Satu sentuhan saja mengirimnya ke atas atau ke bawah layar.",
+  "**Panah miring di kanan**: tarik untuk memperbesar bilah dan melihat lebih banyak gambar. Satu sentuhan saja juga bisa.",
   "**Segitiga**: bilah terlipat, supaya scene lebih terlihat.",
   "**Tanda silang**: bilah tertutup. Untuk melanjutkan nanti, sentuh **{N:Décor peint}** milikmu di scene, lalu **{N:Peindre...}** di pengaturannya.",
  ]),

@@ -47,7 +47,9 @@ Le code du moteur est dans un dépôt privé. YopNext s'est appelé « YopD » j
   31/12/2026, version 310 : aide « La grille aimantée (2D) » (`grille-2d`, `outils/guide_grille2d/`, 13 langues, hors fr / en PAS RELUES), lien depuis l'aide `grille` (3D), idée `grille-2d` de la recherche. 4 photos en français par `photos.py` du même dossier
   (petit niveau dessiné par le script, vrais touchers). À fusionner quand la 310 est dans les Releases.
   01/01/2027, version 314 : aide « Peindre un décor (2D) » (`pinceau-2d`, `outils/guide_pinceau2d/`, 13 langues, hors fr / en PAS RELUES) : pinceau, rectangle, gomme, Décor / Solide / Objet, « Tout changer ». 3 photos en français par `photos.py` du même dossier
-  (projet `essai_312-1.zip` du dépôt du moteur, vrais touchers ; il faut xdotool). Lien depuis `grille-2d`, idée `pinceau-2d` de la recherche. À fusionner quand la 314 est dans les Releases. À COMPLÉTER quand on pourra découper une planche d'images (315).
+  (projet `essai_312-1.zip` du dépôt du moteur, vrais touchers ; il faut xdotool). Lien depuis `grille-2d`, idée `pinceau-2d` de la recherche. COMPLÉTÉE le 01/01/2027 pour la version 315 :
+  section `#planche` (planche d'images), bandeau qu'on déplace et agrandit, et l'astuce demandée par l'utilisateur : Décor / Solide / Objet compte pour les PROCHAINES images peintes. 5 photos (projets `essai_312-1.zip` et `essai_315-1.zip`).
+  À fusionner quand la 315 est dans les Releases.
   `{N:Tout changer (%1)}` montre « Tout changer ».
   31/12/2026, version 311 : aide « scripts », section 7 : plusieurs doigts (`finger_x(2)`, `finger_y(2)`, `finger_down(2)`, `touch_count`, `self.finger`), exemple `doigts` de codes.py et 3 lignes du tableau des ordres (13 langues, hors fr / en PAS RELUES). À fusionner quand la 311 est dans les Releases.
 - NOUVEAU SIGNAL de statistiques : `outils/confidentialite.py` (fr et en).

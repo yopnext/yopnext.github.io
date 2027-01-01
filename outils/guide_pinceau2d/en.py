@@ -4,7 +4,7 @@ MENU = "Painting scenery (2D)"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from version 314."
+DEPUIS = "ℹ️ For YopNext, from version 315."
 PIED = "YopNext · Painting scenery (2D)"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -37,6 +37,7 @@ BLOCS = [
   "**{N:Objet}**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.",
  ]),
  ('p', "While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice."),
+ ('tip', "**This choice applies to the next images you paint.** If you switch the brick from **{N:Décor}** to **{N:Solide}**, the bricks already painted do not change: the new ones will be solid. For the old ones, read [Change what is already painted](guide:pinceau-2d#changer)."),
 
  ('h2', "Change what is already painted", 'changer'),
  ('img', 'pinceau2d_3.jpg', "The first brick is now background, the other two are still solid"),
@@ -47,9 +48,26 @@ BLOCS = [
  ]),
  ('tip', "Look at the orange outline: if it disappears, the hero can now walk through that piece."),
 
+ ('h2', "Paint with an image sheet", 'planche'),
+ ('p', "A sheet is one large image full of small drawings: floors, trees, houses. YopNext cuts it up by itself."),
+ ('img', 'pinceau2d_4.jpg', "The tree is picked whole from the sheet, then painted on the bricks"),
+ ('ol', [
+  "Tap the **{N:Planche}** tile of the bar, then choose your image. You can also import one.",
+  "The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles, and added to the bar.",
+  "Paint in the scene right away. The sheet stays open until you tap its cross.",
+ ]),
+ ('img', 'pinceau2d_5.jpg', "A single gesture over three drawings: three new images in the bar"),
+ ('ul', [
+  "**Drag over several drawings**: each one becomes an image in the bar. To make a single large image, tap **{N:En un seul bloc}**.",
+  "**{N:Carreau}**: if the cutting is off, change the size with − and +. **{N:Écart}** is for sheets with an empty space between the drawings.",
+  "**{N:Enlever du bandeau}**: the chosen drawing leaves the bar.",
+ ]),
+ ('tip', "A full tile, such as earth, starts as **{N:Solide}**; a tree or a flower starts as **{N:Décor}**. You can choose something else before painting."),
+
  ('h2', "Move the bar out of the way", 'bandeau'),
  ('ul', [
-  "**The two arrows**: the bar moves to the top or the bottom of the screen.",
+  "**The four arrows, on the left**: drag them to move the bar. A simple tap sends it to the top or the bottom of the screen.",
+  "**The diagonal arrow, on the right**: pull it to enlarge the bar and see more images. A simple tap works too.",
   "**The triangle**: it folds up, so you can see the scene better.",
   "**The cross**: it closes. To carry on later, tap your **{N:Décor peint}** in the scene, then **{N:Peindre...}** in its settings.",
  ]),
