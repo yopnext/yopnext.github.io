@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "HUD 和游戏一起打开"),
  ('p', "YopNext 的摇杆和按钮会消失，由你的来代替。把**{N:Bouton appuyé}**节点设为**{N:Action}**，就能启动你想要的动作。例子：[拿起和投掷物体](guide:prendre)。"),
  ('p', '对于 3D 汽车或飞行器（版本 318），**{N:Ce bouton fait}**里还有**{N:Accélérer}**、**{N:Freiner}**、**{N:Reculer}**和**{N:Frein à main}**。'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}**（版本 319）让角色坐进载具：阅读[上车和下车](guide:monter#bouton)。'),
  ('tip', "分数或生命条也可以放进这个 HUD：它们会留在屏幕上。"),
 
  ('h2', '靠近边缘的按钮', 'bords'),

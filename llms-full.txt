@@ -3015,6 +3015,7 @@ The **Boost (3D vehicle)** and **Control the vehicle (3D)** nodes (version 318) 
 - **Engine sound...**: the engine noise, off at first. Read Engine, dust and tyre marks (https://yopnext.github.io/guides/en/objet.html#moteur).
 - **Dust and marks...**: already on for the ready-made car.
 - **Speedometer**: add it to your HUD scene. It shows the speed of the object the camera follows.
+Your character can also get in and out of the car (version 319): read Get in and out of a vehicle (https://yopnext.github.io/guides/en/monter.html).
 
 #### If it does not work
 
@@ -3074,6 +3075,7 @@ The **Control the vehicle (3D)** node drives instead of the player. Example: the
 - **Turn left**, **Turn right**, **Go straight**: the steering only.
 - **Put back on the track**: it is put back in the middle of the circuit, stopped, facing the right way.
 Warning: An order lasts until **Let the player drive**. If the player can no longer drive, this is the node that is missing.
+Your character can also get on and off the bike (version 319): read Get in and out of a vehicle (https://yopnext.github.io/guides/en/monter.html).
 
 #### If it does not work
 
@@ -3085,6 +3087,53 @@ Warning: An order lasts until **Let the player drive**. If the player can no lon
 #### Going further
 
 Add opponents: Make a race (https://yopnext.github.io/guides/en/course.html). Draw your own buttons and stick them to the edges of the screen: Buttons and interface (https://yopnext.github.io/guides/en/interface.html#hud). Draw the desert: 3D terrain (https://yopnext.github.io/guides/en/terrain.html).
+
+### YopNext help: Get in and out of a vehicle in YopNext
+(https://yopnext.github.io/guides/en/monter.html)
+
+Your character walks, gets into a car or onto a hover bike, drives, then gets out again in YopNext: the box to tick, the visible driver, the buttons and the nodes.
+ℹ️ For YopNext, from version 319. The screenshots are in French.
+
+
+#### Without any node
+
+1. In a 3D scene, tap **+ Add...** and add **Animated knight**, then **Car** or **Hover bike**.
+2. Select the vehicle. In **Settings**, section **Behaviour**, tap **Settings...**.
+3. Tick **Can get in**.
+4. Tap **▶  Play**. Walk your character up to the vehicle: the **Get in** button appears. At the wheel, it becomes **Get out**.
+The buttons and the camera switch from the character to the vehicle by themselves. While nobody is inside, it waits, parked, engine off. On PC: the E key.
+
+#### Seeing the driver
+
+The **Driver** setting offers **Hidden** (the character disappears into the vehicle) or **Visible** (you see them sitting on it, for a bike or a kart).
+- **Seat height (m)**: moves the character up or down on the seat.
+- **Seat forward (m)**: moves them forward, or backward with a negative number.
+Tip: Your character sits down if its 3D model has an animation whose name starts with `Sit`. The knight provided has one. Otherwise it stays standing.
+
+#### Your own button
+
+In your HUD scene, add a **Action button** and choose **Get in / out** in **This button does**. It replaces the button provided.
+Your other buttons only show when they are useful: the pedals at the wheel, the jump on foot.
+
+#### With nodes
+
+The **When someone gets in / out (3D)** node starts whatever you want at that moment: a message, a sound, some music.
+- **When someone gets in / out (3D)**: choose the vehicle, then **Gets in** or **Gets out**.
+- **Get in / out (3D)**: makes a character get in or out. **One or the other**: they get out if they are inside, otherwise they get in.
+- **If in a vehicle (3D)**: two outputs, yes and no. Example: the guard does not attack a player in a car.
+With **Get in (from afar)**, the character gets in even from the other end of the scene. Example: tap the car to get in.
+
+#### If it does not work
+
+- **No button**: move closer, and check that the box is ticked.
+- **Still no button**: your character must be set to **Character (joystick, jump)**, and its **Controls** must not be **None**.
+- **The car leaves without me**: the **Can get in** box is not ticked.
+- **The bike keeps its rider when parked**: it comes from an older version. Delete its file in **Assets**, then add it again.
+- **None of this in 2D**: vehicles only exist in a 3D scene.
+
+#### Going further
+
+In **Examples**, open “Getting into a vehicle”: a knight, a truck and a hover bike. Also read Make a car (https://yopnext.github.io/guides/en/voiture.html) and Make a hover bike (https://yopnext.github.io/guides/en/vaisseau.html).
 
 ### YopNext help: Make a 3D race with opponents in YopNext
 (https://yopnext.github.io/guides/en/course.html)
@@ -3551,6 +3600,7 @@ YopNext shows a joystick and a jump button by itself. To use your own, make a **
 5. In the game scene, add these two nodes:
 YopNext's joystick and button disappear: yours replace them. The **Button pressed** node, set to **Action**, starts whatever you want. Example: Pick up and throw an object (https://yopnext.github.io/guides/en/prendre.html).
 For a 3D car or hovercraft (version 318), **This button does** also offers **Accelerate**, **Brake**, **Reverse** and **Handbrake**.
+**Get in / out** (version 319) makes the character get into a vehicle: read Get in and out of a vehicle (https://yopnext.github.io/guides/en/monter.html#bouton).
 Tip: Put the score or the life bar in this HUD too: they will stay on the screen.
 
 #### Buttons near the edges
@@ -3704,7 +3754,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 342 nodes of YopNext (version 318): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 345 nodes of YopNext (version 319): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3752,6 +3802,7 @@ How to read the list:
 - When an enemy attacks [Quand un ennemi attaque] (#ennemi_attaque): Fires when an enemy set to "Patrol" that chases the hero reaches the hero, then every second while it stays there. "The object involved" is the enemy. Settings: Object: one object of the scene; Choices: This object only · All of its kind.
 - When it reaches the end of the path [Quand arrive au bout du chemin] (#arrive): Fires when the object has finished its trip: "Go to the cell", "Move closer by cells", "Follow the route" or "Jump to". Settings: Object: one object of the scene; Choices: This object only · All of its kind.
 - When a lap is done [Quand un tour est fini] (#tour_course) (3D only): Fires each time this vehicle finishes a lap of the "Follow the route" circuit. Version 318. Settings: Object: one object of the scene; Choices: This object only · All of its kind.
+- When someone gets in / out (3D) [Quand on monte / descend (3D)] (#monte) (3D only): Fires when a character gets into this vehicle, or out of it. "The object involved" is the character, "The other object" the vehicle. Version 319. Settings: Object: one object of the scene; Choices: Gets in · Gets out.
 - When a rope is cut [Quand une corde est coupée] (#corde_coupee) (2D only): Fires when the player cuts a rope. "The object involved" is the one that can fall.
 (Interface, variables, video)
 - When an interface element changes [Quand un élément d'interface change] (#valeur_ui): Fires when the player changes a switch, a checkbox, a slider (when they let go of it), a list… Settings: Object: one object of the scene; Choices: This object only · All of its kind.
@@ -3777,6 +3828,7 @@ How to read the list:
 - If off screen [Si hors de l'écran] (#si_hors): Yes if the object is off the screen. Settings: Object: one object of the scene; Outputs: yes · no · then.
 - If the object exists [Si l'objet existe] (#si_existe): Yes if the object has not been destroyed. Settings: Object: one object of the scene; Outputs: yes · no · then.
 - If it has the tag [Si a le tag] (#si_tag): Yes if the object has this tag. Settings: Object: one object of the scene; Tag; Outputs: yes · no · then.
+- If in a vehicle (3D) [Si est dans un véhicule (3D)] (#si_dans) (3D only): Yes if this character is in a vehicle. After “yes”, the object involved is the vehicle. Version 319. Settings: Object: one object of the scene; Outputs: yes · no · then.
 (Distance and sight)
 - If closer than [Si plus près que] (#si_proche): Yes if the two objects are closer to each other than this distance. Settings: Object: two objects of the scene; Slider: from 0.5 to 50 m (at first: 2 m); Outputs: yes · no · then.
 - If it sees [Si voit] (#si_voit): Yes if the second object is in front of the first one, at this distance or closer. Walls do not block the view. Settings: Object: two objects of the scene; Slider: from 1 to 100 m (at first: 8 m); Outputs: yes · no · then.
@@ -3827,6 +3879,7 @@ How to read the list:
 - Turn towards a point [Orienter vers un point] (#vers_point): The object turns once toward this point. In 3D, the boxes are X and Z (on the ground). Settings: Object: one object of the scene; X; Y.
 - Tilt an object (3D) [Pencher un objet (3D)] (#pencher_objet) (3D only): Tilts the object to this angle, in this time (0 = at once): drawbridge, trapdoor, seesaw. "Straight" puts it upright. "What stays in place" = the hinge. Settings: Object: one object of the scene; Choices: Forward · Backward · Left · Right · Straight; Angle (°): at first: 30; Seconds: at first: 1.
 (Vehicle (3D))
+- Get in / out (3D) [Monter / descendre (3D)] (#monter) (3D only): Makes this character get into this vehicle, or get out of it. "Get in (if close)": nothing happens if they are too far. "One or the other": they get out if they are inside, otherwise they get in. Version 319. Settings: Object: two objects of the scene; Choices: Get in (if close) · Get out of it · One or the other · Get in (from afar).
 - Control the vehicle (3D) [Commander le véhicule (3D)] (#vehicule) (3D only): Drives a car or a hovercraft instead of the player. The order lasts until "Let the player drive". "Put back on the track": put back in the middle of the circuit, stopped, facing the right way. Version 318. Settings: Object: one object of the scene; Choices: Stop it · Let the player drive · Accelerate · Brake · Reverse · Turn left · Turn right · Go straight · Put back on the track.
 - Boost (3D vehicle) [Turbo (véhicule 3D)] (#turbo) (3D only): A car or a hovercraft goes beyond its top speed during this time, even without touching the accelerator. Braking cuts the effect. Version 318. Settings: Object: one object of the scene; Extra speed (km/h): at first: 40; Seconds: at first: 1.5.
 (Edge of the screen)
@@ -4169,7 +4222,7 @@ How to read the list:
 
 ### YopNext online projects
 
-74 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+75 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
@@ -4245,6 +4298,7 @@ Demos and tests:
 - Flower rain (scripts) (from version 202): Catch 15 flowers with the basket! The whole game fits in two small scripts explained line by line: open the Scripts folder of the Assets to read and change them.
 - Animation test (from version 245): A penguin walks, jumps and turns around with a single animation made of keys and image blocks. Tap the star: the “Play named animation” node makes it spin. In the Assets, a sprite sheet to cut up yourself.
 - Parallax test (from version 303): A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.
+- Getting into a vehicle (from version 319): A knight on foot, a truck and a hover bike. Walk up, get in, drive, get out: nothing to connect.
 - Car test (from version 282): Drive a small truck: a ramp, a slalom, crates to knock over and bumps. It drives without a single node.
 - Tilt test (from version 280): A slide, a plank to tilt and a roof to finish. Tap the plank, then “Rotate”, and drag the red ring. Start the game: the ball rolls.
 - Drawbridge test (from version 281): Walk on the yellow slab: the bridge comes down and you cross. The blue one raises it, the red one opens the trapdoor. All made with the “Tilt an object (3D)” node.

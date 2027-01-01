@@ -53,6 +53,7 @@ BLOCS = [
  ('img', 'prendre/{langue}/hud.png', "HUD oyunla birlikte açılır"),
  ('p', "YopNext'in joystick'i ve düğmesi kaybolur: yerlerine seninkiler gelir. **{N:Action}** olarak ayarlanan **{N:Bouton appuyé}** düğümü istediğini başlatır. Örnek: [Bir nesneyi almak ve fırlatmak](guide:prendre)."),
  ('p', '3D bir araba ya da uçan araç için (sürüm 318) **{N:Ce bouton fait}** bölümünde **{N:Accélérer}**, **{N:Freiner}**, **{N:Reculer}** ve **{N:Frein à main}** de vardır.'),
+ ('p', '**{N:Monter / descendre (véhicule)|Monter / descendre}** (sürüm 319) karakteri bir araca bindirir: [Bir araca binmek](guide:monter#bouton) rehberini oku.'),
  ('tip', "Skoru ya da can çubuğunu da bu HUD'a koy: ekranda kalırlar."),
 
  ('h2', 'Kenarlara yakın düğmeler', 'bords'),

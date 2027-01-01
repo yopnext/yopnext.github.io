@@ -173,3 +173,4 @@ zone-contact | Bir resmin temas alanını ayarlamak | temas alanı çarpışma h
 terrain-3d | Manzara yapmak: dağlar, ormanlar, nehirler (3D) | arazi manzara kabartma dağ tepe vadi ada kumul uçurum çimen zemin boya dikmek ağaç orman kaya su göl nehir deniz lav şekillendir kazmak harita açık dünya
 zone-points | Görünmez duvar ya da seviye sınırı çizmek | görünmez duvar sınır kenar limit seviye göl uçurum çit arena kontur çizmek bölge nokta çokgen yasak girmek çıkmak engelliyor takıldı içinden geçiyor
 parcours | Düşmanların izlediği yolu çizmek | yol güzergâh rota ray tren devriye nöbetçi düşman dalga kule savunma izlemek çizmek nokta kavşak makas dönüş
+monter-vehicule | Arabaya binmek ve inmek | binmek inmek bin in girmek çıkmak araba araç motor gemi kamyon sürücü direksiyon oturmak yaya gta çalmak değiştirmek

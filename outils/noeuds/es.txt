@@ -92,6 +92,9 @@ N_LAMPE: Cambia la fuerza de una lámpara, una antorcha o un foco: 0 = apagada, 
 N_TURBO: Un coche o una nave supera su velocidad máxima durante ese tiempo, incluso sin tocar el acelerador. Frenar corta el efecto. Versión 318.
 N_VEHICULE: Conduce un coche o una nave en lugar del jugador. La orden dura hasta {N:Laisser conduire}. {N:Remettre sur la piste}: vuelve al centro del circuito, parado y en el sentido correcto. Versión 318.
 N_TOUR_COURSE: Salta cada vez que este vehículo termina una vuelta del circuito de {N:Suivre le parcours}. Versión 318.
+N_MONTER: Hace subir a este personaje a este vehículo, o bajar de él. {N:Monter (si à côté)}: no pasa nada si está demasiado lejos. {N:L'un ou l'autre}: baja si está dentro; si no, sube. Versión 319.
+N_MONTE: Se activa cuando un personaje sube a este vehículo o baja de él. {N:L'objet concerné} es el personaje y {N:L'autre objet}, el vehículo. Versión 319.
+N_SI_DANS: Sí, si este personaje está en un vehículo. Después del «sí», el objeto implicado es el vehículo. Versión 319.
 N_V_COURSE: Da el puesto, la vuelta, las vueltas terminadas, el número de corredores o la distancia a la pista, en una carrera hecha con {N:Suivre le parcours}. Versión 318.
 N_PF_CASSER: Marioneta física: rompe las uniones que sujetan esta pieza (su nombre), y se cae. Vacío = todas las uniones. Versión 300.
 N_PF_MOTEUR: Marioneta física: ajusta el motor que sujeta esta pieza (vacío = todos). Vueltas por segundo; un número negativo gira al revés. Para una bisagra que apunta a un ángulo: ese ángulo en grados. Versión 300.

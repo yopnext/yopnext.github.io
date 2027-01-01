@@ -52,6 +52,7 @@ BLOCS = [
   '**{N:Remettre sur la piste}**: motor dikembalikan ke tengah sirkuit, diam, menghadap arah yang benar.',
  ]),
  ('att', 'Perintah berlaku sampai **{N:Laisser conduire}**. Kalau pemain tidak bisa mengemudi lagi, node inilah yang kurang.'),
+ ('p', 'Karaktermu juga bisa naik dan turun dari motor (versi 319): baca [Naik ke kendaraan](guide:monter).'),
 
  ('h2', 'Kalau tidak berhasil', 'souci'),
  ('ul', [

@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}**: Füge ihn in deine HUD-Szene ein. Er zeigt das Tempo des Objekts, dem die Kamera folgt.",
  ]),
  ('img', 'voiture_4.jpg', "Es springt von der Rampe"),
+ ('p', 'Deine Figur kann auch ins Auto ein- und aussteigen (Version 319): Lies [In ein Fahrzeug einsteigen](guide:monter).'),
 
  ('h2', "Wenn es nicht klappt", 'souci'),
  ('ul', [

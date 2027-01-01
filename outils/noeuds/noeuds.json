@@ -119,7 +119,7 @@
    "champs": 0,
    "groupe": 0,
    "sous": "Interface, variables, vidéo",
-   "rang": 30
+   "rang": 31
   },
   {
    "id": "N_AVANCER",
@@ -136,7 +136,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 59
+   "rang": 61
   },
   {
    "id": "N_TOURNER",
@@ -153,7 +153,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Tourner",
-   "rang": 79
+   "rang": 81
   },
   {
    "id": "N_SAUTER",
@@ -170,7 +170,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 61
+   "rang": 63
   },
   {
    "id": "N_ARRETER",
@@ -180,7 +180,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 65
+   "rang": 67
   },
   {
    "id": "N_PATROUILLE",
@@ -197,7 +197,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 71
+   "rang": 73
   },
   {
    "id": "N_LANCER",
@@ -214,7 +214,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 63
+   "rang": 65
   },
   {
    "id": "N_APPARAITRE",
@@ -224,7 +224,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Créer",
-   "rang": 94
+   "rang": 97
   },
   {
    "id": "N_DETRUIRE",
@@ -234,7 +234,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Enlever",
-   "rang": 97
+   "rang": 100
   },
   {
    "id": "N_REPLACER",
@@ -244,7 +244,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Enlever",
-   "rang": 100
+   "rang": 103
   },
   {
    "id": "N_CACHER",
@@ -254,7 +254,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Changer",
-   "rang": 101
+   "rang": 104
   },
   {
    "id": "N_MONTRER",
@@ -264,7 +264,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Changer",
-   "rang": 102
+   "rang": 105
   },
   {
    "id": "N_TAILLE",
@@ -281,7 +281,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 121
+   "rang": 124
   },
   {
    "id": "N_CAMERA",
@@ -291,7 +291,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 200
+   "rang": 203
   },
   {
    "id": "N_SON",
@@ -302,7 +302,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Sons",
-   "rang": 146
+   "rang": 149
   },
   {
    "id": "N_MUSIQUE",
@@ -313,7 +313,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Sons",
-   "rang": 147
+   "rang": 150
   },
   {
    "id": "N_STOP_MUSIQUE",
@@ -323,7 +323,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Sons",
-   "rang": 148
+   "rang": 151
   },
   {
    "id": "N_MODIFIER",
@@ -334,7 +334,7 @@
    "champs": 1,
    "groupe": 6,
    "sous": "Changer",
-   "rang": 159
+   "rang": 162
   },
   {
    "id": "N_AJOUTER",
@@ -345,7 +345,7 @@
    "champs": 1,
    "groupe": 6,
    "sous": "Changer",
-   "rang": 160
+   "rang": 163
   },
   {
    "id": "N_LIMITER",
@@ -356,7 +356,7 @@
    "champs": 2,
    "groupe": 6,
    "sous": "Changer",
-   "rang": 161
+   "rang": 164
   },
   {
    "id": "N_AFFICHER",
@@ -366,7 +366,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Textes",
-   "rang": 139
+   "rang": 142
   },
   {
    "id": "N_EFFACER",
@@ -376,7 +376,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Textes",
-   "rang": 140
+   "rang": 143
   },
   {
    "id": "N_RECOMMENCER",
@@ -386,7 +386,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Le jeu",
-   "rang": 186
+   "rang": 189
   },
   {
    "id": "N_SCENE",
@@ -397,7 +397,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Changer de scène",
-   "rang": 181
+   "rang": 184
   },
   {
    "id": "N_FONCTION",
@@ -408,7 +408,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Mes nœuds et scripts",
-   "rang": 196
+   "rang": 199
   },
   {
    "id": "N_ATTENDRE",
@@ -425,7 +425,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Attendre",
-   "rang": 171
+   "rang": 174
   },
   {
    "id": "N_SI_VARIABLE",
@@ -445,7 +445,7 @@
    "champs": 1,
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 33
+   "rang": 34
   },
   {
    "id": "N_CONDITION",
@@ -455,7 +455,7 @@
    "champs": 1,
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 34
+   "rang": 35
   },
   {
    "id": "N_LISTE_AJOUTER",
@@ -466,7 +466,7 @@
    "champs": 1,
    "groupe": 6,
    "sous": "Listes",
-   "rang": 164
+   "rang": 167
   },
   {
    "id": "N_LISTE_RETIRER",
@@ -477,7 +477,7 @@
    "champs": 1,
    "groupe": 6,
    "sous": "Listes",
-   "rang": 165
+   "rang": 168
   },
   {
    "id": "N_LISTE_VIDER",
@@ -488,7 +488,7 @@
    "champs": 0,
    "groupe": 6,
    "sous": "Listes",
-   "rang": 166
+   "rang": 169
   },
   {
    "id": "N_SI_CONTIENT",
@@ -499,7 +499,7 @@
    "champs": 1,
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 36
+   "rang": 37
   },
   {
    "id": "N_SAUVER",
@@ -509,7 +509,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Partie gardée",
-   "rang": 191
+   "rang": 194
   },
   {
    "id": "N_CHARGER",
@@ -519,7 +519,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Partie gardée",
-   "rang": 192
+   "rang": 195
   },
   {
    "id": "N_SI_SAUVEGARDE",
@@ -529,7 +529,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Partie et succès",
-   "rang": 56
+   "rang": 58
   },
   {
    "id": "N_POUR_ELEMENT",
@@ -540,7 +540,7 @@
    "champs": 0,
    "groupe": 6,
    "sous": "Listes",
-   "rang": 167
+   "rang": 170
   },
   {
    "id": "N_POUR_LIGNE",
@@ -551,7 +551,7 @@
    "champs": 0,
    "groupe": 6,
    "sous": "Tableaux",
-   "rang": 169
+   "rang": 172
   },
   {
    "id": "N_DEMANDER",
@@ -562,7 +562,7 @@
    "champs": 1,
    "groupe": 6,
    "sous": "Changer",
-   "rang": 163
+   "rang": 166
   },
   {
    "id": "N_ANIMER",
@@ -577,7 +577,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Animation",
-   "rang": 125
+   "rang": 128
   },
   {
    "id": "N_ECRIRE",
@@ -587,7 +587,7 @@
    "champs": 1,
    "groupe": 5,
    "sous": "Textes",
-   "rang": 144
+   "rang": 147
   },
   {
    "id": "N_CLIC",
@@ -611,7 +611,7 @@
    "champs": 1,
    "groupe": 5,
    "sous": "Textes",
-   "rang": 142
+   "rang": 145
   },
   {
    "id": "N_PENCHER",
@@ -628,7 +628,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Commandé par le joueur",
-   "rang": 77
+   "rang": 79
   },
   {
    "id": "N_PENCHE",
@@ -666,7 +666,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Autres",
-   "rang": 88
+   "rang": 91
   },
   {
    "id": "N_IMAGE",
@@ -806,7 +806,7 @@
    ],
    "groupe": 0,
    "sous": "Interface, variables, vidéo",
-   "rang": 31
+   "rang": 32
   },
   {
    "id": "N_SECOUE",
@@ -842,7 +842,7 @@
    ],
    "groupe": 7,
    "sous": "Répéter",
-   "rang": 174
+   "rang": 177
   },
   {
    "id": "N_VITESSE_JEU",
@@ -859,7 +859,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Le temps du jeu",
-   "rang": 179
+   "rang": 182
   },
   {
    "id": "N_PAUSE",
@@ -873,7 +873,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Le temps du jeu",
-   "rang": 178
+   "rang": 181
   },
   {
    "id": "N_GEL",
@@ -890,7 +890,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Le temps du jeu",
-   "rang": 180
+   "rang": 183
   },
   {
    "id": "N_DELAI_MINI",
@@ -907,7 +907,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Attendre",
-   "rang": 172
+   "rang": 175
   },
   {
    "id": "N_SI_SOL",
@@ -917,7 +917,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 41
+   "rang": 42
   },
   {
    "id": "N_SI_BOUGE",
@@ -927,7 +927,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 42
+   "rang": 43
   },
   {
    "id": "N_SI_TOUCHE",
@@ -937,7 +937,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 39
+   "rang": 40
   },
   {
    "id": "N_SI_HORS",
@@ -947,7 +947,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 43
+   "rang": 44
   },
   {
    "id": "N_SI_EXISTE",
@@ -957,7 +957,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 44
+   "rang": 45
   },
   {
    "id": "N_SI_TAG",
@@ -972,7 +972,7 @@
    ],
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 45
+   "rang": 46
   },
   {
    "id": "N_SI_BOUTON",
@@ -989,7 +989,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Doigt et boutons",
-   "rang": 49
+   "rang": 51
   },
   {
    "id": "N_SI_JOYSTICK",
@@ -1006,7 +1006,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Doigt et boutons",
-   "rang": 50
+   "rang": 52
   },
   {
    "id": "N_SI_DOIGT",
@@ -1016,7 +1016,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Doigt et boutons",
-   "rang": 51
+   "rang": 53
   },
   {
    "id": "N_SI_HASARD",
@@ -1033,7 +1033,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 37
+   "rang": 38
   },
   {
    "id": "N_POUR_TAG",
@@ -1048,7 +1048,7 @@
    ],
    "groupe": 1,
    "sous": "Plusieurs objets",
-   "rang": 53
+   "rang": 55
   },
   {
    "id": "N_PLACER",
@@ -1066,7 +1066,7 @@
    ],
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 66
+   "rang": 68
   },
   {
    "id": "N_DEPLACER",
@@ -1086,7 +1086,7 @@
    ],
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 58
+   "rang": 60
   },
   {
    "id": "N_GLISSER",
@@ -1103,7 +1103,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 67
+   "rang": 69
   },
   {
    "id": "N_GLISSER_POINT",
@@ -1128,7 +1128,7 @@
    ],
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 68
+   "rang": 70
   },
   {
    "id": "N_POURSUIVRE",
@@ -1145,7 +1145,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 69
+   "rang": 71
   },
   {
    "id": "N_FUIR",
@@ -1162,7 +1162,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 70
+   "rang": 72
   },
   {
    "id": "N_ORIENTER",
@@ -1172,7 +1172,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Tourner",
-   "rang": 81
+   "rang": 83
   },
   {
    "id": "N_ANGLE",
@@ -1189,7 +1189,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Tourner",
-   "rang": 80
+   "rang": 82
   },
   {
    "id": "N_POUSSER",
@@ -1209,7 +1209,7 @@
    ],
    "groupe": 10,
    "sous": "Forces",
-   "rang": 225
+   "rang": 228
   },
   {
    "id": "N_VITESSE",
@@ -1229,7 +1229,7 @@
    ],
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 60
+   "rang": 62
   },
   {
    "id": "N_GARDER_ECRAN",
@@ -1243,7 +1243,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Bord de l'écran",
-   "rang": 86
+   "rang": 89
   },
   {
    "id": "N_TRAVERSER",
@@ -1257,7 +1257,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Bord de l'écran",
-   "rang": 87
+   "rang": 90
   },
   {
    "id": "N_LIER",
@@ -1271,7 +1271,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Autres",
-   "rang": 89
+   "rang": 92
   },
   {
    "id": "N_TAG",
@@ -1286,7 +1286,7 @@
    ],
    "groupe": 3,
    "sous": "Tags",
-   "rang": 110
+   "rang": 113
   },
   {
    "id": "N_DETRUIRE_TAG",
@@ -1301,7 +1301,7 @@
    ],
    "groupe": 3,
    "sous": "Enlever",
-   "rang": 98
+   "rang": 101
   },
   {
    "id": "N_DETRUIRE_APRES",
@@ -1318,7 +1318,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Enlever",
-   "rang": 99
+   "rang": 102
   },
   {
    "id": "N_TIRER",
@@ -1339,7 +1339,7 @@
    "champs": 0,
    "groupe": 3,
    "sous": "Créer",
-   "rang": 95
+   "rang": 98
   },
   {
    "id": "N_CREER",
@@ -1357,7 +1357,7 @@
    ],
    "groupe": 3,
    "sous": "Créer",
-   "rang": 93
+   "rang": 96
   },
   {
    "id": "N_VIE",
@@ -1373,7 +1373,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 104
+   "rang": 107
   },
   {
    "id": "N_DEGATS",
@@ -1389,7 +1389,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 105
+   "rang": 108
   },
   {
    "id": "N_HASARD",
@@ -1410,7 +1410,7 @@
    ],
    "groupe": 6,
    "sous": "Changer",
-   "rang": 162
+   "rang": 165
   },
   {
    "id": "N_OPACITE",
@@ -1427,7 +1427,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 114
+   "rang": 117
   },
   {
    "id": "N_FONDU",
@@ -1448,7 +1448,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 115
+   "rang": 118
   },
   {
    "id": "N_CLIGNOTER",
@@ -1465,7 +1465,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 116
+   "rang": 119
   },
   {
    "id": "N_MIROIR",
@@ -1480,7 +1480,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 123
+   "rang": 126
   },
   {
    "id": "N_ORDRE",
@@ -1496,7 +1496,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 124
+   "rang": 127
   },
   {
    "id": "N_COULEUR",
@@ -1512,7 +1512,7 @@
    ],
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 113
+   "rang": 116
   },
   {
    "id": "N_IMAGE_DE",
@@ -1522,7 +1522,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 120
+   "rang": 123
   },
   {
    "id": "N_TOAST",
@@ -1538,7 +1538,7 @@
    ],
    "groupe": 5,
    "sous": "Textes",
-   "rang": 141
+   "rang": 144
   },
   {
    "id": "N_TEXTE_AJOUTER",
@@ -1553,7 +1553,7 @@
    ],
    "groupe": 5,
    "sous": "Textes",
-   "rang": 143
+   "rang": 146
   },
   {
    "id": "N_VOLUME",
@@ -1575,7 +1575,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Sons",
-   "rang": 149
+   "rang": 152
   },
   {
    "id": "N_CAMERA_FIXE",
@@ -1585,7 +1585,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 201
+   "rang": 204
   },
   {
    "id": "N_CAMERA_PLACER",
@@ -1603,7 +1603,7 @@
    ],
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 202
+   "rang": 205
   },
   {
    "id": "N_ZOOM",
@@ -1620,7 +1620,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 203
+   "rang": 206
   },
   {
    "id": "N_TREMBLER",
@@ -1637,7 +1637,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 211
+   "rang": 214
   },
   {
    "id": "N_FLASH",
@@ -1654,7 +1654,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 212
+   "rang": 215
   },
   {
    "id": "N_FONDU_ECRAN",
@@ -1675,7 +1675,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 213
+   "rang": 216
   },
   {
    "id": "N_SCENE_SUIVANTE",
@@ -1685,7 +1685,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Changer de scène",
-   "rang": 183
+   "rang": 186
   },
   {
    "id": "N_SCENE_PRECEDENTE",
@@ -1695,7 +1695,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Changer de scène",
-   "rang": 184
+   "rang": 187
   },
   {
    "id": "N_RECOMMENCER_SCENE",
@@ -1705,7 +1705,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Changer de scène",
-   "rang": 185
+   "rang": 188
   },
   {
    "id": "N_QUITTER",
@@ -1715,7 +1715,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Le jeu",
-   "rang": 187
+   "rang": 190
   },
   {
    "id": "N_APPELER",
@@ -1730,7 +1730,7 @@
    ],
    "groupe": 8,
    "sous": "Mes nœuds et scripts",
-   "rang": 197
+   "rang": 200
   },
   {
    "id": "N_GRAVITE",
@@ -1750,7 +1750,7 @@
    ],
    "groupe": 10,
    "sous": "Forces",
-   "rang": 226
+   "rang": 229
   },
   {
    "id": "N_EXPLOSION",
@@ -1767,7 +1767,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Forces",
-   "rang": 227
+   "rang": 230
   },
   {
    "id": "N_RELIER",
@@ -1785,7 +1785,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Attacher deux objets",
-   "rang": 232
+   "rang": 235
   },
   {
    "id": "N_COUPER",
@@ -1795,7 +1795,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Attacher deux objets",
-   "rang": 233
+   "rang": 236
   },
   {
    "id": "N_GLISSE_DOIGT",
@@ -1847,7 +1847,7 @@
    ],
    "groupe": 11,
    "sous": "Parler",
-   "rang": 240
+   "rang": 243
   },
   {
    "id": "N_CHOIX",
@@ -1867,7 +1867,7 @@
    ],
    "groupe": 11,
    "sous": "Parler",
-   "rang": 241
+   "rang": 244
   },
   {
    "id": "N_MINUTEUR",
@@ -1887,7 +1887,7 @@
    ],
    "groupe": 7,
    "sous": "Compte à rebours",
-   "rang": 176
+   "rang": 179
   },
   {
    "id": "N_STOP_MINUTEUR",
@@ -1903,7 +1903,7 @@
    ],
    "groupe": 7,
    "sous": "Compte à rebours",
-   "rang": 177
+   "rang": 180
   },
   {
    "id": "N_PARALLAXE",
@@ -1920,7 +1920,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 221
+   "rang": 224
   },
   {
    "id": "N_CAMERA_LIMITES",
@@ -1930,7 +1930,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 204
+   "rang": 207
   },
   {
    "id": "N_CAMERA_DOUCEUR",
@@ -1947,7 +1947,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 205
+   "rang": 208
   },
   {
    "id": "N_CAMERA_DOIGT",
@@ -1962,7 +1962,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra",
-   "rang": 206
+   "rang": 209
   },
   {
    "id": "N_TEINTE_ECRAN",
@@ -1984,7 +1984,7 @@
    ],
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 216
+   "rang": 219
   },
   {
    "id": "N_VITESSE_ANIM",
@@ -2001,7 +2001,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Animation",
-   "rang": 127
+   "rang": 130
   },
   {
    "id": "N_EFFACER_PARTIE",
@@ -2011,7 +2011,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Partie gardée",
-   "rang": 193
+   "rang": 196
   },
   {
    "id": "N_PENCHE_ZERO",
@@ -2021,7 +2021,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Commandé par le joueur",
-   "rang": 78
+   "rang": 80
   },
   {
    "id": "N_LIGNE_TABLEAU",
@@ -2038,7 +2038,7 @@
    ],
    "groupe": 6,
    "sous": "Tableaux",
-   "rang": 168
+   "rang": 171
   },
   {
    "id": "N_PARTICULES",
@@ -2059,7 +2059,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Particules et effets",
-   "rang": 129
+   "rang": 132
   },
   {
    "id": "N_SALVE",
@@ -2076,7 +2076,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Particules et effets",
-   "rang": 130
+   "rang": 133
   },
   {
    "id": "N_PRIS",
@@ -2123,7 +2123,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 262
+   "rang": 265
   },
   {
    "id": "N_CASE_PLACER",
@@ -2141,7 +2141,7 @@
    ],
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 264
+   "rang": 267
   },
   {
    "id": "N_CASE_AVANCER",
@@ -2157,7 +2157,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 265
+   "rang": 268
   },
   {
    "id": "N_CASE_CENTRER",
@@ -2167,7 +2167,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 268
+   "rang": 271
   },
   {
    "id": "N_SI_CASE_LIBRE",
@@ -2183,7 +2183,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 269
+   "rang": 272
   },
   {
    "id": "N_OBSCURITE",
@@ -2200,7 +2200,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 219
+   "rang": 222
   },
   {
    "id": "N_LUMIERE",
@@ -2217,7 +2217,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Lumière et ombre",
-   "rang": 132
+   "rang": 135
   },
   {
    "id": "N_VIGNETTE",
@@ -2234,7 +2234,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 217
+   "rang": 220
   },
   {
    "id": "N_AMBIANCE",
@@ -2252,7 +2252,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 218
+   "rang": 221
   },
   {
    "id": "N_HALO",
@@ -2273,7 +2273,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Lumière et ombre",
-   "rang": 133
+   "rang": 136
   },
   {
    "id": "N_OMBRE",
@@ -2287,7 +2287,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Lumière et ombre",
-   "rang": 135
+   "rang": 138
   },
   {
    "id": "N_BARRE",
@@ -2307,7 +2307,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 109
+   "rang": 112
   },
   {
    "id": "N_REBOND",
@@ -2327,7 +2327,7 @@
    ],
    "groupe": 10,
    "sous": "Forces",
-   "rang": 228
+   "rang": 231
   },
   {
    "id": "N_FIGER",
@@ -2341,7 +2341,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Forces",
-   "rang": 229
+   "rang": 232
   },
   {
    "id": "N_SI_TOUCHE_TAG",
@@ -2356,7 +2356,7 @@
    ],
    "groupe": 1,
    "sous": "Un objet",
-   "rang": 40
+   "rang": 41
   },
   {
    "id": "N_TOUR_CHANGE",
@@ -2366,7 +2366,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Tour par tour",
-   "rang": 277
+   "rang": 280
   },
   {
    "id": "N_CAMERA_VUE",
@@ -2382,7 +2382,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra 3D",
-   "rang": 207
+   "rang": 210
   },
   {
    "id": "N_FOV",
@@ -2399,7 +2399,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra 3D",
-   "rang": 208
+   "rang": 211
   },
   {
    "id": "N_HAUTEUR",
@@ -2416,7 +2416,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Autres",
-   "rang": 90
+   "rang": 93
   },
   {
    "id": "N_AMBIANCE_3D",
@@ -2434,7 +2434,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 222
+   "rang": 225
   },
   {
    "id": "N_POUR_PROCHE",
@@ -2451,7 +2451,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Plusieurs objets",
-   "rang": 54
+   "rang": 56
   },
   {
    "id": "N_SI_PROCHE",
@@ -2468,7 +2468,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Distance et vue",
-   "rang": 46
+   "rang": 48
   },
   {
    "id": "N_TOUR_SUIVANT",
@@ -2484,7 +2484,7 @@
    ],
    "groupe": 12,
    "sous": "Tour par tour",
-   "rang": 276
+   "rang": 279
   },
   {
    "id": "N_SI_TOUR",
@@ -2500,7 +2500,7 @@
    ],
    "groupe": 12,
    "sous": "Tour par tour",
-   "rang": 278
+   "rang": 281
   },
   {
    "id": "N_MELANGER",
@@ -2515,7 +2515,7 @@
    ],
    "groupe": 12,
    "sous": "Ranger des objets",
-   "rang": 286
+   "rang": 289
   },
   {
    "id": "N_SUIT_DOIGT",
@@ -2532,7 +2532,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Commandé par le joueur",
-   "rang": 76
+   "rang": 78
   },
   {
    "id": "N_ARRIVE",
@@ -2565,7 +2565,7 @@
    ],
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 266
+   "rang": 269
   },
   {
    "id": "N_CASES_MONTRER",
@@ -2582,7 +2582,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Cases accessibles et terrain",
-   "rang": 271
+   "rang": 274
   },
   {
    "id": "N_CASES_CACHER",
@@ -2592,7 +2592,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Cases accessibles et terrain",
-   "rang": 272
+   "rang": 275
   },
   {
    "id": "N_SI_ACCESSIBLE",
@@ -2602,7 +2602,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Cases accessibles et terrain",
-   "rang": 273
+   "rang": 276
   },
   {
    "id": "N_SI_CASE_VIDE",
@@ -2620,7 +2620,7 @@
    ],
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 270
+   "rang": 273
   },
   {
    "id": "N_SELECTIONNER",
@@ -2630,7 +2630,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Choisir un pion",
-   "rang": 281
+   "rang": 284
   },
   {
    "id": "N_DESELECTIONNER",
@@ -2640,7 +2640,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Choisir un pion",
-   "rang": 282
+   "rang": 285
   },
   {
    "id": "N_SI_SELECTIONNE",
@@ -2650,7 +2650,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Choisir un pion",
-   "rang": 283
+   "rang": 286
   },
   {
    "id": "N_SI_SELECTION",
@@ -2660,7 +2660,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Choisir un pion",
-   "rang": 284
+   "rang": 287
   },
   {
    "id": "N_MEMORISER",
@@ -2670,7 +2670,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 73
+   "rang": 75
   },
   {
    "id": "N_REVENIR",
@@ -2680,7 +2680,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 74
+   "rang": 76
   },
   {
    "id": "N_TAILLE_DOUCE",
@@ -2700,7 +2700,7 @@
    ],
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 122
+   "rang": 125
   },
   {
    "id": "N_CYCLE_JOUR",
@@ -2717,7 +2717,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 220
+   "rang": 223
   },
   {
    "id": "N_EFFET_LUMINEUX",
@@ -2731,7 +2731,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Lumière et ombre",
-   "rang": 134
+   "rang": 137
   },
   {
    "id": "N_CAMERA_TOURNE",
@@ -2748,7 +2748,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Caméra 3D",
-   "rang": 209
+   "rang": 212
   },
   {
    "id": "N_SI_VOIT",
@@ -2765,7 +2765,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Distance et vue",
-   "rang": 47
+   "rang": 49
   },
   {
    "id": "N_GRILLE_REMPLIR",
@@ -2785,7 +2785,7 @@
    ],
    "groupe": 12,
    "sous": "Ranger des objets",
-   "rang": 285
+   "rang": 288
   },
   {
    "id": "N_PARCOURS",
@@ -2811,7 +2811,7 @@
    ],
    "groupe": 2,
    "sous": "Aller quelque part",
-   "rang": 72
+   "rang": 74
   },
   {
    "id": "N_CASE_APPROCHER",
@@ -2830,7 +2830,7 @@
    ],
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 267
+   "rang": 270
   },
   {
    "id": "N_JOYSTICK_BOUGE",
@@ -2847,7 +2847,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Commandé par le joueur",
-   "rang": 75
+   "rang": 77
   },
   {
    "id": "N_JOURNAL",
@@ -2863,7 +2863,7 @@
    ],
    "groupe": 6,
    "sous": "Pour vérifier",
-   "rang": 170
+   "rang": 173
   },
   {
    "id": "N_PERSONNAGE",
@@ -2879,7 +2879,7 @@
    "champs": 0,
    "groupe": 11,
    "sous": "Personnages et décor",
-   "rang": 245
+   "rang": 248
   },
   {
    "id": "N_DECOR",
@@ -2889,7 +2889,7 @@
    "champs": 0,
    "groupe": 11,
    "sous": "Personnages et décor",
-   "rang": 246
+   "rang": 249
   },
   {
    "id": "N_ATTAQUER",
@@ -2905,7 +2905,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 107
+   "rang": 110
   },
   {
    "id": "N_SCENE_FONDU",
@@ -2923,7 +2923,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Changer de scène",
-   "rang": 182
+   "rang": 185
   },
   {
    "id": "N_FLOTTER",
@@ -2943,7 +2943,7 @@
    ],
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 64
+   "rang": 66
   },
   {
    "id": "N_SAUT_VERS",
@@ -2963,7 +2963,7 @@
    ],
    "groupe": 2,
    "sous": "Avancer et sauter",
-   "rang": 62
+   "rang": 64
   },
   {
    "id": "N_TROUVER_PROCHE",
@@ -2982,7 +2982,7 @@
    ],
    "groupe": 1,
    "sous": "Distance et vue",
-   "rang": 48
+   "rang": 50
   },
   {
    "id": "N_A_JOUE",
@@ -2996,7 +2996,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Tour par tour",
-   "rang": 279
+   "rang": 282
   },
   {
    "id": "N_SI_A_JOUE",
@@ -3006,7 +3006,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Tour par tour",
-   "rang": 280
+   "rang": 283
   },
   {
    "id": "N_ECHANGER",
@@ -3023,7 +3023,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Ranger des objets",
-   "rang": 288
+   "rang": 291
   },
   {
    "id": "N_SOIGNER",
@@ -3043,7 +3043,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 106
+   "rang": 109
   },
   {
    "id": "N_TAG_PLUS",
@@ -3058,7 +3058,7 @@
    ],
    "groupe": 3,
    "sous": "Tags",
-   "rang": 111
+   "rang": 114
   },
   {
    "id": "N_TAG_MOINS",
@@ -3073,7 +3073,7 @@
    ],
    "groupe": 3,
    "sous": "Tags",
-   "rang": 112
+   "rang": 115
   },
   {
    "id": "N_DEGATS_ZONE",
@@ -3093,7 +3093,7 @@
    ],
    "groupe": 3,
    "sous": "Vie et combat",
-   "rang": 108
+   "rang": 111
   },
   {
    "id": "N_TRANSITION",
@@ -3116,7 +3116,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 214
+   "rang": 217
   },
   {
    "id": "N_FILTRE",
@@ -3132,7 +3132,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Effets d'écran",
-   "rang": 215
+   "rang": 218
   },
   {
    "id": "N_VERS_POINT",
@@ -3150,7 +3150,7 @@
    ],
    "groupe": 2,
    "sous": "Tourner",
-   "rang": 82
+   "rang": 84
   },
   {
    "id": "N_SOLEIL",
@@ -3170,7 +3170,7 @@
    ],
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 223
+   "rang": 226
   },
   {
    "id": "N_QUALITE",
@@ -3185,7 +3185,7 @@
    "champs": 0,
    "groupe": 9,
    "sous": "Ambiance et décor",
-   "rang": 224
+   "rang": 227
   },
   {
    "id": "N_ELEC",
@@ -3202,7 +3202,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Particules et effets",
-   "rang": 131
+   "rang": 134
   },
   {
    "id": "N_PASSAGE",
@@ -3222,7 +3222,7 @@
    ],
    "groupe": 4,
    "sous": "Décor qui passe",
-   "rang": 137
+   "rang": 140
   },
   {
    "id": "N_PASSAGE_STOP",
@@ -3232,7 +3232,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Décor qui passe",
-   "rang": 138
+   "rang": 141
   },
   {
    "id": "N_RANGER",
@@ -3252,7 +3252,7 @@
    ],
    "groupe": 12,
    "sous": "Ranger des objets",
-   "rang": 287
+   "rang": 290
   },
   {
    "id": "N_AU_HASARD",
@@ -3268,7 +3268,7 @@
    ],
    "groupe": 1,
    "sous": "Plusieurs objets",
-   "rang": 55
+   "rang": 57
   },
   {
    "id": "N_SUCCES",
@@ -3284,7 +3284,7 @@
    ],
    "groupe": 8,
    "sous": "Le jeu",
-   "rang": 188
+   "rang": 191
   },
   {
    "id": "N_SI_SUCCES",
@@ -3300,7 +3300,7 @@
    ],
    "groupe": 1,
    "sous": "Partie et succès",
-   "rang": 57
+   "rang": 59
   },
   {
    "id": "N_A3",
@@ -3320,7 +3320,7 @@
    ],
    "groupe": 12,
    "sous": "Aligner 3",
-   "rang": 289
+   "rang": 292
   },
   {
    "id": "N_A3_PIECE",
@@ -3330,7 +3330,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Aligner 3",
-   "rang": 291
+   "rang": 294
   },
   {
    "id": "N_A3_FIN",
@@ -3340,7 +3340,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Aligner 3",
-   "rang": 292
+   "rang": 295
   },
   {
    "id": "N_A3_REFUS",
@@ -3350,7 +3350,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Aligner 3",
-   "rang": 293
+   "rang": 296
   },
   {
    "id": "N_A3_INDICE",
@@ -3360,7 +3360,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Aligner 3",
-   "rang": 290
+   "rang": 293
   },
   {
    "id": "N_SUCCES_LISTE",
@@ -3370,7 +3370,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Le jeu",
-   "rang": 189
+   "rang": 192
   },
   {
    "id": "N_ROMAN",
@@ -3385,7 +3385,7 @@
    "champs": 0,
    "groupe": 11,
    "sous": "Parler",
-   "rang": 243
+   "rang": 246
   },
   {
    "id": "N_CORDES",
@@ -3400,7 +3400,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Attacher deux objets",
-   "rang": 234
+   "rang": 237
   },
   {
    "id": "N_CORDE_COUPEE",
@@ -3410,7 +3410,7 @@
    "champs": 0,
    "groupe": 0,
    "sous": "Ce qui arrive à un objet",
-   "rang": 27
+   "rang": 28
   },
   {
    "id": "N_FILS",
@@ -3430,7 +3430,7 @@
    ],
    "groupe": 12,
    "sous": "Relier et dessiner",
-   "rang": 294
+   "rang": 297
   },
   {
    "id": "N_FILS_PAIRE",
@@ -3440,7 +3440,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Relier et dessiner",
-   "rang": 295
+   "rang": 298
   },
   {
    "id": "N_FILS_TOUT",
@@ -3450,7 +3450,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Relier et dessiner",
-   "rang": 296
+   "rang": 299
   },
   {
    "id": "N_SMS",
@@ -3471,7 +3471,7 @@
    ],
    "groupe": 11,
    "sous": "Parler",
-   "rang": 244
+   "rang": 247
   },
   {
    "id": "N_DESSIN",
@@ -3492,7 +3492,7 @@
    ],
    "groupe": 12,
    "sous": "Relier et dessiner",
-   "rang": 297
+   "rang": 300
   },
   {
    "id": "N_DESSIN_FINI",
@@ -3502,7 +3502,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Relier et dessiner",
-   "rang": 298
+   "rang": 301
   },
   {
    "id": "N_ANIM_NOM",
@@ -3523,7 +3523,7 @@
    ],
    "groupe": 4,
    "sous": "Animation",
-   "rang": 126
+   "rang": 129
   },
   {
    "id": "N_POUSSER3D",
@@ -3543,7 +3543,7 @@
    ],
    "groupe": 10,
    "sous": "Forces",
-   "rang": 230
+   "rang": 233
   },
   {
    "id": "N_VITESSE3D",
@@ -3563,7 +3563,7 @@
    ],
    "groupe": 10,
    "sous": "Forces",
-   "rang": 231
+   "rang": 234
   },
   {
    "id": "N_MOTEUR_ROUE",
@@ -3580,7 +3580,7 @@
    "champs": 0,
    "groupe": 10,
    "sous": "Attacher deux objets",
-   "rang": 235
+   "rang": 238
   },
   {
    "id": "N_SEQUENCE",
@@ -3590,7 +3590,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 38
+   "rang": 39
   },
   {
    "id": "N_VIBRER",
@@ -3607,7 +3607,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Sons",
-   "rang": 150
+   "rang": 153
   },
   {
    "id": "N_SELON",
@@ -3628,7 +3628,7 @@
    ],
    "groupe": 1,
    "sous": "Valeurs et suite",
-   "rang": 35
+   "rang": 36
   },
   {
    "id": "N_POLICE",
@@ -3639,7 +3639,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Textes",
-   "rang": 145
+   "rang": 148
   },
   {
    "id": "N_PLACER_SCENE",
@@ -3660,7 +3660,7 @@
    ],
    "groupe": 8,
    "sous": "Scène dans la scène",
-   "rang": 194
+   "rang": 197
   },
   {
    "id": "N_RETIRER_SCENE",
@@ -3671,7 +3671,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Scène dans la scène",
-   "rang": 195
+   "rang": 198
   },
   {
    "id": "N_HUD_OUVRIR",
@@ -3682,7 +3682,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Interface",
-   "rang": 151
+   "rang": 154
   },
   {
    "id": "N_HUD_FERMER",
@@ -3692,7 +3692,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Interface",
-   "rang": 152
+   "rang": 155
   },
   {
    "id": "N_PROGRESSION",
@@ -3712,7 +3712,7 @@
    ],
    "groupe": 5,
    "sous": "Interface",
-   "rang": 153
+   "rang": 156
   },
   {
    "id": "N_VALEUR_UI",
@@ -3727,7 +3727,7 @@
    "champs": 0,
    "groupe": 0,
    "sous": "Interface, variables, vidéo",
-   "rang": 28
+   "rang": 29
   },
   {
    "id": "N_CHAMP_FINI",
@@ -3742,7 +3742,7 @@
    "champs": 0,
    "groupe": 0,
    "sous": "Interface, variables, vidéo",
-   "rang": 29
+   "rang": 30
   },
   {
    "id": "N_ACTIVER_UI",
@@ -3757,7 +3757,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Interface",
-   "rang": 154
+   "rang": 157
   },
   {
    "id": "N_CHANGER_CHOIX",
@@ -3777,7 +3777,7 @@
    ],
    "groupe": 5,
    "sous": "Interface",
-   "rang": 155
+   "rang": 158
   },
   {
    "id": "N_DIALOGUE_FINI",
@@ -3788,7 +3788,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 252
+   "rang": 255
   },
   {
    "id": "N_LANCER_DIALOGUE",
@@ -3799,7 +3799,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 253
+   "rang": 256
   },
   {
    "id": "N_LIGNE_DIALOGUE",
@@ -3816,7 +3816,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 254
+   "rang": 257
   },
   {
    "id": "N_LECTURE_AUTO",
@@ -3833,7 +3833,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 256
+   "rang": 259
   },
   {
    "id": "N_LISTE_HISTOIRE",
@@ -3849,7 +3849,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 257
+   "rang": 260
   },
   {
    "id": "N_PARTIE_EMPL",
@@ -3872,7 +3872,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 260
+   "rang": 263
   },
   {
    "id": "N_PHRASE_AVANT",
@@ -3883,7 +3883,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 258
+   "rang": 261
   },
   {
    "id": "N_PASSER_LU",
@@ -3894,7 +3894,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 259
+   "rang": 262
   },
   {
    "id": "N_SI_PARTIE",
@@ -3915,7 +3915,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 261
+   "rang": 264
   },
   {
    "id": "N_CACHER_DIALOGUE",
@@ -3926,7 +3926,7 @@
    "groupe": 11,
    "novel": true,
    "sous": "Mode Novel",
-   "rang": 255
+   "rang": 258
   },
   {
    "id": "N_PROPRIETE",
@@ -3962,7 +3962,7 @@
    ],
    "groupe": 3,
    "sous": "Changer",
-   "rang": 103
+   "rang": 106
   },
   {
    "id": "N_SAUTILLER",
@@ -3987,7 +3987,7 @@
    ],
    "groupe": 4,
    "sous": "Animation",
-   "rang": 128
+   "rang": 131
   },
   {
    "id": "N_REPETER_TOUTES",
@@ -4007,7 +4007,7 @@
    ],
    "groupe": 7,
    "sous": "Répéter",
-   "rang": 175
+   "rang": 178
   },
   {
    "id": "N_DIALOGUE",
@@ -4022,7 +4022,7 @@
    ],
    "groupe": 11,
    "sous": "Parler",
-   "rang": 242
+   "rang": 245
   },
   {
    "id": "N_CHANGER_IMAGE",
@@ -4037,7 +4037,7 @@
    ],
    "groupe": 4,
    "sous": "Image et taille",
-   "rang": 119
+   "rang": 122
   },
   {
    "id": "N_FIN_HISTOIRE",
@@ -4052,7 +4052,7 @@
    ],
    "groupe": 11,
    "sous": "Début et fin",
-   "rang": 250
+   "rang": 253
   },
   {
    "id": "N_JOUER_MOUVEMENT",
@@ -4067,7 +4067,7 @@
    ],
    "groupe": 2,
    "sous": "Autres",
-   "rang": 91
+   "rang": 94
   },
   {
    "id": "N_ARRETER_MOUVEMENT",
@@ -4077,7 +4077,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Autres",
-   "rang": 92
+   "rang": 95
   },
   {
    "id": "N_TITRE_HISTOIRE",
@@ -4092,7 +4092,7 @@
    ],
    "groupe": 11,
    "sous": "Début et fin",
-   "rang": 249
+   "rang": 252
   },
   {
    "id": "N_SCENE_REJOUABLE",
@@ -4111,7 +4111,7 @@
    ],
    "groupe": 11,
    "sous": "Début et fin",
-   "rang": 251
+   "rang": 254
   },
   {
    "id": "N_COMBINER",
@@ -4126,7 +4126,7 @@
    ],
    "groupe": 3,
    "sous": "Créer",
-   "rang": 96
+   "rang": 99
   },
   {
    "id": "N_DELAI",
@@ -4143,7 +4143,7 @@
    "champs": 0,
    "groupe": 7,
    "sous": "Attendre",
-   "rang": 173
+   "rang": 176
   },
   {
    "id": "N_PLAN_CINEMA",
@@ -4169,7 +4169,7 @@
    ],
    "groupe": 9,
    "sous": "Caméra 3D",
-   "rang": 210
+   "rang": 213
   },
   {
    "id": "N_SCRIPT",
@@ -4180,7 +4180,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Mes nœuds et scripts",
-   "rang": 198
+   "rang": 201
   },
   {
    "id": "N_SCRIPT_STOP",
@@ -4191,7 +4191,7 @@
    "champs": 0,
    "groupe": 8,
    "sous": "Mes nœuds et scripts",
-   "rang": 199
+   "rang": 202
   },
   {
    "id": "N_VIDEO_JOUER",
@@ -4205,7 +4205,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Vidéo",
-   "rang": 156
+   "rang": 159
   },
   {
    "id": "N_VIDEO_PAUSE",
@@ -4215,7 +4215,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Vidéo",
-   "rang": 157
+   "rang": 160
   },
   {
    "id": "N_VIDEO_ARRETER",
@@ -4225,7 +4225,7 @@
    "champs": 0,
    "groupe": 5,
    "sous": "Vidéo",
-   "rang": 158
+   "rang": 161
   },
   {
    "id": "N_VIDEO_FINIE",
@@ -4240,7 +4240,7 @@
    "champs": 0,
    "groupe": 0,
    "sous": "Interface, variables, vidéo",
-   "rang": 32
+   "rang": 33
   },
   {
    "id": "N_FLOU",
@@ -4257,7 +4257,7 @@
    "champs": 0,
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 117
+   "rang": 120
   },
   {
    "id": "N_EQUIPE",
@@ -4282,7 +4282,7 @@
    ],
    "groupe": 4,
    "sous": "Couleur",
-   "rang": 118
+   "rang": 121
   },
   {
    "id": "N_ENNEMI_ATTAQUE",
@@ -4322,7 +4322,7 @@
    ],
    "groupe": 12,
    "sous": "Se déplacer par cases",
-   "rang": 263
+   "rang": 266
   },
   {
    "id": "N_GR_HAUTEUR",
@@ -4339,7 +4339,7 @@
    "champs": 0,
    "groupe": 12,
    "sous": "Cases accessibles et terrain",
-   "rang": 274
+   "rang": 277
   },
   {
    "id": "N_GR_TERRAIN",
@@ -4366,7 +4366,7 @@
    ],
    "groupe": 12,
    "sous": "Cases accessibles et terrain",
-   "rang": 275
+   "rang": 278
   },
   {
    "id": "N_PT_PARLER",
@@ -4383,7 +4383,7 @@
    "champs": 0,
    "groupe": 11,
    "sous": "Personnages et décor",
-   "rang": 247
+   "rang": 250
   },
   {
    "id": "N_PT_PENCHER",
@@ -4399,7 +4399,7 @@
    "champs": 0,
    "groupe": 11,
    "sous": "Personnages et décor",
-   "rang": 248
+   "rang": 251
   },
   {
    "id": "N_DO_SI",
@@ -4414,7 +4414,7 @@
    "champs": 0,
    "groupe": 1,
    "sous": "Doigt et boutons",
-   "rang": 52
+   "rang": 54
   },
   {
    "id": "N_PENCHER_OBJET",
@@ -4441,7 +4441,7 @@
    ],
    "groupe": 2,
    "sous": "Tourner",
-   "rang": 83
+   "rang": 85
   },
   {
    "id": "N_LIEN",
@@ -4457,7 +4457,7 @@
    ],
    "groupe": 8,
    "sous": "Le jeu",
-   "rang": 190
+   "rang": 193
   },
   {
    "id": "N_LAMPE",
@@ -4477,7 +4477,7 @@
    ],
    "groupe": 4,
    "sous": "Lumière et ombre",
-   "rang": 136
+   "rang": 139
   },
   {
    "id": "N_PF_CASSER",
@@ -4492,7 +4492,7 @@
    ],
    "groupe": 10,
    "sous": "Pantin physique",
-   "rang": 237
+   "rang": 240
   },
   {
    "id": "N_PF_MOTEUR",
@@ -4511,7 +4511,7 @@
    ],
    "groupe": 10,
    "sous": "Pantin physique",
-   "rang": 236
+   "rang": 239
   },
   {
    "id": "N_PF_PIECE",
@@ -4538,7 +4538,7 @@
    ],
    "groupe": 10,
    "sous": "Pantin physique",
-   "rang": 238
+   "rang": 241
   },
   {
    "id": "N_PF_LIAISON",
@@ -4562,7 +4562,7 @@
    ],
    "groupe": 10,
    "sous": "Pantin physique",
-   "rang": 239
+   "rang": 242
   },
   {
    "id": "N_TURBO",
@@ -4582,7 +4582,7 @@
    ],
    "groupe": 2,
    "sous": "Véhicule (3D)",
-   "rang": 85
+   "rang": 88
   },
   {
    "id": "N_VEHICULE",
@@ -4603,7 +4603,7 @@
    "champs": 0,
    "groupe": 2,
    "sous": "Véhicule (3D)",
-   "rang": 84
+   "rang": 87
   },
   {
    "id": "N_TOUR_COURSE",
@@ -4619,6 +4619,46 @@
    "groupe": 0,
    "sous": "Ce qui arrive à un objet",
    "rang": 26
+  },
+  {
+   "id": "N_MONTER",
+   "nom": "Monter / descendre (3D)",
+   "famille": "action",
+   "objets": 2,
+   "choix": [
+    "Monter (si à côté)",
+    "Descendre du véhicule",
+    "L'un ou l'autre",
+    "Monter (de loin)"
+   ],
+   "champs": 0,
+   "groupe": 2,
+   "sous": "Véhicule (3D)",
+   "rang": 86
+  },
+  {
+   "id": "N_MONTE",
+   "nom": "Quand on monte / descend (3D)",
+   "famille": "evenement",
+   "objets": 1,
+   "choix": [
+    "On monte",
+    "On descend"
+   ],
+   "champs": 0,
+   "groupe": 0,
+   "sous": "Ce qui arrive à un objet",
+   "rang": 27
+  },
+  {
+   "id": "N_SI_DANS",
+   "nom": "Si est dans un véhicule (3D)",
+   "famille": "condition",
+   "objets": 1,
+   "champs": 0,
+   "groupe": 1,
+   "sous": "Un objet",
+   "rang": 47
   },
   {
    "id": "N_V_VARIABLE",
@@ -5320,6 +5360,7 @@
    "Depuis le début": "From the start",
    "Depuis le noir": "From black",
    "Derrière lui": "Behind it",
+   "Descendre du véhicule": "Get out of it",
    "Dessiner au doigt": "Draw with a finger",
    "Devant": "To front",
    "Devant / derrière": "In front / behind",
@@ -5467,6 +5508,7 @@
    "L'autre objet": "The other object",
    "L'inverse de maintenant": "The opposite of now",
    "L'objet concerné": "The object involved",
+   "L'un ou l'autre": "One or the other",
    "La caméra suit": "Camera follows",
    "La liste contient": "List contains",
    "La question": "The question",
@@ -5517,6 +5559,9 @@
    "Modifier variable": "Set variable",
    "Moi": "Me",
    "Mon nom": "My name",
+   "Monter (de loin)": "Get in (from afar)",
+   "Monter (si à côté)": "Get in (if close)",
+   "Monter / descendre (3D)": "Get in / out (3D)",
    "Montrer": "Show",
    "Montrer les cases accessibles": "Show reachable cells",
    "Montrer les succès": "Show the achievements",
@@ -5564,6 +5609,8 @@
    "Objets": "Objects",
    "Obscurité": "Darkness",
    "Ombre au sol": "Shadow on the ground",
+   "On descend": "Gets out",
+   "On monte": "Gets in",
    "Opacité": "Opacity",
    "Orange": "Orange",
    "Ordre (Z)": "Order (Z)",
@@ -5647,6 +5694,7 @@
    "Quand on appelle": "When called",
    "Quand on glisse le doigt": "When swiping",
    "Quand on lâche un objet": "When an object is dropped",
+   "Quand on monte / descend (3D)": "When someone gets in / out (3D)",
    "Quand on penche": "When tilted",
    "Quand on prend un objet": "When an object is picked up",
    "Quand se touchent": "When they touch",
@@ -5725,6 +5773,7 @@
    "Si bouton appuyé": "If button pressed",
    "Si c'est le tour de": "If it is the turn of",
    "Si en mouvement": "If moving",
+   "Si est dans un véhicule (3D)": "If in a vehicle (3D)",
    "Si est sélectionné": "If it is selected",
    "Si hors de l'écran": "If off screen",
    "Si joystick": "If joystick",
@@ -6082,6 +6131,7 @@
    "Depuis le début": "Desde el principio",
    "Depuis le noir": "Desde negro",
    "Derrière lui": "Detrás de él",
+   "Descendre du véhicule": "Bajar del vehículo",
    "Dessiner au doigt": "Dibujar con el dedo",
    "Devant": "Delante",
    "Devant / derrière": "Delante / detrás",
@@ -6229,6 +6279,7 @@
    "L'autre objet": "El otro objeto",
    "L'inverse de maintenant": "Lo contrario de ahora",
    "L'objet concerné": "El objeto implicado",
+   "L'un ou l'autre": "Uno u otro",
    "La caméra suit": "La cámara sigue",
    "La liste contient": "La lista contiene",
    "La question": "La pregunta",
@@ -6279,6 +6330,9 @@
    "Modifier variable": "Cambiar variable",
    "Moi": "Yo",
    "Mon nom": "Mi nombre",
+   "Monter (de loin)": "Subir (de lejos)",
+   "Monter (si à côté)": "Subir (si cerca)",
+   "Monter / descendre (3D)": "Subir / bajar (3D)",
    "Montrer": "Mostrar",
    "Montrer les cases accessibles": "Mostrar casillas accesibles",
    "Montrer les succès": "Mostrar los logros",
@@ -6326,6 +6380,8 @@
    "Objets": "Objetos",
    "Obscurité": "Oscuridad",
    "Ombre au sol": "Sombra en el suelo",
+   "On descend": "Baja",
+   "On monte": "Sube",
    "Opacité": "Opacidad",
    "Orange": "Naranja",
    "Ordre (Z)": "Orden (Z)",
@@ -6409,6 +6465,7 @@
    "Quand on appelle": "Cuando se llama",
    "Quand on glisse le doigt": "Al deslizar el dedo",
    "Quand on lâche un objet": "Al soltar un objeto",
+   "Quand on monte / descend (3D)": "Al subir / bajar (3D)",
    "Quand on penche": "Al inclinar",
    "Quand on prend un objet": "Al coger un objeto",
    "Quand se touchent": "Cuando se tocan",
@@ -6487,6 +6544,7 @@
    "Si bouton appuyé": "Si botón pulsado",
    "Si c'est le tour de": "Si es el turno de",
    "Si en mouvement": "Si se mueve",
+   "Si est dans un véhicule (3D)": "Si está en un vehículo (3D)",
    "Si est sélectionné": "Si está seleccionado",
    "Si hors de l'écran": "Si está fuera de la pantalla",
    "Si joystick": "Si joystick",
@@ -6844,6 +6902,7 @@
    "Depuis le début": "Von Anfang an",
    "Depuis le noir": "Von Schwarz",
    "Derrière lui": "Hinter ihm",
+   "Descendre du véhicule": "Aussteigen",
    "Dessiner au doigt": "Mit dem Finger zeichnen",
    "Devant": "Nach vorn",
    "Devant / derrière": "Vorn / hinten",
@@ -6991,6 +7050,7 @@
    "L'autre objet": "Das andere Objekt",
    "L'inverse de maintenant": "Das Gegenteil von jetzt",
    "L'objet concerné": "Das betroffene Objekt",
+   "L'un ou l'autre": "Je nachdem",
    "La caméra suit": "Kamera folgt",
    "La liste contient": "Liste enthält",
    "La question": "Die Frage",
@@ -7041,6 +7101,9 @@
    "Modifier variable": "Variable setzen",
    "Moi": "Ich",
    "Mon nom": "Mein Name",
+   "Monter (de loin)": "Einsteigen (von fern)",
+   "Monter (si à côté)": "Einsteigen (wenn nah)",
+   "Monter / descendre (3D)": "Ein- / aussteigen (3D)",
    "Montrer": "Zeigen",
    "Montrer les cases accessibles": "Erreichbare Felder zeigen",
    "Montrer les succès": "Erfolge zeigen",
@@ -7088,6 +7151,8 @@
    "Objets": "Objekte",
    "Obscurité": "Dunkelheit",
    "Ombre au sol": "Schatten am Boden",
+   "On descend": "Aussteigen",
+   "On monte": "Einsteigen",
    "Opacité": "Deckkraft",
    "Orange": "Orange",
    "Ordre (Z)": "Ebene (Z)",
@@ -7171,6 +7236,7 @@
    "Quand on appelle": "Wenn aufgerufen",
    "Quand on glisse le doigt": "Beim Wischen",
    "Quand on lâche un objet": "Beim Loslassen eines Objekts",
+   "Quand on monte / descend (3D)": "Beim Ein- / Aussteigen (3D)",
    "Quand on penche": "Beim Neigen",
    "Quand on prend un objet": "Beim Nehmen eines Objekts",
    "Quand se touchent": "Bei Berührung",
@@ -7249,6 +7315,7 @@
    "Si bouton appuyé": "Wenn Taste gedrückt",
    "Si c'est le tour de": "Wenn am Zug ist",
    "Si en mouvement": "Wenn in Bewegung",
+   "Si est dans un véhicule (3D)": "Wenn in einem Fahrzeug (3D)",
    "Si est sélectionné": "Wenn ausgewählt",
    "Si hors de l'écran": "Wenn außerhalb des Bildes",
    "Si joystick": "Wenn Joystick",
@@ -7606,6 +7673,7 @@
    "Depuis le début": "Dall'inizio",
    "Depuis le noir": "Dal nero",
    "Derrière lui": "Dietro di lui",
+   "Descendre du véhicule": "Scendere dal veicolo",
    "Dessiner au doigt": "Disegna col dito",
    "Devant": "Davanti",
    "Devant / derrière": "Davanti / dietro",
@@ -7753,6 +7821,7 @@
    "L'autre objet": "L'altro oggetto",
    "L'inverse de maintenant": "L'opposto di adesso",
    "L'objet concerné": "L'oggetto coinvolto",
+   "L'un ou l'autre": "L'uno o l'altro",
    "La caméra suit": "La telecamera segue",
    "La liste contient": "La lista contiene",
    "La question": "La domanda",
@@ -7803,6 +7872,9 @@
    "Modifier variable": "Imposta variabile",
    "Moi": "Io",
    "Mon nom": "Il mio nome",
+   "Monter (de loin)": "Salire (da lontano)",
+   "Monter (si à côté)": "Salire (se vicino)",
+   "Monter / descendre (3D)": "Salire / scendere (3D)",
    "Montrer": "Mostra",
    "Montrer les cases accessibles": "Mostra caselle raggiungibili",
    "Montrer les succès": "Mostra gli obiettivi",
@@ -7850,6 +7922,8 @@
    "Objets": "Oggetti",
    "Obscurité": "Oscurità",
    "Ombre au sol": "Ombra a terra",
+   "On descend": "Scende",
+   "On monte": "Sale",
    "Opacité": "Opacità",
    "Orange": "Arancione",
    "Ordre (Z)": "Ordine (Z)",
@@ -7933,6 +8007,7 @@
    "Quand on appelle": "Quando è chiamato",
    "Quand on glisse le doigt": "Quando si scorre il dito",
    "Quand on lâche un objet": "Quando si lascia un oggetto",
+   "Quand on monte / descend (3D)": "Quando si sale / scende (3D)",
    "Quand on penche": "Quando si inclina",
    "Quand on prend un objet": "Quando si prende un oggetto",
    "Quand se touchent": "Quando si toccano",
@@ -8011,6 +8086,7 @@
    "Si bouton appuyé": "Se pulsante premuto",
    "Si c'est le tour de": "Se è il turno di",
    "Si en mouvement": "Se è in movimento",
+   "Si est dans un véhicule (3D)": "Se è in un veicolo (3D)",
    "Si est sélectionné": "Se è selezionato",
    "Si hors de l'écran": "Se è fuori dallo schermo",
    "Si joystick": "Se joystick",
@@ -8368,6 +8444,7 @@
    "Depuis le début": "Do início",
    "Depuis le noir": "A partir do preto",
    "Derrière lui": "Atrás dele",
+   "Descendre du véhicule": "Sair do veículo",
    "Dessiner au doigt": "Desenhar com o dedo",
    "Devant": "Para frente",
    "Devant / derrière": "À frente / atrás",
@@ -8515,6 +8592,7 @@
    "L'autre objet": "O outro objeto",
    "L'inverse de maintenant": "O contrário de agora",
    "L'objet concerné": "O objeto envolvido",
+   "L'un ou l'autre": "Um ou outro",
    "La caméra suit": "A câmera segue",
    "La liste contient": "A lista contém",
    "La question": "A pergunta",
@@ -8565,6 +8643,9 @@
    "Modifier variable": "Definir variável",
    "Moi": "Eu",
    "Mon nom": "O meu nome",
+   "Monter (de loin)": "Entrar (de longe)",
+   "Monter (si à côté)": "Entrar (se perto)",
+   "Monter / descendre (3D)": "Entrar / sair (3D)",
    "Montrer": "Mostrar",
    "Montrer les cases accessibles": "Mostrar as casas acessíveis",
    "Montrer les succès": "Mostrar as conquistas",
@@ -8612,6 +8693,8 @@
    "Objets": "Objetos",
    "Obscurité": "Escuridão",
    "Ombre au sol": "Sombra no chão",
+   "On descend": "Sai",
+   "On monte": "Entra",
    "Opacité": "Opacidade",
    "Orange": "Laranja",
    "Ordre (Z)": "Ordem (Z)",
@@ -8695,6 +8778,7 @@
    "Quand on appelle": "Quando é chamado",
    "Quand on glisse le doigt": "Quando se desliza o dedo",
    "Quand on lâche un objet": "Quando se larga um objeto",
+   "Quand on monte / descend (3D)": "Ao entrar / sair (3D)",
    "Quand on penche": "Ao inclinar",
    "Quand on prend un objet": "Quando se pega num objeto",
    "Quand se touchent": "Quando se tocam",
@@ -8773,6 +8857,7 @@
    "Si bouton appuyé": "Se o botão está premido",
    "Si c'est le tour de": "Se é a vez de",
    "Si en mouvement": "Se está em movimento",
+   "Si est dans un véhicule (3D)": "Se está num veículo (3D)",
    "Si est sélectionné": "Se está selecionado",
    "Si hors de l'écran": "Se está fora da tela",
    "Si joystick": "Se o joystick",
@@ -9130,6 +9215,7 @@
    "Depuis le début": "С начала",
    "Depuis le noir": "Из чёрного",
    "Derrière lui": "Позади него",
+   "Descendre du véhicule": "Выйти",
    "Dessiner au doigt": "Рисовать пальцем",
    "Devant": "Вперёд",
    "Devant / derrière": "Вперёд / назад",
@@ -9277,6 +9363,7 @@
    "L'autre objet": "Другой объект",
    "L'inverse de maintenant": "Противоположное текущему",
    "L'objet concerné": "Затронутый объект",
+   "L'un ou l'autre": "То или другое",
    "La caméra suit": "Камера следует",
    "La liste contient": "Список содержит",
    "La question": "Вопрос",
@@ -9327,6 +9414,9 @@
    "Modifier variable": "Задать переменную",
    "Moi": "Я",
    "Mon nom": "Моё имя",
+   "Monter (de loin)": "Сесть (издалека)",
+   "Monter (si à côté)": "Сесть (если рядом)",
+   "Monter / descendre (3D)": "Сесть / выйти (3D)",
    "Montrer": "Показать",
    "Montrer les cases accessibles": "Показать доступные клетки",
    "Montrer les succès": "Показать достижения",
@@ -9374,6 +9464,8 @@
    "Objets": "Объекты",
    "Obscurité": "Темнота",
    "Ombre au sol": "Тень на земле",
+   "On descend": "Выходит",
+   "On monte": "Садится",
    "Opacité": "Непрозрачность",
    "Orange": "Оранжевый",
    "Ordre (Z)": "Порядок (Z)",
@@ -9457,6 +9549,7 @@
    "Quand on appelle": "Когда вызывают",
    "Quand on glisse le doigt": "При свайпе",
    "Quand on lâche un objet": "Когда объект отпускают",
+   "Quand on monte / descend (3D)": "Когда садятся / выходят (3D)",
    "Quand on penche": "При наклоне",
    "Quand on prend un objet": "Когда объект берут",
    "Quand se touchent": "При касании",
@@ -9535,6 +9628,7 @@
    "Si bouton appuyé": "Если кнопка нажата",
    "Si c'est le tour de": "Если ход игрока",
    "Si en mouvement": "Если движется",
+   "Si est dans un véhicule (3D)": "Если в транспорте (3D)",
    "Si est sélectionné": "Если он выбран",
    "Si hors de l'écran": "Если за экраном",
    "Si joystick": "Если джойстик",
@@ -9892,6 +9986,7 @@
    "Depuis le début": "Dari awal",
    "Depuis le noir": "Dari hitam",
    "Derrière lui": "Di belakangnya",
+   "Descendre du véhicule": "Turun dari kendaraan",
    "Dessiner au doigt": "Gambar dengan jari",
    "Devant": "Ke depan",
    "Devant / derrière": "Depan / belakang",
@@ -10039,6 +10134,7 @@
    "L'autre objet": "Objek yang lain",
    "L'inverse de maintenant": "Kebalikan dari sekarang",
    "L'objet concerné": "Objek yang terlibat",
+   "L'un ou l'autre": "Salah satunya",
    "La caméra suit": "Kamera mengikuti",
    "La liste contient": "Daftar berisi",
    "La question": "Pertanyaan",
@@ -10089,6 +10185,9 @@
    "Modifier variable": "Atur variabel",
    "Moi": "Saya",
    "Mon nom": "Nama saya",
+   "Monter (de loin)": "Naik (walau dari jauh)",
+   "Monter (si à côté)": "Naik (jika di sebelahnya)",
+   "Monter / descendre (3D)": "Naik / turun (3D)",
    "Montrer": "Tampilkan",
    "Montrer les cases accessibles": "Tampilkan petak terjangkau",
    "Montrer les succès": "Tampilkan pencapaian",
@@ -10136,6 +10235,8 @@
    "Objets": "Objek",
    "Obscurité": "Kegelapan",
    "Ombre au sol": "Bayangan di tanah",
+   "On descend": "Turun",
+   "On monte": "Naik",
    "Opacité": "Opasitas",
    "Orange": "Oranye",
    "Ordre (Z)": "Urutan (Z)",
@@ -10219,6 +10320,7 @@
    "Quand on appelle": "Saat dipanggil",
    "Quand on glisse le doigt": "Saat jari digeser",
    "Quand on lâche un objet": "Saat objek dilepas",
+   "Quand on monte / descend (3D)": "Saat naik / turun (3D)",
    "Quand on penche": "Saat dimiringkan",
    "Quand on prend un objet": "Saat objek diambil",
    "Quand se touchent": "Saat bersentuhan",
@@ -10297,6 +10399,7 @@
    "Si bouton appuyé": "Jika tombol ditekan",
    "Si c'est le tour de": "Jika giliran",
    "Si en mouvement": "Jika bergerak",
+   "Si est dans un véhicule (3D)": "Jika di dalam kendaraan (3D)",
    "Si est sélectionné": "Jika dipilih",
    "Si hors de l'écran": "Jika di luar layar",
    "Si joystick": "Jika joystick",
@@ -10654,6 +10757,7 @@
    "Depuis le début": "Baştan",
    "Depuis le noir": "Siyahtan",
    "Derrière lui": "Arkasından",
+   "Descendre du véhicule": "Araçtan in",
    "Dessiner au doigt": "Parmakla çiz",
    "Devant": "Öne",
    "Devant / derrière": "Önde / arkada",
@@ -10801,6 +10905,7 @@
    "L'autre objet": "Diğer nesne",
    "L'inverse de maintenant": "Şimdikinin tersi",
    "L'objet concerné": "İlgili nesne",
+   "L'un ou l'autre": "Duruma göre",
    "La caméra suit": "Kamera izler",
    "La liste contient": "Liste içeriyor",
    "La question": "Soru",
@@ -10851,6 +10956,9 @@
    "Modifier variable": "Değişkeni ayarla",
    "Moi": "Ben",
    "Mon nom": "Adım",
+   "Monter (de loin)": "Bin (uzaktan bile)",
+   "Monter (si à côté)": "Bin (yanındaysa)",
+   "Monter / descendre (3D)": "Bin / in (3D)",
    "Montrer": "Göster",
    "Montrer les cases accessibles": "Ulaşılabilir kareleri göster",
    "Montrer les succès": "Başarımları göster",
@@ -10898,6 +11006,8 @@
    "Objets": "Nesneler",
    "Obscurité": "Karanlık",
    "Ombre au sol": "Yerdeki gölge",
+   "On descend": "İner",
+   "On monte": "Biner",
    "Opacité": "Opaklık",
    "Orange": "Turuncu",
    "Ordre (Z)": "Sıra (Z)",
@@ -10981,6 +11091,7 @@
    "Quand on appelle": "Çağrılınca",
    "Quand on glisse le doigt": "Parmak kaydırılınca",
    "Quand on lâche un objet": "Nesne bırakılınca",
+   "Quand on monte / descend (3D)": "Binince / inince (3D)",
    "Quand on penche": "Eğilince",
    "Quand on prend un objet": "Nesne alınınca",
    "Quand se touchent": "Birbirine değince",
@@ -11059,6 +11170,7 @@
    "Si bouton appuyé": "Düğmeye basılıysa",
    "Si c'est le tour de": "Sıra şundaysa",
    "Si en mouvement": "Hareket ediyorsa",
+   "Si est dans un véhicule (3D)": "Araçtaysa (3D)",
    "Si est sélectionné": "Seçiliyse",
    "Si hors de l'écran": "Ekran dışındaysa",
    "Si joystick": "Joystick ise",
@@ -11416,6 +11528,7 @@
    "Depuis le début": "من البداية",
    "Depuis le noir": "من الأسود",
    "Derrière lui": "خلفه",
+   "Descendre du véhicule": "النزول من المركبة",
    "Dessiner au doigt": "الرسم بالإصبع",
    "Devant": "أمام",
    "Devant / derrière": "أمام / خلف",
@@ -11563,6 +11676,7 @@
    "L'autre objet": "العنصر الآخر",
    "L'inverse de maintenant": "عكس الحالة الحالية",
    "L'objet concerné": "العنصر المعني",
+   "L'un ou l'autre": "هذا أو ذاك",
    "La caméra suit": "الكاميرا تتبع",
    "La liste contient": "القائمة تحتوي على",
    "La question": "السؤال",
@@ -11613,6 +11727,9 @@
    "Modifier variable": "تعديل متغير",
    "Moi": "أنا",
    "Mon nom": "اسمي",
+   "Monter (de loin)": "ركوب (ولو من بعيد)",
+   "Monter (si à côté)": "ركوب (إن كان بجانبها)",
+   "Monter / descendre (3D)": "ركوب / نزول (3D)",
    "Montrer": "إظهار",
    "Montrer les cases accessibles": "إظهار الخانات المتاحة",
    "Montrer les succès": "إظهار الإنجازات",
@@ -11660,6 +11777,8 @@
    "Objets": "العناصر",
    "Obscurité": "الظلام",
    "Ombre au sol": "ظل على الأرض",
+   "On descend": "النزول",
+   "On monte": "الركوب",
    "Opacité": "العتامة",
    "Orange": "برتقالي",
    "Ordre (Z)": "الترتيب (Z)",
@@ -11743,6 +11862,7 @@
    "Quand on appelle": "عند الاستدعاء",
    "Quand on glisse le doigt": "عند سحب الإصبع",
    "Quand on lâche un objet": "عند إفلات عنصر",
+   "Quand on monte / descend (3D)": "عند الركوب / النزول (3D)",
    "Quand on penche": "عند الإمالة",
    "Quand on prend un objet": "عند أخذ عنصر",
    "Quand se touchent": "عند التلامس",
@@ -11821,6 +11941,7 @@
    "Si bouton appuyé": "إذا كان الزر مضغوطا",
    "Si c'est le tour de": "إذا كان دور",
    "Si en mouvement": "إذا كان يتحرك",
+   "Si est dans un véhicule (3D)": "إذا كان داخل مركبة (3D)",
    "Si est sélectionné": "إذا كان محددًا",
    "Si hors de l'écran": "إذا كان خارج الشاشة",
    "Si joystick": "إذا عصا التحكم",
@@ -12178,6 +12299,7 @@
    "Depuis le début": "از ابتدا",
    "Depuis le noir": "از سیاهی",
    "Derrière lui": "پشت سرش",
+   "Descendre du véhicule": "پیاده شدن",
    "Dessiner au doigt": "نقاشی با انگشت",
    "Devant": "جلو",
    "Devant / derrière": "جلو / پشت",
@@ -12325,6 +12447,7 @@
    "L'autre objet": "شیء دیگر",
    "L'inverse de maintenant": "برعکس حالت فعلی",
    "L'objet concerné": "شیء مربوط",
+   "L'un ou l'autre": "یکی از این دو",
    "La caméra suit": "دوربین دنبال می‌کند",
    "La liste contient": "فهرست شامل",
    "La question": "پرسش",
@@ -12375,6 +12498,9 @@
    "Modifier variable": "تنظیم متغیر",
    "Moi": "من",
    "Mon nom": "نام من",
+   "Monter (de loin)": "سوار شدن (حتی از دور)",
+   "Monter (si à côté)": "سوار شدن (اگر کنارش است)",
+   "Monter / descendre (3D)": "سوار / پیاده (3D)",
    "Montrer": "نشان دادن",
    "Montrer les cases accessibles": "نمایش خانه‌های قابل دسترس",
    "Montrer les succès": "نمایش دستاوردها",
@@ -12422,6 +12548,8 @@
    "Objets": "اشیا",
    "Obscurité": "تاریکی",
    "Ombre au sol": "سایه روی زمین",
+   "On descend": "پیاده شدن",
+   "On monte": "سوار شدن",
    "Opacité": "کدری",
    "Orange": "نارنجی",
    "Ordre (Z)": "ترتیب (Z)",
@@ -12505,6 +12633,7 @@
    "Quand on appelle": "وقتی فراخوانده شد",
    "Quand on glisse le doigt": "وقتی انگشت کشیده شود",
    "Quand on lâche un objet": "وقتی شیئی رها شود",
+   "Quand on monte / descend (3D)": "هنگام سوار / پیاده شدن (3D)",
    "Quand on penche": "وقتی کج می‌شود",
    "Quand on prend un objet": "وقتی شیئی برداشته شود",
    "Quand se touchent": "وقتی به هم برخورد کنند",
@@ -12583,6 +12712,7 @@
    "Si bouton appuyé": "اگر دکمه فشرده است",
    "Si c'est le tour de": "اگر نوبت",
    "Si en mouvement": "اگر در حرکت است",
+   "Si est dans un véhicule (3D)": "اگر در وسیلهٔ نقلیه است (3D)",
    "Si est sélectionné": "اگر انتخاب شده باشد",
    "Si hors de l'écran": "اگر بیرون صفحه است",
    "Si joystick": "اگر جوی‌استیک",
@@ -12940,6 +13070,7 @@
    "Depuis le début": "从头开始",
    "Depuis le noir": "从黑色恢复",
    "Derrière lui": "在它后面",
+   "Descendre du véhicule": "下车",
    "Dessiner au doigt": "用手指画画",
    "Devant": "前面",
    "Devant / derrière": "前面 / 后面",
@@ -13087,6 +13218,7 @@
    "L'autre objet": "另一个对象",
    "L'inverse de maintenant": "与当前相反",
    "L'objet concerné": "相关对象",
+   "L'un ou l'autre": "自动切换",
    "La caméra suit": "摄像机跟随",
    "La liste contient": "列表包含",
    "La question": "问题",
@@ -13137,6 +13269,9 @@
    "Modifier variable": "修改变量",
    "Moi": "我",
    "Mon nom": "我的名字",
+   "Monter (de loin)": "上车（远处也行）",
+   "Monter (si à côté)": "上车（在旁边时）",
+   "Monter / descendre (3D)": "上车 / 下车（3D）",
    "Montrer": "显示",
    "Montrer les cases accessibles": "显示可到达的格子",
    "Montrer les succès": "显示成就",
@@ -13184,6 +13319,8 @@
    "Objets": "对象",
    "Obscurité": "黑暗",
    "Ombre au sol": "地面阴影",
+   "On descend": "下车",
+   "On monte": "上车",
    "Opacité": "不透明度",
    "Orange": "橙色",
    "Ordre (Z)": "顺序 (Z)",
@@ -13267,6 +13404,7 @@
    "Quand on appelle": "当被调用时",
    "Quand on glisse le doigt": "当手指滑动时",
    "Quand on lâche un objet": "当放下对象时",
+   "Quand on monte / descend (3D)": "上车 / 下车时（3D）",
    "Quand on penche": "倾斜时",
    "Quand on prend un objet": "当拿起对象时",
    "Quand se touchent": "互相碰到时",
@@ -13345,6 +13483,7 @@
    "Si bouton appuyé": "如果按下按钮",
    "Si c'est le tour de": "如果轮到",
    "Si en mouvement": "如果在移动",
+   "Si est dans un véhicule (3D)": "如果在载具里（3D）",
    "Si est sélectionné": "如果已选中",
    "Si hors de l'écran": "如果在屏幕外",
    "Si joystick": "如果摇杆",
@@ -13702,6 +13841,7 @@
    "Depuis le début": "最初から",
    "Depuis le noir": "黒から",
    "Derrière lui": "後ろから",
+   "Descendre du véhicule": "乗り物から降りる",
    "Dessiner au doigt": "指で描く",
    "Devant": "前",
    "Devant / derrière": "前 / 後ろ",
@@ -13849,6 +13989,7 @@
    "L'autre objet": "相手のオブジェクト",
    "L'inverse de maintenant": "今の反対",
    "L'objet concerné": "対象のオブジェクト",
+   "L'un ou l'autre": "どちらか",
    "La caméra suit": "カメラが追う",
    "La liste contient": "リストに含まれる",
    "La question": "質問",
@@ -13899,6 +14040,9 @@
    "Modifier variable": "変数を変更",
    "Moi": "自分",
    "Mon nom": "自分の名前",
+   "Monter (de loin)": "乗る (遠くからでも)",
+   "Monter (si à côté)": "乗る (そばにいれば)",
+   "Monter / descendre (3D)": "乗る / 降りる (3D)",
    "Montrer": "表示する",
    "Montrer les cases accessibles": "行けるマスを表示",
    "Montrer les succès": "実績を表示",
@@ -13946,6 +14090,8 @@
    "Objets": "オブジェクト",
    "Obscurité": "暗さ",
    "Ombre au sol": "地面の影",
+   "On descend": "降りる",
+   "On monte": "乗る",
    "Opacité": "不透明度",
    "Orange": "オレンジ",
    "Ordre (Z)": "順番（Z）",
@@ -14029,6 +14175,7 @@
    "Quand on appelle": "呼び出されたとき",
    "Quand on glisse le doigt": "指でスワイプしたとき",
    "Quand on lâche un objet": "オブジェクトを放したとき",
+   "Quand on monte / descend (3D)": "乗ったとき / 降りたとき (3D)",
    "Quand on penche": "傾けたとき",
    "Quand on prend un objet": "オブジェクトをつかんだとき",
    "Quand se touchent": "触れ合ったとき",
@@ -14107,6 +14254,7 @@
    "Si bouton appuyé": "もしボタンが押されているなら",
    "Si c'est le tour de": "もしこの人のターンなら",
    "Si en mouvement": "もし動いているなら",
+   "Si est dans un véhicule (3D)": "乗り物に乗っていれば (3D)",
    "Si est sélectionné": "もし選択されているなら",
    "Si hors de l'écran": "もし画面の外なら",
    "Si joystick": "もしジョイスティックなら",
@@ -14279,5 +14427,5 @@
    "Événements": "イベント"
   }
  },
- "essai": 318
+ "essai": 319
 }

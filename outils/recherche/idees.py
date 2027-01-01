@@ -406,6 +406,10 @@ I('vaisseau', 'physique', '🏍️', {
     'fr': ("Une moto volante, un vaisseau qui flotte", "moto volante vaisseau voler flotter planer speeder star wars wipeout futuriste soucoupe tapis volant hover turbo boost accélération penche conduire piloter"),
     'en': ("A hover bike, a ship that floats", "hover bike hoverbike hovercraft ship fly flying float glide speeder star wars wipeout futuristic saucer magic carpet turbo boost lean pilot")},
   noeuds=['Turbo (véhicule 3D)', 'Commander le véhicule (3D)'], comps=['3d9'], guides=['vaisseau', 'vaisseau#turbo', 'vaisseau#commander', 'course'], projets=['motos_desert'])
+I('monter-vehicule', 'physique', '🚪', {
+    'fr': ("Monter dans une voiture et en descendre", "monter descendre entrer sortir embarquer voiture véhicule moto vaisseau camion conducteur pilote volant assis à pied gta voler prendre changer"),
+    'en': ("Get in and out of a car", "get in out enter exit board leave car vehicle bike ship truck driver rider wheel sit sitting on foot gta steal take switch")},
+  noeuds=['Monter / descendre (3D)', 'Quand on monte / descend (3D)', 'Si est dans un véhicule (3D)'], guides=['monter', 'monter#conducteur', 'monter#noeuds', 'voiture', 'vaisseau'], projets=['essai_monter'])
 I('course', 'physique', '🏁', {
     'fr': ("Une course avec des adversaires", "course circuit piste tour tours place classement premier adversaire adversaires rival concurrent ia ordinateur pilote arrivée départ doubler dépasser mini-carte rallye grand prix"),
     'en': ("A race with opponents", "race racing circuit track lap laps position rank first opponent opponents rival racer ai computer driver finish start overtake mini-map rally grand prix")},

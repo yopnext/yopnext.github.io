@@ -92,6 +92,9 @@ N_LAMPE: Muda a força de uma lâmpada, tocha ou holofote: 0 = apagada, 100 = no
 N_TURBO: Um carro ou uma nave passa da velocidade máxima durante esse tempo, mesmo sem tocar no acelerador. Frear corta o efeito. Versão 318.
 N_VEHICULE: Dirige um carro ou uma nave no lugar do jogador. A ordem dura até {N:Laisser conduire}. {N:Remettre sur la piste}: de volta ao meio do circuito, parado, no sentido certo. Versão 318.
 N_TOUR_COURSE: Dispara cada vez que este veículo termina uma volta do circuito de {N:Suivre le parcours}. Versão 318.
+N_MONTER: Faz este personagem entrar neste veículo, ou sair dele. {N:Monter (si à côté)}: nada acontece se ele estiver longe demais. {N:L'un ou l'autre}: ele sai se estiver dentro; senão, entra. Versão 319.
+N_MONTE: Dispara quando um personagem entra neste veículo ou sai dele. {N:L'objet concerné} é o personagem, {N:L'autre objet} é o veículo. Versão 319.
+N_SI_DANS: Sim se este personagem estiver em um veículo. Depois do “sim”, o objeto envolvido é o veículo. Versão 319.
 N_V_COURSE: Dá a posição, a volta, as voltas completas, o número de concorrentes ou a distância da pista, em uma corrida feita com {N:Suivre le parcours}. Versão 318.
 N_PF_CASSER: Boneco físico: quebra as ligações que seguram esta peça (o nome dela), e ela cai. Vazio = todas as ligações. Versão 300.
 N_PF_MOTEUR: Boneco físico: ajusta o motor que segura esta peça (vazio = todos). Voltas por segundo; um número negativo gira ao contrário. Para uma dobradiça que mira um ângulo: esse ângulo em graus. Versão 300.

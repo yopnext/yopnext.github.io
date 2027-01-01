@@ -93,6 +93,9 @@ N_LAMPE: Changes the strength of a lamp, a torch or a spotlight: 0 = off, 100 = 
 N_TURBO: A car or a hovercraft goes beyond its top speed during this time, even without touching the accelerator. Braking cuts the effect. Version 318.
 N_VEHICULE: Drives a car or a hovercraft instead of the player. The order lasts until {N:Laisser conduire}. {N:Remettre sur la piste}: put back in the middle of the circuit, stopped, facing the right way. Version 318.
 N_TOUR_COURSE: Fires each time this vehicle finishes a lap of the {N:Suivre le parcours} circuit. Version 318.
+N_MONTER: Makes this character get into this vehicle, or get out of it. {N:Monter (si à côté)}: nothing happens if they are too far. {N:L'un ou l'autre}: they get out if they are inside, otherwise they get in. Version 319.
+N_MONTE: Fires when a character gets into this vehicle, or out of it. {N:L'objet concerné} is the character, {N:L'autre objet} the vehicle. Version 319.
+N_SI_DANS: Yes if this character is in a vehicle. After “yes”, the object involved is the vehicle. Version 319.
 N_V_COURSE: Gives the position, the lap, the finished laps, the number of racers or the distance to the track, in a race made with {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Physics puppet: breaks the joints that hold this part (its name), so it falls off. Empty = all the joints. Version 300.
 N_PF_MOTEUR: Physics puppet: sets the motor that holds this part (empty = all). Turns per second; a negative number turns the other way. For a hinge that aims at an angle: that angle in degrees. Version 300.

@@ -92,6 +92,9 @@ N_LAMPE: Ändert die Stärke einer Lampe, Fackel oder eines Scheinwerfers: 0 = a
 N_TURBO: Ein Auto oder ein Gleiter fährt in dieser Zeit schneller als sein Höchsttempo, auch ohne Gas zu geben. Bremsen beendet die Wirkung. Version 318.
 N_VEHICULE: Fährt ein Auto oder einen Gleiter anstelle des Spielers. Der Befehl gilt bis {N:Laisser conduire}. {N:Remettre sur la piste}: zurück in die Mitte der Strecke, stehend und in der richtigen Richtung. Version 318.
 N_TOUR_COURSE: Startet jedes Mal, wenn dieses Fahrzeug eine Runde der Strecke von {N:Suivre le parcours} beendet. Version 318.
+N_MONTER: Lässt diese Figur in dieses Fahrzeug ein- oder aussteigen. {N:Monter (si à côté)}: Ist sie zu weit weg, passiert nichts. {N:L'un ou l'autre}: Sie steigt aus, wenn sie drin ist, sonst steigt sie ein. Version 319.
+N_MONTE: Startet, wenn eine Figur in dieses Fahrzeug ein- oder aussteigt. {N:L'objet concerné} ist die Figur, {N:L'autre objet} das Fahrzeug. Version 319.
+N_SI_DANS: Ja, wenn diese Figur in einem Fahrzeug ist. Nach „ja“ ist das betroffene Objekt das Fahrzeug. Version 319.
 N_V_COURSE: Gibt den Platz, die Runde, die fertigen Runden, die Zahl der Teilnehmer oder den Abstand zur Strecke, in einem Rennen mit {N:Suivre le parcours}. Version 318.
 N_PF_CASSER: Physik-Hampelmann: bricht die Verbindungen, die dieses Teil (sein Name) halten; es fällt ab. Leer = alle Verbindungen. Version 300.
 N_PF_MOTEUR: Physik-Hampelmann: stellt den Motor ein, der dieses Teil hält (leer = alle). Umdrehungen pro Sekunde; eine negative Zahl dreht andersherum. Bei einem Scharnier mit Zielwinkel: dieser Winkel in Grad. Version 300.

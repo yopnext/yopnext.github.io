@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سوار شدن و پیاده شدن از وسیلهٔ نقلیه در YopNext | YopNext</title>
+<meta name="description" content="شخصیت تو راه می‌رود، سوار ماشین یا موتور پرنده می‌شود، می‌راند و دوباره پیاده می‌شود، در YopNext: خانه‌ای که باید تیک بزنی، رانندهٔ پیدا، دکمه‌ها و گره‌ها.">
+<link rel="canonical" href="https://yopnext.github.io/guides/fa/monter.html">
+<meta property="og:title" content="سوار شدن و پیاده شدن از وسیلهٔ نقلیه در YopNext | YopNext">
+<meta property="og:description" content="شخصیت تو راه می‌رود، سوار ماشین یا موتور پرنده می‌شود، می‌راند و دوباره پیاده می‌شود، در YopNext: خانه‌ای که باید تیک بزنی، رانندهٔ پیدا، دکمه‌ها و گره‌ها.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/guides/fr/monter.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/guides/en/monter.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/guides/es/monter.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/guides/de/monter.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/guides/it/monter.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/guides/pt/monter.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/guides/ru/monter.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/guides/id/monter.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/guides/tr/monter.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/guides/zh/monter.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/guides/ja/monter.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/guides/ar/monter.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/guides/fa/monter.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/guides/en/monter.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../../img/icone.png">
+<link rel="stylesheet" href="../../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="../../fa/index.html"><img src="../../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>راهنما ▾</summary><div class="liste">
+<details><summary>🚀 شروع</summary><a href="accueil.html">صفحه آغاز</a><a href="bases.html">مبانی کار با گره‌ها</a><a href="essentiel.html">نکته‌های اصلی</a><a href="langue.html">انتخاب زبان</a></details>
+<details><summary>🧩 گره‌ها، متغیرها و اسکریپت‌ها</summary><a href="../../fa/noeuds.html">🧩 همهٔ گره‌ها</a><a href="variables.html">متغیرها</a><a href="tableaux.html">جدول‌های داده</a><a href="scripts.html">اسکریپت‌ها در YopNext</a><a href="noeud-script.html">ساختن گره با اسکریپت</a></details>
+<details open><summary>🎮 اشیا و صحنه‌ها</summary><a href="objet.html">تنظیم‌های شیء</a><a href="parents.html">والدها و گروه‌ها</a><a href="comportement.html">رفتار</a><a href="zone.html">ناحیهٔ تماس</a><a href="zone-points.html">ناحیهٔ چندنقطه‌ای</a><a href="grille-2d.html">شبکهٔ مغناطیسی (2D)</a><a href="pinceau-2d.html">نقاشی دکور (2D)</a><a href="parcours.html">ساختن مسیر</a><a href="pantin.html">عروسک فیزیکی</a><a href="voiture.html">ساختن ماشین (3D)</a><a href="vaisseau.html">ساختن موتور پرنده (3D)</a><a href="monter.html" class="ici" aria-current="page">سوار شدن به وسیلهٔ نقلیه (3D)</a><a href="course.html">ساختن مسابقه (3D)</a><a href="prendre.html">برداشتن و پرتاب یک شیء</a><a href="prefab.html">پریفب</a><a href="interface.html">دکمه‌ها و رابط</a><a href="scene.html">تنظیم‌های صحنه</a><a href="parallaxe.html">پس‌زمینهٔ پارالاکس</a><a href="lumieres.html">تنظیم نورها</a><a href="camera-3d.html">دوربین صحنه 3D</a><a href="bandeau.html">جابه‌جایی، چرخاندن، کج کردن (3D)</a><a href="grille.html">ساختن با شبکه (3D)</a><a href="terrain.html">زمین 3D</a></details>
+<details><summary>🎨 تصویر، متن و موسیقی</summary><a href="texte.html">متن</a><a href="titres.html">عنوان‌ها</a><a href="retouche.html">روتوش</a><a href="animation.html">انیمیشن</a><a href="animation-3d.html">انیمیشن سه‌بعدی</a><a href="particules.html">جلوه‌های ذره‌ای</a><a href="bruitages.html">جلوه‌های صوتی</a><a href="musique.html">موسیقی</a><a href="video.html">ویدیو</a></details>
+<details><summary>📖 داستان‌ها و پرتره‌ها</summary><a href="novel.html">حالت Novel</a><a href="portrait.html">پرتره متحرک</a></details>
+<details><summary>📦 اشتراک‌گذاری بازی، YopNext روی رایانه</summary><a href="projet.html">منوی پروژه</a><a href="pc.html">‏YopNext روی رایانه</a></details>
+</div></details>
+<a class="chercher" href="../../fa/recherche.html">🔍 جستجو</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/fa/">← Yop2D</a>
+</nav>
+<header>
+<h1>سوار شدن و پیاده شدن از وسیلهٔ نقلیه در YopNext</h1>
+<p>راهنما · همراه با تصویر</p>
+<p class="langues" dir="ltr"><a href="../fr/monter.html" hreflang="fr">Français</a> · <a href="../en/monter.html" hreflang="en">English</a> · <a href="../es/monter.html" hreflang="es">Español</a> · <a href="../de/monter.html" hreflang="de">Deutsch</a> · <a href="../it/monter.html" hreflang="it">Italiano</a> · <a href="../pt/monter.html" hreflang="pt">Português</a> · <a href="../ru/monter.html" hreflang="ru">Русский</a> · <a href="../id/monter.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/monter.html" hreflang="tr">Türkçe</a> · <a href="../zh/monter.html" hreflang="zh">中文</a> · <a href="../ja/monter.html" hreflang="ja">日本語</a> · <a href="../ar/monter.html" hreflang="ar">العربية</a> · <strong>فارسی</strong></p>
+</header>
+<main>
+<p class="depuis">ℹ️ برای YopNext، از نسخهٔ 319 به بعد. تصویرها به زبان فرانسوی هستند.</p>
+<h2 id="simple">بدون هیچ گره‌ای</h2>
+<div class="method"><ol><li>در یک صحنهٔ سه‌بعدی <strong>+ افزودن...</strong> را لمس کن و <strong>شوالیه متحرک</strong> را بگذار، سپس <strong>ماشین</strong> یا <strong>موتور پرنده</strong> را.</li><li>وسیله را انتخاب کن. در <strong>تنظیمات</strong>، بخش <strong>رفتار</strong>، روی <strong>تنظیمات...</strong> بزن.</li><li>خانهٔ <strong>می‌شود سوار شد</strong> را تیک بزن.</li><li><strong>▶  اجرا</strong> را لمس کن. شخصیت را به وسیله نزدیک کن: دکمهٔ <strong>سوار شو</strong> پیدا می‌شود. پشت فرمان، به <strong>پیاده شو</strong> تبدیل می‌شود.</li></ol></div>
+<figure class="capture"><img src="../img/monter_1.jpg" alt="کنار کامیون: دکمهٔ سوار شو پیدا می‌شود" loading="lazy"><figcaption>کنار کامیون: دکمهٔ سوار شو پیدا می‌شود</figcaption></figure>
+<p>دکمه‌ها و دوربین خودشان از شخصیت به وسیله می‌روند. تا وقتی کسی داخلش نیست، پارک‌شده و با موتور خاموش منتظر می‌ماند. روی رایانه: کلید E.</p>
+<h2 id="conducteur">دیدن راننده</h2>
+<p>تنظیم <strong>راننده</strong> دو گزینه دارد: <strong>پنهان</strong> (شخصیت داخل وسیله ناپدید می‌شود) یا <strong>نمایان</strong> (نشسته روی آن دیده می‌شود، برای موتور یا کارتینگ).</p>
+<figure class="capture"><img src="../img/monter_2.jpg" alt="راننده: نمایان. شوالیه روی موتور نشسته است" loading="lazy"><figcaption>راننده: نمایان. شوالیه روی موتور نشسته است</figcaption></figure>
+<div class="method"><ul><li><strong>ارتفاع صندلی (m)</strong>: شخصیت را روی صندلی بالا یا پایین می‌برد.</li><li><strong>صندلی به جلو (m)</strong>: او را جلو می‌برد، یا با عدد منفی عقب.</li></ul></div>
+<p class="tip">💡 شخصیت می‌نشیند اگر مدل سه‌بعدی‌اش انیمیشنی داشته باشد که نامش با <code>Sit</code> شروع شود. شوالیهٔ آماده یکی دارد. وگرنه ایستاده می‌ماند.</p>
+<h2 id="bouton">دکمهٔ خودت</h2>
+<p>در صحنهٔ HUD یک <strong>دکمه عمل</strong> اضافه کن و در <strong>این دکمه انجام می‌دهد</strong> گزینهٔ <strong>سوار / پیاده</strong> را انتخاب کن. جای دکمهٔ آماده را می‌گیرد.</p>
+<p>دکمه‌های دیگرت فقط وقتی به کار می‌آیند دیده می‌شوند: پدال‌ها پشت فرمان، پرش هنگام پیاده‌روی.</p>
+<h2 id="noeuds">با گره‌ها</h2>
+<p>گرهٔ <strong>هنگام سوار / پیاده شدن (3D)</strong> در آن لحظه هر چه بخواهی اجرا می‌کند: یک پیام، یک صدا، یک موسیقی.</p>
+<figure class="capture"><img src="../img/monter/fa/monte.png" alt="یک پیام وقتی شخصیت سوار ماشین می‌شود" loading="lazy"><figcaption>یک پیام وقتی شخصیت سوار ماشین می‌شود</figcaption></figure>
+<div class="method"><ul><li><strong>هنگام سوار / پیاده شدن (3D)</strong>: وسیله را انتخاب کن، سپس <strong>سوار شدن</strong> یا <strong>پیاده شدن</strong>.</li><li><strong>سوار / پیاده (3D)</strong>: یک شخصیت را سوار یا پیاده می‌کند. <strong>یکی از این دو</strong>: اگر داخل باشد پیاده می‌شود، وگرنه سوار می‌شود.</li><li><strong>اگر در وسیلهٔ نقلیه است (3D)</strong>: دو خروجی، بله و نه. مثال: نگهبان به بازیکنی که در ماشین است حمله نمی‌کند.</li></ul></div>
+<p>با <strong>سوار شدن (حتی از دور)</strong>، شخصیت حتی از آن سر صحنه هم سوار می‌شود. مثال: لمس ماشین برای سوار شدن.</p>
+<figure class="capture"><img src="../img/monter/fa/toucher.png" alt="برای سوار شدن، لمس ماشین کافی است" loading="lazy"><figcaption>برای سوار شدن، لمس ماشین کافی است</figcaption></figure>
+<h2 id="souci">اگر کار نمی‌کند</h2>
+<div class="method"><ul><li><strong>دکمه‌ای نیست</strong>: نزدیک‌تر برو و ببین خانه تیک خورده باشد.</li><li><strong>هنوز دکمه‌ای نیست</strong>: شخصیت باید روی <strong>شخصیت (جوی‌استیک، پرش)</strong> باشد و <strong>کنترل‌ها</strong> او روی <strong>هیچ</strong> نباشد.</li><li><strong>ماشین بدون من راه می‌افتد</strong>: خانهٔ <strong>می‌شود سوار شد</strong> تیک نخورده است.</li><li><strong>موتور پارک‌شده هنوز راننده دارد</strong>: از نسخه‌ای قدیمی‌تر است. فایلش را در <strong>Assets</strong> پاک کن و دوباره اضافه‌اش کن.</li><li><strong>هیچ‌کدام در 2D نیست</strong>: وسیله‌های نقلیه فقط در صحنهٔ سه‌بعدی هستند.</li></ul></div>
+<h2 id="plus">برای ادامه</h2>
+<p>در <strong>نمونه‌ها</strong>، «سوار شدن به وسیلهٔ نقلیه» را باز کن: یک شوالیه، یک کامیون و یک موتور پرنده. این‌ها را هم بخوان: <a href="voiture.html">ساختن ماشین</a> و <a href="vaisseau.html">ساختن موتور پرنده</a>.</p>
+<p class="tip">🚀 <strong>YopNext مرتب بهتر می‌شود!</strong> شاید کمی از این راهنما جلوتر باشد: ممکن است جای دکمه‌ای عوض شده باشد یا چیز تازه‌ای هنوز توضیح داده نشده باشد. می‌خواهید امتحان کنید، سؤال یا ایده‌ای دارید؟ در <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> به ما سر بزنید، با کمال میل پاسخ می‌دهیم.</p>
+</main>
+<footer>YopNext · سوار شدن به وسیلهٔ نقلیه (3D)<br><a href="../../confidentialite.html#en">حریم خصوصی</a></footer>
+</body>
+</html>

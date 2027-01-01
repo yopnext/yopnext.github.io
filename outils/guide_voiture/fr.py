@@ -57,6 +57,7 @@ BLOCS = [
   "**{N:Compteur de vitesse}** : ajoute-le dans ta scène HUD. Il montre la vitesse de l'objet que la caméra suit.",
  ]),
  ('img', 'voiture_4.jpg', "Elle saute du tremplin"),
+ ('p', 'Ton personnage peut aussi monter dans la voiture et en descendre (version 319) : lis [Monter dans un véhicule](guide:monter).'),
 
  ('h2', "Si ça ne marche pas", 'souci'),
  ('ul', [

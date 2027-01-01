@@ -52,6 +52,7 @@ BLOCS = [
   "**{N:Remettre sur la piste}** : elle est reposée au milieu du circuit, à l'arrêt, dans le bon sens.",
  ]),
  ('att', "Un ordre dure jusqu'à **{N:Laisser conduire}**. Si le joueur ne peut plus conduire, c'est ce nœud qui manque."),
+ ('p', 'Ton personnage peut aussi monter sur la moto et en descendre (version 319) : lis [Monter dans un véhicule](guide:monter).'),
 
  ('h2', 'Si ça ne marche pas', 'souci'),
  ('ul', [

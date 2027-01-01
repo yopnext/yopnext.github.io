@@ -92,6 +92,9 @@ N_LAMPE: Cambia la forza di una lampada, una torcia o un proiettore: 0 = spenta,
 N_TURBO: Un'auto o una navetta supera la sua velocità massima per questo tempo, anche senza toccare l'acceleratore. Frenare interrompe l'effetto. Versione 318.
 N_VEHICULE: Guida un'auto o una navetta al posto del giocatore. L'ordine dura fino a {N:Laisser conduire}. {N:Remettre sur la piste}: di nuovo al centro del circuito, ferma, nel verso giusto. Versione 318.
 N_TOUR_COURSE: Parte ogni volta che questo veicolo finisce un giro del circuito di {N:Suivre le parcours}. Versione 318.
+N_MONTER: Fa salire questo personaggio su questo veicolo, o lo fa scendere. {N:Monter (si à côté)}: se è troppo lontano non succede niente. {N:L'un ou l'autre}: scende se è dentro, altrimenti sale. Versione 319.
+N_MONTE: Parte quando un personaggio sale su questo veicolo o ne scende. {N:L'objet concerné} è il personaggio, {N:L'autre objet} il veicolo. Versione 319.
+N_SI_DANS: Sì se questo personaggio è in un veicolo. Dopo il «sì», l'oggetto coinvolto è il veicolo. Versione 319.
 N_V_COURSE: Dà la posizione, il giro, i giri finiti, il numero di concorrenti o la distanza dalla pista, in una gara fatta con {N:Suivre le parcours}. Versione 318.
 N_PF_CASSER: Burattino fisico: rompe i giunti che tengono questo pezzo (il suo nome), che cade. Vuoto = tutti i giunti. Versione 300.
 N_PF_MOTEUR: Burattino fisico: regola il motore che tiene questo pezzo (vuoto = tutti). Giri al secondo; un numero negativo gira al contrario. Per una cerniera che punta a un angolo: quell'angolo in gradi. Versione 300.
