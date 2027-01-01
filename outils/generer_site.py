@@ -85,7 +85,12 @@ GUIDES = [
 # PAGES POUR DÉBUTANTS (01/01/2027, référencement) : une page = ce que quelqu'un qui ne connaît pas YopNext tape dans un moteur de recherche. Mêmes textes et mêmes blocs qu'une aide
 # (outils/<dossier>/<langue>.py), mais l'adresse est dans la langue de la page, et une langue absente d'ici n'a pas encore la page.
 DEBUTANTS = [
-    ('premier-jeu', 'page_premier_jeu', {'fr': 'fr/creer-jeu-android-sans-programmer.html'}),
+    ('premier-jeu', 'page_premier_jeu', {
+        'fr': 'fr/creer-jeu-android-sans-programmer.html', 'en': 'en/create-android-game-without-coding.html', 'es': 'es/crear-juego-android-sin-programar.html',
+        'de': 'de/android-spiel-erstellen-ohne-programmieren.html', 'it': 'it/creare-gioco-android-senza-programmare.html', 'pt': 'pt/criar-jogo-android-sem-programar.html',
+        'ru': 'ru/sozdat-igru-android-bez-programmirovaniya.html', 'id': 'id/membuat-game-android-tanpa-coding.html', 'tr': 'tr/kodlama-bilmeden-android-oyunu-yapma.html',
+        'zh': 'zh/create-android-game-without-coding.html', 'ja': 'ja/create-android-game-without-coding.html', 'ar': 'ar/create-android-game-without-coding.html',
+        'fa': 'fa/create-android-game-without-coding.html'}),
 ]
 PAGES_DEBUTANTS = {nom: pages for nom, _, pages in DEBUTANTS}
 

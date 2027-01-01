@@ -38,6 +38,7 @@ YopNext pages:
 
 YopNext help pages (step by step, with screenshots):
 
+- [Make an Android game without coding: your first game, step by step](https://yopnext.github.io/en/create-android-game-without-coding.html): Make a real little Android game without writing code, right on your tablet or phone: a hero who runs and jumps, coins, a score, then your own APK.
 - [The YopNext home screen](https://yopnext.github.io/guides/en/accueil.html): The first screen of YopNext: find your projects, create a game, open an example, install a module, and set the language or the size of the buttons.
 - [The basics with nodes](https://yopnext.github.io/guides/en/bases.html): Mini cards for beginners in YopNext: move an object, jump, score, lives, change scene, play a sound… A picture of the connected nodes and their settings.
 - [YopNext essentials: files, units, positions](https://yopnext.github.io/guides/en/essentiel.html): The files YopNext can read (images, sounds, music, 3D, videos, fonts), the units (metres, seconds, degrees), the centre of the scene and of objects, the limits.
@@ -83,6 +84,7 @@ YopNext help pages (step by step, with screenshots):
 - [YopNext on PC (Windows): install it, export an .exe](https://yopnext.github.io/guides/en/pc.html): YopNext also exists for PCs running Windows 10 and 11: install the PC version, move a project from tablet to PC, and export your game as an .exe.
 
 The YopNext pages exist in its 13 languages: the home page is at the root in English and at <language code>/ in the others, the help pages at guides/<language code>/<page>.html (codes: fr, en, es, de, it, pt, ru, id, tr, zh, ja, ar, fa). The full text of these help pages is in llms-full.txt.
+The beginner tutorial has its own address in each language: https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html, https://yopnext.github.io/en/create-android-game-without-coding.html, https://yopnext.github.io/es/crear-juego-android-sin-programar.html, https://yopnext.github.io/de/android-spiel-erstellen-ohne-programmieren.html, https://yopnext.github.io/it/creare-gioco-android-senza-programmare.html, https://yopnext.github.io/pt/criar-jogo-android-sem-programar.html, https://yopnext.github.io/ru/sozdat-igru-android-bez-programmirovaniya.html, https://yopnext.github.io/id/membuat-game-android-tanpa-coding.html, https://yopnext.github.io/tr/kodlama-bilmeden-android-oyunu-yapma.html, https://yopnext.github.io/zh/create-android-game-without-coding.html, https://yopnext.github.io/ja/create-android-game-without-coding.html, https://yopnext.github.io/ar/create-android-game-without-coding.html, https://yopnext.github.io/fa/create-android-game-without-coding.html.
 
 
 ## YopNext compared to other engines

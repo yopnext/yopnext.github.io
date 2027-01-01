@@ -10,7 +10,19 @@
 <meta property="og:description" content="Crée un vrai petit jeu Android sans écrire de code, directement sur ta tablette ou ton téléphone : un héros qui court et saute, des pièces, un score, puis ton APK.">
 <meta property="og:image" content="https://yopnext.github.io/img/logo.png">
 <link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
-<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/es/crear-juego-android-sin-programar.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/de/android-spiel-erstellen-ohne-programmieren.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/it/creare-gioco-android-senza-programmare.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/pt/criar-jogo-android-sem-programar.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/ru/sozdat-igru-android-bez-programmirovaniya.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/id/membuat-game-android-tanpa-coding.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/tr/kodlama-bilmeden-android-oyunu-yapma.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/zh/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/ja/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/ar/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/fa/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
 <link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
 <meta name="twitter:card" content="summary">
 <meta property="og:site_name" content="YopNext">
@@ -122,48 +134,48 @@ main [id] { scroll-margin-top: 5rem; }
 <header>
 <h1>Créer un jeu Android sans programmer : ton premier jeu, étape par étape</h1>
 <p>Tutoriel pour débutants · rien à savoir avant · gratuit</p>
-
+<p class="langues" dir="ltr"><strong>Français</strong> · <a href="../en/create-android-game-without-coding.html" hreflang="en">English</a> · <a href="../es/crear-juego-android-sin-programar.html" hreflang="es">Español</a> · <a href="../de/android-spiel-erstellen-ohne-programmieren.html" hreflang="de">Deutsch</a> · <a href="../it/creare-gioco-android-senza-programmare.html" hreflang="it">Italiano</a> · <a href="../pt/criar-jogo-android-sem-programar.html" hreflang="pt">Português</a> · <a href="../ru/sozdat-igru-android-bez-programmirovaniya.html" hreflang="ru">Русский</a> · <a href="../id/membuat-game-android-tanpa-coding.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/kodlama-bilmeden-android-oyunu-yapma.html" hreflang="tr">Türkçe</a> · <a href="../zh/create-android-game-without-coding.html" hreflang="zh">中文</a> · <a href="../ja/create-android-game-without-coding.html" hreflang="ja">日本語</a> · <a href="../ar/create-android-game-without-coding.html" hreflang="ar">العربية</a> · <a href="../fa/create-android-game-without-coding.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
 <p class="depuis">On utilise <strong>YopNext</strong>, un moteur de jeu gratuit qui s'installe sur Android (version 8 ou plus) ou sur un PC Windows. <a href="index.html#essai">Télécharger YopNext</a></p>
-<figure class="capture"><img src="../guides/img/premier_jeu_0.jpg" alt="Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces" loading="lazy"><figcaption>Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/0.jpg" alt="Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces" loading="lazy"><figcaption>Le jeu que tu vas créer : un lutin court, saute et attrape 3 pièces</figcaption></figure>
 <p>Oui, on peut créer un jeu Android <strong>sans savoir programmer</strong> et même <strong>sans ordinateur</strong>. Dans YopNext, tu poses des objets dans une scène, puis tu relies de petites cartes, les <strong>nœuds</strong>, pour dire ce qui se passe : « quand le lutin touche une pièce, la pièce disparaît ».</p>
 <p>À la fin de cette page, tu auras un petit jeu complet, que tu pourras installer sur ton téléphone et donner à tes amis.</p>
 <h2 id="projet">1. Créer le projet</h2>
 <div class="method"><ol><li>Installe YopNext avec le <a href="index.html#essai">bouton de téléchargement</a>, puis ouvre-le.</li><li>Touche <strong>+ Créer un projet...</strong> et écris le nom de ton jeu.</li><li>Garde <strong>2D</strong> et <strong>Paysage (couché)</strong>, puis touche <strong>Créer</strong>.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_1.jpg" alt="Un nouveau projet en 2D" loading="lazy"><figcaption>Un nouveau projet en 2D</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/1.jpg" alt="Un nouveau projet en 2D" loading="lazy"><figcaption>Un nouveau projet en 2D</figcaption></figure>
 <p>Le <strong>cadre jaune</strong> montre ce que verra le joueur. Ton travail s'enregistre tout seul.</p>
 <h2 id="sol">2. Poser le sol</h2>
 <div class="method"><ol><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Formes de base</strong>, <strong>Carré</strong> et <strong>Ajouter</strong>.</li><li>À droite, dans <strong>Réglages</strong>, touche la petite <strong>chaîne</strong> à côté de <strong>Largeur, hauteur</strong> pour l'éteindre : la largeur et la hauteur se règlent alors séparément.</li><li>Écris ces nombres : X = <code>0</code>, Y = <code>-4</code>, largeur = <code>16</code>, hauteur = <code>1</code>.</li><li>Descends un peu dans <strong>Réglages</strong>, touche <strong>Couleur</strong> et choisis un vert.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_2.jpg" alt="Le sol remplit le bas du cadre jaune" loading="lazy"><figcaption>Le sol remplit le bas du cadre jaune</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/2.jpg" alt="Le sol remplit le bas du cadre jaune" loading="lazy"><figcaption>Le sol remplit le bas du cadre jaune</figcaption></figure>
 <p class="tip">💡 Un carré est déjà réglé sur <strong>Solide (ne bouge pas)</strong> : le héros pourra marcher dessus. Les distances sont en mètres, et le point 0, 0 est au milieu du cadre.</p>
 <h2 id="heros">3. Ajouter le héros</h2>
 <div class="method"><ol><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Formes de base</strong>, <strong>Image</strong> et <strong>Ajouter</strong>. Un bandeau s'ouvre en bas.</li><li>Dans le menu du bandeau, choisis <strong>Images fournies</strong>, touche le <strong>Lutin</strong>, puis ferme le bandeau avec la croix.</li><li>Place-le : X = <code>-5</code>, Y = <code>-2.9</code>.</li><li>Descends dans <strong>Réglages</strong> jusqu'à <strong>Comportement</strong>. Touche <strong>Tombe (gravité)</strong> et choisis <strong>Personnage de plateforme</strong>.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_3.jpg" alt="Un seul choix, et le lutin sait courir et sauter" loading="lazy"><figcaption>Un seul choix, et le lutin sait courir et sauter</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/3.jpg" alt="Un seul choix, et le lutin sait courir et sauter" loading="lazy"><figcaption>Un seul choix, et le lutin sait courir et sauter</figcaption></figure>
 <p>Touche <strong>▶  Jouer</strong>, en haut à droite. Les boutons <strong>&lt;</strong>, <strong>&gt;</strong> et <strong>Saut</strong> sont déjà là : ton lutin court et saute ! Touche <strong>Arrêter</strong> pour revenir.</p>
 <p class="tip">💡 Tu as tes propres dessins ? Choisis <strong>Mes images</strong> dans le même menu.</p>
 <h2 id="pieces">4. Ajouter trois pièces</h2>
 <div class="method"><ol><li>Ajoute une <strong>Pièce</strong>, de la même façon que le lutin.</li><li>Dans la case <strong>Tag</strong>, tout en haut de <strong>Réglages</strong>, écris <code>piece</code>. Un tag est une étiquette : il dira au jeu que cet objet est une pièce.</li><li>Mets sa largeur à <code>1</code>, puis place-la : X = <code>-1</code>, Y = <code>-2</code>.</li><li>Touche <strong>Dupliquer</strong> : la copie a déjà le même tag. Place-la : X = <code>2</code>, Y = <code>-1.5</code>. Il faudra sauter pour l'avoir.</li><li>Touche <strong>Dupliquer</strong> encore une fois : X = <code>5</code>, Y = <code>-2</code>.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_4.jpg" alt="Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)" loading="lazy"><figcaption>Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/4.jpg" alt="Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)" loading="lazy"><figcaption>Les trois pièces portent le même tag : piece (la troisième est cachée par la fenêtre, à droite)</figcaption></figure>
 <h2 id="score">5. Afficher le score</h2>
 <p>Le score est un nombre que le jeu doit retenir. On le range dans une <strong>variable</strong> : une boîte avec un nom.</p>
 <div class="method"><ol><li>À gauche, touche <strong>Variables...</strong>, puis <strong>+ Variable</strong>.</li><li>Écris le nom <code>score</code>, ne change rien d'autre, et touche <strong>Valider</strong>. Ferme la fenêtre.</li><li>Touche <strong>+ Ajouter...</strong>, puis <strong>Textes</strong>, <strong>Texte</strong> et <strong>Ajouter</strong>. Place-le en haut : X = <code>0</code>, Y = <code>3.5</code>.</li><li>Dans la case <strong>Le texte</strong>, écris <code>Score : {score}</code>.</li></ol></div>
 <p class="tip">💡 Pendant le jeu, <code>{score}</code> est remplacé tout seul par le nombre. Garde bien les accolades { }.</p>
 <h2 id="noeuds">6. Ramasser les pièces avec 3 nœuds</h2>
 <p>C'est ici que d'autres écriraient du code. Toi, tu relies trois cartes. Touche <strong>Nœuds</strong>, en haut.</p>
-<figure class="capture"><img src="../guides/img/premier_jeu_5.jpg" alt="« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »" loading="lazy"><figcaption>« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/5.jpg" alt="« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »" loading="lazy"><figcaption>« Quand le lutin touche une pièce, détruire la pièce, puis ajouter 1 au score »</figcaption></figure>
 <div class="method"><ol><li>Touche le gros <strong>+</strong>, puis <strong>Quand touche un tag</strong> dans <strong>Événements</strong>. Sur la carte, choisis <strong>Lutin</strong> ; touche la case <strong>Tag</strong>, puis <strong>piece</strong> dans la liste, et ferme avec la croix.</li><li>Pose le doigt sur la petite flèche à droite de la carte, tire le fil vers la droite et lâche dans le vide. Le menu s'ouvre : choisis <strong>Objets</strong>, puis <strong>Détruire</strong>. Les deux cartes sont déjà reliées !</li><li>Sur <strong>Détruire</strong>, choisis <strong>L'objet concerné</strong> : c'est la pièce qui vient d'être touchée.</li><li>Tire un fil depuis <strong>Détruire</strong> : <strong>Variables</strong>, puis <strong>Ajouter à variable</strong>. Elle ajoute déjà 1 à <strong>score</strong>.</li></ol></div>
 <p>Touche <strong>▶  Jouer</strong> : les pièces disparaissent et le score monte.</p>
 <h2 id="gagne">7. Afficher « Gagné ! »</h2>
 <div class="method"><ol><li>Tire un fil depuis <strong>Ajouter à variable</strong> : <strong>Conditions</strong>, puis <strong>Si variable</strong>.</li><li>Garde <strong>score</strong> et <strong>est au moins</strong>, et remplace <code>0</code> par <code>3</code>.</li><li>Tire un fil depuis la sortie <strong>oui</strong> : <strong>Affichage et sons</strong>, puis <strong>Afficher</strong>. Écris <code>Gagné !</code> dans la case.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_6.jpg" alt="Si le score est au moins 3, afficher « Gagné ! »" loading="lazy"><figcaption>Si le score est au moins 3, afficher « Gagné ! »</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/6.jpg" alt="Si le score est au moins 3, afficher « Gagné ! »" loading="lazy"><figcaption>Si le score est au moins 3, afficher « Gagné ! »</figcaption></figure>
 <h2 id="ciel">8. Mettre un ciel bleu</h2>
 <p>Reviens sur <strong>Scène</strong>, puis touche <strong>Réglages de la scène...</strong>, l'onglet <strong>Ambiance</strong>, et <strong>Changer</strong> à côté de <strong>Fond pendant le jeu</strong>. Choisis un bleu.</p>
-<figure class="capture"><img src="../guides/img/premier_jeu_8.jpg" alt="Trois pièces : c&#x27;est gagné !" loading="lazy"><figcaption>Trois pièces : c'est gagné !</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/8.jpg" alt="Trois pièces : c&#x27;est gagné !" loading="lazy"><figcaption>Trois pièces : c'est gagné !</figcaption></figure>
 <h2 id="apk">9. Créer l'APK de ton jeu</h2>
 <p>Un <strong>APK</strong> est le fichier qui installe un jeu sur Android. YopNext le fabrique directement sur ta tablette ou ton téléphone, sans ordinateur.</p>
 <div class="method"><ol><li>Touche <strong>Projet</strong>, puis <strong>Publier le jeu (APK, page web)...</strong></li><li>Vérifie le nom du jeu et touche <strong>Exporter le jeu en APK (Android)</strong>. Choisis où ranger le fichier.</li><li>Ouvre le fichier pour installer ton jeu. Android demande une autorisation : c'est normal pour un jeu qui ne vient pas du Play Store.</li></ol></div>
-<figure class="capture"><img src="../guides/img/premier_jeu_7.jpg" alt="Un APK pour Android, ou une page web qui s&#x27;ouvre partout" loading="lazy"><figcaption>Un APK pour Android, ou une page web qui s'ouvre partout</figcaption></figure>
+<figure class="capture"><img src="../guides/img/premier_jeu/fr/7.jpg" alt="Un APK pour Android, ou une page web qui s&#x27;ouvre partout" loading="lazy"><figcaption>Un APK pour Android, ou une page web qui s'ouvre partout</figcaption></figure>
 <p class="tip">💡 Tu travailles sur PC ? L'APK se fait depuis un appareil Android : <a href="../guides/fr/pc.html#passer">passe ton projet de l'un à l'autre</a>. Le PC, lui, peut créer un jeu Windows (.exe) ou une page web.</p>
 <h2 id="questions">Questions fréquentes</h2>
 <div class="method"><ul><li><strong>Est-ce vraiment gratuit ?</strong> Oui, YopNext se télécharge gratuitement et ne contient aucune publicité.</li><li><strong>Faut-il un ordinateur ?</strong> Non. Tout ce tutoriel se fait au doigt, sur une tablette ou un téléphone.</li><li><strong>Peut-on faire un jeu en 3D ?</strong> Oui, avec les mêmes nœuds : au départ, choisis <strong>3D</strong> au lieu de 2D.</li><li><strong>Comment donner mon jeu à un ami ?</strong> Envoie-lui le fichier APK : il n'a pas besoin de YopNext pour jouer.</li><li><strong>Peut-on publier le jeu sur Google Play ?</strong> Pas directement : Google Play demande un autre format, l'AAB, que YopNext ne fabrique pas encore. Tu peux partager l'APK ou la page web.</li></ul></div>

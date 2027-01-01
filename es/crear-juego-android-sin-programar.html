@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crear un juego para Android sin programar: tu primer juego, paso a paso | YopNext</title>
+<meta name="description" content="Crea un pequeño juego Android de verdad sin escribir código, en tu tableta o teléfono: un héroe que corre y salta, monedas, una puntuación y tu propio APK.">
+<link rel="canonical" href="https://yopnext.github.io/es/crear-juego-android-sin-programar.html">
+<meta property="og:title" content="Crear un juego para Android sin programar: tu primer juego, paso a paso | YopNext">
+<meta property="og:description" content="Crea un pequeño juego Android de verdad sin escribir código, en tu tableta o teléfono: un héroe que corre y salta, monedas, una puntuación y tu propio APK.">
+<meta property="og:image" content="https://yopnext.github.io/img/logo.png">
+<link rel="alternate" hreflang="fr" href="https://yopnext.github.io/fr/creer-jeu-android-sans-programmer.html">
+<link rel="alternate" hreflang="en" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="es" href="https://yopnext.github.io/es/crear-juego-android-sin-programar.html">
+<link rel="alternate" hreflang="de" href="https://yopnext.github.io/de/android-spiel-erstellen-ohne-programmieren.html">
+<link rel="alternate" hreflang="it" href="https://yopnext.github.io/it/creare-gioco-android-senza-programmare.html">
+<link rel="alternate" hreflang="pt" href="https://yopnext.github.io/pt/criar-jogo-android-sem-programar.html">
+<link rel="alternate" hreflang="ru" href="https://yopnext.github.io/ru/sozdat-igru-android-bez-programmirovaniya.html">
+<link rel="alternate" hreflang="id" href="https://yopnext.github.io/id/membuat-game-android-tanpa-coding.html">
+<link rel="alternate" hreflang="tr" href="https://yopnext.github.io/tr/kodlama-bilmeden-android-oyunu-yapma.html">
+<link rel="alternate" hreflang="zh" href="https://yopnext.github.io/zh/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ja" href="https://yopnext.github.io/ja/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="ar" href="https://yopnext.github.io/ar/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="fa" href="https://yopnext.github.io/fa/create-android-game-without-coding.html">
+<link rel="alternate" hreflang="x-default" href="https://yopnext.github.io/en/create-android-game-without-coding.html">
+<link rel="alternate" type="text/plain" title="For AI assistants" href="https://yopnext.github.io/llms.txt">
+<meta name="twitter:card" content="summary">
+<meta property="og:site_name" content="YopNext">
+<link rel="icon" href="../img/icone.png">
+<link rel="stylesheet" href="../guides/guide.css">
+<style>
+.essai { text-align: center; margin: 1.4rem 0; scroll-margin-top: 7rem; }
+.essai .titre { margin: 0 0 0.7rem; font-size: 1.15rem; font-weight: 700; color: var(--text); }
+.essai .boutons { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem 1.4rem; }
+.essai .bouton { display: inline-block; padding: 0.8rem 1.6rem; border-radius: 999px; background: var(--teal); color: #10141a; font-weight: 700;
+ font-size: 1.1rem; text-decoration: none; }
+.essai .bouton:hover { filter: brightness(1.1); }
+.essai .infos { margin: 0.6rem 0 0; font-weight: 600; color: var(--text); }
+.essai .note { margin: 0.4rem 0 0; font-size: 0.9rem; color: var(--text-dim); }
+.yn-barre { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; gap: 0.8rem; flex-wrap: wrap;
+ padding: 0.5rem 1rem; background: #11151b; border-bottom: 1px solid var(--bordure); }
+.yn-barre .marque { display: flex; align-items: center; text-decoration: none; }
+.yn-barre .marque img { height: 36px; width: auto; }
+.yn-barre .retour { margin-left: auto; font-size: 0.9rem; }
+.yn-barre details { position: relative; }
+.yn-barre summary { list-style: none; cursor: pointer; padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px;
+ font-weight: 600; color: var(--text); }
+.yn-barre .liste details summary, .yn-barre details[open] .liste details summary { border: 0; border-radius: 6px; padding: 0.6rem 0.7rem; color: var(--text); }
+.yn-barre .liste details[open] summary { color: var(--ambre) !important; }
+.yn-barre .liste details a { margin-inline-start: 1.2rem; }
+.yn-barre .liste summary::after, .themes summary::after { content: '▾'; float: inline-end; color: var(--teal); }
+.yn-barre .liste details[open] summary::after, .themes details[open] summary::after { content: '▴'; }
+.themes { margin: 1rem 0 1.6rem; scroll-margin-top: 5rem; }
+.themes details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; }
+.themes summary { list-style: none; cursor: pointer; padding: 0.9rem 1rem; font-size: 1.1rem; font-weight: 700; color: var(--text); }
+.questions details { background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; margin-bottom: 0.6rem; padding: 0 1rem; }
+.questions summary { cursor: pointer; padding: 0.8rem 0; font-weight: 700; color: var(--text); }
+.questions details p { margin: 0 0 1rem; }
+.themes summary::-webkit-details-marker { display: none; }
+.themes details[open] { border-color: var(--teal); }
+.themes details[open] summary { color: var(--ambre); border-bottom: 1px solid var(--bordure); }
+.themes a { display: block; padding: 0.75rem 1rem; text-decoration: none; color: var(--teal); border-bottom: 1px solid var(--bordure); }
+.themes a:last-child { border-bottom: 0; }
+.themes a:hover { background: var(--survol); }
+.themes a b { display: block; }
+.themes a span { color: var(--text-dim); font-size: 0.93rem; }
+.theme-titre { font-size: 1.5rem; font-weight: 700; color: var(--text) !important; margin: 3rem 0 0; }
+.remonter { position: fixed; bottom: 1rem; inset-inline-end: 1rem; z-index: 9; width: 3rem; height: 3rem; line-height: 3rem; text-align: center;
+ border-radius: 50%; background: var(--teal); color: #10141a !important; font-size: 1.4rem; font-weight: 700; text-decoration: none; }
+.yn-barre summary::-webkit-details-marker { display: none; }
+.yn-barre details[open] summary { border-color: var(--teal); color: var(--teal); }
+.yn-barre .chercher { padding: 0.3rem 0.9rem; border: 1px solid var(--bordure); border-radius: 999px; text-decoration: none; color: var(--text); font-weight: 600; }
+.yn-barre .chercher[aria-current] { border-color: var(--teal); color: var(--teal); }
+.yn-barre .liste { position: absolute; left: 0; top: calc(100% + 6px); min-width: 260px; max-width: 86vw; background: var(--card);
+ max-height: 75vh; overflow-y: auto; width: 340px;
+ border: 1px solid var(--bordure); border-radius: 10px; padding: 0.4rem; box-shadow: 0 8px 24px rgba(0,0,0,0.5); }
+.yn-barre .liste a { display: block; padding: 0.5rem 0.7rem; border-radius: 6px; text-decoration: none; color: var(--text); }
+.yn-barre .liste a:hover, .yn-barre .liste a.ici { background: var(--survol); color: var(--teal); }
+.accroche { font-size: 1.15rem; color: var(--text) !important; }
+.bloc-yn { background: linear-gradient(160deg, #262d38, #1c2129); border: 1px solid var(--bordure); border-radius: 14px;
+ padding: 1.2rem 1.4rem; margin-top: 1.6rem; }
+.bloc-yn h2 { margin-top: 0; border: 0; font-size: 1.35rem; }
+.bloc-yn .icone { font-size: 1.6rem; margin-right: 0.4rem; }
+.bloc-yn ul { padding-left: 1.2rem; margin-bottom: 0; }
+.bloc-yn li { margin-bottom: 0.45rem; }
+.renpy { font-style: italic; color: var(--text-dim); border-left: 3px solid var(--teal); padding-left: 0.9rem; margin-top: 1rem; }
+.titre-yn { font-size: 1.35rem; margin: 0 0 0.5rem; }
+.presente { font-size: 1.08rem; }
+.logo-yn { display: block; max-width: min(420px, 90%); height: auto; margin: 0 auto 0.6rem; }
+.cartes { display: grid; gap: 0.8rem; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); margin-top: 1rem; }
+.cartes a { display: block; background: var(--card); border: 1px solid var(--bordure); border-radius: 10px; padding: 0.9rem 1rem;
+ text-decoration: none; color: var(--text-dim); }
+.cartes a:hover { border-color: var(--teal); }
+.cartes b { display: block; color: var(--teal); margin-bottom: 0.3rem; }
+pre { background: #10182c; color: #ffd98a; border: 1px solid #2c3a5e; border-radius: 8px; padding: 12px 14px; overflow-x: auto;
+ font-size: 0.95em; line-height: 1.45; direction: ltr; text-align: left; }
+pre code { background: none; border: 0; padding: 0; color: inherit; font-size: 1em; }
+table.ordres { width: 100%; border-collapse: collapse; margin: 12px 0 24px; }
+table.ordres th { text-align: left; padding: 6px 8px; border-bottom: 2px solid #2c3a5e; }
+table.ordres td { padding: 6px 8px; border-bottom: 1px solid #2c3a5e; vertical-align: top; }
+table.ordres td:first-child { white-space: nowrap; }
+table.fiche td:first-child { font-weight: bold; white-space: normal; }
+table.ordres tr.titre td { font-weight: bold; padding-top: 16px; border-bottom: 2px solid #2c3a5e; }
+html[dir="rtl"] .bloc-yn ul { padding-left: 0; padding-right: 1.2rem; }
+html[dir="rtl"] .bloc-yn .icone { margin-right: 0; margin-left: 0.4rem; }
+html[dir="rtl"] .renpy { border-left: 0; border-right: 3px solid var(--teal); padding-left: 0; padding-right: 0.9rem; }
+html[dir="rtl"] .yn-barre .retour { margin-left: 0; margin-right: auto; }
+html[dir="rtl"] .yn-barre .liste { left: auto; right: 0; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] table.ordres th { text-align: right; }
+html[dir="rtl"] code { direction: ltr; unicode-bidi: isolate; }
+html[dir="rtl"] .tip { border-left: 0; border-right: 4px solid var(--ambre); }
+main [id] { scroll-margin-top: 5rem; }
+@media (max-width: 640px) { .yn-barre > details { position: static; } .yn-barre .liste, html[dir="rtl"] .yn-barre .liste { left: 0.5rem; right: 0.5rem; width: auto; max-width: none; }
+  main [id], .themes, .essai { scroll-margin-top: 7rem; }
+  table.ordres td:first-child { white-space: normal; }
+  table.fiche { font-size: 0.86em; } table.fiche td, table.fiche th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; } }
+</style>
+</head>
+<body>
+<nav class="yn-barre" aria-label="YopNext">
+<a class="marque" href="index.html"><img src="../img/logo_petit.png" alt="YopNext" width="67" height="36"></a>
+<details><summary>Ayuda ▾</summary><div class="liste">
+<details><summary>🚀 Empezar</summary><a href="../guides/es/accueil.html">La pantalla de inicio</a><a href="../guides/es/bases.html">Lo básico con los nodos</a><a href="../guides/es/essentiel.html">Lo esencial</a><a href="../guides/es/langue.html">Elegir el idioma</a></details>
+<details><summary>🧩 Nodos, variables y scripts</summary><a href="noeuds.html">🧩 Todos los nodos</a><a href="../guides/es/variables.html">Variables</a><a href="../guides/es/tableaux.html">Tablas de datos</a><a href="../guides/es/scripts.html">Los scripts en YopNext</a><a href="../guides/es/noeud-script.html">Crear un nodo con un script</a></details>
+<details><summary>🎮 Objetos y escenas</summary><a href="../guides/es/objet.html">Ajustes de un objeto</a><a href="../guides/es/parents.html">Padres y grupos</a><a href="../guides/es/comportement.html">Comportamiento</a><a href="../guides/es/zone.html">Zona de contacto</a><a href="../guides/es/zone-points.html">Zona de varios puntos</a><a href="../guides/es/grille-2d.html">La cuadrícula magnética (2D)</a><a href="../guides/es/pinceau-2d.html">Pintar un decorado (2D)</a><a href="../guides/es/parcours.html">Crear un recorrido</a><a href="../guides/es/pantin.html">Títere físico</a><a href="../guides/es/voiture.html">Hacer un coche (3D)</a><a href="../guides/es/vaisseau.html">Hacer una moto voladora (3D)</a><a href="../guides/es/course.html">Hacer una carrera (3D)</a><a href="../guides/es/prendre.html">Coger y lanzar un objeto</a><a href="../guides/es/prefab.html">Prefab</a><a href="../guides/es/interface.html">Botones e interfaz</a><a href="../guides/es/scene.html">Ajustes de la escena</a><a href="../guides/es/parallaxe.html">Fondo con paralaje</a><a href="../guides/es/lumieres.html">Ajustar las luces</a><a href="../guides/es/camera-3d.html">Cámara de una escena 3D</a><a href="../guides/es/bandeau.html">Mover, girar, inclinar (3D)</a><a href="../guides/es/grille.html">Construir con la cuadrícula (3D)</a><a href="../guides/es/terrain.html">Terreno 3D</a></details>
+<details><summary>🎨 Imágenes, textos y música</summary><a href="../guides/es/texte.html">Texto</a><a href="../guides/es/titres.html">Títulos</a><a href="../guides/es/retouche.html">Retoque</a><a href="../guides/es/animation.html">Animación</a><a href="../guides/es/animation-3d.html">Animación 3D</a><a href="../guides/es/particules.html">Efectos de partículas</a><a href="../guides/es/bruitages.html">Efectos de sonido</a><a href="../guides/es/musique.html">Música</a><a href="../guides/es/video.html">El vídeo</a></details>
+<details><summary>📖 Historias y retratos</summary><a href="../guides/es/novel.html">El modo Novel</a><a href="../guides/es/portrait.html">Retrato animado</a></details>
+<details><summary>📦 Compartir tu juego, YopNext en PC</summary><a href="../guides/es/projet.html">Menú Proyecto</a><a href="../guides/es/pc.html">YopNext en PC</a></details>
+</div></details>
+<a class="chercher" href="recherche.html">🔍 Buscar</a>
+<a class="retour" href="https://zinzin66.github.io/Yop2d-web/es/">← Yop2D</a>
+</nav>
+<header>
+<h1>Crear un juego para Android sin programar: tu primer juego, paso a paso</h1>
+<p>Tutorial para principiantes · no hace falta saber nada · gratis</p>
+<p class="langues" dir="ltr"><a href="../fr/creer-jeu-android-sans-programmer.html" hreflang="fr">Français</a> · <a href="../en/create-android-game-without-coding.html" hreflang="en">English</a> · <strong>Español</strong> · <a href="../de/android-spiel-erstellen-ohne-programmieren.html" hreflang="de">Deutsch</a> · <a href="../it/creare-gioco-android-senza-programmare.html" hreflang="it">Italiano</a> · <a href="../pt/criar-jogo-android-sem-programar.html" hreflang="pt">Português</a> · <a href="../ru/sozdat-igru-android-bez-programmirovaniya.html" hreflang="ru">Русский</a> · <a href="../id/membuat-game-android-tanpa-coding.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/kodlama-bilmeden-android-oyunu-yapma.html" hreflang="tr">Türkçe</a> · <a href="../zh/create-android-game-without-coding.html" hreflang="zh">中文</a> · <a href="../ja/create-android-game-without-coding.html" hreflang="ja">日本語</a> · <a href="../ar/create-android-game-without-coding.html" hreflang="ar">العربية</a> · <a href="../fa/create-android-game-without-coding.html" hreflang="fa">فارسی</a></p>
+</header>
+<main>
+<p class="depuis">Usamos <strong>YopNext</strong>, un motor de juegos gratuito que se instala en Android (versión 8 o posterior) o en un PC con Windows. <a href="index.html#essai">Descargar YopNext</a></p>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/0.jpg" alt="El juego que vas a crear: un duende corre, salta y atrapa 3 monedas" loading="lazy"><figcaption>El juego que vas a crear: un duende corre, salta y atrapa 3 monedas</figcaption></figure>
+<p>Sí, se puede crear un juego para Android <strong>sin saber programar</strong> e incluso <strong>sin ordenador</strong>. En YopNext colocas objetos en una escena y luego conectas pequeñas tarjetas, los <strong>nodos</strong>, para decir qué ocurre: «cuando el duende toca una moneda, la moneda desaparece».</p>
+<p>Al final de esta página tendrás un pequeño juego completo, que podrás instalar en tu teléfono y dar a tus amigos.</p>
+<h2 id="projet">1. Crear el proyecto</h2>
+<div class="method"><ol><li>Instala YopNext con el <a href="index.html#essai">botón de descarga</a> y ábrelo.</li><li>Toca <strong>+ Crear un proyecto...</strong> y escribe el nombre de tu juego.</li><li>Deja <strong>2D</strong> y <strong>Horizontal (tumbado)</strong>, y toca <strong>Crear</strong>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/1.jpg" alt="Un proyecto nuevo en 2D" loading="lazy"><figcaption>Un proyecto nuevo en 2D</figcaption></figure>
+<p>El <strong>marco amarillo</strong> muestra lo que verá el jugador. Tu trabajo se guarda solo.</p>
+<h2 id="sol">2. Poner el suelo</h2>
+<div class="method"><ol><li>Toca <strong>+ Añadir...</strong>, luego <strong>Formas básicas</strong>, <strong>Cuadrado</strong> y <strong>Añadir</strong>.</li><li>A la derecha, en <strong>Ajustes</strong>, toca la pequeña <strong>cadena</strong> junto a <strong>Ancho, alto</strong> para apagarla: así el ancho y el alto se ajustan por separado.</li><li>Escribe estos números: X = <code>0</code>, Y = <code>-4</code>, ancho = <code>16</code>, alto = <code>1</code>.</li><li>Baja un poco en <strong>Ajustes</strong>, toca <strong>Color</strong> y elige un verde.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/2.jpg" alt="El suelo ocupa la parte de abajo del marco amarillo" loading="lazy"><figcaption>El suelo ocupa la parte de abajo del marco amarillo</figcaption></figure>
+<p class="tip">💡 Un cuadrado ya viene como <strong>Sólido (no se mueve)</strong>: el héroe podrá caminar encima. Las distancias están en metros, y el punto 0, 0 está en el centro del marco.</p>
+<h2 id="heros">3. Añadir el héroe</h2>
+<div class="method"><ol><li>Toca <strong>+ Añadir...</strong>, luego <strong>Formas básicas</strong>, <strong>Imagen</strong> y <strong>Añadir</strong>. Se abre una banda abajo.</li><li>En el menú de la banda, elige <strong>Imágenes incluidas</strong>, toca <strong>Duende</strong> y cierra la banda con la cruz.</li><li>Colócalo: X = <code>-5</code>, Y = <code>-2.9</code>.</li><li>Baja en <strong>Ajustes</strong> hasta <strong>Comportamiento</strong>. Toca <strong>Cae (gravedad)</strong> y elige <strong>Personaje de plataformas</strong>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/3.jpg" alt="Una sola elección, y el duende sabe correr y saltar" loading="lazy"><figcaption>Una sola elección, y el duende sabe correr y saltar</figcaption></figure>
+<p>Toca <strong>▶  Jugar</strong>, arriba a la derecha. Los botones <strong>&lt;</strong>, <strong>&gt;</strong> y <strong>Salto</strong> ya están ahí: ¡tu duende corre y salta! Toca <strong>Detener</strong> para volver.</p>
+<p class="tip">💡 ¿Tienes tus propios dibujos? Elige <strong>Mis imágenes</strong> en el mismo menú.</p>
+<h2 id="pieces">4. Añadir tres monedas</h2>
+<div class="method"><ol><li>Añade una <strong>Moneda</strong>, igual que hiciste con el duende.</li><li>En la casilla <strong>Etiqueta</strong>, arriba del todo en <strong>Ajustes</strong>, escribe <code>coin</code>. Una etiqueta le dice al juego que este objeto es una moneda.</li><li>Pon su ancho en <code>1</code> y colócala: X = <code>-1</code>, Y = <code>-2</code>.</li><li>Toca <strong>Duplicar</strong>: la copia ya tiene la misma etiqueta. Colócala: X = <code>2</code>, Y = <code>-1.5</code>. Habrá que saltar para cogerla.</li><li>Toca <strong>Duplicar</strong> otra vez: X = <code>5</code>, Y = <code>-2</code>.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/4.jpg" alt="Las tres monedas llevan la misma etiqueta: coin (la tercera queda oculta por la ventana, a la derecha)" loading="lazy"><figcaption>Las tres monedas llevan la misma etiqueta: coin (la tercera queda oculta por la ventana, a la derecha)</figcaption></figure>
+<h2 id="score">5. Mostrar la puntuación</h2>
+<p>La puntuación es un número que el juego debe recordar. Se guarda en una <strong>variable</strong>: una caja con un nombre.</p>
+<div class="method"><ol><li>A la izquierda, toca <strong>Variables...</strong> y luego <strong>+ Variable</strong>.</li><li>Escribe el nombre <code>score</code>, no cambies nada más y toca <strong>Aceptar</strong>. Cierra la ventana.</li><li>Toca <strong>+ Añadir...</strong>, luego <strong>Textos</strong>, <strong>Texto</strong> y <strong>Añadir</strong>. Colócalo arriba: X = <code>0</code>, Y = <code>3.5</code>.</li><li>En la casilla <strong>El texto</strong>, escribe <code>Puntos: {score}</code>.</li></ol></div>
+<p class="tip">💡 Durante el juego, <code>{score}</code> se sustituye solo por el número. No olvides las llaves { }.</p>
+<h2 id="noeuds">6. Recoger las monedas con 3 nodos</h2>
+<p>Aquí es donde otros escribirían código. Tú conectas tres tarjetas. Toca <strong>Nodos</strong>, arriba.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/5.jpg" alt="«Cuando el duende toca una moneda, destruir la moneda y sumar 1 a la puntuación»" loading="lazy"><figcaption>«Cuando el duende toca una moneda, destruir la moneda y sumar 1 a la puntuación»</figcaption></figure>
+<div class="method"><ol><li>Toca el <strong>+</strong> grande y luego <strong>Al tocar una etiqueta</strong> en <strong>Eventos</strong>. En la tarjeta, elige <strong>Duende</strong>; toca la casilla <strong>Etiqueta</strong>, luego <strong>coin</strong> en la lista, y cierra con la cruz.</li><li>Pon el dedo en la flechita a la derecha de la tarjeta, tira del cable hacia la derecha y suéltalo en un lugar vacío. Se abre el menú: elige <strong>Objetos</strong> y luego <strong>Destruir</strong>. ¡Las dos tarjetas ya están conectadas!</li><li>En <strong>Destruir</strong>, elige <strong>El objeto implicado</strong>: es la moneda que se acaba de tocar.</li><li>Tira de un cable desde <strong>Destruir</strong>: <strong>Variables</strong> y luego <strong>Sumar a variable</strong>. Ya suma 1 a <strong>score</strong>.</li></ol></div>
+<p>Toca <strong>▶  Jugar</strong>: las monedas desaparecen y la puntuación sube.</p>
+<h2 id="gagne">7. Mostrar «¡Ganaste!»</h2>
+<div class="method"><ol><li>Tira de un cable desde <strong>Sumar a variable</strong>: <strong>Condiciones</strong> y luego <strong>Si variable</strong>.</li><li>Deja <strong>score</strong> y <strong>es al menos</strong>, y cambia <code>0</code> por <code>3</code>.</li><li>Tira de un cable desde la salida <strong>sí</strong>: <strong>Pantalla y sonidos</strong> y luego <strong>Mostrar texto</strong>. Escribe <code>¡Ganaste!</code> en la casilla.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/6.jpg" alt="Si la puntuación es al menos 3, mostrar «¡Ganaste!»" loading="lazy"><figcaption>Si la puntuación es al menos 3, mostrar «¡Ganaste!»</figcaption></figure>
+<h2 id="ciel">8. Poner un cielo azul</h2>
+<p>Vuelve a <strong>Escena</strong>, toca <strong>Ajustes de la escena...</strong>, la pestaña <strong>Ambiente</strong> y <strong>Cambiar</strong> junto a <strong>Fondo durante el juego</strong>. Elige un azul.</p>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/8.jpg" alt="Tres monedas: ¡has ganado!" loading="lazy"><figcaption>Tres monedas: ¡has ganado!</figcaption></figure>
+<h2 id="apk">9. Crear el APK de tu juego</h2>
+<p>Un <strong>APK</strong> es el archivo que instala un juego en Android. YopNext lo fabrica directamente en tu tableta o teléfono, sin ordenador.</p>
+<div class="method"><ol><li>Toca <strong>Proyecto</strong> y luego <strong>Publicar el juego (APK, página web)...</strong></li><li>Comprueba el nombre del juego y toca <strong>Exportar el juego como APK (Android)</strong>. Elige dónde guardar el archivo.</li><li>Abre el archivo para instalar tu juego. Android pide un permiso: es normal en un juego que no viene de Play Store.</li></ol></div>
+<figure class="capture"><img src="../guides/img/premier_jeu/es/7.jpg" alt="Un APK para Android, o una página web que se abre en cualquier parte" loading="lazy"><figcaption>Un APK para Android, o una página web que se abre en cualquier parte</figcaption></figure>
+<p class="tip">💡 ¿Trabajas en PC? El APK se hace desde un dispositivo Android: <a href="../guides/es/pc.html#passer">pasa tu proyecto de uno a otro</a>. El PC puede crear un juego para Windows (.exe) o una página web.</p>
+<h2 id="questions">Preguntas frecuentes</h2>
+<div class="method"><ul><li><strong>¿De verdad es gratis?</strong> Sí, YopNext se descarga gratis y no contiene publicidad.</li><li><strong>¿Hace falta un ordenador?</strong> No. Todo este tutorial se hace con el dedo, en una tableta o un teléfono.</li><li><strong>¿Se puede hacer un juego en 3D?</strong> Sí, con los mismos nodos: al principio, elige <strong>3D</strong> en lugar de 2D.</li><li><strong>¿Cómo le doy mi juego a un amigo?</strong> Envíale el archivo APK: no necesita YopNext para jugar.</li><li><strong>¿Se puede publicar el juego en Google Play?</strong> No directamente: Google Play pide otro formato, AAB, que YopNext todavía no fabrica. Puedes compartir el APK o la página web.</li></ul></div>
+<h2 id="suite">¿Y ahora?</h2>
+<div class="method"><ul><li>Añade un enemigo, vidas, un segundo nivel o música: cada idea tiene su mini ficha en <a href="../guides/es/bases.html">Las bases con los nodos</a>.</li><li>Pinta un decorado de verdad con el dedo: <a href="../guides/es/pinceau-2d.html">Pintar un decorado (2D)</a>.</li><li>Ajusta la velocidad y el salto del duende: <a href="../guides/es/comportement.html">El comportamiento de un objeto</a>.</li><li>Abre un juego ya hecho y mira cómo funciona: pestaña <strong>Ejemplos</strong>, en <a href="../guides/es/accueil.html">la pantalla de inicio</a>.</li></ul></div>
+<p class="tip">🚀 <strong>¡YopNext mejora con regularidad!</strong> Puede ir un poco por delante de esta ayuda: quizá un botón haya cambiado de sitio o una novedad aún no esté explicada. ¿Quieres probarlo, tienes una pregunta o una idea? Ven a vernos en <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, te responderemos con mucho gusto.</p>
+</main>
+<footer>YopNext · Crea tu primer juego<br><a href="../confidentialite.html#en">Privacidad</a></footer>
+</body>
+</html>

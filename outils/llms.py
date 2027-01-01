@@ -118,11 +118,12 @@ def court():
     if VIDEO:
         s.append("- [Video](https://www.youtube.com/watch?v=%s): %s" % (VIDEO, a['video']))
     s += ["", "YopNext help pages (step by step, with screenshots):", ""]
-    for guide, t in gy.textes_guides('en'):
+    for guide, t in [(g, gy.charger(d, 'en')) for g, d, _ in gy.DEBUTANTS] + gy.textes_guides('en'):   # les pages pour débutants d'abord
         s.append("- [%s](%s): %s" % (t.TITRE, SITE + gy.page_guide(guide, 'en'), t.DESCRIPTION))
     s += ["", "The YopNext pages exist in its 13 languages: the home page is at the root in English and at "
           "<language code>/ in the others, the help pages at guides/<language code>/<page>.html (codes: fr, en, es, de, it, pt, ru, id, tr, zh, ja, ar, fa). "
-          "The full text of these help pages is in llms-full.txt.", ""]
+          "The full text of these help pages is in llms-full.txt.",
+          "The beginner tutorial has its own address in each language: " + ", ".join(SITE + p for p in gy.PAGES_DEBUTANTS['premier-jeu'].values()) + ".", ""]
     s += _comparatif() + _faq()
     return "\n".join(s)
 
@@ -137,9 +138,9 @@ def long():
          "have the tool yet.",
          "- Presentation page: " + SITE + " . The pages exist in 13 languages (<language code>/…, guides/<language code>/…).", ""]
     s += REPONDRE[1:] + _comparatif() + _faq()
-    for guide, dossier in gy.GUIDES:
+    for guide, dossier in [d[:2] for d in gy.DEBUTANTS] + gy.GUIDES:
         t = gy.charger(dossier, 'en')
-        codes = gy.charger(dossier, 'codes')
+        codes = None if guide in gy.PAGES_DEBUTANTS else gy.charger(dossier, 'codes')
         noms = gy.lire_noms(dossier, None)
         f = lambda x: _simple(x, noms)
         s += ["### YopNext help: " + t.TITRE, "(%s)" % (SITE + gy.page_guide(guide, 'en')), "", t.DESCRIPTION, f(t.DEPUIS), ""]
