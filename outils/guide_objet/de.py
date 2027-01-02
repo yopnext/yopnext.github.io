@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "Oben am Bildschirm, neben den Reitern, gibt es zwei Pfeile: **↶** macht den letzten Schritt rückgängig, **↷** stellt ihn wieder her (ab Version 259). Sie funktionieren auf den Seiten **{N:Scène}** und **{N:Nœuds}**, bei Variablen und bei Geschichten, bis zu 60 Mal hintereinander."),
  ('p', "Jedes Werkzeug (Musik, Animation, Partikel…) hat seine eigenen Pfeile. Eine gelöschte Datei (Bild, Ton…) kommt nicht zurück."),
 
+ ('h2', "Mit einer Maus, auf Android", 'souris'),
+ ('p', "Du kannst eine Maus an dein Tablet oder Handy anschließen (ab Version 322):"),
+ ('ul', [
+  "**Die linke Taste**: Klicke ein Objekt an, um es auszuwählen, und ziehe es dann, um es zu verschieben.",
+  "**Das Mausrad**: zoomen, in der Szene und auf der Seite der Knoten.",
+  "**Rechte oder mittlere Taste gedrückt halten**: die Ansicht der Szene verschieben.",
+  "**Die rechte Taste im Werkzeug {N:Retouche}**: radieren, ohne das Werkzeug zu wechseln.",
+  "**Im Spiel**: Die Maus ersetzt den Finger, auf den Tasten und auf dem Joystick.",
+ ]),
+
  ('h2', "Wenn es nicht klappt", 'souci'),
  ('ul', [
   "**Das Objekt ist unsichtbar**: Prüfe, ob **{N:Visible}** angehakt ist und ob **{N:Opacité}** nicht auf 0 % steht.",

@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "En haut de l'écran, à côté des onglets, il y a deux flèches : **↶** annule ce qui vient d'être fait, **↷** le refait (à partir de la version 259). Elles marchent dans les pages **{N:Scène}** et **{N:Nœuds}**, pour les variables et pour les histoires, jusqu'à 60 fois de suite."),
  ('p', "Chaque outil (musique, animation, particules…) a ses propres flèches. Un fichier supprimé (image, son…) ne revient pas."),
 
+ ('h2', "Avec une souris, sur Android", 'souris'),
+ ('p', "Tu peux brancher une souris à ta tablette ou à ton téléphone (à partir de la version 322) :"),
+ ('ul', [
+  "**Le bouton gauche** : clique sur un objet pour le choisir, puis tire-le pour le déplacer.",
+  "**La molette** : zoomer, dans la scène comme sur la page des nœuds.",
+  "**Le bouton droit ou celui du milieu, tenu** : déplacer la vue de la scène.",
+  "**Le bouton droit, dans l'outil {N:Retouche}** : effacer, sans changer d'outil.",
+  "**Pendant le jeu** : la souris remplace le doigt, sur les boutons comme sur le joystick.",
+ ]),
+
  ('h2', "Si ça ne marche pas", 'souci'),
  ('ul', [
   "**L'objet est invisible** : regarde si **{N:Visible}** est coché, puis si **{N:Opacité}** n'est pas à 0 %.",

@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "Di bagian atas layar, di samping tab, ada dua panah: **↶** membatalkan yang baru saja dilakukan, **↷** mengulanginya (mulai versi 259). Keduanya berfungsi di halaman **{N:Scène}** dan **{N:Nœuds}**, untuk variabel dan untuk cerita, hingga 60 kali berturut-turut."),
  ('p', "Setiap alat (musik, animasi, partikel…) punya panahnya sendiri. File yang dihapus (gambar, suara…) tidak kembali."),
 
+ ('h2', "Dengan mouse, di Android", 'souris'),
+ ('p', "Kamu bisa menyambungkan mouse ke tablet atau ponselmu (mulai versi 322):"),
+ ('ul', [
+  "**Tombol kiri**: klik sebuah objek untuk memilihnya, lalu seret untuk memindahkannya.",
+  "**Roda mouse**: zoom, di scene maupun di halaman node.",
+  "**Tombol kanan atau tengah, ditahan**: menggeser tampilan scene.",
+  "**Tombol kanan, di alat {N:Retouche}**: menghapus tanpa mengganti alat.",
+  "**Saat bermain**: mouse menggantikan jari, pada tombol maupun joystick.",
+ ]),
+
  ('h2', "Kalau tidak berhasil", 'souci'),
  ('ul', [
   "**Objek tidak terlihat**: periksa apakah **{N:Visible}** dicentang, lalu apakah **{N:Opacité}** bukan 0 %.",

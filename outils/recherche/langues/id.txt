@@ -76,6 +76,7 @@ prefab | Memakai objek yang sama di mana saja (prefab) | prefab blok grup kelomp
 parents | Menempelkan objek ke objek lain (induk, anak, grup) | induk anak menempel tempel lekat kait hubungkan ikut mengikuti pedang senjata tangan topi bar nyawa di atas kepala pahlawan grup kelompok mengelompokkan folder rapikan daftar lipat hierarki pohon cermin balik ukuran
 objet | Mengatur objek (posisi, ukuran, warna, gambar) | objek pengaturan inspektur properti tempat posisi sudut putar tag nama bahan opasitas transparan cermin rantai mesin debu ban
 annuler | Membatalkan kesalahan, kembali ke sebelumnya | batal batalkan membatalkan ulangi mengulangi kembali mundur salah kesalahan pulihkan panah undo redo ctrl z terhapus tidak sengaja
+souris | Memakai mouse di Android | mouse tetikus roda klik kanan kiri tombol penunjuk kursor usb bluetooth sambungkan tablet ponsel geser zoom
 comportement | Memilih cara objek bergerak (perilaku) | perilaku cara bergerak pengaturan jendela padat dekorasi menembus menghalangi dinding lantai tabrakan sensor tangga gravitasi jatuh patroli platform tanpa node
 reglages_scene | Mengatur seluruh adegan (latar, warna, gambar per detik) | pengaturan adegan latar warna hitam layar gambar detik fps penghitung kualitas baterai gaya film kontras saturasi pencahayaan pendar butiran kabur ketajaman
 cle-porte | Kunci yang membuka pintu | kunci pintu buka membuka terbuka terkunci mengunci gembok peti kode sandi kartu akses
