@@ -2153,6 +2153,15 @@ The other settings of this section are in the Behaviour (https://yopnext.github.
 At the top of the screen, next to the tabs, there are two arrows: **↶** undoes what was just done, **↷** redoes it (from version 259). They work on the **Scene** and **Nodes** pages, for variables and for stories, up to 60 times in a row.
 Each tool (music, animation, particles…) has its own arrows. A deleted file (image, sound…) does not come back.
 
+#### With a mouse, on Android
+
+You can connect a mouse to your tablet or phone (from version 322):
+- **The left button**: click an object to select it, then drag it to move it.
+- **The wheel**: zoom, in the scene and on the nodes page.
+- **The right or middle button, held down**: move the view of the scene.
+- **The right button, in the Retouch tool**: erase, without changing tool.
+- **While playing**: the mouse replaces your finger, on the buttons and on the joystick.
+
 #### If it does not work
 
 - **The object is invisible**: check that **Visible** is ticked, then that **Opacity** is not at 0 %.
@@ -3845,7 +3854,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 346 nodes of YopNext (version 321): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 346 nodes of YopNext (version 322): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 

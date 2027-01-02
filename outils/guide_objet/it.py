@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "In alto sullo schermo, accanto alle schede, ci sono due frecce: **↶** annulla ciò che è appena stato fatto, **↷** lo rifà (dalla versione 259). Funzionano nelle pagine **{N:Scène}** e **{N:Nœuds}**, per le variabili e per le storie, fino a 60 volte di seguito."),
  ('p', "Ogni strumento (musica, animazione, particelle…) ha le sue frecce. Un file eliminato (immagine, suono…) non torna."),
 
+ ('h2', "Con un mouse, su Android", 'souris'),
+ ('p', "Puoi collegare un mouse al tablet o al telefono (dalla versione 322):"),
+ ('ul', [
+  "**Il tasto sinistro**: clicca su un oggetto per sceglierlo, poi trascinalo per spostarlo.",
+  "**La rotella**: zoom, nella scena e nella pagina dei nodi.",
+  "**Il tasto destro o centrale, tenuto premuto**: spostare la vista della scena.",
+  "**Il tasto destro, nello strumento {N:Retouche}**: cancellare, senza cambiare strumento.",
+  "**Durante il gioco**: il mouse sostituisce il dito, sui pulsanti e sul joystick.",
+ ]),
+
  ('h2', "Se non funziona", 'souci'),
  ('ul', [
   "**L'oggetto è invisibile**: guarda se **{N:Visible}** è spuntato, poi se **{N:Opacité}** non è a 0 %.",

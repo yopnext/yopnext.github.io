@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "At the top of the screen, next to the tabs, there are two arrows: **↶** undoes what was just done, **↷** redoes it (from version 259). They work on the **{N:Scène}** and **{N:Nœuds}** pages, for variables and for stories, up to 60 times in a row."),
  ('p', "Each tool (music, animation, particles…) has its own arrows. A deleted file (image, sound…) does not come back."),
 
+ ('h2', "With a mouse, on Android", 'souris'),
+ ('p', "You can connect a mouse to your tablet or phone (from version 322):"),
+ ('ul', [
+  "**The left button**: click an object to select it, then drag it to move it.",
+  "**The wheel**: zoom, in the scene and on the nodes page.",
+  "**The right or middle button, held down**: move the view of the scene.",
+  "**The right button, in the {N:Retouche} tool**: erase, without changing tool.",
+  "**While playing**: the mouse replaces your finger, on the buttons and on the joystick.",
+ ]),
+
  ('h2', "If it does not work", 'souci'),
  ('ul', [
   "**The object is invisible**: check that **{N:Visible}** is ticked, then that **{N:Opacité}** is not at 0 %.",

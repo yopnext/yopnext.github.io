@@ -76,6 +76,7 @@ prefab | Aynı nesneyi her yerde kullanmak (prefab) | prefab blok grup gruplamak
 parents | Bir nesneyi başka birine bağlamak (üst, alt, grup) | üst ebeveyn alt çocuk bağlamak yapıştırmak tutturmak takip izlemek kılıç silah el şapka can çubuğu üstünde baş kahraman grup gruplar gruplamak klasör düzenlemek liste katlamak hiyerarşi ağaç ayna çevirmek boyut
 objet | Bir nesneyi ayarlamak (yer, boyut, renk, resim) | nesne ayar ayarlar özellik özellikler yer konum açı döndürmek etiket ad malzeme opaklık saydam ayna zincir bozuk motor toz lastik
 annuler | Bir hatayı geri almak | geri al geri almak yinele yeniden yap geri dön hata yanlış kurtar ok oklar undo redo ctrl z silindi yanlışlıkla
+souris | Android'de fare kullanmak | fare mouse tekerlek tıklama sağ sol düğme imleç usb bluetooth bağlamak tablet telefon taşımak yakınlaştırma
 comportement | Bir nesnenin nasıl hareket edeceğini seçmek (davranış) | davranış hareket biçimi ayar ayarlar pencere katı dekor içinden geçmek engel duvar zemin çarpışma algılayıcı merdiven yerçekimi düşmek devriye platform düğümsüz
 reglages_scene | Bütün sahneyi ayarlamak (arka plan, renkler, saniyedeki kare) | ayarlar sahne arka plan renk siyah ekran kare saniye fps sayaç kalite pil stil sinema kontrast doygunluk pozlama parıltı gren bulanıklık keskinlik
 cle-porte | Kapıyı açan bir anahtar | anahtar anahtarı kapı kapıyı açma aç açmak açılan kilit kilitli kilidi sandık şifre kod

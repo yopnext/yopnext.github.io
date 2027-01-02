@@ -76,6 +76,7 @@ prefab | Reutilizar o mesmo objeto em todo lugar (prefab) | prefab prefabs bloco
 parents | Prender um objeto a outro (pai, filho, grupo) | pai pais filho filhos prender grudar colar ligar seguir segue espada arma mão chapéu barra de vida acima cabeça herói grupo grupos agrupar pasta organizar lista recolher hierarquia árvore espelho virar tamanho
 objet | Ajustar um objeto (lugar, tamanho, cor, imagem) | objeto ajuste ajustes inspetor propriedades lugar posição ângulo girar etiqueta nome material opacidade transparente espelho corrente deformado motor poeira pneus
 annuler | Desfazer um erro, voltar atrás | desfazer refazer voltar atrás erro errei engano restaurar recuperar seta setas undo redo ctrl z apagado excluído sem querer
+souris | Usar um mouse no Android | mouse rato roda clique direito esquerdo botão ponteiro cursor usb bluetooth conectar tablet telefone celular mover zoom
 comportement | Escolher como um objeto se move (comportamento) | comportamento forma mover ajuste ajustes janela sólido cenário atravessar bloquear parede chão colisão sensor escada gravidade cair patrulha plataforma sem nó
 reglages_scene | Ajustar a cena inteira (fundo, cores, imagens por segundo) | ajustes cena fundo cor preto tela imagens segundo fps contador qualidade bateria estilo cinema contraste saturação exposição brilho grão desfoque nitidez
 cle-porte | Uma chave que abre uma porta | chave chaves porta portas abrir abre trancada fechadura cadeado baú destrancar desbloquear código senha

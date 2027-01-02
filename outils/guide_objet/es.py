@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "En la parte superior de la pantalla, junto a las pestañas, hay dos flechas: **↶** deshace lo que se acaba de hacer, **↷** lo rehace (a partir de la versión 259). Funcionan en las páginas **{N:Scène}** y **{N:Nœuds}**, con las variables y con las historias, hasta 60 veces seguidas."),
  ('p', "Cada herramienta (música, animación, partículas…) tiene sus propias flechas. Un archivo eliminado (imagen, sonido…) no vuelve."),
 
+ ('h2', "Con un ratón, en Android", 'souris'),
+ ('p', "Puedes conectar un ratón a tu tableta o a tu teléfono (a partir de la versión 322):"),
+ ('ul', [
+  "**El botón izquierdo**: haz clic en un objeto para elegirlo y luego arrástralo para moverlo.",
+  "**La rueda**: hacer zoom, en la escena y en la página de los nodos.",
+  "**El botón derecho o el central, mantenido**: mover la vista de la escena.",
+  "**El botón derecho, en la herramienta {N:Retouche}**: borrar, sin cambiar de herramienta.",
+  "**Durante el juego**: el ratón sustituye al dedo, en los botones y en el joystick.",
+ ]),
+
  ('h2', "Si no funciona", 'souci'),
  ('ul', [
   "**El objeto no se ve**: mira si **{N:Visible}** está marcado, y luego si **{N:Opacité}** no está en 0 %.",

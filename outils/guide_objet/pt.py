@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "No topo da tela, ao lado das abas, há duas setas: **↶** desfaz o que acabou de ser feito, **↷** refaz (a partir da versão 259). Elas funcionam nas páginas **{N:Scène}** e **{N:Nœuds}**, com as variáveis e com as histórias, até 60 vezes seguidas."),
  ('p', "Cada ferramenta (música, animação, partículas…) tem as suas próprias setas. Um arquivo apagado (imagem, som…) não volta."),
 
+ ('h2', "Com um mouse, no Android", 'souris'),
+ ('p', "Você pode conectar um mouse ao tablet ou ao telefone (a partir da versão 322):"),
+ ('ul', [
+  "**O botão esquerdo**: clique em um objeto para escolhê-lo e depois arraste-o para mover.",
+  "**A roda**: zoom, na cena e na página dos nós.",
+  "**O botão direito ou o do meio, segurado**: mover a vista da cena.",
+  "**O botão direito, na ferramenta {N:Retouche}**: apagar, sem trocar de ferramenta.",
+  "**Durante o jogo**: o mouse substitui o dedo, nos botões e no joystick.",
+ ]),
+
  ('h2', "Se não funcionar", 'souci'),
  ('ul', [
   "**O objeto está invisível**: veja se **{N:Visible}** está marcado, e depois se **{N:Opacité}** não está em 0 %.",

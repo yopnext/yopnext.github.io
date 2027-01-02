@@ -78,6 +78,16 @@ BLOCS = [
  ('p', "Ekranın üstünde, sekmelerin yanında iki ok vardır: **↶** son yapılanı geri alır, **↷** onu yeniden yapar (259 numaralı sürümden itibaren). **{N:Scène}** ve **{N:Nœuds}** sayfalarında, değişkenlerde ve hikâyelerde çalışırlar; art arda 60 kereye kadar."),
  ('p', "Her aracın (müzik, animasyon, parçacıklar…) kendi okları vardır. Silinen bir dosya (resim, ses…) geri gelmez."),
 
+ ('h2', "Android'de fare ile", 'souris'),
+ ('p', "Tabletine veya telefonuna bir fare bağlayabilirsin (322 sürümünden itibaren):"),
+ ('ul', [
+  "**Sol düğme**: seçmek için bir nesneye tıkla, sonra taşımak için sürükle.",
+  "**Tekerlek**: hem sahnede hem düğümler sayfasında yakınlaştırma.",
+  "**Sağ veya orta düğmeyi basılı tutmak**: sahnenin görünümünü kaydırır.",
+  "**Sağ tuş, {N:Retouche} aracında**: araç değiştirmeden silmek.",
+  "**Oyun sırasında**: fare, düğmelerde ve joystick'te parmağın yerini alır.",
+ ]),
+
  ('h2', "Çalışmıyorsa", 'souci'),
  ('ul', [
   "**Nesne görünmüyor**: **{N:Visible}** işaretli mi, sonra **{N:Opacité}** 0 % olmasın diye bak.",

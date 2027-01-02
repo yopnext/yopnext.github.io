@@ -175,6 +175,10 @@ I('annuler', 'objets', '↩️', {
     'fr': ("Annuler une erreur, revenir en arrière", "annuler refaire revenir arrière retour erreur trompé défaire rétablir flèche flèches undo redo ctrl z supprimé effacé par erreur récupérer"),
     'en': ("Undo a mistake, go back", "undo redo back mistake error wrong revert restore arrow arrows ctrl z deleted erased by accident recover")},
   guides=['objet#annuler', 'pc#souris'])
+I('souris', 'objets', '🖱️', {
+    'fr': ("Utiliser une souris sur Android", "souris molette clic droit gauche bouton pointeur curseur usb bluetooth brancher tablette téléphone déplacer zoomer"),
+    'en': ("Use a mouse on Android", "mouse wheel scroll click right left button pointer cursor usb bluetooth connect tablet phone move zoom")},
+  guides=['objet#souris', 'pc#souris'])
 I('zone-contact', 'objets', '🎯', {
     'fr': ("Régler la zone de contact d'une image", "zone contact collision collisions hitbox boîte précise précision forme rond cercle rectangle polygone points contour automatique transparent vide autour toucher traverser bloque trop tôt masque"),
     'en': ("Set the contact area of an image", "contact area collision collisions hitbox collider custom accurate shape circle rectangle polygon points outline automatic transparent empty space touch mask")},
