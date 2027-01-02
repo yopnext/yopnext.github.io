@@ -105,6 +105,7 @@ dessiner | Dibujar con el dedo | dibujar dibujo trazar trazo línea lápiz tinta
 vibrer | Hacer vibrar el teléfono | vibrar vibra vibración teléfono móvil celular háptico
 trembler | Sacudir la pantalla | sacudir sacudida temblar temblor tiembla agitar shake pantalla cámara impacto golpe terremoto
 explosion | Una explosión, chispas | explosión explotar explota estallar bomba chispas partículas confeti fuegos artificiales polvo boom fiesta
+onde-choc | Una onda de choque que dobla la imagen | onda choque distorsión deformar doblar aire anillo explosión reactor nave propulsión humo negro portal impacto
 pluie | Lluvia, nieve, niebla, ambiente | lluvia llover llueve nieve nevar niebla clima ambiente atmósfera tormenta atardecer
 fumee | Fuego, humo, una estela | fuego llama llamas humo estela rastro antorcha partículas magia burbujas
 lumiere | La noche y una lámpara | noche oscuro oscuridad luz luces lámpara linterna antorcha iluminación sombra cueva brillo brillar neón

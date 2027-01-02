@@ -3122,6 +3122,58 @@
    "vignette": "essai_parallaxe-1-hd.png"
   },
   {
+   "id": "essai_onde",
+   "fichier": "essai_onde-2.zip",
+   "essai_min": 321,
+   "categorie": "demo",
+   "vignette": "essai_onde-1-hd.png",
+   "nom": {
+    "fr": "Le vaisseau sombre",
+    "en": "The dark ship",
+    "es": "La nave oscura",
+    "de": "Das dunkle Schiff",
+    "it": "La nave oscura",
+    "pt": "A nave sombria",
+    "ru": "Тёмный корабль",
+    "id": "Kapal gelap",
+    "tr": "Karanlık gemi",
+    "ar": "السفينة المظلمة",
+    "fa": "سفینهٔ تاریک",
+    "zh": "黑暗飞船",
+    "ja": "暗黒の宇宙船"
+   },
+   "theme": {
+    "fr": "Onde de choc, fumée",
+    "en": "Shockwave, smoke",
+    "es": "Onda de choque, humo",
+    "de": "Druckwelle, Rauch",
+    "it": "Onda d'urto, fumo",
+    "pt": "Onda de choque, fumaça",
+    "ru": "Ударная волна, дым",
+    "id": "Gelombang kejut, asap",
+    "tr": "Şok dalgası, duman",
+    "ar": "موجة صدمة، دخان",
+    "fa": "موج ضربه‌ای، دود",
+    "zh": "冲击波、黑烟",
+    "ja": "衝撃波、煙"
+   },
+   "description": {
+    "fr": "Guide un vaisseau du doigt : il crache une fumée noire et lance des ondes de choc qui plient l'espace. Le bouton « 3D » montre le même effet entre des colonnes.",
+    "en": "Steer a ship with your finger: it blows black smoke and sends out shockwaves that bend space. The “3D” button shows the same effect among columns.",
+    "es": "Guía una nave con el dedo: suelta humo negro y lanza ondas de choque que doblan el espacio. El botón «3D» muestra el mismo efecto entre columnas.",
+    "de": "Lenke ein Schiff mit dem Finger: Es stößt schwarzen Rauch aus und löst Druckwellen aus, die den Raum verbiegen. Die Taste „3D“ zeigt denselben Effekt zwischen Säulen.",
+    "it": "Guida una nave con il dito: sputa fumo nero e lancia onde d'urto che piegano lo spazio. Il pulsante «3D» mostra lo stesso effetto tra le colonne.",
+    "pt": "Guie uma nave com o dedo: ela solta fumaça preta e lança ondas de choque que dobram o espaço. O botão “3D” mostra o mesmo efeito entre colunas.",
+    "ru": "Ведите корабль пальцем: он выпускает чёрный дым и ударные волны, которые искривляют пространство. Кнопка «3D» показывает тот же эффект среди колонн.",
+    "id": "Kendalikan kapal dengan jarimu: ia menyemburkan asap hitam dan melepaskan gelombang kejut yang membengkokkan ruang. Tombol “3D” menunjukkan efek yang sama di antara tiang-tiang.",
+    "tr": "Bir gemiyi parmağınla yönet: kara duman püskürtür ve uzayı büken şok dalgaları çıkarır. “3D” düğmesi aynı efekti sütunların arasında gösterir.",
+    "ar": "وجّه سفينة بإصبعك: تنفث دخانًا أسود وتطلق موجات صدمة تثني الفضاء. زر «3D» يعرض التأثير نفسه بين أعمدة.",
+    "fa": "سفینه‌ای را با انگشت هدایت کن: دود سیاه بیرون می‌دهد و موج‌های ضربه‌ای می‌فرستد که فضا را خم می‌کنند. دکمهٔ «3D» همین جلوه را میان ستون‌ها نشان می‌دهد.",
+    "zh": "用手指引导飞船：它喷出黑烟，放出让空间弯曲的冲击波。“3D”按钮在柱子之间展示同样的效果。",
+    "ja": "指で宇宙船を動かしましょう。黒い煙を吐き、空間をゆがめる衝撃波を出します。「3D」ボタンで、柱の間でも同じ効果が見られます。"
+   }
+  },
+  {
    "id": "essai_contourner",
    "fichier": "essai_contourner-2.zip",
    "essai_min": 320,

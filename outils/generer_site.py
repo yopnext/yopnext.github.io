@@ -48,6 +48,7 @@ GUIDES = [
     ('bruitages', 'guide_bruitages'),
     ('langue', 'guide_langue'),
     ('particules', 'guide_particules'),
+    ('onde', 'guide_onde'),
     ('animation', 'guide_animation'),
     ('animation-3d', 'guide_animation3d'),
     ('texte', 'guide_texte'),

@@ -155,6 +155,7 @@ N_PENCHE_ZERO: Cara perangkat dipegang sekarang menjadi posisi “lurus”.
 N_LIGNE_TABLEAU: Variabel objek mengambil nilai dari satu baris tabel. Setiap variabel harus punya nama yang sama dengan kolomnya. Baris ditentukan dengan nama atau nomornya.
 N_PARTICULES: Memasang efek yang terus berjalan pada objek: api, asap, hujan… atau efek yang dibuat dengan alat Partikel. {N:Arrêter} menghapusnya.
 N_SALVE: Memunculkan efek singkat di tempat objek: ledakan, konfeti…
+N_ONDE: Sebuah cincin keluar dari tengah objek dan membengkokkan gambar, di 2D dan 3D. Ia tetap di tempat ia muncul. {N:Taille (m)}: sejauh mana ia menyebar. Tidak ada di 3D saat {N:Qualité 3D} ada di {N:Basse}. Mulai versi 321.
 N_PRIS: Berjalan saat jari mengambil objek yang perilakunya {N:Glissé au doigt}.
 N_LACHE: Berjalan saat jari melepas objek yang perilakunya {N:Glissé au doigt}. Cocok untuk memeriksa apakah objek sudah di tempat yang benar.
 N_CASES: Mengatur ukuran petak untuk semua node petak. Petak 0, 0 ada di tengah adegan.

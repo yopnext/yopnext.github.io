@@ -105,6 +105,7 @@ dessiner | Menggambar dengan jari | gambar menggambar melukis lukis garis coret 
 vibrer | Membuat ponsel bergetar | getar bergetar getaran menggetarkan ponsel hp vibrasi vibrate
 trembler | Mengguncang layar | guncang mengguncang guncangan goyang bergoyang menggoyangkan layar getar bergetar gempa kamera benturan shake
 explosion | Ledakan, percikan api | ledakan meledak ledak meledakkan bom percikan partikel kembang api petasan konfeti pesta debu pecah duar
+onde-choc | Gelombang kejut yang membengkokkan gambar | gelombang kejut ombak distorsi bengkok udara cincin ledakan mesin kapal asap hitam portal benturan
 pluie | Hujan, salju, kabut, suasana | hujan salju kabut cuaca suasana badai gerimis senja sore mendung
 fumee | Api, asap, jejak | api asap terbakar membakar kebakaran nyala obor jejak ekor partikel sihir gelembung
 lumiere | Malam dan lampu | malam gelap kegelapan lampu cahaya terang menerangi senter penerangan bayangan gua bersinar menyala neon

@@ -308,6 +308,10 @@ I('explosion', 'effets', '💣', {
     'en': ("An explosion, sparks", "explosion explode bomb sparks particles confetti boom fireworks dust burst party")},
   noeuds=['Salve de particules', 'Explosion', 'Dégâts autour'], guides=['bases#etoiles'], aussi=['Tremblement', 'Jouer un son'], outils=['Particules...'],
   projets=['feu_artifice', 'bombes_blobs', 'labo_billes'])
+I('onde-choc', 'effets', '🌀', {
+    'fr': ("Une onde de choc qui plie l'image", "onde choc propulsion réacteur moteur vaisseau distorsion déformer plier tordre air espace anneau explosion fumée noire portail impact"),
+    'en': ("A shockwave that bends the picture", "shockwave shock wave distortion distort bend warp air space ring explosion engine ship thruster black smoke portal impact")},
+  noeuds=['Onde de choc'], aussi=['Salve de particules', 'Tremblement'], guides=['onde', 'onde#vaisseau', 'particules'], projets=['essai_onde'])
 I('pluie', 'effets', '🌧️', {
     'fr': ("Pluie, neige, brouillard, ambiance", "pluie pleuvoir neige neiger brouillard météo ambiance soir orage temps coucher soleil"),
     'en': ("Rain, snow, fog, mood", "rain raining snow snowing fog weather mood atmosphere evening storm sunset")},

@@ -27,12 +27,12 @@ What YopNext brings:
 - A C++ core built for speed: The engine, the editor and your nodes run as code compiled for the device, as close as possible to its graphics chip, with no virtual machine in between. In 3D, that means many more frames per second: smoother games, even on modest tablets and phones.
 - Visual novels you build like a comic book: The Novel mode has been completely redesigned. The whole story fits on one map: each panel is a scene, and arrows link them. You see the entire story at a glance, and change it with a fingertip.
 - Portraits that come to life: A single picture of a character seen from the front is enough: outline the head, the eyes and the mouth with your finger, and it blinks, breathes, tilts its head and talks. Perfect for stories and dialogues.
-- Also: optional Lua scripts (a script can become a node), tools to make particle effects, music, animations, titles and image retouching, prefabs, 76 projects to open from the "Online" tab, and an interface in 13 languages (French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese, Japanese).
+- Also: optional Lua scripts (a script can become a node), tools to make particle effects, music, animations, titles and image retouching, prefabs, 77 projects to open from the "Online" tab, and an interface in 13 languages (French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese, Japanese).
 
 YopNext pages:
 
 - [YopNext presentation](https://yopnext.github.io/): what YopNext is and what it changes
-- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 345 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
+- [All the nodes of YopNext](https://yopnext.github.io/en/noeuds.html): The complete list of the 346 nodes of YopNext: what each node does, its settings, its choices, its outputs, 2D or 3D.
 - ["I want to make…" search](https://yopnext.github.io/en/recherche.html): type what you want to do, get the matching help pages, example projects and nodes (direct link: add ?q=your+words)
 - [Video](https://www.youtube.com/watch?v=6Cgr1sDDxPI): On video: a 3D car race, made entirely with YopNext.
 
@@ -49,6 +49,7 @@ YopNext help pages (step by step, with screenshots):
 - [Make a sound effect for your game](https://yopnext.github.io/guides/en/bruitages.html): In YopNext, the Sound effects tool makes the sounds of your game: laser, jump, coin, explosion… Tap a sound, hear it, change it and put it in your game. 29 ready-made sounds and 435 real recorded sounds.
 - [Choosing the language of YopNext](https://yopnext.github.io/guides/en/langue.html): YopNext speaks 13 languages: French, English, Spanish, German, Italian, Portuguese, Russian, Indonesian, Turkish, Arabic, Persian, Chinese and Japanese. Here is how to pick your language on first launch and how to change it later.
 - [Create your own particle effects](https://yopnext.github.io/guides/en/particules.html): With YopNext's Particles tool you make your own effects without writing anything: start from a template (fire, smoke, snow, explosion…), adjust it with sliders while watching the result live, then place it in the scene or launch it with a node. In 2D and in 3D.
+- [A shockwave in YopNext](https://yopnext.github.io/guides/en/onde.html): In YopNext, a single node sends out a shockwave that bends the picture, in 2D and in 3D: explosion, ship engine, very strong hit. With the example of a ship and its black smoke.
 - [Create an animation](https://yopnext.github.io/guides/en/animation.html): With YopNext's Animation tool, you make a character walk from several images or a sprite sheet, and you move any object of the scene by dragging it with your finger. Nothing to write, with a preview inside the real scene.
 - [Animate a 3D model in YopNext](https://yopnext.github.io/guides/en/animation-3d.html): Open a chest, make a robot wave, move a character's arms: YopNext's 3D animation tool animates a 3D model with your finger, with nothing else to install.
 - [Write and place text in your game](https://yopnext.github.io/guides/en/texte.html): In YopNext, the Text window lets you write a score, an instruction or a message, place it with your finger on the real scene, and choose its font, color and outline.

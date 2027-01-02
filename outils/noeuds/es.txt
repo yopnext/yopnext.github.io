@@ -155,6 +155,7 @@ N_PENCHE_ZERO: La forma en que se sujeta el aparato en este momento pasa a ser l
 N_LIGNE_TABLEAU: Las variables del objeto toman los valores de una fila de la tabla. Cada variable debe llamarse igual que su columna. La fila se indica con su nombre o su número.
 N_PARTICULES: Pone en el objeto un efecto que dura: fuego, humo, lluvia… o un efecto hecho con la herramienta Partículas. {N:Arrêter} lo quita.
 N_SALVE: Lanza un efecto corto en el lugar del objeto: explosión, confeti…
+N_ONDE: Un anillo sale del centro del objeto y dobla la imagen, en 2D y en 3D. Se queda donde nació. {N:Taille (m)}: hasta dónde llega. Nada en 3D cuando {N:Qualité 3D} está en {N:Basse}. A partir de la versión 321.
 N_PRIS: Se activa cuando el dedo coge un objeto que tiene el comportamiento {N:Glissé au doigt}.
 N_LACHE: Se activa cuando el dedo suelta un objeto que tiene el comportamiento {N:Glissé au doigt}. Perfecto para comprobar si está en el sitio correcto.
 N_CASES: Fija el tamaño de las casillas para todos los nodos de casillas. La casilla 0, 0 está en el centro de la escena.

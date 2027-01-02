@@ -105,6 +105,7 @@ dessiner | Desenhar com o dedo | desenhar desenho desenha traçar traço riscar 
 vibrer | Fazer o celular vibrar | vibrar vibra vibração celular telefone tremer háptico
 trembler | Tremer a tela | tremer treme tremor sacudir balançar chacoalhar shake tela câmera impacto batida terremoto
 explosion | Uma explosão, faíscas | explosão explodir explode estourar bomba faíscas partículas confete fogos artifício poeira boom festa
+onde-choc | Uma onda de choque que dobra a imagem | onda choque distorção deformar dobrar ar anel explosão motor nave propulsão fumaça preta portal impacto
 pluie | Chuva, neve, neblina, clima | chuva chover chove neve nevar neblina névoa nevoeiro clima ambiente atmosfera tempestade entardecer
 fumee | Fogo, fumaça, um rastro | fogo chama chamas fumaça rastro trilha tocha partículas magia bolhas
 lumiere | A noite e uma lâmpada | noite escuro escuridão luz luzes lâmpada lanterna tocha iluminação sombra caverna brilho brilhar neon

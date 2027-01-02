@@ -156,6 +156,7 @@ N_PENCHE_ZERO: The way the device is held right now becomes the "straight" posit
 N_LIGNE_TABLEAU: The object's variables take the values of a row of the table. Each variable must have the name of its column. The row is given by its name or its number.
 N_PARTICULES: Attaches a lasting effect to the object: fire, smoke, rain… or an effect made with the Particles tool. {N:Arrêter} removes it.
 N_SALVE: Launches a short effect at the object's place: explosion, confetti…
+N_ONDE: A ring starts from the middle of the object and bends the picture, in 2D and in 3D. It stays where it was born. {N:Taille (m)}: how far it goes. Nothing in 3D when {N:Qualité 3D} is on {N:Basse}. From version 321.
 N_PRIS: Fires when the finger grabs an object that is {N:Glissé au doigt}.
 N_LACHE: Fires when the finger lets go of an object that is {N:Glissé au doigt}. Perfect to check whether it is in the right place.
 N_CASES: Sets the size of the cells for all the cell nodes. Cell 0, 0 is at the center of the scene.

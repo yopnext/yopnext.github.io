@@ -157,6 +157,7 @@ N_PENCHE_ZERO: La façon dont l'appareil est tenu maintenant devient la position
 N_LIGNE_TABLEAU: Les variables de l'objet prennent les valeurs d'une ligne du tableau. Chaque variable doit porter le nom de sa colonne. La ligne se donne par son nom ou son numéro.
 N_PARTICULES: Attache à l'objet un effet qui dure : feu, fumée, pluie… ou un effet fait avec l'outil Particules. {N:Arrêter} l'enlève.
 N_SALVE: Lance un effet court à la place de l'objet : explosion, confettis…
+N_ONDE: Un anneau part du milieu de l'objet et plie l'image, en 2D et en 3D. Elle reste là où elle est née. {N:Taille (m)} : jusqu'où elle va. Rien en 3D quand {N:Qualité 3D} est sur {N:Basse}. À partir de la version 321.
 N_PRIS: Part quand le doigt attrape un objet {N:Glissé au doigt}.
 N_LACHE: Part quand le doigt lâche un objet {N:Glissé au doigt}. Parfait pour vérifier s'il est au bon endroit.
 N_CASES: Règle la grandeur des cases pour tous les nœuds de cases. La case 0, 0 est au centre de la scène.

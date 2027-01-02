@@ -105,6 +105,7 @@ dessiner | Mit dem Finger zeichnen | zeichnen malen zeichnung linie strich stift
 vibrer | Das Handy vibrieren lassen | vibrieren vibration vibriert brummen rütteln handy haptisch
 trembler | Den Bildschirm wackeln lassen | wackeln beben zittern schütteln rütteln bildschirm kamera erschütterung shake screenshake
 explosion | Eine Explosion, Funken | explosion explodieren explodiert bombe knall funken partikel konfetti feuerwerk staub sprengen party
+onde-choc | Eine Druckwelle, die das Bild verbiegt | druckwelle schockwelle welle verzerrung verbiegen luft ring explosion antrieb raumschiff rauch schwarz portal einschlag
 pluie | Regen, Schnee, Nebel, Stimmung | regen regnen schnee schneien nebel wetter stimmung atmosphäre abend sturm gewitter sonnenuntergang
 fumee | Feuer, Rauch, eine Spur | feuer flamme brennen rauch qualm spur schweif fackel partikel magie zauber blasen
 lumiere | Die Nacht und eine Lampe | nacht dunkel dunkelheit licht lampe taschenlampe fackel beleuchtung schatten höhle leuchten glühen neon
