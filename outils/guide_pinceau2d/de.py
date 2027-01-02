@@ -4,7 +4,7 @@ MENU = "Eine Kulisse malen (2D)"
 SOUS_TITRE = "Anleitung · mit Screenshots"
 DESCRIPTION = "Male die Kulisse deines 2D-Spiels in YopNext mit dem Finger: Pinsel, Rechteck und Radierer, Feld für Feld. Jedes Bild kann Hintergrund, fester Boden oder ein Objekt zum Einsammeln sein."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Für YopNext, ab Version 315."
+DEPUIS = "ℹ️ Für YopNext, ab Version 328."
 PIED = "YopNext · Eine Kulisse malen (2D)"
 BLOCS = [
  ('h2', "Wozu das gut ist", 'but'),
@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Solide}**: Der Held läuft darauf und stößt dagegen. Für einen Boden oder eine Mauer.",
   "**{N:Objet}**: Jedes Feld wird ein echtes Objekt, für eine Münze zum Einsammeln oder einen Gegner. Stelle das erste gut ein (sein Tag, sein Verhalten): Die nächsten sind Kopien davon.",
  ]),
+ ('att', "**Achtung: Was du als {N:Objet} malst, kommt NICHT auf die Ebene.** Alles dazu steht unter [Die Ebenen](guide:pinceau-2d#calques)."),
  ('p', "Solange die Leiste offen ist, hat Festes einen orangen Umriss und Objekte einen violetten. Diese Farben sieht man nie im Spiel. Jedes Bild behält seine Wahl."),
  ('tip', "**Diese Wahl gilt für die nächsten Bilder, die du malst.** Stellst du den Ziegel von **{N:Décor}** auf **{N:Solide}** um, ändern sich die schon gemalten Ziegel nicht: Erst die neuen werden fest. Für die alten lies [Schon Gemaltes ändern](guide:pinceau-2d#changer)."),
 
@@ -53,16 +54,37 @@ BLOCS = [
  ('img', 'pinceau2d_4.jpg', "Der Baum wird ganz aus dem Bogen genommen und auf die Ziegel gemalt"),
  ('ol', [
   "Tippe in der Leiste auf das Feld **{N:Planche}** und wähle dein Bild. Du kannst auch eines importieren.",
-  "Der Bogen öffnet sich neben der Szene, oder über der Leiste, wenn du den Bildschirm hochkant hältst. Tippe auf eine Zeichnung: Sie wird ganz genommen, auch wenn sie mehrere Kacheln belegt, und kommt in die Leiste.",
+  "Der Bogen öffnet sich neben der Szene, oder über der Leiste, wenn du den Bildschirm hochkant hältst. Tippe auf eine Zeichnung: Sie wird ganz genommen, auch wenn sie mehrere Kacheln belegt.",
   "Male gleich in der Szene. Der Bogen bleibt offen, bis du auf sein Kreuz tippst.",
  ]),
- ('img', 'pinceau2d_5.jpg', "Eine einzige Geste über drei Zeichnungen: drei neue Bilder in der Leiste"),
+ ('img', 'pinceau2d_5.jpg', "Ein Bereich aus drei Kacheln, mit einer Geste genommen und mit einem Tippen gemalt"),
  ('ul', [
-  "**Ziehe über mehrere Zeichnungen**: Jede wird ein Bild in der Leiste. Für ein einziges großes Bild tippe auf **{N:En un seul bloc}**.",
+  "**Ziehe über den Bogen**: Der ganze Bereich wird genommen, als ein einziges großes Bild.",
   "**{N:Carreau}**: Passt der Zuschnitt nicht, ändere die Größe mit − und +. **{N:Écart}** hilft, wenn zwischen den Zeichnungen Platz frei ist.",
-  "**{N:Enlever du bandeau}**: Die gewählte Zeichnung verschwindet aus der Leiste.",
+  "**{N:Garder dans le bandeau}**: Die gewählte Zeichnung kommt in die Leiste, damit du sie auch bei geschlossenem Bogen findest. **{N:Enlever du bandeau}** nimmt sie wieder heraus.",
  ]),
  ('tip', "Eine volle Kachel, etwa Erde, ist am Anfang **{N:Solide}**; ein Baum oder eine Blume ist **{N:Décor}**. Vor dem Malen kannst du etwas anderes wählen."),
+
+ ('h2', "Die Ebenen: davor oder dahinter", 'calques'),
+ ('p', "Eine Ebene ist wie eine durchsichtige Folie: Auf die eine malst du den Hintergrund, auf die andere den Boden. Pinsel, Rechteck und Radierer wirken nur auf der gewählten Ebene, ohne den anderen zu schaden."),
+ ('att', "**WAS DU ALS {N:Objet} MALST, KOMMT NICHT AUF DIE EBENE.** Manche Bilder, etwa der Ball oder das Gänseblümchen, stehen von selbst auf **{N:Objet}**. Um auf die Ebene zu malen, tippe zuerst auf **{N:Décor}** oder **{N:Solide}**."),
+ ('img', 'pinceau2d_7.jpg', "Als Objekt gemalt steht das Gänseblümchen für sich: Es ist nicht auf der Ebene „Sol“ (Boden), und die Meldung sagt es"),
+ ('img', 'pinceau2d_6.jpg', "Das Fenster der Ebenen: Was oben in der Liste steht, liegt vorn, und der Name des Helden zeigt seinen Platz"),
+ ('ol', [
+  "Tippe in der Leiste auf den orangen Knopf **{N:Calque : %1}**: Die Liste öffnet sich.",
+  "Tippe auf den Namen einer Ebene, um darauf zu malen. Ihr Name erscheint in der Leiste.",
+  "Um eine hinzuzufügen, tippe auf **+** neben dem orangen Knopf oder auf **+ {N:Calque}** unten in der Liste.",
+ ]),
+ ('ul', [
+  "**Das Auge**: blendet die Ebene beim Malen aus. Im Spiel ist sie trotzdem zu sehen.",
+  "**Das Schloss**: schützt die Ebene, Pinsel und Radierer lassen sie in Ruhe.",
+  "**▲ und ▼**: schieben die Ebene nach vorn oder nach hinten, auch im Verhältnis zum Helden.",
+  "**Der Stift**: ändert ihren Namen.",
+  "**Der Papierkorb**: löscht die Ebene und alles, was darauf gemalt ist. ↶ holt sie zurück.",
+ ]),
+ ('tip', "Das Fenster **{N:Calques}** verschiebst du am Titel und vergrößerst du an den Rändern. **−** verkleinert es, und beim nächsten Mal ist es wieder an seinem Platz."),
+ ('tip', "Malst du über ein Bild derselben Ebene, wird es ersetzt. Um eine Blume vor eine Mauer zu setzen, ohne die Mauer zu löschen, male sie auf eine andere Ebene."),
+ ('tip', "Um eine ganze Ebene zu verschieben, schließe die Leiste, tippe in der Liste der Objekte der Szene auf ihren Namen und ziehe sie."),
 
  ('h2', "Die Leiste wegräumen", 'bandeau'),
  ('ul', [
@@ -74,6 +96,8 @@ BLOCS = [
 
  ('h2', "Wenn es nicht klappt", 'souci'),
  ('ul', [
+  "**Meine Zeichnung ist nicht auf der Ebene**: Sie ist als **{N:Objet}** gemalt. Wähle **{N:Décor}** oder **{N:Solide}** und male noch einmal.",
+  "**Es wird nichts gemalt**: Die gewählte Ebene ist ausgeblendet oder geschützt. Öffne die Liste und tippe auf ihr Auge oder ihr Schloss.",
   "**Der Held fällt durch den Boden**: Der Boden hat keinen orangen Umriss. Wähle sein Bild, tippe auf **{N:Solide}**, dann auf **{N:Tout changer (%1)}**.",
   "**Der Held stößt gegen einen Baum**: Hier ist es umgekehrt, wähle **{N:Décor}** für diesen Baum.",
   "**Der Finger bewegt die Ansicht, statt zu malen**: Kein Werkzeug ist an. Tippe auf **{N:Pinceau}**.",

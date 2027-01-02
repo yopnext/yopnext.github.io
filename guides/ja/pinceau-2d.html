@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/pinceau-2d.html" hreflang="fr">Français</a> · <a href="../en/pinceau-2d.html" hreflang="en">English</a> · <a href="../es/pinceau-2d.html" hreflang="es">Español</a> · <a href="../de/pinceau-2d.html" hreflang="de">Deutsch</a> · <a href="../it/pinceau-2d.html" hreflang="it">Italiano</a> · <a href="../pt/pinceau-2d.html" hreflang="pt">Português</a> · <a href="../ru/pinceau-2d.html" hreflang="ru">Русский</a> · <a href="../id/pinceau-2d.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/pinceau-2d.html" hreflang="tr">Türkçe</a> · <a href="../zh/pinceau-2d.html" hreflang="zh">中文</a> · <strong>日本語</strong> · <a href="../ar/pinceau-2d.html" hreflang="ar">العربية</a> · <a href="../fa/pinceau-2d.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ YopNext バージョン 315 以降。</p>
+<p class="depuis">ℹ️ YopNext バージョン 328 以降。</p>
 <h2 id="but">何に使うの？</h2>
 <p>画像を 1 枚ずつ置く代わりに、指で塗ります。地面も、壁も、1 列のコインも、ひとつの動きでできます。主人公が通り抜けられるものと、通り抜けられないものも選べます。</p>
 <h2 id="ouvrir">ブラシを開く</h2>
@@ -151,6 +151,7 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="choix">背景？固体？オブジェクト？</h2>
 <p>塗る前に、画像の役目を選びます。</p>
 <div class="method"><ul><li><strong>背景</strong>：主人公は前を通り、何も邪魔しません。木、しげみ、花などに。</li><li><strong>固体</strong>：主人公は上を歩き、ぶつかります。地面や壁に。</li><li><strong>オブジェクト</strong>：マスごとに本物のオブジェクトになります。拾えるコインや敵に。最初の 1 つをきちんと設定しましょう（タグや動き方）。次からはそのコピーになります。</li></ul></div>
+<p class="tip attention">⚠️ <strong>注意：オブジェクト で塗ったものはレイヤーに入りません。</strong> くわしくは<a href="pinceau-2d.html#calques">レイヤー</a>を読んでください。</p>
 <p>バーが開いている間、固体はオレンジ色、オブジェクトは紫色の線で囲まれます。この色はゲーム中には見えません。画像ごとに選んだ役目を覚えています。</p>
 <p class="tip">💡 <strong>この選択は、これから塗る画像に使われます。</strong> レンガを <strong>背景</strong> から <strong>固体</strong> に変えても、もう塗ってあるレンガは変わりません。新しく塗るレンガが固体になります。前に塗ったものについては <a href="pinceau-2d.html#changer">塗ったものを変える</a> を読んでください。</p>
 <h2 id="changer">塗ったものを変える</h2>
@@ -160,14 +161,24 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="planche">画像シートで塗る</h2>
 <p>シートとは、地面、木、家など、小さな絵がたくさん入った 1 枚の大きな画像です。YopNext が自動で切り分けます。</p>
 <figure class="capture"><img src="../img/pinceau2d_4.jpg" alt="シートから木をまるごと選び、レンガの上に塗ったところ" loading="lazy"><figcaption>シートから木をまるごと選び、レンガの上に塗ったところ</figcaption></figure>
-<div class="method"><ol><li>バーの <strong>シート</strong> をタップし、画像を選びます。画像を読み込むこともできます。</li><li>シートはシーンの横に開きます。画面をたてに持っているときは、バーの上に開きます。絵をタップすると、何マスも使う絵でもまるごと選ばれ、バーに入ります。</li><li>すぐにシーンに塗れます。シートは、バツ印をタップするまで開いたままです。</li></ol></div>
-<figure class="capture"><img src="../img/pinceau2d_5.jpg" alt="3 つの絵を 1 回なぞるだけで、バーに新しい画像が 3 つ" loading="lazy"><figcaption>3 つの絵を 1 回なぞるだけで、バーに新しい画像が 3 つ</figcaption></figure>
-<div class="method"><ul><li><strong>いくつもの絵をなぞる</strong>：1 つずつバーの画像になります。大きな 1 枚にするには <strong>1つにまとめる</strong> をタップします。</li><li><strong>マス</strong>：切り分けがずれていたら、− と + で大きさを変えます。絵と絵の間にすき間があるときは <strong>間隔</strong> を使います。</li><li><strong>バーから外す</strong>：選んだ絵がバーからなくなります。</li></ul></div>
+<div class="method"><ol><li>バーの <strong>シート</strong> をタップし、画像を選びます。画像を読み込むこともできます。</li><li>シートはシーンの横に開きます。画面をたてに持っているときは、バーの上に開きます。絵をタップすると、何マスも使う絵でもまるごと選ばれます。</li><li>すぐにシーンに塗れます。シートは、バツ印をタップするまで開いたままです。</li></ol></div>
+<figure class="capture"><img src="../img/pinceau2d_5.jpg" alt="3 マスの範囲を 1 回なぞって選び、1 回のタップで塗ったところ" loading="lazy"><figcaption>3 マスの範囲を 1 回なぞって選び、1 回のタップで塗ったところ</figcaption></figure>
+<div class="method"><ul><li><strong>シートの上をなぞる</strong>：範囲全体が、大きな 1 枚の画像として選ばれます。</li><li><strong>マス</strong>：切り分けがずれていたら、− と + で大きさを変えます。絵と絵の間にすき間があるときは <strong>間隔</strong> を使います。</li><li><strong>バーに残す</strong>：選んだ絵をバーに残します。シートを閉じても見つけられます。<strong>バーから外す</strong> でバーから外します。</li></ul></div>
 <p class="tip">💡 土のようにマスいっぱいの絵は、はじめは <strong>固体</strong>、木や花は <strong>背景</strong> です。塗る前に別のものを選べます。</p>
+<h2 id="calques">レイヤー：手前か奥か</h2>
+<p>レイヤーは透明な紙のようなものです。1 枚に背景を、別の 1 枚に地面を塗ります。ブラシ、四角形、消しゴムは選んだレイヤーだけに効き、ほかのレイヤーはそのままです。</p>
+<p class="tip attention">⚠️ <strong>オブジェクト で塗ったものはレイヤーに入りません。</strong> ボールやヒナギクなど、はじめから <strong>オブジェクト</strong> になっている画像があります。レイヤーに塗るには、先に <strong>背景</strong> か <strong>固体</strong> をタップします。</p>
+<figure class="capture"><img src="../img/pinceau2d_7.jpg" alt="オブジェクトとして塗ったヒナギクは別に置かれます。「Sol」（地面）レイヤーには入っておらず、メッセージもそう伝えます" loading="lazy"><figcaption>オブジェクトとして塗ったヒナギクは別に置かれます。「Sol」（地面）レイヤーには入っておらず、メッセージもそう伝えます</figcaption></figure>
+<figure class="capture"><img src="../img/pinceau2d_6.jpg" alt="レイヤーのウィンドウ：リストの上にあるものほど手前に表示され、主人公の名前がその位置を示します" loading="lazy"><figcaption>レイヤーのウィンドウ：リストの上にあるものほど手前に表示され、主人公の名前がその位置を示します</figcaption></figure>
+<div class="method"><ol><li>バーのオレンジ色のボタン <strong>レイヤー</strong> をタップすると、リストが開きます。</li><li>レイヤーの名前をタップすると、そこに塗れます。名前はバーに表示されます。</li><li>追加するには、オレンジ色のボタンの横の <strong>+</strong>、またはリストの下の <strong>+ レイヤー</strong> をタップします。</li></ol></div>
+<div class="method"><ul><li><strong>目</strong>：塗っている間だけレイヤーを隠します。ゲームでは表示されます。</li><li><strong>錠前</strong>：レイヤーを守ります。ブラシも消しゴムも効かなくなります。</li><li><strong>▲ と ▼</strong>：レイヤーを手前や奥に動かします。主人公の手前や奥にもできます。</li><li><strong>えんぴつ</strong>：名前を変えます。</li><li><strong>ゴミ箱</strong>：レイヤーと、そこに塗ったものをすべて削除します。↶ で元に戻ります。</li></ul></div>
+<p class="tip">💡 <strong>レイヤー</strong> のウィンドウは、タイトルを動かして移動し、ふちを動かして大きさを変えます。<strong>−</strong> で小さくなり、次に開いたときも同じ場所にあります。</p>
+<p class="tip">💡 同じレイヤーの画像の上に塗ると、置きかわります。壁を消さずに手前に花を置くには、別のレイヤーに塗ります。</p>
+<p class="tip">💡 レイヤー全体を動かすには、バーを閉じ、シーンのオブジェクト一覧で名前をタップして、ドラッグします。</p>
 <h2 id="bandeau">バーを片づける</h2>
 <div class="method"><ul><li><strong>左の 4 方向の矢印</strong>：ドラッグするとバーが動きます。タップするだけで、画面の上か下に移ります。</li><li><strong>右のななめの矢印</strong>：引っぱるとバーが大きくなり、画像がたくさん見えます。タップするだけでも使えます。</li><li><strong>三角</strong>：バーがたたまれ、シーンが見やすくなります。</li><li><strong>バツ印</strong>：バーが閉じます。あとで続けるには、シーンの <strong>塗った背景</strong> をタップし、設定の <strong>塗る...</strong> をタップします。</li></ul></div>
 <h2 id="souci">うまくいかないとき</h2>
-<div class="method"><ul><li><strong>主人公が地面をすり抜ける</strong>：地面にオレンジ色の線がありません。その画像を選び、<strong>固体</strong>、次に <strong>すべて変更</strong> をタップします。</li><li><strong>主人公が木にぶつかる</strong>：逆の場合です。その木には <strong>背景</strong> を選びます。</li><li><strong>塗らずに表示が動いてしまう</strong>：道具がオフになっています。<strong>ブラシ</strong> をタップします。</li><li><strong>コインが拾えない</strong>：背景として塗られています。<strong>オブジェクト</strong> を選び、ノード <strong>触れ合ったとき</strong> を使います。</li></ul></div>
+<div class="method"><ul><li><strong>塗った絵がレイヤーにない</strong>：<strong>オブジェクト</strong> で塗られています。<strong>背景</strong> か <strong>固体</strong> を選んで、もう一度塗ってください。</li><li><strong>何も塗れない</strong>：選んだレイヤーが隠れているか、守られています。リストを開き、目か錠前をタップしてください。</li><li><strong>主人公が地面をすり抜ける</strong>：地面にオレンジ色の線がありません。その画像を選び、<strong>固体</strong>、次に <strong>すべて変更</strong> をタップします。</li><li><strong>主人公が木にぶつかる</strong>：逆の場合です。その木には <strong>背景</strong> を選びます。</li><li><strong>塗らずに表示が動いてしまう</strong>：道具がオフになっています。<strong>ブラシ</strong> をタップします。</li><li><strong>コインが拾えない</strong>：背景として塗られています。<strong>オブジェクト</strong> を選び、ノード <strong>触れ合ったとき</strong> を使います。</li></ul></div>
 <p>3D のグリッドには専用のブラシがあります。<a href="grille.html">グリッドで建てる（3D）</a> を読んでください。</p>
 <p class="tip">🚀 <strong>YopNext は定期的に良くなっています！</strong> このヘルプより少し先に進んでいることがあります。ボタンの場所が変わっていたり、新しい機能の説明がまだなかったりするかもしれません。試してみたい、質問がある、アイデアがある、そんなときは <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> に気軽に来てください。喜んでお答えします。</p>
 </main>

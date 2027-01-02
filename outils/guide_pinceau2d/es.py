@@ -4,7 +4,7 @@ MENU = "Pintar un decorado (2D)"
 SOUS_TITRE = "Guía · con capturas"
 DESCRIPTION = "Pinta con el dedo el decorado de tu juego 2D en YopNext: pincel, rectángulo y goma, casilla a casilla. Cada imagen puede ser un simple fondo, un suelo sólido o un objeto para recoger."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para YopNext, a partir de la versión 315."
+DEPUIS = "ℹ️ Para YopNext, a partir de la versión 328."
 PIED = "YopNext · Pintar un decorado (2D)"
 BLOCS = [
  ('h2', "Para qué sirve", 'but'),
@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Solide}**: el héroe camina encima y choca con él. Para un suelo o un muro.",
   "**{N:Objet}**: cada casilla se convierte en un objeto de verdad, para una moneda que se recoge o un enemigo. Ajusta bien el primero (su tag, su comportamiento): los siguientes son copias suyas.",
  ]),
+ ('att', "**Atención: lo que pintas como {N:Objet} NO va a la capa.** Todo se explica en [Las capas](guide:pinceau-2d#calques)."),
  ('p', "Con la barra abierta, lo sólido tiene un contorno naranja y los objetos uno violeta. Estos colores nunca se ven durante el juego. Cada imagen conserva su elección."),
  ('tip', "**Esta elección vale para las próximas imágenes que pintes.** Si cambias el ladrillo de **{N:Décor}** a **{N:Solide}**, los ladrillos ya pintados no cambian: serán sólidos los nuevos. Para los antiguos, lee [Cambiar lo que ya está pintado](guide:pinceau-2d#changer)."),
 
@@ -53,16 +54,37 @@ BLOCS = [
  ('img', 'pinceau2d_4.jpg', "El árbol se toma entero de la lámina y se pinta sobre los ladrillos"),
  ('ol', [
   "Toca la casilla **{N:Planche}** de la barra y elige tu imagen. También puedes importar una.",
-  "La lámina se abre al lado de la escena, o encima de la barra si tienes la pantalla en vertical. Toca un dibujo: se toma entero, aunque ocupe varios cuadros, y se guarda en la barra.",
+  "La lámina se abre al lado de la escena, o encima de la barra si tienes la pantalla en vertical. Toca un dibujo: se toma entero, aunque ocupe varios cuadros.",
   "Pinta enseguida en la escena. La lámina sigue abierta hasta que toques su cruz.",
  ]),
- ('img', 'pinceau2d_5.jpg', "Un solo gesto sobre tres dibujos: tres imágenes nuevas en la barra"),
+ ('img', 'pinceau2d_5.jpg', "Una zona de tres cuadros tomada con un solo gesto y pintada con un solo toque"),
  ('ul', [
-  "**Desliza sobre varios dibujos**: cada uno se convierte en una imagen de la barra. Para hacer una sola imagen grande, toca **{N:En un seul bloc}**.",
+  "**Desliza sobre la lámina**: se toma toda la zona, como una sola imagen grande.",
   "**{N:Carreau}**: si el recorte no encaja, cambia el tamaño con − y +. **{N:Écart}** sirve cuando hay un espacio vacío entre los dibujos.",
-  "**{N:Enlever du bandeau}**: el dibujo elegido sale de la barra.",
+  "**{N:Garder dans le bandeau}**: el dibujo elegido se guarda en la barra, para encontrarlo con la lámina cerrada. **{N:Enlever du bandeau}** lo quita.",
  ]),
  ('tip', "Un cuadro lleno, como la tierra, empieza como **{N:Solide}**; un árbol o una flor, como **{N:Décor}**. Puedes elegir otra cosa antes de pintar."),
+
+ ('h2', "Las capas: delante o detrás", 'calques'),
+ ('p', "Una capa es como una hoja transparente: pintas el fondo en una y el suelo en otra. El pincel, el rectángulo y la goma solo actúan en la capa elegida, sin dañar las demás."),
+ ('att', "**LO QUE PINTAS COMO {N:Objet} NO VA A LA CAPA.** Algunas imágenes, como la pelota o la margarita, empiezan solas como **{N:Objet}**. Para pintar en la capa, toca antes **{N:Décor}** o **{N:Solide}**."),
+ ('img', 'pinceau2d_7.jpg', "Pintada como objeto, la margarita queda aparte: no está en la capa «Sol» (suelo), y el mensaje lo dice"),
+ ('img', 'pinceau2d_6.jpg', "La ventana de las capas: lo que está arriba en la lista pasa delante, y el nombre del héroe muestra su lugar"),
+ ('ol', [
+  "En la barra, toca el botón naranja **{N:Calque : %1}**: se abre la lista.",
+  "Toca el nombre de una capa para pintar en ella. Su nombre aparece en la barra.",
+  "Para añadir una, toca **+** al lado del botón naranja, o **+ {N:Calque}** al final de la lista.",
+ ]),
+ ('ul', [
+  "**El ojo**: oculta la capa mientras pintas. En el juego se ve igualmente.",
+  "**El candado**: protege la capa, el pincel y la goma ya no la tocan.",
+  "**▲ y ▼**: pasan la capa delante o detrás, también respecto al héroe.",
+  "**El lápiz**: cambia su nombre.",
+  "**La papelera**: elimina la capa y todo lo que tiene pintado. ↶ la recupera.",
+ ]),
+ ('tip', "La ventana **{N:Calques}** se mueve por su título y se agranda por sus bordes. **−** la reduce, y la próxima vez vuelve al mismo sitio."),
+ ('tip', "Pintar sobre una imagen de la misma capa la reemplaza. Para poner una flor delante de un muro sin borrarlo, píntala en otra capa."),
+ ('tip', "Para mover una capa entera, cierra la barra, toca su nombre en la lista de objetos de la escena y arrástrala."),
 
  ('h2', "Apartar la barra", 'bandeau'),
  ('ul', [
@@ -74,6 +96,8 @@ BLOCS = [
 
  ('h2', "Si no funciona", 'souci'),
  ('ul', [
+  "**Mi dibujo no está en la capa**: está pintado como **{N:Objet}**. Elige **{N:Décor}** o **{N:Solide}** y pinta de nuevo.",
+  "**No se pinta nada**: la capa elegida está oculta o protegida. Abre la lista y toca su ojo o su candado.",
   "**El héroe atraviesa el suelo**: no tiene contorno naranja. Elige su imagen, toca **{N:Solide}** y luego **{N:Tout changer (%1)}**.",
   "**El héroe choca con un árbol**: es lo contrario, elige **{N:Décor}** para ese árbol.",
   "**El dedo mueve la vista en lugar de pintar**: no hay ninguna herramienta encendida. Toca **{N:Pinceau}**.",

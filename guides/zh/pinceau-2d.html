@@ -137,7 +137,7 @@ main [id] { scroll-margin-top: 5rem; }
 <p class="langues" dir="ltr"><a href="../fr/pinceau-2d.html" hreflang="fr">Français</a> · <a href="../en/pinceau-2d.html" hreflang="en">English</a> · <a href="../es/pinceau-2d.html" hreflang="es">Español</a> · <a href="../de/pinceau-2d.html" hreflang="de">Deutsch</a> · <a href="../it/pinceau-2d.html" hreflang="it">Italiano</a> · <a href="../pt/pinceau-2d.html" hreflang="pt">Português</a> · <a href="../ru/pinceau-2d.html" hreflang="ru">Русский</a> · <a href="../id/pinceau-2d.html" hreflang="id">Bahasa Indonesia</a> · <a href="../tr/pinceau-2d.html" hreflang="tr">Türkçe</a> · <strong>中文</strong> · <a href="../ja/pinceau-2d.html" hreflang="ja">日本語</a> · <a href="../ar/pinceau-2d.html" hreflang="ar">العربية</a> · <a href="../fa/pinceau-2d.html" hreflang="fa">فارسی</a></p>
 </header>
 <main>
-<p class="depuis">ℹ️ 适用于 YopNext 315 及以上版本。</p>
+<p class="depuis">ℹ️ 适用于 YopNext 328 及以上版本。</p>
 <h2 id="but">有什么用</h2>
 <p>不用一张一张地摆放图片，用手指画就行：一个动作就能画出地面、墙壁或一排金币。你还可以决定主角能穿过什么、不能穿过什么。</p>
 <h2 id="ouvrir">打开画笔</h2>
@@ -151,6 +151,7 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="choix">背景、实心还是对象？</h2>
 <p>绘制之前，先选择这张图片的作用：</p>
 <div class="method"><ul><li><strong>背景</strong>：主角从前面走过，不会被挡住。适合树、灌木、花。</li><li><strong>实心</strong>：主角可以踩在上面，也会撞到它。适合地面或墙壁。</li><li><strong>对象</strong>：每个格子都变成真正的对象，适合可以捡的金币或敌人。请先把第一个设置好（标签、行为）：之后画的都是它的副本。</li></ul></div>
+<p class="tip attention">⚠️ <strong>注意：用 对象 绘制的内容不会进入图层。</strong> 详细说明见<a href="pinceau-2d.html#calques">图层</a>。</p>
 <p>工具条打开时，实心的部分有橙色边框，对象有紫色边框。游戏中永远看不到这些颜色。每张图片都会记住自己的选择。</p>
 <p class="tip">💡 <strong>这个选择对接下来要画的图片有效。</strong> 如果把砖块从 <strong>背景</strong> 改成 <strong>实心</strong>，已经画好的砖块不会改变：之后新画的才是实心的。要改以前画的，请看 <a href="pinceau-2d.html#changer">更改已经画好的内容</a>。</p>
 <h2 id="changer">更改已经画好的内容</h2>
@@ -160,14 +161,24 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="planche">用图集绘制</h2>
 <p>图集是一张大图片，里面有很多小图案：地面、树、房子。YopNext 会自动把它切开。</p>
 <figure class="capture"><img src="../img/pinceau2d_4.jpg" alt="从图集中取出整棵树，然后画在砖块上" loading="lazy"><figcaption>从图集中取出整棵树，然后画在砖块上</figcaption></figure>
-<div class="method"><ol><li>点工具条上的 <strong>图集</strong> 格，然后选择图片。也可以导入一张。</li><li>图集在场景旁边打开；竖着拿屏幕时，在工具条上方打开。点一个图案：即使它占好几格，也会整个被取出，并放进工具条。</li><li>马上就可以在场景中绘制。图集会一直开着，直到你点它的叉号。</li></ol></div>
-<figure class="capture"><img src="../img/pinceau2d_5.jpg" alt="一次滑过三个图案：工具条里多了三张新图片" loading="lazy"><figcaption>一次滑过三个图案：工具条里多了三张新图片</figcaption></figure>
-<div class="method"><ul><li><strong>滑过多个图案</strong>：每个图案都变成工具条里的一张图片。想合成一张大图片，点 <strong>合成一块</strong>。</li><li><strong>格子</strong>：如果切得不准，用 − 和 + 改变大小。图案之间有空隙时，使用 <strong>间距</strong>。</li><li><strong>从栏中移除</strong>：把选中的图案从工具条移走。</li></ul></div>
+<div class="method"><ol><li>点工具条上的 <strong>图集</strong> 格，然后选择图片。也可以导入一张。</li><li>图集在场景旁边打开；竖着拿屏幕时，在工具条上方打开。点一个图案：即使它占好几格，也会整个被取出。</li><li>马上就可以在场景中绘制。图集会一直开着，直到你点它的叉号。</li></ol></div>
+<figure class="capture"><img src="../img/pinceau2d_5.jpg" alt="一次滑动取出三格，再点一下就画好" loading="lazy"><figcaption>一次滑动取出三格，再点一下就画好</figcaption></figure>
+<div class="method"><ul><li><strong>在图集上滑动</strong>：整个区域会被取出，成为一张大图片。</li><li><strong>格子</strong>：如果切得不准，用 − 和 + 改变大小。图案之间有空隙时，使用 <strong>间距</strong>。</li><li><strong>保留在栏中</strong>：把选中的图案放进工具条，关闭图集后也能找到。<strong>从栏中移除</strong> 把它移走。</li></ul></div>
 <p class="tip">💡 填满的格子（例如泥土）一开始是 <strong>实心</strong>；树或花是 <strong>背景</strong>。绘制之前可以改选别的。</p>
+<h2 id="calques">图层：在前面还是后面</h2>
+<p>图层就像一张透明纸：背景画在一张上，地面画在另一张上。画笔、矩形和橡皮只作用于选中的图层，不会弄坏其他图层。</p>
+<p class="tip attention">⚠️ <strong>用 对象 绘制的内容不会进入图层。</strong> 有些图片（例如球或雏菊）一开始就是 <strong>对象</strong>。想画进图层，请先点 <strong>背景</strong> 或 <strong>实心</strong>。</p>
+<figure class="capture"><img src="../img/pinceau2d_7.jpg" alt="雏菊用对象方式绘制，是单独的：它不在“Sol”（地面）图层里，提示也会说明" loading="lazy"><figcaption>雏菊用对象方式绘制，是单独的：它不在“Sol”（地面）图层里，提示也会说明</figcaption></figure>
+<figure class="capture"><img src="../img/pinceau2d_6.jpg" alt="图层窗口：列表中靠上的显示在前面，主角的名字表示主角所在的位置" loading="lazy"><figcaption>图层窗口：列表中靠上的显示在前面，主角的名字表示主角所在的位置</figcaption></figure>
+<div class="method"><ol><li>在工具条上点橙色按钮 <strong>图层</strong>：列表打开。</li><li>点图层的名字，就可以在里面绘制。它的名字会显示在工具条上。</li><li>要添加图层，点橙色按钮旁边的 <strong>+</strong>，或列表底部的 <strong>+ 图层</strong>。</li></ol></div>
+<div class="method"><ul><li><strong>眼睛</strong>：绘制时隐藏图层。在游戏里仍然看得见。</li><li><strong>锁</strong>：保护图层，画笔和橡皮不再影响它。</li><li><strong>▲ 和 ▼</strong>：把图层移到前面或后面，也可以移到主角的前面或后面。</li><li><strong>铅笔</strong>：修改名字。</li><li><strong>垃圾桶</strong>：删除图层和画在里面的所有内容。点 ↶ 可以恢复。</li></ul></div>
+<p class="tip">💡 拖动标题可以移动 <strong>图层</strong> 窗口，拖动边缘可以改变大小。<strong>−</strong> 把它缩小，下次打开时它还在原来的位置。</p>
+<p class="tip">💡 在同一图层的图片上绘制会替换它。想在墙前面放一朵花又不擦掉墙，请画在另一个图层里。</p>
+<p class="tip">💡 要移动整个图层，先关闭工具条，在场景对象列表中点它的名字，然后拖动。</p>
 <h2 id="bandeau">收起工具条</h2>
 <div class="method"><ul><li><strong>左边的四向箭头</strong>：拖动它来移动工具条。轻点一下，工具条会移到屏幕顶部或底部。</li><li><strong>右边的斜箭头</strong>：拉动它可以放大工具条，看到更多图片。轻点一下也可以。</li><li><strong>三角形</strong>：工具条折叠起来，方便看清场景。</li><li><strong>叉号</strong>：关闭工具条。以后想继续，点场景里的 <strong>绘制的布景</strong>，再点它的设置里的 <strong>绘制...</strong>。</li></ul></div>
 <h2 id="souci">如果不起作用</h2>
-<div class="method"><ul><li><strong>主角从地面掉下去</strong>：地面没有橙色边框。选择它的图片，点 <strong>实心</strong>，再点 <strong>全部更改</strong>。</li><li><strong>主角撞到了树</strong>：情况正好相反，给这棵树选择 <strong>背景</strong>。</li><li><strong>手指移动了视图而不是绘制</strong>：没有打开任何工具。点 <strong>画笔</strong>。</li><li><strong>金币捡不起来</strong>：它被画成了背景。选择 <strong>对象</strong>，然后使用节点 <strong>互相碰到时</strong>。</li></ul></div>
+<div class="method"><ul><li><strong>我画的内容不在图层里</strong>：它是用 <strong>对象</strong> 绘制的。选择 <strong>背景</strong> 或 <strong>实心</strong>，再画一次。</li><li><strong>什么也画不出来</strong>：选中的图层被隐藏或受保护。打开列表，点它的眼睛或锁。</li><li><strong>主角从地面掉下去</strong>：地面没有橙色边框。选择它的图片，点 <strong>实心</strong>，再点 <strong>全部更改</strong>。</li><li><strong>主角撞到了树</strong>：情况正好相反，给这棵树选择 <strong>背景</strong>。</li><li><strong>手指移动了视图而不是绘制</strong>：没有打开任何工具。点 <strong>画笔</strong>。</li><li><strong>金币捡不起来</strong>：它被画成了背景。选择 <strong>对象</strong>，然后使用节点 <strong>互相碰到时</strong>。</li></ul></div>
 <p>在 3D 中，网格有自己的画笔：请看 <a href="grille.html">用网格搭建（3D）</a>。</p>
 <p class="tip">🚀 <strong>YopNext 一直在不断改进！</strong> 它可能比这份帮助稍微新一点：也许某个按钮换了位置，或者某个新功能还没有写进来。想试试看，有问题或想法？欢迎来 <a href="https://discord.gg/nHqCcqHZNQ">Discord</a> 找我们，我们很乐意回答。</p>
 </main>
