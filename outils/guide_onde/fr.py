@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Un vaisseau et sa fumée noire', 'vaisseau'),
  ('p', "La fumée n'est pas dans ce nœud : c'est un effet de l'outil [Particules](guide:particules), attaché au vaisseau."),
  ('ol', [
-  'Touche **{N:Outils}**, puis **{N:Particules...}**, et choisis le modèle **{N:Fumée}**.',
-  "Sur la page **{N:Apparence}**, mets des couleurs presque noires et monte l'**{N:Opacité}**.",
-  "Sur la page **{N:Mouvement}**, règle **{N:Direction}** vers l'arrière du vaisseau. En 3D, pousse plutôt **{N:Avant / arrière}** à fond vers l'arrière.",
+  'Touche **{N:Outils}**, puis **{N:Particules...}**, et choisis le modèle **{N:Fumée noire}** (à partir de la version 323).',
+  "En 2D, cette fumée part vers la gauche. Si l'arrière de ton vaisseau est ailleurs, change **{N:Direction}** sur la page **{N:Mouvement}**. En 3D, elle part déjà vers l'arrière.",
   "Touche **{N:Enregistrer}**, puis **{N:Poser dans la scène}**, et place la fumée à l'arrière du vaisseau.",
   'Touche la fumée et, dans ses réglages, choisis le vaisseau dans **{N:Parent}** : elle le suit partout ([en savoir plus](guide:parents)).',
   'Pour des ondes régulières, relie **{N:Toutes les}** à **{N:Onde de choc}**, avec le vaisseau.',

@@ -1471,13 +1471,13 @@ In YopNext you make your effects in a separate tool, **without writing anything*
 2. Tap **Particles...**: the **Particles** window opens.
 - **On the left**, the **Templates** and, below, **My effects** (the ones you have already saved).
 - **In the middle**, the **Live preview**: your effect is alive in front of you.
-- **On the right**, the settings, on two pages: **Movement** and **Look**.
+- **On the right**, the settings, on three pages: **Movement**, **Look** and **Style**.
 Tip: On a phone held upright, the same parts are stacked one under the other: the preview at the top, the templates and the settings below.
 
 #### 2. Start from a template
 
-There are **12 templates**. Each button shows its effect **in miniature, moving**: you see what you are choosing before you tap.
-- Effects **that last**: Fire, Smoke, Sparks, Magic, Snow, Bubbles, Rain, Hearts.
+There are **14 templates**. Each button shows its effect **in miniature, moving**: you see what you are choosing before you tap.
+- Effects **that last**: Fire, Smoke, Sparks, Magic, Snow, Bubbles, Rain, Hearts, Black smoke, Comet.
 - Effects **in a single burst**: Explosion, Confetti, Dust, Stars.
 Tap a template: the preview shows it at once. You can keep it as it is or change it completely.
 
@@ -1513,7 +1513,16 @@ At the very bottom, **My images** offers the images of your project, and **Impor
 Tip: White images are the handiest: they take exactly the color you choose. An image that is already colored keeps its colors, mixed with those of the effect.
 The chosen image is **copied into your effect**: you can then delete the module or the project image, and the effect keeps working.
 
-#### 6. Save and place in the scene
+#### 6. Change the style: smoke that tears apart
+
+The **Style** page (from version 323) changes the way the particles live. This is what makes good engine smoke.
+- **Stretch**: each particle gets longer in the direction it moves, like the flame of a jet engine.
+- **Turbulence**: the particles swirl. The higher it is, the wilder they get.
+- **Tears apart**: instead of fading gently, the particles break up into shreds.
+Two templates already use it, for an object that moves: **Black smoke** and **Comet**.
+Tip: Under the preview, **Move** makes the effect go round in a circle: you see the trail it leaves.
+
+#### 7. Save and place in the scene
 
 1. Type a name in the box at the top left (for example “Campfire”).
 2. Tap **Save**: the effect appears in **My effects**.
@@ -1521,7 +1530,7 @@ The chosen image is **copied into your effect**: you can then delete the module 
 **New** starts again from a fresh effect; **Delete** removes the chosen effect from the list (you have to tap twice, to avoid accidents).
 Later, to change an effect that is already placed: tap the object in the scene then, in the Inspector, the **Effect** line lets you pick another one and **Adjust this effect...** reopens the tool on it. After **Save**, the object in the scene takes the new settings.
 
-#### 7. Launch an effect with nodes
+#### 8. Launch an effect with nodes
 
 An object placed in the scene plays its effect all the time. For an effect that happens **at a precise moment**, use two nodes. Your effects are offered in their list, next to YopNext's own.
 - **Particles**: turns on a lasting effect on an object (a torch catching fire, a rocket engine).
@@ -1533,17 +1542,19 @@ Example: stars when the hero picks up a coin.
 4. In the node's settings, choose your effect in the list.
 Tip: A single-burst effect (Explosion, Confetti, Dust, Stars) goes with **Particle burst**. A lasting effect (Fire, Snow, Rain…) goes with the object or the **Particles** node.
 
-#### 8. What about 3D?
+#### 9. What about 3D?
 
 It is **the same tool**. When your scene is in 3D, the preview is in 3D: drag your finger on it to **turn around the effect**.
 Two settings are added on the **Movement** page:
 - **Front / back**: the particles also leave toward the front or the back, no longer only sideways and upward.
 - The shape of the start area: **Start area: a flat disc** (for rain or snow falling on a terrain) or **Start area: a ball** (for an explosion).
+The **Style** page has one more button: **Stays behind the object** leaves a real trail along the path, **Follows the object** keeps the particles around it. Tap it to switch from one to the other. An effect saved before version 323 follows the object, as before.
 A saved effect works **in both worlds**: you can place it in a 2D scene as well as in a 3D scene.
 
 #### A few tips
 
 - **Keep it light.** On a small phone, too many particles at once slow the game down. Lower the **Amount** first, then the **Lifetime**: often you cannot see the difference.
+- **Thick black smoke** is hard work for the device. If the game slows down, lower the **Amount** or the **End size**.
 - **A good fire**: Glowing on, yellow at the start, red at the end, big at the start, small at the end.
 - **Good smoke**: Glowing off, gray, small at the start, big at the end, low opacity.
 - **Rain and snow**: a large Start area, a downward direction, and place the effect above the screen.
@@ -1551,7 +1562,7 @@ A saved effect works **in both worlds**: you can place it in a 2D scene as well 
 
 #### Going further
 
-Your effects can also dress up a story: read Novel mode (https://yopnext.github.io/guides/en/novel.html). And to bring a character to life, Animated portrait (https://yopnext.github.io/guides/en/portrait.html).
+Your effects can also dress up a story: read Novel mode (https://yopnext.github.io/guides/en/novel.html). And to bring a character to life, Animated portrait (https://yopnext.github.io/guides/en/portrait.html). For a ship with its black smoke, read A shockwave (https://yopnext.github.io/guides/en/onde.html#vaisseau).
 
 ### YopNext help: A shockwave in YopNext
 (https://yopnext.github.io/guides/en/onde.html)
@@ -1578,12 +1589,11 @@ Tip: There is nothing to place in the scene: the wave starts from the middle of 
 #### A ship and its black smoke
 
 The smoke is not in this node: it is an effect from the Particles (https://yopnext.github.io/guides/en/particules.html) tool, attached to the ship.
-1. Tap **Tools**, then **Particles...**, and choose the **Smoke** model.
-2. On the **Look** page, pick almost black colours and raise the **Opacity**.
-3. On the **Movement** page, turn **Direction** towards the back of the ship. In 3D, push **Front / back** all the way to the back instead.
-4. Tap **Save**, then **Place in scene**, and place the smoke at the back of the ship.
-5. Tap the smoke and, in its settings, choose the ship in **Parent**: it follows it everywhere (learn more (https://yopnext.github.io/guides/en/parents.html)).
-6. For regular waves, connect **Every** to **Shockwave**, with the ship.
+1. Tap **Tools**, then **Particles...**, and choose the **Black smoke** model (from version 323).
+2. In 2D, this smoke goes to the left. If the back of your ship is elsewhere, change **Direction** on the **Movement** page. In 3D, it already goes backwards.
+3. Tap **Save**, then **Place in scene**, and place the smoke at the back of the ship.
+4. Tap the smoke and, in its settings, choose the ship in **Parent**: it follows it everywhere (learn more (https://yopnext.github.io/guides/en/parents.html)).
+5. For regular waves, connect **Every** to **Shockwave**, with the ship.
 
 #### If it does not work
 
@@ -3854,7 +3864,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 346 nodes of YopNext (version 322): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 346 nodes of YopNext (version 323): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -4399,7 +4409,7 @@ Demos and tests:
 - Flower rain (scripts) (from version 202): Catch 15 flowers with the basket! The whole game fits in two small scripts explained line by line: open the Scripts folder of the Assets to read and change them.
 - Animation test (from version 245): A penguin walks, jumps and turns around with a single animation made of keys and image blocks. Tap the star: the “Play named animation” node makes it spin. In the Assets, a sprite sheet to cut up yourself.
 - Parallax test (from version 303): A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.
-- The dark ship (from version 321): Steer a ship with your finger: it blows black smoke and sends out shockwaves that bend space. The “3D” button shows the same effect among columns.
+- The dark ship (from version 323): Steer a ship with your finger: it blows black smoke and sends out shockwaves that bend space. The “3D” button shows the same effect among columns.
 - The dungeon guards (from version 320): Walk around the dungeon: two guards go around the walls to catch you, the third goes straight and gets stuck. Close the door: they look for another way.
 - Getting into a vehicle (from version 319): A knight on foot, a truck and a hover bike. Walk up, get in, drive, get out: nothing to connect.
 - Car test (from version 282): Drive a small truck: a ramp, a slalom, crates to knock over and bumps. It drives without a single node.

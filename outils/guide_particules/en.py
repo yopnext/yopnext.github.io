@@ -20,14 +20,14 @@ BLOCS = [
  ('ul', [
   "**On the left**, the **{N:Modèles}** and, below, **{N:Mes effets}** (the ones you have already saved).",
   "**In the middle**, the **{N:Aperçu en direct}**: your effect is alive in front of you.",
-  "**On the right**, the settings, on two pages: **{N:Mouvement}** and **{N:Apparence}**.",
+  '**On the right**, the settings, on three pages: **{N:Mouvement}**, **{N:Apparence}** and **{N:Allure}**.',
  ]),
  ('tip', "On a phone held upright, the same parts are stacked one under the other: the preview at the top, the templates and the settings below."),
 
  ('h2', "2. Start from a template", 'modeles'),
- ('p', "There are **12 templates**. Each button shows its effect **in miniature, moving**: you see what you are choosing before you tap."),
+ ('p', "There are **14 templates**. Each button shows its effect **in miniature, moving**: you see what you are choosing before you tap."),
  ('ul', [
-  "Effects **that last**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}.",
+  "Effects **that last**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}, {N:Fumée noire}, {N:Comète}.",
   "Effects **in a single burst**: {N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}.",
  ]),
  ('p', "Tap a template: the preview shows it at once. You can keep it as it is or change it completely."),
@@ -64,12 +64,23 @@ BLOCS = [
   "**A theme of an installed module**: for example the **Particles** module (50 images: leaves, snowflakes, drops, stars, sparkles of light, hearts, notes…), sorted into four themes.",
   "**{N:Plus d'images (Modules)...}**: takes you to the **{N:Modules}** tab of the home page to install more. Save your effect first.",
  ]),
- ('img', 'particules_3.jpg', "Choosing the image: here, the “Light” theme of the Particles module"),
+ ('img', 'particules_3.jpg', '{N:Choisir une image...}: {N:Images fournies avec YopNext (libres de droits)}'),
  ('p', "At the very bottom, **{N:Mes images}** offers the images of your project, and **{N:Importer...}** fetches one from your device."),
  ('tip', "White images are the handiest: they take exactly the color you choose. An image that is already colored keeps its colors, mixed with those of the effect."),
  ('p', "The chosen image is **copied into your effect**: you can then delete the module or the project image, and the effect keeps working."),
 
- ('h2', "6. Save and place in the scene", 'enregistrer'),
+ ('h2', '6. Change the style: smoke that tears apart', 'allure'),
+ ('p', 'The **{N:Allure}** page (from version 323) changes the way the particles live. This is what makes good engine smoke.'),
+ ('img', 'particules_5.jpg', 'The {N:Fumée noire} template and the {N:Allure} page'),
+ ('ul', [
+  '**{N:Étirer}**: each particle gets longer in the direction it moves, like the flame of a jet engine.',
+  '**{N:Turbulence}**: the particles swirl. The higher it is, the wilder they get.',
+  '**{N:Se déchire}**: instead of fading gently, the particles break up into shreds.',
+ ]),
+ ('p', 'Two templates already use it, for an object that moves: **{N:Fumée noire}** and **{N:Comète}**.'),
+ ('tip', 'Under the preview, **{N:Bouger}** makes the effect go round in a circle: you see the trail it leaves.'),
+
+ ('h2', "7. Save and place in the scene", 'enregistrer'),
  ('ol', [
   "Type a name in the box at the top left (for example “Campfire”).",
   "Tap **{N:Enregistrer}**: the effect appears in **{N:Mes effets}**.",
@@ -78,7 +89,7 @@ BLOCS = [
  ('p', "**{N:Nouveau}** starts again from a fresh effect; **{N:Supprimer}** removes the chosen effect from the list (you have to tap twice, to avoid accidents)."),
  ('p', "Later, to change an effect that is already placed: tap the object in the scene then, in the Inspector, the **{N:Effet}** line lets you pick another one and **{N:Régler cet effet...}** reopens the tool on it. After **{N:Enregistrer}**, the object in the scene takes the new settings."),
 
- ('h2', "7. Launch an effect with nodes", 'noeuds'),
+ ('h2', "8. Launch an effect with nodes", 'noeuds'),
  ('p', "An object placed in the scene plays its effect all the time. For an effect that happens **at a precise moment**, use two nodes. Your effects are offered in their list, next to YopNext's own."),
  ('ul', [
   "**{N:Particules}**: turns on a lasting effect on an object (a torch catching fire, a rocket engine).",
@@ -93,7 +104,7 @@ BLOCS = [
  ]),
  ('tip', "A single-burst effect ({N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}) goes with **{N:Salve de particules}**. A lasting effect ({N:Feu}, {N:Neige}, {N:Pluie}…) goes with the object or the **{N:Particules}** node."),
 
- ('h2', "8. What about 3D?", 'trois-d'),
+ ('h2', "9. What about 3D?", 'trois-d'),
  ('p', "It is **the same tool**. When your scene is in 3D, the preview is in 3D: drag your finger on it to **turn around the effect**."),
  ('img', 'particules_4.jpg', "The same tool in a 3D scene: you turn around the effect with your finger"),
  ('p', "Two settings are added on the **{N:Mouvement}** page:"),
@@ -101,11 +112,14 @@ BLOCS = [
   "**{N:Avant / arrière}**: the particles also leave toward the front or the back, no longer only sideways and upward.",
   "The shape of the start area: **{N:Zone de départ : un disque au sol}** (for rain or snow falling on a terrain) or **{N:Zone de départ : une boule}** (for an explosion).",
  ]),
+ ('p', "The **{N:Allure}** page has one more button: **{N:Reste derrière l'objet}** leaves a real trail along the path, **{N:Suit l'objet}** keeps the particles around it. Tap it to switch from one to the other. An effect saved before version 323 follows the object, as before."),
+ ('img', 'particules_6.jpg', 'In 3D, the smoke stays behind the moving object'),
  ('p', "A saved effect works **in both worlds**: you can place it in a 2D scene as well as in a 3D scene."),
 
  ('h2', "A few tips", 'conseils'),
  ('ul', [
   "**Keep it light.** On a small phone, too many particles at once slow the game down. Lower the **{N:Quantité}** first, then the **{N:Durée de vie}**: often you cannot see the difference.",
+  '**Thick black smoke** is hard work for the device. If the game slows down, lower the **{N:Quantité}** or the **{N:Taille à la fin}**.',
   "**A good fire**: {N:Lumineux} on, yellow at the start, red at the end, big at the start, small at the end.",
   "**Good smoke**: {N:Lumineux} off, gray, small at the start, big at the end, low opacity.",
   "**Rain and snow**: a large {N:Zone de départ}, a downward direction, and place the effect above the screen.",
@@ -113,5 +127,5 @@ BLOCS = [
  ]),
 
  ('h2', "Going further", 'plus'),
- ('p', "Your effects can also dress up a story: read [Novel mode](guide:novel). And to bring a character to life, [Animated portrait](guide:portrait)."),
+ ('p', "Your effects can also dress up a story: read [Novel mode](guide:novel). And to bring a character to life, [Animated portrait](guide:portrait). For a ship with its black smoke, read [A shockwave](guide:onde#vaisseau)."),
 ]

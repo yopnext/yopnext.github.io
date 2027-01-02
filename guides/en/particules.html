@@ -144,11 +144,11 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="ouvrir">1. Open the tool</h2>
 <div class="method"><ol><li>Open a project, then tap <strong>Tools</strong> in the top bar.</li><li>Tap <strong>Particles...</strong>: the <strong>Particles</strong> window opens.</li></ol></div>
 <figure class="capture"><img src="../img/particules_1.jpg" alt="The Particles window: templates on the left, the preview in the middle, the settings on the right" loading="lazy"><figcaption>The Particles window: templates on the left, the preview in the middle, the settings on the right</figcaption></figure>
-<div class="method"><ul><li><strong>On the left</strong>, the <strong>Templates</strong> and, below, <strong>My effects</strong> (the ones you have already saved).</li><li><strong>In the middle</strong>, the <strong>Live preview</strong>: your effect is alive in front of you.</li><li><strong>On the right</strong>, the settings, on two pages: <strong>Movement</strong> and <strong>Look</strong>.</li></ul></div>
+<div class="method"><ul><li><strong>On the left</strong>, the <strong>Templates</strong> and, below, <strong>My effects</strong> (the ones you have already saved).</li><li><strong>In the middle</strong>, the <strong>Live preview</strong>: your effect is alive in front of you.</li><li><strong>On the right</strong>, the settings, on three pages: <strong>Movement</strong>, <strong>Look</strong> and <strong>Style</strong>.</li></ul></div>
 <p class="tip">💡 On a phone held upright, the same parts are stacked one under the other: the preview at the top, the templates and the settings below.</p>
 <h2 id="modeles">2. Start from a template</h2>
-<p>There are <strong>12 templates</strong>. Each button shows its effect <strong>in miniature, moving</strong>: you see what you are choosing before you tap.</p>
-<div class="method"><ul><li>Effects <strong>that last</strong>: Fire, Smoke, Sparks, Magic, Snow, Bubbles, Rain, Hearts.</li><li>Effects <strong>in a single burst</strong>: Explosion, Confetti, Dust, Stars.</li></ul></div>
+<p>There are <strong>14 templates</strong>. Each button shows its effect <strong>in miniature, moving</strong>: you see what you are choosing before you tap.</p>
+<div class="method"><ul><li>Effects <strong>that last</strong>: Fire, Smoke, Sparks, Magic, Snow, Bubbles, Rain, Hearts, Black smoke, Comet.</li><li>Effects <strong>in a single burst</strong>: Explosion, Confetti, Dust, Stars.</li></ul></div>
 <p>Tap a template: the preview shows it at once. You can keep it as it is or change it completely.</p>
 <h2 id="mouvement">3. Adjust the movement</h2>
 <p>On the <strong>Movement</strong> page, each line has a slider and two buttons, <strong>–</strong> and <strong>+</strong>, for fine adjustment:</p>
@@ -160,30 +160,38 @@ main [id] { scroll-margin-top: 5rem; }
 <h2 id="image">5. Choose the particle image</h2>
 <p>Tap <strong>Choose an image...</strong>. A menu at the very top says where the images shown come from:</p>
 <div class="method"><ul><li><strong>Images included with YopNext (free to use)</strong>: a few simple shapes and 34 images already inside YopNext.</li><li><strong>A theme of an installed module</strong>: for example the <strong>Particles</strong> module (50 images: leaves, snowflakes, drops, stars, sparkles of light, hearts, notes…), sorted into four themes.</li><li><strong>More images (Modules)...</strong>: takes you to the <strong>Modules</strong> tab of the home page to install more. Save your effect first.</li></ul></div>
-<figure class="capture"><img src="../img/particules_3.jpg" alt="Choosing the image: here, the “Light” theme of the Particles module" loading="lazy"><figcaption>Choosing the image: here, the “Light” theme of the Particles module</figcaption></figure>
+<figure class="capture"><img src="../img/particules_3.jpg" alt="Choose an image...: Images included with YopNext (free to use)" loading="lazy"><figcaption>Choose an image...: Images included with YopNext (free to use)</figcaption></figure>
 <p>At the very bottom, <strong>My images</strong> offers the images of your project, and <strong>Import...</strong> fetches one from your device.</p>
 <p class="tip">💡 White images are the handiest: they take exactly the color you choose. An image that is already colored keeps its colors, mixed with those of the effect.</p>
 <p>The chosen image is <strong>copied into your effect</strong>: you can then delete the module or the project image, and the effect keeps working.</p>
-<h2 id="enregistrer">6. Save and place in the scene</h2>
+<h2 id="allure">6. Change the style: smoke that tears apart</h2>
+<p>The <strong>Style</strong> page (from version 323) changes the way the particles live. This is what makes good engine smoke.</p>
+<figure class="capture"><img src="../img/particules_5.jpg" alt="The Black smoke template and the Style page" loading="lazy"><figcaption>The Black smoke template and the Style page</figcaption></figure>
+<div class="method"><ul><li><strong>Stretch</strong>: each particle gets longer in the direction it moves, like the flame of a jet engine.</li><li><strong>Turbulence</strong>: the particles swirl. The higher it is, the wilder they get.</li><li><strong>Tears apart</strong>: instead of fading gently, the particles break up into shreds.</li></ul></div>
+<p>Two templates already use it, for an object that moves: <strong>Black smoke</strong> and <strong>Comet</strong>.</p>
+<p class="tip">💡 Under the preview, <strong>Move</strong> makes the effect go round in a circle: you see the trail it leaves.</p>
+<h2 id="enregistrer">7. Save and place in the scene</h2>
 <div class="method"><ol><li>Type a name in the box at the top left (for example “Campfire”).</li><li>Tap <strong>Save</strong>: the effect appears in <strong>My effects</strong>.</li><li>Tap <strong>Place in scene</strong>: a <strong>Particles</strong> object carrying your effect is added to the scene. Move it wherever you like.</li></ol></div>
 <p><strong>New</strong> starts again from a fresh effect; <strong>Delete</strong> removes the chosen effect from the list (you have to tap twice, to avoid accidents).</p>
 <p>Later, to change an effect that is already placed: tap the object in the scene then, in the Inspector, the <strong>Effect</strong> line lets you pick another one and <strong>Adjust this effect...</strong> reopens the tool on it. After <strong>Save</strong>, the object in the scene takes the new settings.</p>
-<h2 id="noeuds">7. Launch an effect with nodes</h2>
+<h2 id="noeuds">8. Launch an effect with nodes</h2>
 <p>An object placed in the scene plays its effect all the time. For an effect that happens <strong>at a precise moment</strong>, use two nodes. Your effects are offered in their list, next to YopNext's own.</p>
 <div class="method"><ul><li><strong>Particles</strong>: turns on a lasting effect on an object (a torch catching fire, a rocket engine).</li><li><strong>Particle burst</strong>: launches a single burst where the object is (an explosion, stars when a coin is picked up).</li></ul></div>
 <p>Example: stars when the hero picks up a coin.</p>
 <div class="method"><ol><li>In the tool, choose the Stars template, adjust it, give it a name and tap <strong>Save</strong>.</li><li>Open the nodes of the coin.</li><li>After the event that fires when the hero touches the coin, add the <strong>Particle burst</strong> node.</li><li>In the node's settings, choose your effect in the list.</li></ol></div>
 <p class="tip">💡 A single-burst effect (Explosion, Confetti, Dust, Stars) goes with <strong>Particle burst</strong>. A lasting effect (Fire, Snow, Rain…) goes with the object or the <strong>Particles</strong> node.</p>
-<h2 id="trois-d">8. What about 3D?</h2>
+<h2 id="trois-d">9. What about 3D?</h2>
 <p>It is <strong>the same tool</strong>. When your scene is in 3D, the preview is in 3D: drag your finger on it to <strong>turn around the effect</strong>.</p>
 <figure class="capture"><img src="../img/particules_4.jpg" alt="The same tool in a 3D scene: you turn around the effect with your finger" loading="lazy"><figcaption>The same tool in a 3D scene: you turn around the effect with your finger</figcaption></figure>
 <p>Two settings are added on the <strong>Movement</strong> page:</p>
 <div class="method"><ul><li><strong>Front / back</strong>: the particles also leave toward the front or the back, no longer only sideways and upward.</li><li>The shape of the start area: <strong>Start area: a flat disc</strong> (for rain or snow falling on a terrain) or <strong>Start area: a ball</strong> (for an explosion).</li></ul></div>
+<p>The <strong>Style</strong> page has one more button: <strong>Stays behind the object</strong> leaves a real trail along the path, <strong>Follows the object</strong> keeps the particles around it. Tap it to switch from one to the other. An effect saved before version 323 follows the object, as before.</p>
+<figure class="capture"><img src="../img/particules_6.jpg" alt="In 3D, the smoke stays behind the moving object" loading="lazy"><figcaption>In 3D, the smoke stays behind the moving object</figcaption></figure>
 <p>A saved effect works <strong>in both worlds</strong>: you can place it in a 2D scene as well as in a 3D scene.</p>
 <h2 id="conseils">A few tips</h2>
-<div class="method"><ul><li><strong>Keep it light.</strong> On a small phone, too many particles at once slow the game down. Lower the <strong>Amount</strong> first, then the <strong>Lifetime</strong>: often you cannot see the difference.</li><li><strong>A good fire</strong>: Glowing on, yellow at the start, red at the end, big at the start, small at the end.</li><li><strong>Good smoke</strong>: Glowing off, gray, small at the start, big at the end, low opacity.</li><li><strong>Rain and snow</strong>: a large Start area, a downward direction, and place the effect above the screen.</li><li><strong>↶</strong> and <strong>↷</strong> undo or redo, as many times as you need (from version 259).</li></ul></div>
+<div class="method"><ul><li><strong>Keep it light.</strong> On a small phone, too many particles at once slow the game down. Lower the <strong>Amount</strong> first, then the <strong>Lifetime</strong>: often you cannot see the difference.</li><li><strong>Thick black smoke</strong> is hard work for the device. If the game slows down, lower the <strong>Amount</strong> or the <strong>End size</strong>.</li><li><strong>A good fire</strong>: Glowing on, yellow at the start, red at the end, big at the start, small at the end.</li><li><strong>Good smoke</strong>: Glowing off, gray, small at the start, big at the end, low opacity.</li><li><strong>Rain and snow</strong>: a large Start area, a downward direction, and place the effect above the screen.</li><li><strong>↶</strong> and <strong>↷</strong> undo or redo, as many times as you need (from version 259).</li></ul></div>
 <h2 id="plus">Going further</h2>
-<p>Your effects can also dress up a story: read <a href="novel.html">Novel mode</a>. And to bring a character to life, <a href="portrait.html">Animated portrait</a>.</p>
+<p>Your effects can also dress up a story: read <a href="novel.html">Novel mode</a>. And to bring a character to life, <a href="portrait.html">Animated portrait</a>. For a ship with its black smoke, read <a href="onde.html#vaisseau">A shockwave</a>.</p>
 <p class="tip">🚀 <strong>YopNext gets better regularly!</strong> It may be a little ahead of this help: a button may have moved, or something new may not be explained yet. Want to try it, have a question or an idea? Come and see us on <a href="https://discord.gg/nHqCcqHZNQ">Discord</a>, we will be happy to answer.</p>
 </main>
 <footer>YopNext · create your own particle effects<br><a href="../../confidentialite.html#en">Privacy</a></footer>

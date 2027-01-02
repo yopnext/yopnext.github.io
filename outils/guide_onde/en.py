@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'A ship and its black smoke', 'vaisseau'),
  ('p', 'The smoke is not in this node: it is an effect from the [Particles](guide:particules) tool, attached to the ship.'),
  ('ol', [
-  'Tap **{N:Outils}**, then **{N:Particules...}**, and choose the **{N:Fumée}** model.',
-  'On the **{N:Apparence}** page, pick almost black colours and raise the **{N:Opacité}**.',
-  'On the **{N:Mouvement}** page, turn **{N:Direction}** towards the back of the ship. In 3D, push **{N:Avant / arrière}** all the way to the back instead.',
+  'Tap **{N:Outils}**, then **{N:Particules...}**, and choose the **{N:Fumée noire}** model (from version 323).',
+  'In 2D, this smoke goes to the left. If the back of your ship is elsewhere, change **{N:Direction}** on the **{N:Mouvement}** page. In 3D, it already goes backwards.',
   'Tap **{N:Enregistrer}**, then **{N:Poser dans la scène}**, and place the smoke at the back of the ship.',
   'Tap the smoke and, in its settings, choose the ship in **{N:Parent}**: it follows it everywhere ([learn more](guide:parents)).',
   'For regular waves, connect **{N:Toutes les}** to **{N:Onde de choc}**, with the ship.',

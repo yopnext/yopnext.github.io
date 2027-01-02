@@ -321,9 +321,9 @@ I('pluie', 'effets', '🌧️', {
     'en': ("Rain, snow, fog, mood", "rain raining snow snowing fog weather mood atmosphere evening storm sunset")},
   noeuds=['Ambiance', 'Ambiance 3D'], aussi=['Particules'], projets=['balade_soleil', 'feu_artifice'])
 I('fumee', 'effets', '🔥', {
-    'fr': ("Du feu, de la fumée, une traînée", "feu flamme fumée traînée torche particules magie bulles"),
-    'en': ("Fire, smoke, a trail", "fire flame smoke trail torch particles magic bubbles")},
-  noeuds=['Particules'], objets=['particules2d', 'forme_particules'], outils=['Particules...'], projets=['grotte_gemmes'])
+    'fr': ("Du feu, de la fumée, une traînée", "feu flamme fumée noire traînée sillage comète tourbillon torche particules magie bulles"),
+    'en': ("Fire, smoke, a trail", "fire flame black smoke trail comet swirl torch particles magic bubbles")},
+  noeuds=['Particules'], objets=['particules2d', 'forme_particules'], outils=['Particules...'], guides=['particules', 'particules#allure'], projets=['essai_onde', 'grotte_gemmes'])
 I('lumiere', 'effets', '🔦', {
     'fr': ("La nuit et une lampe", "nuit noir obscurité lumière lampe torche éclairer sombre ombre grotte halo briller néon"),
     'en': ("Night and a lamp", "night dark darkness light lamp torch flashlight lighting shadow cave glow shine neon")},

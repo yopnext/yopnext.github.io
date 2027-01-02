@@ -53,8 +53,9 @@ def jeu(t):
         for o in s['objets']:
             if o['nom'] in ('Onde', 'Énorme', 'Vers la 3D', 'Consigne'):
                 o['x'] = 400.0
-        coeur = [o['nom'] for o in s['objets']].index('Cœur')
-        s['noeuds'] = [N(1, 'Toutes les', 2, valeur=2.6), N(2, 'Onde de choc', objet=coeur, choix=3, texte='5', texte2='1.6')]
+        navire, comete = [[o['nom'] for o in s['objets']].index(n) for n in ('Vaisseau', 'Comète')]
+        s['noeuds'] = [N(1, 'Toutes les', 2, valeur=2.6), N(2, 'Onde de choc', objet=navire, choix=3, texte='5', texte2='1.6'),
+                       N(3, 'Au démarrage', 4), N(4, 'Suivre le parcours', objet=comete, choix=1, texte='route', texte2='5')]
     else:
         for n in s['noeuds']:
             if n['type'] == 'Bouton appuyé':
@@ -69,7 +70,7 @@ def jeu(t):
     im = Image.open(os.path.join(R.SORTIE, 'cas', cas, 'jeu1.png')).convert('RGB').crop((0, 84, 1920, 1164))
     im.resize((1000, 562), Image.LANCZOS).save(os.path.join(GUIDES, 'onde_%d.jpg' % (k + 1)), quality=86, optimize=True)
     if k == 0:
-        im.resize((640, 360), Image.LANCZOS).save(os.path.join(RACINE, 'enligne/essai_onde-1-hd.png'), optimize=True)
+        im.resize((640, 360), Image.LANCZOS).save(os.path.join(RACINE, 'enligne/essai_onde-3-hd.png'), optimize=True)
 
 
 if __name__ == '__main__':

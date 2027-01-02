@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Kapal dan asap hitamnya', 'vaisseau'),
  ('p', 'Asap tidak ada di node ini: itu efek dari alat [Partikel](guide:particules), yang menempel pada kapal.'),
  ('ol', [
-  'Sentuh **{N:Outils}**, lalu **{N:Particules...}**, dan pilih model **{N:Fumée}**.',
-  'Di halaman **{N:Apparence}**, pakai warna hampir hitam dan naikkan **{N:Opacité}**.',
-  'Di halaman **{N:Mouvement}**, arahkan **{N:Direction}** ke bagian belakang kapal. Di 3D, geser **{N:Avant / arrière}** penuh ke belakang.',
+  'Sentuh **{N:Outils}**, lalu **{N:Particules...}**, dan pilih model **{N:Fumée noire}** (mulai versi 323).',
+  'Di 2D, asap ini bergerak ke kiri. Kalau bagian belakang kapalmu ada di sisi lain, ubah **{N:Direction}** di halaman **{N:Mouvement}**. Di 3D, asapnya sudah mengarah ke belakang.',
   'Sentuh **{N:Enregistrer}**, lalu **{N:Poser dans la scène}**, dan letakkan asap di belakang kapal.',
   'Sentuh asapnya dan, di pengaturannya, pilih kapal di **{N:Parent}**: asap mengikutinya ke mana pun ([selengkapnya](guide:parents)).',
   'Untuk gelombang teratur, hubungkan **{N:Toutes les}** ke **{N:Onde de choc}**, dengan kapal.',

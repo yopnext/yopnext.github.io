@@ -20,14 +20,14 @@ BLOCS = [
  ('ul', [
   "**Di kiri**, ada **{N:Modèles}** dan, di bawahnya, **{N:Mes effets}** (efek yang sudah kamu simpan).",
   "**Di tengah**, ada **{N:Aperçu en direct}**: efekmu hidup di depan matamu.",
-  "**Di kanan**, ada pengaturan, dalam dua halaman: **{N:Mouvement}** dan **{N:Apparence}**.",
+  '**Di kanan**, ada pengaturan, dalam tiga halaman: **{N:Mouvement}**, **{N:Apparence}**, dan **{N:Allure}**.',
  ]),
  ('tip', "Di ponsel yang dipegang tegak, bagian-bagian yang sama disusun dari atas ke bawah: pratinjau di atas, contoh-contoh dan pengaturan di bawahnya."),
 
  ('h2', "2. Mulai dari sebuah contoh", 'modeles'),
- ('p', "Ada **12 contoh**. Setiap tombol menampilkan efeknya **dalam ukuran kecil dan bergerak**: kamu melihat apa yang kamu pilih sebelum menyentuhnya."),
+ ('p', "Ada **14 contoh**. Setiap tombol menampilkan efeknya **dalam ukuran kecil dan bergerak**: kamu melihat apa yang kamu pilih sebelum menyentuhnya."),
  ('ul', [
-  "Efek **yang terus berlangsung**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}.",
+  "Efek **yang terus berlangsung**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}, {N:Fumée noire}, {N:Comète}.",
   "Efek **sekali sembur**: {N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}.",
  ]),
  ('p', "Sentuh sebuah contoh: pratinjau langsung menampilkannya. Kamu boleh memakainya apa adanya atau mengubahnya sepenuhnya."),
@@ -64,12 +64,23 @@ BLOCS = [
   "**Tema dari modul yang terpasang**: misalnya modul **Partikel** (50 gambar: daun, butiran salju, tetesan, bintang, kilau cahaya, hati, not musik…), yang dikelompokkan dalam empat tema.",
   "**{N:Plus d'images (Modules)...}**: membawamu ke tab **{N:Modules}** di halaman awal untuk memasang yang lain. Simpan dulu efekmu.",
  ]),
- ('img', 'particules_3.jpg', "Memilih gambar: di sini, tema “Cahaya” dari modul Partikel"),
+ ('img', 'particules_3.jpg', '{N:Choisir une image...}: {N:Images fournies avec YopNext (libres de droits)}'),
  ('p', "Di bagian paling bawah, **{N:Mes images}** menawarkan gambar-gambar proyekmu, dan **{N:Importer...}** mengambil gambar dari perangkatmu."),
  ('tip', "Gambar putih adalah yang paling praktis: warnanya persis mengikuti warna yang kamu pilih. Gambar yang sudah berwarna tetap memakai warnanya, bercampur dengan warna efek."),
  ('p', "Gambar yang dipilih **disalin ke dalam efekmu**: setelah itu kamu boleh menghapus modulnya atau gambar proyeknya, dan efeknya tetap berjalan."),
 
- ('h2', "6. Menyimpan dan menaruh di adegan", 'enregistrer'),
+ ('h2', '6. Mengubah gaya: asap yang terkoyak', 'allure'),
+ ('p', 'Halaman **{N:Allure}** (mulai versi 323) mengubah cara partikel bergerak dan menghilang. Inilah yang membuat asap mesin yang bagus.'),
+ ('img', 'particules_5.jpg', 'Contoh {N:Fumée noire} dan halaman {N:Allure}'),
+ ('ul', [
+  '**{N:Étirer}**: setiap partikel memanjang ke arah geraknya, seperti api mesin jet.',
+  '**{N:Turbulence}**: partikel berputar-putar. Makin tinggi, makin liar.',
+  '**{N:Se déchire}**: partikel tidak memudar perlahan, tetapi terkoyak menjadi serpihan.',
+ ]),
+ ('p', 'Dua contoh sudah memakainya, untuk objek yang bergerak: **{N:Fumée noire}** dan **{N:Comète}**.'),
+ ('tip', 'Di bawah pratinjau, **{N:Bouger}** membuat efek berputar melingkar: kamu melihat jejak yang ditinggalkannya.'),
+
+ ('h2', "7. Menyimpan dan menaruh di adegan", 'enregistrer'),
  ('ol', [
   "Ketik sebuah nama di kotak kiri atas (misalnya “Api unggun”).",
   "Sentuh **{N:Enregistrer}**: efeknya muncul di **{N:Mes effets}**.",
@@ -78,7 +89,7 @@ BLOCS = [
  ('p', "**{N:Nouveau}** memulai lagi dari efek yang baru; **{N:Supprimer}** menghapus efek yang dipilih dari daftar (harus disentuh dua kali, supaya tidak terhapus tanpa sengaja)."),
  ('p', "Nanti, untuk mengubah efek yang sudah ditaruh: sentuh objeknya di adegan lalu, di Inspektur, baris **{N:Effet}** memungkinkanmu memilih efek lain dan **{N:Régler cet effet...}** membuka lagi alatnya untuk efek itu. Setelah **{N:Enregistrer}**, objek di adegan memakai pengaturan yang baru."),
 
- ('h2', "7. Menjalankan efek dengan node", 'noeuds'),
+ ('h2', "8. Menjalankan efek dengan node", 'noeuds'),
  ('p', "Objek yang ditaruh di adegan memainkan efeknya terus-menerus. Untuk efek yang muncul **pada saat tertentu**, pakailah dua node. Efek-efekmu ditawarkan di daftarnya, di samping efek bawaan YopNext."),
  ('ul', [
   "**{N:Particules}**: menyalakan efek yang terus berlangsung pada sebuah objek (obor yang menyala, mesin roket).",
@@ -93,7 +104,7 @@ BLOCS = [
  ]),
  ('tip', "Efek sekali sembur ({N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}) cocok dengan **{N:Salve de particules}**. Efek yang terus berlangsung ({N:Feu}, {N:Neige}, {N:Pluie}…) cocok dengan objek atau node **{N:Particules}**."),
 
- ('h2', "8. Bagaimana dengan 3D?", 'trois-d'),
+ ('h2', "9. Bagaimana dengan 3D?", 'trois-d'),
  ('p', "Alatnya **sama saja**. Kalau adeganmu 3D, pratinjaunya juga 3D: geser jarimu di atasnya untuk **berputar mengelilingi efek**."),
  ('img', 'particules_4.jpg', "Alat yang sama di adegan 3D: kamu berputar mengelilingi efek dengan jari"),
  ('p', "Ada dua pengaturan tambahan di halaman **{N:Mouvement}**:"),
@@ -101,11 +112,14 @@ BLOCS = [
   "**{N:Avant / arrière}**: partikel juga berangkat ke depan atau ke belakang, tidak lagi hanya ke samping dan ke atas.",
   "Bentuk area awal: **{N:Zone de départ : un disque au sol}** (untuk hujan atau salju yang jatuh di sebuah medan) atau **{N:Zone de départ : une boule}** (untuk ledakan).",
  ]),
+ ('p', "Di halaman **{N:Allure}** ada satu tombol lagi: **{N:Reste derrière l'objet}** meninggalkan jejak sungguhan di jalurnya, **{N:Suit l'objet}** menjaga partikel tetap di sekitarnya. Sentuh untuk berganti. Efek yang disimpan sebelum versi 323 mengikuti objek, seperti dulu."),
+ ('img', 'particules_6.jpg', 'Di 3D, asap tertinggal di belakang objek yang bergerak'),
  ('p', "Efek yang disimpan bisa dipakai **di kedua dunia**: kamu bisa menaruhnya di adegan 2D maupun di adegan 3D."),
 
  ('h2', "Beberapa saran", 'conseils'),
  ('ul', [
   "**Buatlah tetap ringan.** Di ponsel kecil, terlalu banyak partikel sekaligus membuat game jadi lambat. Kurangi dulu **{N:Quantité}**, lalu **{N:Durée de vie}**: sering kali bedanya tidak terlihat.",
+  '**Asap hitam yang tebal** berat bagi perangkat. Kalau game melambat, kurangi **{N:Quantité}** atau **{N:Taille à la fin}**.',
   "**Api yang bagus**: {N:Lumineux} dinyalakan, kuning di awal, merah di akhir, besar di awal, kecil di akhir.",
   "**Asap yang bagus**: {N:Lumineux} dimatikan, abu-abu, kecil di awal, besar di akhir, kepekatan rendah.",
   "**Hujan dan salju**: {N:Zone de départ} yang lebar, arah ke bawah, dan taruh efeknya di atas layar.",
@@ -113,5 +127,5 @@ BLOCS = [
  ]),
 
  ('h2', "Lebih jauh lagi", 'plus'),
- ('p', "Efek-efekmu juga bisa menghias sebuah cerita: baca [Mode Novel](guide:novel). Dan untuk menghidupkan sebuah karakter, [Potret animasi](guide:portrait)."),
+ ('p', "Efek-efekmu juga bisa menghias sebuah cerita: baca [Mode Novel](guide:novel). Dan untuk menghidupkan sebuah karakter, [Potret animasi](guide:portrait). Untuk kapal dengan asap hitamnya, baca [Gelombang kejut](guide:onde#vaisseau)."),
 ]

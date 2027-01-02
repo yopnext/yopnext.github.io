@@ -20,14 +20,14 @@ BLOCS = [
  ('ul', [
   "**A sinistra**, i **{N:Modèles}** e, sotto, **{N:Mes effets}** (quelli che hai già salvato).",
   "**Al centro**, l'**{N:Aperçu en direct}**: il tuo effetto vive davanti a te.",
-  "**A destra**, le regolazioni, su due pagine: **{N:Mouvement}** e **{N:Apparence}**.",
+  '**A destra**, le regolazioni, su tre pagine: **{N:Mouvement}**, **{N:Apparence}** e **{N:Allure}**.',
  ]),
  ('tip', "Su un telefono tenuto in verticale, le stesse parti sono una sotto l'altra: l'anteprima in alto, i modelli e le regolazioni sotto."),
 
  ('h2', "2. Partire da un modello", 'modeles'),
- ('p', "Ci sono **12 modelli**. Ogni pulsante mostra il suo effetto **in miniatura e in movimento**: vedi quello che scegli prima di toccare."),
+ ('p', "Ci sono **14 modelli**. Ogni pulsante mostra il suo effetto **in miniatura e in movimento**: vedi quello che scegli prima di toccare."),
  ('ul', [
-  "Effetti **che durano**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}.",
+  "Effetti **che durano**: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}, {N:Fumée noire}, {N:Comète}.",
   "Effetti **in una sola raffica**: {N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}.",
  ]),
  ('p', "Tocca un modello: l'anteprima lo mostra subito. Puoi tenerlo così com'è o cambiarlo del tutto."),
@@ -64,12 +64,23 @@ BLOCS = [
   "**Un tema di un modulo installato**: per esempio il modulo **Particelle** (50 immagini: foglie, fiocchi, gocce, stelle, bagliori di luce, cuori, note…), ordinate in quattro temi.",
   "**{N:Plus d'images (Modules)...}**: ti porta nella scheda **{N:Modules}** della pagina iniziale per installarne altre. Prima salva il tuo effetto.",
  ]),
- ('img', 'particules_3.jpg', "Scegliere l'immagine: qui, il tema «Luce» del modulo Particelle"),
+ ('img', 'particules_3.jpg', '{N:Choisir une image...}: {N:Images fournies avec YopNext (libres de droits)}'),
  ('p', "In fondo, **{N:Mes images}** propone le immagini del tuo progetto, e **{N:Importer...}** ne va a prendere una nel tuo dispositivo."),
  ('tip', "Le immagini bianche sono le più comode: prendono esattamente il colore che scegli. Un'immagine già colorata tiene i suoi colori, mescolati con quelli dell'effetto."),
  ('p', "L'immagine scelta viene **copiata nel tuo effetto**: dopo puoi eliminare il modulo o l'immagine del progetto, e l'effetto continua a funzionare."),
 
- ('h2', "6. Salvare e mettere nella scena", 'enregistrer'),
+ ('h2', '6. Cambiare lo stile: un fumo che si strappa', 'allure'),
+ ('p', 'La pagina **{N:Allure}** (dalla versione 323) cambia il modo in cui vivono le particelle. È lei che fa un bel fumo di motore.'),
+ ('img', 'particules_5.jpg', 'Il modello {N:Fumée noire} e la pagina {N:Allure}'),
+ ('ul', [
+  '**{N:Étirer}**: ogni particella si allunga nel verso in cui avanza, come la fiamma di un reattore.',
+  '**{N:Turbulence}**: le particelle fanno dei vortici. Più alzi, più si agitano.',
+  '**{N:Se déchire}**: invece di svanire piano, le particelle si riducono a brandelli.',
+ ]),
+ ('p', 'Due modelli la usano già, per un oggetto che avanza: **{N:Fumée noire}** e **{N:Comète}**.'),
+ ('tip', "Sotto l'anteprima, **{N:Bouger}** fa girare l'effetto in tondo: si vede la scia che lascia."),
+
+ ('h2', "7. Salvare e mettere nella scena", 'enregistrer'),
  ('ol', [
   "Scrivi un nome nella casella in alto a sinistra (per esempio «Falò»).",
   "Tocca **{N:Enregistrer}**: l'effetto compare in **{N:Mes effets}**.",
@@ -78,7 +89,7 @@ BLOCS = [
  ('p', "**{N:Nouveau}** riparte da un effetto nuovo; **{N:Supprimer}** toglie dalla lista l'effetto scelto (bisogna toccare due volte, per evitare incidenti)."),
  ('p', "Più tardi, per cambiare un effetto già messo nella scena: tocca l'oggetto nella scena poi, nell'Ispettore, la riga **{N:Effet}** ti permette di sceglierne un altro e **{N:Régler cet effet...}** riapre lo strumento su quell'effetto. Dopo **{N:Enregistrer}**, l'oggetto nella scena prende le nuove regolazioni."),
 
- ('h2', "7. Lanciare un effetto con i nodi", 'noeuds'),
+ ('h2', "8. Lanciare un effetto con i nodi", 'noeuds'),
  ('p', "Un oggetto messo nella scena mostra il suo effetto tutto il tempo. Per un effetto che arriva **in un momento preciso**, usa due nodi. I tuoi effetti sono proposti nella loro lista, accanto a quelli di YopNext."),
  ('ul', [
   "**{N:Particules}**: accende un effetto che dura su un oggetto (una torcia che prende fuoco, il motore di un razzo).",
@@ -93,7 +104,7 @@ BLOCS = [
  ]),
  ('tip', "Un effetto in una sola raffica ({N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}) va con **{N:Salve de particules}**. Un effetto che dura ({N:Feu}, {N:Neige}, {N:Pluie}…) va con l'oggetto o con il nodo **{N:Particules}**."),
 
- ('h2', "8. E in 3D?", 'trois-d'),
+ ('h2', "9. E in 3D?", 'trois-d'),
  ('p', "È **lo stesso strumento**. Quando la tua scena è in 3D, l'anteprima è in 3D: fai scorrere il dito su di essa per **girare intorno all'effetto**."),
  ('img', 'particules_4.jpg', "Lo stesso strumento in una scena 3D: giri intorno all'effetto con il dito"),
  ('p', "Nella pagina **{N:Mouvement}** si aggiungono due regolazioni:"),
@@ -101,11 +112,14 @@ BLOCS = [
   "**{N:Avant / arrière}**: le particelle partono anche in avanti o all'indietro, non più solo di lato e verso l'alto.",
   "La forma della zona di partenza: **{N:Zone de départ : un disque au sol}** (per pioggia o neve che cade su un terreno) o **{N:Zone de départ : une boule}** (per un'esplosione).",
  ]),
+ ('p', "Nella pagina **{N:Allure}** c'è un pulsante in più: **{N:Reste derrière l'objet}** lascia una vera scia lungo il percorso, **{N:Suit l'objet}** tiene le particelle intorno a lui. Toccalo per passare dall'uno all'altro. Un effetto salvato prima della versione 323 segue l'oggetto, come prima."),
+ ('img', 'particules_6.jpg', "In 3D, il fumo resta dietro l'oggetto che avanza"),
  ('p', "Un effetto salvato funziona **nei due mondi**: puoi metterlo in una scena 2D come in una scena 3D."),
 
  ('h2', "Qualche consiglio", 'conseils'),
  ('ul', [
   "**Resta leggero.** Su un telefono piccolo, troppe particelle insieme rallentano il gioco. Abbassa prima la **{N:Quantité}**, poi la **{N:Durée de vie}**: spesso la differenza non si vede.",
+  '**Un fumo nero e denso** dà molto lavoro al dispositivo. Se il gioco rallenta, abbassa la **{N:Quantité}** o la **{N:Taille à la fin}**.',
   "**Un bel fuoco**: {N:Lumineux} attivato, giallo all'inizio, rosso alla fine, grande all'inizio, piccolo alla fine.",
   "**Un bel fumo**: {N:Lumineux} disattivato, grigio, piccolo all'inizio, grande alla fine, poca opacità.",
   "**Pioggia e neve**: una {N:Zone de départ} grande, una direzione verso il basso, e metti l'effetto sopra lo schermo.",
@@ -113,5 +127,5 @@ BLOCS = [
  ]),
 
  ('h2', "Per andare oltre", 'plus'),
- ('p', "I tuoi effetti possono anche abbellire una storia: leggi [La modalità Novel](guide:novel). E per dare vita a un personaggio, [Ritratto animato](guide:portrait)."),
+ ('p', "I tuoi effetti possono anche abbellire una storia: leggi [La modalità Novel](guide:novel). E per dare vita a un personaggio, [Ritratto animato](guide:portrait). Per una nave con il suo fumo nero, leggi [Un'onda d'urto](guide:onde#vaisseau)."),
 ]
