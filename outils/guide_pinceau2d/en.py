@@ -4,7 +4,7 @@ MENU = "Painting scenery (2D)"
 SOUS_TITRE = "Guide · with screenshots"
 DESCRIPTION = "Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ For YopNext, from version 315."
+DEPUIS = "ℹ️ For YopNext, from version 328."
 PIED = "YopNext · Painting scenery (2D)"
 BLOCS = [
  ('h2', "What it is for", 'but'),
@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Solide}**: the hero walks on it and bumps into it. For a floor or a wall.",
   "**{N:Objet}**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.",
  ]),
+ ('att', "**Careful: what you paint as {N:Objet} does NOT go on the layer.** It is all explained in [Layers](guide:pinceau-2d#calques)."),
  ('p', "While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice."),
  ('tip', "**This choice applies to the next images you paint.** If you switch the brick from **{N:Décor}** to **{N:Solide}**, the bricks already painted do not change: the new ones will be solid. For the old ones, read [Change what is already painted](guide:pinceau-2d#changer)."),
 
@@ -53,16 +54,37 @@ BLOCS = [
  ('img', 'pinceau2d_4.jpg', "The tree is picked whole from the sheet, then painted on the bricks"),
  ('ol', [
   "Tap the **{N:Planche}** tile of the bar, then choose your image. You can also import one.",
-  "The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles, and added to the bar.",
+  "The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles.",
   "Paint in the scene right away. The sheet stays open until you tap its cross.",
  ]),
- ('img', 'pinceau2d_5.jpg', "A single gesture over three drawings: three new images in the bar"),
+ ('img', 'pinceau2d_5.jpg', "An area of three tiles picked in a single gesture, then painted with a single tap"),
  ('ul', [
-  "**Drag over several drawings**: each one becomes an image in the bar. To make a single large image, tap **{N:En un seul bloc}**.",
+  "**Drag over the sheet**: the whole area is picked, as one large image.",
   "**{N:Carreau}**: if the cutting is off, change the size with − and +. **{N:Écart}** is for sheets with an empty space between the drawings.",
-  "**{N:Enlever du bandeau}**: the chosen drawing leaves the bar.",
+  "**{N:Garder dans le bandeau}**: the chosen drawing is stored in the bar, so you can find it with the sheet closed. **{N:Enlever du bandeau}** takes it out.",
  ]),
  ('tip', "A full tile, such as earth, starts as **{N:Solide}**; a tree or a flower starts as **{N:Décor}**. You can choose something else before painting."),
+
+ ('h2', "Layers: in front or behind", 'calques'),
+ ('p', "A layer is like a transparent sheet: you paint the background on one, the floor on another. The brush, the rectangle and the eraser only act on the chosen layer, without harming the others."),
+ ('att', "**WHAT YOU PAINT AS {N:Objet} DOES NOT GO ON THE LAYER.** Some images, such as the ball or the daisy, start as **{N:Objet}** by themselves. To paint on the layer, tap **{N:Décor}** or **{N:Solide}** first."),
+ ('img', 'pinceau2d_7.jpg', "Painted as an object, the daisy is placed on its own: it is not on the “Sol” layer, and the message says so"),
+ ('img', 'pinceau2d_6.jpg', "The layers window: what is at the top of the list is in front, and the hero's name shows where the hero stands"),
+ ('ol', [
+  "In the bar, tap the orange button **{N:Calque : %1}**: the list opens.",
+  "Tap the name of a layer to paint on it. Its name shows in the bar.",
+  "To add one, tap **+** next to the orange button, or **+ {N:Calque}** at the bottom of the list.",
+ ]),
+ ('ul', [
+  "**The eye**: hides the layer while you paint. In the game, it still shows.",
+  "**The padlock**: protects the layer, the brush and the eraser no longer touch it.",
+  "**▲ and ▼**: move the layer in front or behind, even compared to the hero.",
+  "**The pencil**: changes its name.",
+  "**The bin**: deletes the layer and everything painted on it. ↶ brings it back.",
+ ]),
+ ('tip', "The **{N:Calques}** window moves by its title and grows by its edges. **−** shrinks it, and it comes back to the same place next time."),
+ ('tip', "Painting over an image of the same layer replaces it. To put a flower in front of a wall without erasing the wall, paint it on another layer."),
+ ('tip', "To move a whole layer, close the bar, tap its name in the list of scene objects, then drag it."),
 
  ('h2', "Move the bar out of the way", 'bandeau'),
  ('ul', [
@@ -74,6 +96,8 @@ BLOCS = [
 
  ('h2', "If it does not work", 'souci'),
  ('ul', [
+  "**My drawing is not on the layer**: it is painted as **{N:Objet}**. Choose **{N:Décor}** or **{N:Solide}**, then paint again.",
+  "**Nothing gets painted**: the chosen layer is hidden or protected. Open the list, then tap its eye or its padlock.",
   "**The hero falls through the floor**: it has no orange outline. Choose its image, tap **{N:Solide}**, then **{N:Tout changer (%1)}**.",
   "**The hero bumps into a tree**: the opposite case, choose **{N:Décor}** for that tree.",
   "**My finger moves the view instead of painting**: no tool is on. Tap **{N:Pinceau}**.",

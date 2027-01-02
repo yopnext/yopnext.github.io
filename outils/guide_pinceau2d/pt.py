@@ -4,7 +4,7 @@ MENU = "Pintar um cenário (2D)"
 SOUS_TITRE = "Guia · com capturas"
 DESCRIPTION = "Pinte com o dedo o cenário do seu jogo 2D no YopNext: pincel, retângulo e borracha, casa por casa. Cada imagem pode ser um simples cenário, um chão sólido ou um objeto para coletar."
 RETOUR = "← Yop2D"
-DEPUIS = "ℹ️ Para o YopNext, a partir da versão 315."
+DEPUIS = "ℹ️ Para o YopNext, a partir da versão 328."
 PIED = "YopNext · Pintar um cenário (2D)"
 BLOCS = [
  ('h2', "Para que serve", 'but'),
@@ -36,6 +36,7 @@ BLOCS = [
   "**{N:Solide}**: o herói anda em cima e bate nele. Para um chão ou um muro.",
   "**{N:Objet}**: cada casa vira um objeto de verdade, para uma moeda a coletar ou um inimigo. Ajuste bem o primeiro (a tag, o comportamento): os seguintes são cópias dele.",
  ]),
+ ('att', "**Atenção: o que você pinta como {N:Objet} NÃO vai para a camada.** Está tudo explicado em [As camadas](guide:pinceau-2d#calques)."),
  ('p', "Com a barra aberta, o que é sólido tem um contorno laranja e os objetos, um roxo. Essas cores nunca aparecem durante o jogo. Cada imagem guarda a sua escolha."),
  ('tip', "**Essa escolha vale para as próximas imagens que você pintar.** Se você mudar o tijolo de **{N:Décor}** para **{N:Solide}**, os tijolos já pintados não mudam: os novos é que serão sólidos. Para os antigos, leia [Mudar o que já está pintado](guide:pinceau-2d#changer)."),
 
@@ -53,16 +54,37 @@ BLOCS = [
  ('img', 'pinceau2d_4.jpg', "A árvore é tirada inteira da folha, depois pintada sobre os tijolos"),
  ('ol', [
   "Toque na casa **{N:Planche}** da barra, depois escolha a sua imagem. Você também pode importar uma.",
-  "A folha abre ao lado da cena, ou acima da barra se você segura a tela em pé. Toque em um desenho: ele é tirado inteiro, mesmo que ocupe vários quadros, e guardado na barra.",
+  "A folha abre ao lado da cena, ou acima da barra se você segura a tela em pé. Toque em um desenho: ele é tirado inteiro, mesmo que ocupe vários quadros.",
   "Pinte logo na cena. A folha fica aberta até você tocar na cruz dela.",
  ]),
- ('img', 'pinceau2d_5.jpg', "Um só gesto sobre três desenhos: três imagens novas na barra"),
+ ('img', 'pinceau2d_5.jpg', "Uma área de três quadros tirada com um só gesto, depois pintada com um só toque"),
  ('ul', [
-  "**Arraste sobre vários desenhos**: cada um vira uma imagem da barra. Para fazer uma única imagem grande, toque em **{N:En un seul bloc}**.",
+  "**Arraste sobre a folha**: toda a área é tirada, como uma única imagem grande.",
   "**{N:Carreau}**: se o recorte não encaixar, mude o tamanho com − e +. **{N:Écart}** serve quando há um espaço vazio entre os desenhos.",
-  "**{N:Enlever du bandeau}**: o desenho escolhido sai da barra.",
+  "**{N:Garder dans le bandeau}**: o desenho escolhido fica guardado na barra, para achá-lo com a folha fechada. **{N:Enlever du bandeau}** o retira.",
  ]),
  ('tip', "Um quadro cheio, como a terra, começa como **{N:Solide}**; uma árvore ou uma flor começa como **{N:Décor}**. Você pode escolher outra coisa antes de pintar."),
+
+ ('h2', "As camadas: na frente ou atrás", 'calques'),
+ ('p', "Uma camada é como uma folha transparente: você pinta o fundo em uma e o chão em outra. O pincel, o retângulo e a borracha só agem na camada escolhida, sem estragar as outras."),
+ ('att', "**O QUE VOCÊ PINTA COMO {N:Objet} NÃO VAI PARA A CAMADA.** Algumas imagens, como a bola ou a margarida, já começam como **{N:Objet}**. Para pintar na camada, toque primeiro em **{N:Décor}** ou **{N:Solide}**."),
+ ('img', 'pinceau2d_7.jpg', "Pintada como objeto, a margarida fica à parte: ela não está na camada “Sol” (chão), e a mensagem avisa"),
+ ('img', 'pinceau2d_6.jpg', "A janela das camadas: o que está no alto da lista fica na frente, e o nome do herói mostra o lugar dele"),
+ ('ol', [
+  "Na barra, toque no botão laranja **{N:Calque : %1}**: a lista abre.",
+  "Toque no nome de uma camada para pintar nela. O nome dela aparece na barra.",
+  "Para adicionar uma, toque em **+** ao lado do botão laranja, ou em **+ {N:Calque}** no fim da lista.",
+ ]),
+ ('ul', [
+  "**O olho**: esconde a camada enquanto você pinta. No jogo, ela aparece mesmo assim.",
+  "**O cadeado**: protege a camada, o pincel e a borracha não mexem mais nela.",
+  "**▲ e ▼**: passam a camada para a frente ou para trás, até em relação ao herói.",
+  "**O lápis**: muda o nome dela.",
+  "**A lixeira**: exclui a camada e tudo o que está pintado nela. ↶ traz de volta.",
+ ]),
+ ('tip', "A janela **{N:Calques}** se move pelo título e aumenta pelas bordas. **−** a reduz, e na próxima vez ela volta ao mesmo lugar."),
+ ('tip', "Pintar sobre uma imagem da mesma camada a substitui. Para pôr uma flor na frente de um muro sem apagá-lo, pinte-a em outra camada."),
+ ('tip', "Para mover uma camada inteira, feche a barra, toque no nome dela na lista de objetos da cena e arraste-a."),
 
  ('h2', "Tirar a barra do caminho", 'bandeau'),
  ('ul', [
@@ -74,6 +96,8 @@ BLOCS = [
 
  ('h2', "Se não funcionar", 'souci'),
  ('ul', [
+  "**Meu desenho não está na camada**: ele foi pintado como **{N:Objet}**. Escolha **{N:Décor}** ou **{N:Solide}** e pinte de novo.",
+  "**Nada é pintado**: a camada escolhida está oculta ou protegida. Abra a lista e toque no olho ou no cadeado dela.",
   "**O herói atravessa o chão**: ele não tem contorno laranja. Escolha a imagem dele, toque em **{N:Solide}**, depois em **{N:Tout changer (%1)}**.",
   "**O herói bate em uma árvore**: é o contrário, escolha **{N:Décor}** para essa árvore.",
   "**O dedo move a vista em vez de pintar**: nenhuma ferramenta está ligada. Toque em **{N:Pinceau}**.",

@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
-"""Photos de l'aide « Peindre un décor (2D) » : les projets d'essai des versions 312 et 315, l'application pour ordinateur, de vrais touchers (xdotool), en français.
-    YOPD_BIN=<dossier bin compilé> python3 outils/guide_pinceau2d/photos.py <dossier exemples_en_ligne du dépôt du moteur>     -> guides/img/pinceau2d_1..5.jpg (application 315 ou plus)"""
+"""Photos de l'aide « Peindre un décor (2D) » : les projets d'essai des versions 312, 315 et 326, l'application pour ordinateur, de vrais touchers (xdotool), en français.
+    YOPD_BIN=<dossier bin compilé> python3 outils/guide_pinceau2d/photos.py <dossier exemples_en_ligne du dépôt du moteur>     -> guides/img/pinceau2d_1..7.jpg (application 328 ou plus)"""
 import json, os, shutil, subprocess, sys, time, zipfile
 from PIL import Image
 ICI = os.path.dirname(os.path.abspath(__file__))
 BASE, E = '/tmp/pinceau2d', '78'
 AJOUTER = ('attend', 6, 'clic', 145, 367, 'attend', 1, 'clic', 60, 721, 'attend', 1, 'clic', 475, 691, 'attend', 1, 'clic', 1455, 87, 'attend', 1.5)  # + Ajouter, Outils, Pinceau de décor, Ajouter
-PLANCHE, ARBRE_PL, PIECE_PL, PANNEAU_PL = (183, 838), (1350, 350), (1382, 467), (1502, 467)  # projet 315 : la case « Planche », puis des dessins de la planche ouverte
+PLANCHE, ARBRE_PL, HERBE_PL = (183, 838), (1352, 368), (901, 344, 1021, 344)  # projet 315 : la case « Planche », puis des dessins de la planche ouverte
+CALQUES, SOL, ETOILE = (990, 757), (1432, 260), (1005, 838)  # projet 326 : le bouton orange, un nom de la liste, la marguerite
 # Places dans la photo (1600 x 900) : le bandeau, puis les vignettes
 PINCEAU, RECTANGLE, DECOR, SOLIDE, BRIQUE, PIERRE = (129, 758), (268, 758), (543, 758), (663, 758), (773, 838), (1240, 838)
 
@@ -39,11 +40,17 @@ def main():
         P('fermer')
     ouvrir('essai_315-1.zip')
     try:
-        P(*AJOUTER, 'clic', *PLANCHE, 'attend', 1, 'clic', *ARBRE_PL, 'clic', 555, 450, 'attend', .6, 'photo', BASE + '/4.png')  # l'arbre pris entier, peint sur les briques
-        P('glisse', *PIECE_PL, *PANNEAU_PL, 'attend', .6, 'photo', BASE + '/5.png')  # trois dessins d'un coup
+        P(*AJOUTER, 'clic', *PLANCHE, 'attend', 1, 'clic', *ARBRE_PL, 'clic', 555, 365, 'attend', .6, 'photo', BASE + '/4.png')  # l'arbre pris entier, peint sur les briques
+        P('glisse', *HERBE_PL, 'clic', 150, 330, 'attend', .6, 'photo', BASE + '/5.png')  # trois carreaux d'un coup
     finally:
         P('fermer')
-    for k in 1, 2, 3, 4, 5:
+    ouvrir('essai_326-1.zip')  # les calques « Premier plan », « Sol », « Arrière-plan »
+    try:
+        P(*AJOUTER, 'clic', *CALQUES, 'attend', 1, 'clic', *SOL, 'attend', .6, 'photo', BASE + '/6.png')
+        P('clic', *ETOILE, 'attend', .6, 'clic', 1100, 250, 'attend', .6, 'photo', BASE + '/7.png')  # en « Objet » : le message
+    finally:
+        P('fermer')
+    for k in 1, 2, 3, 4, 5, 6, 7:
         Image.open('%s/%d.png' % (BASE, k)).convert('RGB').save(os.path.join(ICI, '..', '..', 'guides', 'img', 'pinceau2d_%d.jpg' % k), quality=86)
 
 

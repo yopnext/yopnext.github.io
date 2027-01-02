@@ -3349,7 +3349,7 @@ In 3D, the grid also has storeys, a brush and a rectangle: read Building with th
 (https://yopnext.github.io/guides/en/pinceau-2d.html)
 
 Paint the scenery of your 2D game with your finger in YopNext: brush, rectangle and eraser, cell by cell. Each image can be simple background, solid ground or an object to collect.
-ℹ️ For YopNext, from version 315.
+ℹ️ For YopNext, from version 328.
 
 
 #### What it is for
@@ -3377,6 +3377,7 @@ Before painting, choose what the image will do:
 - **Background**: the hero walks in front of it, nothing blocks. For a tree, a bush, a flower.
 - **Solid**: the hero walks on it and bumps into it. For a floor or a wall.
 - **Object**: each cell becomes a real object, for a coin to collect or an enemy. Set up the first one properly (its tag, its behaviour): the next ones are copies of it.
+Warning: **Careful: what you paint as Object does NOT go on the layer.** It is all explained in Layers (https://yopnext.github.io/guides/en/pinceau-2d.html#calques).
 While the bar is open, solid pieces have an orange outline and objects a purple one. These colours are never shown during the game. Each image keeps its own choice.
 Tip: **This choice applies to the next images you paint.** If you switch the brick from **Background** to **Solid**, the bricks already painted do not change: the new ones will be solid. For the old ones, read Change what is already painted (https://yopnext.github.io/guides/en/pinceau-2d.html#changer).
 
@@ -3391,12 +3392,28 @@ Tip: Look at the orange outline: if it disappears, the hero can now walk through
 
 A sheet is one large image full of small drawings: floors, trees, houses. YopNext cuts it up by itself.
 1. Tap the **Sheet** tile of the bar, then choose your image. You can also import one.
-2. The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles, and added to the bar.
+2. The sheet opens next to the scene, or above the bar if you hold the screen upright. Tap a drawing: it is picked whole, even if it covers several tiles.
 3. Paint in the scene right away. The sheet stays open until you tap its cross.
-- **Drag over several drawings**: each one becomes an image in the bar. To make a single large image, tap **As one block**.
+- **Drag over the sheet**: the whole area is picked, as one large image.
 - **Tile**: if the cutting is off, change the size with − and +. **Spacing** is for sheets with an empty space between the drawings.
-- **Remove from the bar**: the chosen drawing leaves the bar.
+- **Keep in the bar**: the chosen drawing is stored in the bar, so you can find it with the sheet closed. **Remove from the bar** takes it out.
 Tip: A full tile, such as earth, starts as **Solid**; a tree or a flower starts as **Background**. You can choose something else before painting.
+
+#### Layers: in front or behind
+
+A layer is like a transparent sheet: you paint the background on one, the floor on another. The brush, the rectangle and the eraser only act on the chosen layer, without harming the others.
+Warning: **WHAT YOU PAINT AS Object DOES NOT GO ON THE LAYER.** Some images, such as the ball or the daisy, start as **Object** by themselves. To paint on the layer, tap **Background** or **Solid** first.
+1. In the bar, tap the orange button **Layer**: the list opens.
+2. Tap the name of a layer to paint on it. Its name shows in the bar.
+3. To add one, tap **+** next to the orange button, or **+ Layer** at the bottom of the list.
+- **The eye**: hides the layer while you paint. In the game, it still shows.
+- **The padlock**: protects the layer, the brush and the eraser no longer touch it.
+- **▲ and ▼**: move the layer in front or behind, even compared to the hero.
+- **The pencil**: changes its name.
+- **The bin**: deletes the layer and everything painted on it. ↶ brings it back.
+Tip: The **Layers** window moves by its title and grows by its edges. **−** shrinks it, and it comes back to the same place next time.
+Tip: Painting over an image of the same layer replaces it. To put a flower in front of a wall without erasing the wall, paint it on another layer.
+Tip: To move a whole layer, close the bar, tap its name in the list of scene objects, then drag it.
 
 #### Move the bar out of the way
 
@@ -3407,6 +3424,8 @@ Tip: A full tile, such as earth, starts as **Solid**; a tree or a flower starts 
 
 #### If it does not work
 
+- **My drawing is not on the layer**: it is painted as **Object**. Choose **Background** or **Solid**, then paint again.
+- **Nothing gets painted**: the chosen layer is hidden or protected. Open the list, then tap its eye or its padlock.
 - **The hero falls through the floor**: it has no orange outline. Choose its image, tap **Solid**, then **Change all (%1)**.
 - **The hero bumps into a tree**: the opposite case, choose **Background** for that tree.
 - **My finger moves the view instead of painting**: no tool is on. Tap **Brush**.
@@ -3864,7 +3883,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 346 nodes of YopNext (version 323): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 346 nodes of YopNext (version 328): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
