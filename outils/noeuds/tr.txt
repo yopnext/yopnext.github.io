@@ -155,6 +155,7 @@ N_PENCHE_ZERO: Cihazın şu anki tutuluşu “düz” konum olur.
 N_LIGNE_TABLEAU: Nesnenin değişkenleri tablodaki bir satırın değerlerini alır. Her değişkenin adı, sütununun adıyla aynı olmalı. Satır, adıyla ya da numarasıyla verilir.
 N_PARTICULES: Nesneye sürekli bir efekt ekler: ateş, duman, yağmur… ya da Parçacıklar aracıyla yapılmış bir efekt. {N:Arrêter} onu kaldırır.
 N_SALVE: Nesnenin yerinde kısa bir efekt başlatır: patlama, konfeti…
+N_ONDE: Nesnenin ortasından bir halka çıkar ve görüntüyü büker, 2D'de ve 3D'de. Doğduğu yerde kalır. {N:Taille (m)}: ne kadar uzağa gideceği. {N:Qualité 3D} ayarı {N:Basse} iken 3D'de görünmez. Sürüm 321'den itibaren.
 N_PRIS: Davranışı {N:Glissé au doigt} olan bir nesneyi parmak tutunca çalışır.
 N_LACHE: Davranışı {N:Glissé au doigt} olan bir nesneyi parmak bırakınca çalışır. Doğru yerde olup olmadığına bakmak için çok uygundur.
 N_CASES: Karelerle çalışan bütün düğümler için karelerin boyutunu belirler. 0, 0 karesi sahnenin ortasındadır.

@@ -1553,6 +1553,49 @@ A saved effect works **in both worlds**: you can place it in a 2D scene as well 
 
 Your effects can also dress up a story: read Novel mode (https://yopnext.github.io/guides/en/novel.html). And to bring a character to life, Animated portrait (https://yopnext.github.io/guides/en/portrait.html).
 
+### YopNext help: A shockwave in YopNext
+(https://yopnext.github.io/guides/en/onde.html)
+
+In YopNext, a single node sends out a shockwave that bends the picture, in 2D and in 3D: explosion, ship engine, very strong hit. With the example of a ship and its black smoke.
+ℹ️ For YopNext, from version 321.
+
+A ring starts from an object, grows and bends the picture behind it, as if the air were twisting. It is perfect for an explosion, a ship engine or a very strong hit. One node is enough, the same in 2D and in 3D.
+
+#### Send out a wave
+
+1. In the nodes, add an event, for example **When an object is tapped**.
+2. Connect it to **Shockwave** (in **Particles and effects**) and choose the object it starts from.
+3. Tap **▶  Play**, then tap the object: the wave starts.
+Tip: There is nothing to place in the scene: the wave starts from the middle of the object. It stays where it was born, even if the object keeps moving.
+
+#### The settings
+
+- **The strength**: Light, Normal, Strong or Huge.
+- **Size (m)**: how far the ring spreads around the object.
+- **Seconds**: how long it takes. Short is a sharp hit; long is a slow wave.
+- **Plain edges** or **Coloured edges**: with colours, the edge shines a little like a rainbow.
+
+#### A ship and its black smoke
+
+The smoke is not in this node: it is an effect from the Particles (https://yopnext.github.io/guides/en/particules.html) tool, attached to the ship.
+1. Tap **Tools**, then **Particles...**, and choose the **Smoke** model.
+2. On the **Look** page, pick almost black colours and raise the **Opacity**.
+3. On the **Movement** page, turn **Direction** towards the back of the ship. In 3D, push **Front / back** all the way to the back instead.
+4. Tap **Save**, then **Place in scene**, and place the smoke at the back of the ship.
+5. Tap the smoke and, in its settings, choose the ship in **Parent**: it follows it everywhere (learn more (https://yopnext.github.io/guides/en/parents.html)).
+6. For regular waves, connect **Every** to **Shockwave**, with the ship.
+
+#### If it does not work
+
+- **You can hardly see anything**: the wave bends what is behind it. On a plain background, there is nothing to bend. Add some scenery: stars, trees, walls.
+- **No wave in 3D**: it is turned off when **3D quality** is on **Low**, or when **Automatic** lowered the quality because the device was struggling. This setting is in the scene settings (https://yopnext.github.io/guides/en/scene.html).
+- **My buttons bend too**: in 2D, the wave bends the whole picture, buttons included. In 3D, the HUD buttons do not move.
+- **A wave suddenly disappears**: there are 6 at most at the same time. The oldest one makes room.
+
+#### Going further
+
+In **Examples**, open “The dark ship”: it shows the wave and the smoke, in 2D and then in 3D.
+
 ### YopNext help: Create an animation
 (https://yopnext.github.io/guides/en/animation.html)
 
@@ -3802,7 +3845,7 @@ For the game screen and the other exports, read Project menu (https://yopnext.gi
 ### YopNext: all the nodes
 (https://yopnext.github.io/en/noeuds.html)
 
-The complete list of the 345 nodes of YopNext (version 320): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
+The complete list of the 346 nodes of YopNext (version 321): exact English name, French name in brackets, what it does, its settings. Use ONLY these names and settings when you explain a YopNext game; if a node is not in this list, YopNext does not have it. Direct link to a node: the page above + the #anchor given after its name.
 
 How to read the list:
 
@@ -3992,6 +4035,7 @@ How to read the list:
 (Particles and effects)
 - Particles [Particules] (#particules): Attaches a lasting effect to the object: fire, smoke, rain… or an effect made with the Particles tool. "Stop" removes it. Settings: Object: one object of the scene; Choices: Fire · Smoke · Sparks · Magic · Rain · Snow · Bubbles · Trail · Stop.
 - Particle burst [Salve de particules] (#salve): Launches a short effect at the object's place: explosion, confetti… Settings: Object: one object of the scene; Choices: Explosion · Confetti · Sparks · Dust · Stars.
+- Shockwave [Onde de choc] (#onde): A ring starts from the middle of the object and bends the picture, in 2D and in 3D. It stays where it was born. "Size (m)": how far it goes. Nothing in 3D when "3D quality" is on "Low". From version 321. Settings: Object: one object of the scene; Choices: Normal · Light · Strong · Huge; Size (m): at first: 4; Seconds: at first: 1.2.
 - Electric shock [Électrocution] (#elec): The object flashes blue and yellow and throws sparks for this long. Settings: Object: one object of the scene; Slider: from 0.1 to 5 s (at first: 0.6 s).
 (Light and shadow)
 - Light [Lumière] (#lumiere): The object lights up what is around it, up to this distance, when there is "Darkness". 0 = off. Settings: Object: one object of the scene; Slider: from 0 to 30 m (at first: 4 m).
@@ -4270,7 +4314,7 @@ How to read the list:
 
 ### YopNext online projects
 
-76 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
+77 ready-made projects open from the "Online" tab of YopNext's start screen (they are YopNext projects: the current Yop2D cannot open them). Suggest one when it matches what the user wants to make.
 
 Games:
 
@@ -4346,6 +4390,7 @@ Demos and tests:
 - Flower rain (scripts) (from version 202): Catch 15 flowers with the basket! The whole game fits in two small scripts explained line by line: open the Scripts folder of the Assets to read and change them.
 - Animation test (from version 245): A penguin walks, jumps and turns around with a single animation made of keys and image blocks. Tap the star: the “Play named animation” node makes it spin. In the Assets, a sprite sheet to cut up yourself.
 - Parallax test (from version 303): A background with depth: blurry mountains, hills, trees and a cloud each scroll at their own speed. No node, everything is in the settings.
+- The dark ship (from version 321): Steer a ship with your finger: it blows black smoke and sends out shockwaves that bend space. The “3D” button shows the same effect among columns.
 - The dungeon guards (from version 320): Walk around the dungeon: two guards go around the walls to catch you, the third goes straight and gets stuck. Close the door: they look for another way.
 - Getting into a vehicle (from version 319): A knight on foot, a truck and a hover bike. Walk up, get in, drive, get out: nothing to connect.
 - Car test (from version 282): Drive a small truck: a ramp, a slalom, crates to knock over and bumps. It drives without a single node.

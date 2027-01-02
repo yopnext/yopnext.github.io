@@ -155,6 +155,7 @@ N_PENCHE_ZERO: So, wie das Gerät jetzt gehalten wird, gilt es ab sofort als „
 N_LIGNE_TABLEAU: Die Variablen des Objekts übernehmen die Werte einer Tabellenzeile. Jede Variable muss so heißen wie ihre Spalte. Die Zeile gibst du mit Namen oder Nummer an.
 N_PARTICULES: Gibt dem Objekt einen dauerhaften Effekt: Feuer, Rauch, Regen… oder einen Effekt aus dem Partikel-Werkzeug. {N:Arrêter} entfernt ihn.
 N_SALVE: Startet einen kurzen Effekt am Platz des Objekts: Explosion, Konfetti…
+N_ONDE: Ein Ring geht von der Mitte des Objekts aus und verbiegt das Bild, in 2D und in 3D. Er bleibt dort, wo er entstanden ist. {N:Taille (m)}: wie weit er reicht. Nichts in 3D, wenn {N:Qualité 3D} auf {N:Basse} steht. Ab Version 321.
 N_PRIS: Startet, wenn der Finger ein Objekt mit dem Verhalten {N:Glissé au doigt} greift.
 N_LACHE: Startet, wenn der Finger ein Objekt mit dem Verhalten {N:Glissé au doigt} loslässt. Perfekt, um zu prüfen, ob es am richtigen Platz ist.
 N_CASES: Legt die Größe der Felder für alle Feld-Knoten fest. Feld 0, 0 ist in der Mitte der Szene.

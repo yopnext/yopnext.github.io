@@ -6,7 +6,7 @@ AIDES = [
     ('🚀', 'debuter', ['accueil', 'bases', 'essentiel', 'langue']),
     ('🧩', 'noeuds', ['noeuds', 'variables', 'tableaux', 'scripts', 'noeud-script']),
     ('🎮', 'objets', ['objet', 'parents', 'comportement', 'contourner', 'zone', 'zone-points', 'grille-2d', 'pinceau-2d', 'parcours', 'pantin', 'voiture', 'vaisseau', 'monter', 'course', 'prendre', 'prefab', 'interface', 'scene', 'parallaxe', 'lumieres', 'camera-3d', 'bandeau', 'grille', 'terrain']),
-    ('🎨', 'images', ['texte', 'titres', 'retouche', 'animation', 'animation-3d', 'particules', 'bruitages', 'musique', 'video']),
+    ('🎨', 'images', ['texte', 'titres', 'retouche', 'animation', 'animation-3d', 'particules', 'onde', 'bruitages', 'musique', 'video']),
     ('📖', 'histoires', ['novel', 'portrait']),
     ('📦', 'partager', ['projet', 'pc']),
 ]
