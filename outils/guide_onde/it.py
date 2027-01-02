@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Una nave e il suo fumo nero', 'vaisseau'),
  ('p', 'Il fumo non è in questo nodo: è un effetto dello strumento [Particelle](guide:particules), attaccato alla nave.'),
  ('ol', [
-  'Tocca **{N:Outils}**, poi **{N:Particules...}**, e scegli il modello **{N:Fumée}**.',
-  "Nella pagina **{N:Apparence}**, metti colori quasi neri e alza l'**{N:Opacité}**.",
-  'Nella pagina **{N:Mouvement}**, punta **{N:Direction}** verso il retro della nave. In 3D, sposta invece **{N:Avant / arrière}** tutto verso il retro.',
+  'Tocca **{N:Outils}**, poi **{N:Particules...}**, e scegli il modello **{N:Fumée noire}** (dalla versione 323).',
+  "In 2D, questo fumo va verso sinistra. Se il retro della tua nave è altrove, cambia **{N:Direction}** nella pagina **{N:Mouvement}**. In 3D va già all'indietro.",
   'Tocca **{N:Enregistrer}**, poi **{N:Poser dans la scène}**, e metti il fumo dietro la nave.',
   'Tocca il fumo e, nelle sue impostazioni, scegli la nave in **{N:Parent}**: la segue ovunque ([per saperne di più](guide:parents)).',
   'Per onde regolari, collega **{N:Toutes les}** a **{N:Onde de choc}**, con la nave.',

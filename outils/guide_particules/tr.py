@@ -20,14 +20,14 @@ BLOCS = [
  ('ul', [
   "**Solda**, **{N:Modèles}** listesi ve altında **{N:Mes effets}** listesi (daha önce kaydettiklerin).",
   "**Ortada**, **{N:Aperçu en direct}** bölümü: efektin gözünün önünde canlanır.",
-  "**Sağda**, iki sayfaya ayrılmış ayarlar: **{N:Mouvement}** ve **{N:Apparence}**.",
+  '**Sağda**, üç sayfaya ayrılmış ayarlar: **{N:Mouvement}**, **{N:Apparence}** ve **{N:Allure}**.',
  ]),
  ('tip', "Dik tutulan bir telefonda aynı bölümler alt alta dizilir: üstte önizleme, altında hazır örnekler ve ayarlar."),
 
  ('h2', "2. Bir hazır örnekle başla", 'modeles'),
- ('p', "**12 hazır örnek** var. Her düğme kendi efektini **küçük ve hareketli olarak** gösterir: dokunmadan önce ne seçtiğini görürsün."),
+ ('p', "**14 hazır örnek** var. Her düğme kendi efektini **küçük ve hareketli olarak** gösterir: dokunmadan önce ne seçtiğini görürsün."),
  ('ul', [
-  "**Süren** efektler: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}.",
+  "**Süren** efektler: {N:Feu}, {N:Fumée}, {N:Étincelles}, {N:Magie}, {N:Neige}, {N:Bulles}, {N:Pluie}, {N:Cœurs}, {N:Fumée noire}, {N:Comète}.",
   "**Tek seferlik** efektler: {N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}.",
  ]),
  ('p', "Bir hazır örneğe dokun: önizleme onu hemen gösterir. Olduğu gibi bırakabilir ya da baştan sona değiştirebilirsin."),
@@ -64,12 +64,23 @@ BLOCS = [
   "**Yüklü bir modülün teması**: örneğin **Parçacıklar** modülü (50 resim: yapraklar, kar taneleri, damlalar, yıldızlar, ışık parıltıları, kalpler, notalar…), dört temaya ayrılmış.",
   "**{N:Plus d'images (Modules)...}**: daha fazlasını yüklemen için seni ana ekrandaki **{N:Modules}** sekmesine götürür. Önce efektini kaydet.",
  ]),
- ('img', 'particules_3.jpg', "Resim seçimi: burada, Parçacıklar modülünün “Işık” teması"),
+ ('img', 'particules_3.jpg', '{N:Choisir une image...}: {N:Images fournies avec YopNext (libres de droits)}'),
  ('p', "En altta **{N:Mes images}** bölümü projendeki resimleri sunar, **{N:Importer...}** düğmesi de cihazından bir resim getirir."),
  ('tip', "En kullanışlısı beyaz resimlerdir: tam olarak senin seçtiğin rengi alırlar. Zaten renkli olan bir resim kendi renklerini korur ve bunlar efektin renkleriyle karışır."),
  ('p', "Seçilen resim **efektinin içine kopyalanır**: sonradan modülü ya da projedeki resmi silebilirsin, efekt çalışmaya devam eder."),
 
- ('h2', "6. Kaydet ve sahneye koy", 'enregistrer'),
+ ('h2', '6. Stili değiştir: parçalanan bir duman', 'allure'),
+ ('p', '**{N:Allure}** sayfası (323 numaralı sürümden itibaren) parçacıkların davranışını değiştirir. Güzel bir motor dumanını bu sayfa yapar.'),
+ ('img', 'particules_5.jpg', '{N:Fumée noire} örneği ve {N:Allure} sayfası'),
+ ('ul', [
+  '**{N:Étirer}**: her parçacık gittiği yöne doğru uzar, bir jet motorunun alevi gibi.',
+  '**{N:Turbulence}**: parçacıklar girdap yapar. Değer arttıkça hareket çoğalır.',
+  '**{N:Se déchire}**: parçacıklar yavaşça solmak yerine lime lime dağılır.',
+ ]),
+ ('p', 'İki hazır örnek bunu zaten kullanır, hareket eden bir nesne için: **{N:Fumée noire}** ve **{N:Comète}**.'),
+ ('tip', 'Önizlemenin altında **{N:Bouger}** düğmesi efekti daire çizerek döndürür: bıraktığı izi görürsün.'),
+
+ ('h2', "7. Kaydet ve sahneye koy", 'enregistrer'),
  ('ol', [
   "Sol üstteki kutuya bir ad yaz (örneğin “Kamp ateşi”).",
   "**{N:Enregistrer}** düğmesine dokun: efekt **{N:Mes effets}** listesinde görünür.",
@@ -78,7 +89,7 @@ BLOCS = [
  ('p', "**{N:Nouveau}** düğmesi yepyeni bir efektle baştan başlatır; **{N:Supprimer}** düğmesi seçili efekti listeden kaldırır (yanlışlıkla silmemek için iki kez dokunmak gerekir)."),
  ('p', "Daha sonra, sahneye konmuş bir efekti değiştirmek için: sahnedeki nesneye dokun; Denetçi'de **{N:Effet}** satırı başka bir efekt seçmeni sağlar, **{N:Régler cet effet...}** düğmesi de aracı o efektle yeniden açar. **{N:Enregistrer}** düğmesine dokunduktan sonra sahnedeki nesne yeni ayarları alır."),
 
- ('h2', "7. Bir efekti düğümlerle başlat", 'noeuds'),
+ ('h2', "8. Bir efekti düğümlerle başlat", 'noeuds'),
  ('p', "Sahneye konan bir nesne efektini sürekli oynatır. **Belirli bir anda** olan bir efekt için iki düğüm kullan. Efektlerin bu düğümlerin listesinde, YopNext'in kendi efektlerinin yanında yer alır."),
  ('ul', [
   "**{N:Particules}**: bir nesnenin üzerinde süren bir efekti açar (tutuşan bir meşale, bir roket motoru).",
@@ -93,7 +104,7 @@ BLOCS = [
  ]),
  ('tip', "Tek seferlik bir efekt ({N:Explosion}, {N:Confettis}, {N:Poussière}, {N:Étoiles}) **{N:Salve de particules}** düğümüyle kullanılır. Süren bir efekt ({N:Feu}, {N:Neige}, {N:Pluie}…) ise nesneyle ya da **{N:Particules}** düğümüyle kullanılır."),
 
- ('h2', "8. Peki ya 3D?", 'trois-d'),
+ ('h2', "9. Peki ya 3D?", 'trois-d'),
  ('p', "**Aynı araç.** Sahnen 3D olduğunda önizleme de 3D olur: **efektin etrafında dönmek** için parmağını üzerinde sürükle."),
  ('img', 'particules_4.jpg', "Aynı araç bir 3D sahnede: parmağınla efektin etrafında dönersin"),
  ('p', "**{N:Mouvement}** sayfasına iki ayar daha eklenir:"),
@@ -101,11 +112,14 @@ BLOCS = [
   "**{N:Avant / arrière}**: parçacıklar artık yalnızca yanlara ve yukarı değil, öne ya da arkaya doğru da gider.",
   "Başlangıç alanının şekli: **{N:Zone de départ : un disque au sol}** (bir araziye yağan yağmur ya da kar için) ya da **{N:Zone de départ : une boule}** (bir patlama için).",
  ]),
+ ('p', "**{N:Allure}** sayfasında bir düğme daha var: **{N:Reste derrière l'objet}** yol boyunca gerçek bir iz bırakır, **{N:Suit l'objet}** parçacıkları nesnenin çevresinde tutar. Birinden ötekine geçmek için ona dokun. 323 numaralı sürümden önce kaydedilmiş bir efekt, eskisi gibi nesneyi izler."),
+ ('img', 'particules_6.jpg', "3D'de duman, ilerleyen nesnenin arkasında kalır"),
  ('p', "Kaydedilen bir efekt **iki dünyada da** çalışır: onu hem 2D bir sahneye hem de 3D bir sahneye koyabilirsin."),
 
  ('h2', "Birkaç ipucu", 'conseils'),
  ('ul', [
   "**Hafif tut.** Küçük bir telefonda aynı anda çok fazla parçacık oyunu yavaşlatır. Önce **{N:Quantité}** ayarını, sonra **{N:Durée de vie}** ayarını azalt: çoğu zaman fark görülmez bile.",
+  '**Yoğun siyah duman** cihazı çok yorar. Oyun yavaşlarsa **{N:Quantité}** ya da **{N:Taille à la fin}** ayarını azalt.',
   "**İyi bir ateş**: {N:Lumineux} açık, başta sarı, sonda kırmızı, başta büyük, sonda küçük.",
   "**İyi bir duman**: {N:Lumineux} kapalı, gri, başta küçük, sonda büyük, düşük opaklık.",
   "**Yağmur ve kar**: geniş bir {N:Zone de départ}, aşağı doğru yön; efekti de ekranın üstüne yerleştir.",
@@ -113,5 +127,5 @@ BLOCS = [
  ]),
 
  ('h2', "Daha ileri gitmek için", 'plus'),
- ('p', "Efektlerin bir hikâyeyi de süsleyebilir: [Novel modu](guide:novel) kılavuzunu oku. Bir karakteri canlandırmak için de [Canlı portre](guide:portrait) kılavuzuna bak."),
+ ('p', "Efektlerin bir hikâyeyi de süsleyebilir: [Novel modu](guide:novel) kılavuzunu oku. Bir karakteri canlandırmak için de [Canlı portre](guide:portrait) kılavuzuna bak. Siyah dumanlı bir gemi için [Şok dalgası](guide:onde#vaisseau) kılavuzunu oku."),
 ]

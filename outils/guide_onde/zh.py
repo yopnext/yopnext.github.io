@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', '飞船和它的黑烟', 'vaisseau'),
  ('p', '黑烟不在这个节点里：它是 [粒子](guide:particules) 工具做的效果，附在飞船上。'),
  ('ol', [
-  '点按 **{N:Outils}**，再点按 **{N:Particules...}**，选择 **{N:Fumée}** 模板。',
-  '在 **{N:Apparence}** 页面，选择接近黑色的颜色，并调高 **{N:Opacité}**。',
-  '在 **{N:Mouvement}** 页面，把 **{N:Direction}** 转向飞船的尾部。在 3D 中，则把 **{N:Avant / arrière}** 一直推到最后面。',
+  '点按 **{N:Outils}**，再点按 **{N:Particules...}**，选择 **{N:Fumée noire}** 模板（版本 323 起）。',
+  '在 2D 中，这种烟向左飘。如果你的飞船尾部在别的方向，就在 **{N:Mouvement}** 页面修改 **{N:Direction}**。在 3D 中，它已经是向后飘的。',
   '点按 **{N:Enregistrer}**，再点按 **{N:Poser dans la scène}**，把烟放在飞船尾部。',
   '点按烟，在它的设置里把 **{N:Parent}** 选为飞船：它会一直跟着飞船（[了解更多](guide:parents)）。',
   '想要定时放出冲击波，把 **{N:Toutes les}** 连接到 **{N:Onde de choc}**，对象选飞船。',

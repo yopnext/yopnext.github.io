@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Bir gemi ve kara dumanı', 'vaisseau'),
  ('p', 'Duman bu düğümde değildir: [Parçacıklar](guide:particules) aracının gemiye bağlı bir efektidir.'),
  ('ol', [
-  '**{N:Outils}**, sonra **{N:Particules...}** düğmesine dokun ve **{N:Fumée}** modelini seç.',
-  '**{N:Apparence}** sayfasında neredeyse siyah renkler seç ve **{N:Opacité}** değerini yükselt.',
-  "**{N:Mouvement}** sayfasında **{N:Direction}** ayarını geminin arkasına çevir. 3D'de bunun yerine **{N:Avant / arrière}** ayarını sonuna kadar arkaya çek.",
+  '**{N:Outils}**, sonra **{N:Particules...}** düğmesine dokun ve **{N:Fumée noire}** modelini seç (323 numaralı sürümden itibaren).',
+  "2D'de bu duman sola doğru gider. Geminin arkası başka yöndeyse **{N:Mouvement}** sayfasında **{N:Direction}** ayarını değiştir. 3D'de duman zaten arkaya gider.",
   '**{N:Enregistrer}**, sonra **{N:Poser dans la scène}** düğmesine dokun ve dumanı geminin arkasına yerleştir.',
   'Dumana dokun ve ayarlarında **{N:Parent}** için gemiyi seç: duman onu her yerde izler ([daha fazlası](guide:parents)).',
   'Düzenli dalgalar için **{N:Toutes les}** düğümünü gemiyle **{N:Onde de choc}** düğümüne bağla.',

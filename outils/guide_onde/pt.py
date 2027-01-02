@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Uma nave e a sua fumaça preta', 'vaisseau'),
  ('p', 'A fumaça não está neste nó: é um efeito da ferramenta [Partículas](guide:particules), preso à nave.'),
  ('ol', [
-  'Toque em **{N:Outils}**, depois em **{N:Particules...}**, e escolha o modelo **{N:Fumée}**.',
-  'Na página **{N:Apparence}**, ponha cores quase pretas e aumente a **{N:Opacité}**.',
-  'Na página **{N:Mouvement}**, vire **{N:Direction}** para a traseira da nave. Em 3D, leve **{N:Avant / arrière}** todo para trás.',
+  'Toque em **{N:Outils}**, depois em **{N:Particules...}**, e escolha o modelo **{N:Fumée noire}** (a partir da versão 323).',
+  'Em 2D, essa fumaça vai para a esquerda. Se a traseira da sua nave fica em outro lado, mude **{N:Direction}** na página **{N:Mouvement}**. Em 3D, ela já vai para trás.',
   'Toque em **{N:Enregistrer}**, depois em **{N:Poser dans la scène}**, e coloque a fumaça na traseira da nave.',
   'Toque na fumaça e, nas configurações dela, escolha a nave em **{N:Parent}**: ela a segue por toda parte ([saiba mais](guide:parents)).',
   'Para ondas regulares, ligue **{N:Toutes les}** a **{N:Onde de choc}**, com a nave.',

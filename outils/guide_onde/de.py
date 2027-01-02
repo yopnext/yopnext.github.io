@@ -29,9 +29,8 @@ BLOCS = [
  ('h2', 'Ein Schiff und sein schwarzer Rauch', 'vaisseau'),
  ('p', 'Der Rauch steckt nicht in diesem Knoten: Er ist ein Effekt aus dem Werkzeug [Partikel](guide:particules), der am Schiff hängt.'),
  ('ol', [
-  'Tippe auf **{N:Outils}**, dann auf **{N:Particules...}**, und wähle die Vorlage **{N:Fumée}**.',
-  'Nimm auf der Seite **{N:Apparence}** fast schwarze Farben und erhöhe die **{N:Opacité}**.',
-  'Stelle auf der Seite **{N:Mouvement}** **{N:Direction}** zum Heck des Schiffs. In 3D schiebst du stattdessen **{N:Avant / arrière}** ganz nach hinten.',
+  'Tippe auf **{N:Outils}**, dann auf **{N:Particules...}**, und wähle die Vorlage **{N:Fumée noire}** (ab Version 323).',
+  'In 2D zieht dieser Rauch nach links. Liegt das Heck deines Schiffs woanders, ändere **{N:Direction}** auf der Seite **{N:Mouvement}**. In 3D zieht er schon nach hinten.',
   'Tippe auf **{N:Enregistrer}**, dann auf **{N:Poser dans la scène}**, und setze den Rauch ans Heck des Schiffs.',
   'Tippe auf den Rauch und wähle in seinen Einstellungen das Schiff bei **{N:Parent}**: Er folgt ihm überallhin ([mehr dazu](guide:parents)).',
   'Für regelmäßige Wellen verbinde **{N:Toutes les}** mit **{N:Onde de choc}**, mit dem Schiff.',
